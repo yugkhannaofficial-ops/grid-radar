@@ -25,8 +25,9 @@ log = radar.log
 
 DATE_RX = re.compile(r"(?<!\d)(\d{1,2})(?:st|nd|rd|th)?[.\-/ ]+(\d{1,2}|Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|Jun\w*|Jul\w*|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)"
                      r"[.\-/, ]+(20\d{2})(?!\d)", re.I)
+MDY_RX = re.compile(r"(Jan\w*|Feb\w*|Mar\w*|Apr\w*|May|Jun\w*|Jul\w*|Aug\w*|Sep\w*|Oct\w*|Nov\w*|Dec\w*)\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d{2})", re.I)
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-DEADLINE_KEY = re.compile(r"(last date|due date|bid submission|submission of (the )?(rfp|bids?|response)|rfp bid|bid due|"
+DEADLINE_KEY = re.compile(r"(extended|last date|due date|bid submission|submission of (the )?(rfp|bids?|response)|rfp bid|bid due|"
                           r"closing date|deadline|submission date|on or before)", re.I)
 EST_COST_RE = re.compile(r"estimated (project |transmission )?cost[^.]{0,80}?(?:Rs\.?|INR|₹)\s?([\d,]+(?:\.\d+)?)\s*(crores?|cr|lakhs?)", re.I)
 
@@ -78,17 +79,27 @@ def pdf_text(url, cache, max_pages=4):
     return text
 
 
+def dates_in(window):
+    out = []
+    for dm in DATE_RX.finditer(window):
+        d = parse_date(dm.group(0))
+        if d:
+            out.append(d)
+    for dm in MDY_RX.finditer(window):
+        try:
+            out.append(dt.datetime(int(dm.group(3)), MONTHS[dm.group(1)[:3].lower()], int(dm.group(2)), 17, tzinfo=IST))
+        except (ValueError, KeyError):
+            pass
+    return out
+
+
 def deadline_from(text):
-    """Latest date that appears just after a 'last date / bid submission' phrase."""
+    """Latest date mentioned soon after a 'due date / bid submission / extended' phrase (covers 'extended from X to Y')."""
     best = None
     for m in DEADLINE_KEY.finditer(text):
-        window = text[m.end(): m.end() + 220]
-        for dm in DATE_RX.finditer(window):
-            d = parse_date(dm.group(0))
-            if d and dt.datetime(2015, 1, 1, tzinfo=IST) < d < NOW + dt.timedelta(days=400):
-                if best is None or d > best:
-                    best = d
-            break  # only the first date after each phrase
+        for d in dates_in(text[m.end(): m.end() + 260]):
+            if dt.datetime(2015, 1, 1, tzinfo=IST) < d < NOW + dt.timedelta(days=400) and (best is None or d > best):
+                best = d
     return best
 
 
@@ -149,7 +160,8 @@ def pfccl_schemes(cache):
                 for a in ps.find_all("a", href=True):
                     href = radar.urljoin(pr.url, a["href"].strip())
                     label = radar.clean(a.get_text(" ")).replace("(pdf file)", "").strip()
-                    if re.search(r"\.pdf$", href, re.I) and label:
+                    if re.search(r"\.pdf$", href, re.I) and label and not re.search(
+                            r"annual (report|return)|\bAGM\b|\bCSR\b|policy|financial statement|code of conduct|vigilance|RTI", label, re.I):
                         docs.append({"label": label, "url": href, "date": radar.iso(doc_date(label, href))})
                 heading = re.split(r"\s(?:Notice|Amendment|NIT|RFP|TSA|SPA|SLD|\d{8})\b", text, 1)[0].strip()
                 pc = {"fetched": radar.iso(NOW), "heading": heading[:400], "docs": docs,
@@ -182,13 +194,15 @@ def scope_of(heading):
 def build_card(raw, cache, award_items):
     heading = raw["heading"]
     name = scheme_name(heading)
-    docs = sorted(raw["docs"], key=lambda d: d.get("date") or "")
+    docs = sorted([d for d in raw["docs"] if not JUNK_DOC.search(d["label"])], key=lambda d: d.get("date") or "")
     labels = " | ".join(d["label"] for d in docs) + " | " + heading
     stage = "open"
     for st, rx_ in STAGE_RULES:
         if rx_.search(labels):
             stage = st
             break
+    if STAGE_RULES[4][1].search(heading) and stage != "result":
+        stage = "coming"  # survey / consultant notice: the scheme itself has not been bid yet
     # read deadlines from notices (NIT / extension / corrigendum), newest first
     deadline, deadline_src = None, None
     est = None
@@ -206,10 +220,12 @@ def build_card(raw, cache, award_items):
     rfp_dates = [radar.parse_iso(d["date"]) for d in docs if d.get("date") and re.search(r"RFP|NIT", d["label"], re.I)]
     first = min([radar.parse_iso(d["date"]) for d in docs if d.get("date")] or [None]) if docs else None
     last = max([radar.parse_iso(d["date"]) for d in docs if d.get("date")] or [None]) if docs else None
-    if stage in ("open", "extended") and deadline and deadline < NOW:
+    if deadline and deadline > NOW:  # a live deadline beats older result/qualification documents on the same page
+        stage = "extended" if re.search(r"extension|extended", labels, re.I) else "open"
+    elif stage in ("open", "extended") and deadline and deadline < NOW:
         stage = "closed"
-    if stage == "open" and deadline is None and first and first < NOW - dt.timedelta(days=120):
-        stage = "closed"  # old RFP with no readable deadline: assume bidding is over
+    if stage in ("open", "extended") and deadline is None and last and last < NOW - dt.timedelta(days=75):
+        stage = "closed"  # nothing new for 75 days and no readable deadline: assume bidding is over
     text_all = name + " " + heading
     card = {
         "id": hashlib.sha1((raw["agency"] + name.lower()).encode()).hexdigest()[:12],
@@ -231,9 +247,15 @@ def build_card(raw, cache, award_items):
         "docs": [{"label": d["label"], "url": d["url"], "date": d.get("date")} for d in docs if not re.search(r"hindi", d["label"], re.I)][-12:],
     }
     res = [d for d in docs if STAGE_RULES[0][1].search(d["label"])]
-    if res:
+    win = None
+    if res and card["stage"] == "result":
         card["result_doc"] = {"label": res[-1]["label"], "url": res[-1]["url"]}
-    win = match_award(name, award_items)
+        if res[-1]["url"].lower().endswith(".pdf"):
+            comps = rules.match_companies(pdf_text(res[-1]["url"], cache), COMPILED)
+            comps = [c for c in comps if c not in ("pfccl", "recpdcl", "ctuil", "cea", "cerc")]
+            if comps:
+                win = {"companies": comps[:3], "title": res[-1]["label"], "url": res[-1]["url"], "item": None}
+    win = win or match_award(name, award_items)
     if win:
         card["winner"] = win
         if card["stage"] != "result":
@@ -270,7 +292,43 @@ def match_award(name, award_items):
     return {"companies": it["companies"], "title": it["title"], "url": it["url"], "item": it["id"]}
 
 
+SCHEME_RE = re.compile(r"\bkV\b|transmission|substation|\bS/s\b|\bGSS\b|evacuation|\bline|\bREZ\b|condenser|STATCOM|"
+                       r"pooling|corridor|grid|augmentation|\bbays?\b|\bICT", re.I)
+RANK = {"coming": 0, "open": 1, "extended": 2, "closed": 3, "result": 4}
+
+
+def merge_cards(a, b):
+    """Same scheme listed twice (e.g. survey notice and RFP): keep the most advanced stage and all documents."""
+    live = lambda c: c.get("deadline") and radar.parse_iso(c["deadline"]) > NOW
+    if live(a) and not live(b):
+        better = False
+    elif live(b) and not live(a):
+        better = True
+    else:
+        better = RANK.get(b["stage"], 0) > RANK.get(a["stage"], 0)
+    if better:
+        if live(b):
+            a.pop("winner", None)
+            a.pop("result_doc", None)
+        for k in ("stage", "deadline", "deadline_doc", "page", "winner", "result_doc"):
+            if b.get(k):
+                a[k] = b[k]
+    urls = {d["url"] for d in a["docs"]}
+    a["docs"] = sorted(a["docs"] + [d for d in b["docs"] if d["url"] not in urls], key=lambda d: d.get("date") or "")[-14:]
+    for k in ("updated",):
+        if (b.get(k) or "") > (a.get(k) or ""):
+            a[k] = b[k]
+    for k in ("est_cost_cr", "len", "rfp_date"):
+        a[k] = a.get(k) or b.get(k)
+
+
+COMPILED = []
+JUNK_DOC = re.compile(r"annual (report|return)|\bAGM\b|\bCSR\b|policy|financial statement|code of conduct|vigilance|\bRTI\b", re.I)
+
+
 def run(items, online=True):
+    cdoc = radar.load_json(os.path.join(radar.ROOT, "config", "companies.json"), {})
+    COMPILED[:] = rules.compile_companies(cdoc["companies"])
     cache = load_cache()
     if online:
         raws = []
@@ -285,16 +343,21 @@ def run(items, online=True):
             cache["raw"] = raws
     raws = cache.get("raw", [])
     awards = [i for i in items.values() if i["tab"] == "awards"]
-    cards, seen = [], set()
+    cards, seen = [], {}
     for raw in raws:
         try:
             c = build_card(raw, cache, awards) if online else build_card_offline(raw, cache, awards)
         except Exception as ex:
             log("   card failed:", raw.get("heading", "")[:60], ex)
             continue
-        if c["id"] in seen:
+        if not SCHEME_RE.search(c["name"]) or re.search(r"smart (prepaid )?meter|\bAMI\b|\bDPR\b|empanelment|outcome review|"
+                                                         r"third.party|selection of agency|LiDAR", c["name"], re.I):
+            continue  # not a transmission scheme (e.g. 'Limited to listed bidders', metering, DPR consultancy)
+        key = re.sub(r"[^a-z0-9]+", " ", c["name"].lower()).strip()[:70]
+        if key in seen:
+            merge_cards(seen[key], c)
             continue
-        seen.add(c["id"])
+        seen[key] = c
         cards.append(c)
     order = {"open": 0, "extended": 1, "coming": 2, "closed": 3, "result": 4}
     live = sorted([c for c in cards if c["stage"] in ("open", "extended", "coming")],

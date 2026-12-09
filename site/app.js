@@ -1,13 +1,14 @@
 /* Grid Radar front end. Plain JS, no build step. Data: data/items.json + data/meta.json (written hourly). */
 (() => {
   const TABS = [
-    { id: 'tenders', label: 'Tenders', key: '1', intro: 'Open bids and bid notices: TBCB RFPs (PFCCL, RECPDCL), CTUIL bidding calendar, POWERGRID and state utility tenders.' },
-    { id: 'awards', label: 'Awards & Orders', key: '2', intro: 'Who won what: TBCB results, SPV handovers, and order wins disclosed by owners, EPC firms and equipment makers.' },
-    { id: 'filings', label: 'Company Filings', key: '3', intro: 'Stock exchange filings of tracked companies: results, presentations, ratings, concalls. Routine filings are filtered out.' },
-    { id: 'policy', label: 'Policy & Planning', key: '4', intro: 'What is coming next: CEA and NCT planning, CTUIL, CERC orders, Ministry of Power notices and PIB releases.' },
-    { id: 'news', label: 'News', key: '5', intro: 'Other industry news about the grid and the companies we track.' },
-    { id: 'companies', label: 'Companies', key: '6', intro: 'Every tracked company, grouped by its place in the chain. Open one to see all its tenders, orders, filings and news.' },
-    { id: 'saved', label: '★ Saved', key: '7', intro: 'Items you saved with B or the star. Stored only in this browser.' },
+    { id: 'tracker', label: 'Tracker', key: '1', icon: '◎', intro: 'Every TBCB scheme from PFCCL and RECPDCL as a card that follows it from bid to winner, like a parcel tracker. Open bids with the nearest deadline come first.' },
+    { id: 'tenders', label: 'Tenders', key: '2', icon: '📣', intro: 'Every bid notice as it appears: TBCB RFPs and amendments, CTUIL notices, POWERGRID and state utility tenders reported in the news.' },
+    { id: 'awards', label: 'Awards & Orders', key: '3', icon: '🏆', intro: 'Who won what: TBCB results, SPV handovers, and order wins disclosed by owners, EPC firms and equipment makers.' },
+    { id: 'filings', label: 'Company Filings', key: '4', icon: '📄', intro: 'Stock exchange filings of tracked companies: results, presentations, ratings. Routine filings are filtered out.' },
+    { id: 'policy', label: 'Policy & Planning', key: '5', icon: '🧭', intro: 'What is coming next: CEA and NCT planning, CTUIL, CERC orders, Ministry of Power notices and PIB releases.' },
+    { id: 'news', label: 'News', key: '6', icon: '📰', intro: 'Other industry news about the grid and the companies we track.' },
+    { id: 'companies', label: 'Companies', key: '7', icon: '🏢', intro: 'Every tracked company, grouped by its place in the chain. Open one to see all its tenders, orders, filings and news.' },
+    { id: 'saved', label: 'Saved', key: '8', icon: '★', intro: 'Items you saved with B or the star. Stored only in this browser.' },
   ];
   const TAB_LABEL = Object.fromEntries(TABS.map(t => [t.id, t.label]));
   const KV = ['765 kV+', '400 kV', '220 kV', '≤132 kV', 'HVDC'];
@@ -21,11 +22,11 @@
     set: (k, v) => localStorage.setItem(k, JSON.stringify(v)),
   };
 
-  let ITEMS = [], META = null, CO = {}, SEG = {};
+  let ITEMS = [], META = null, CO = {}, SEG = {}, CARDS = [];
   const lastVisit = store.get('gr-last-visit', null);
   let saved = store.get('gr-saved', {});
   const st = {
-    tab: 'tenders', company: null, q: '', seg: new Set(), kv: new Set(), kind: new Set(), scope: '', route: '', topic: '', range: '90',
+    tab: 'tracker', stage: '', company: null, q: '', seg: new Set(), kv: new Set(), kind: new Set(), scope: '', route: '', topic: '', range: '90',
     minVal: 0, hasCap: false, sort: 'new',
     onlyNew: false, sel: -1, shown: PAGE,
   };
@@ -95,9 +96,12 @@
     }
     counts.saved = Object.keys(saved).length;
     counts.companies = META ? META.companies.length : 0;
-    $('#tabs').innerHTML = TABS.map(t => `<button class="tab ${st.tab === t.id ? 'on' : ''}" data-tab="${t.id}" title="${esc(t.label)} (${t.key})">
-      <kbd>${t.key}</kbd>${esc(t.label)}<span class="n">${counts[t.id] || 0}</span>${fresh[t.id] ? `<span class="new">${fresh[t.id]} new</span>` : ''}</button>`).join('');
-    $('#tab-intro').textContent = TABS.find(t => t.id === st.tab).intro;
+    counts.tracker = CARDS.filter(c => c.stage === 'open' || c.stage === 'extended').length;
+    $('#tabs').innerHTML = TABS.map(t => `<button class="tab t-${t.id} ${st.tab === t.id ? 'on' : ''}" data-tab="${t.id}" title="${esc(t.label)} (${t.key})">
+      <kbd>${t.key}</kbd><span class="ticon" aria-hidden="true">${t.icon}</span>${esc(t.label)}<span class="n" title="${t.id === 'tracker' ? 'Open bids' : 'Items'}">${counts[t.id] || 0}</span>${fresh[t.id] ? `<span class="new">${fresh[t.id]} new</span>` : ''}</button>`).join('');
+    const tb = TABS.find(t => t.id === st.tab);
+    $('#tab-intro').className = 'tab-intro t-' + tb.id;
+    $('#tab-intro').innerHTML = `<span class="ticon">${tb.icon}</span> ${esc(tb.intro)}`;
   }
 
   const open = new Set();
@@ -233,6 +237,68 @@
       ${renderList(list, true)}`;
   }
 
+  const STAGES = [
+    { id: 'open', label: 'Open', icon: '🟢', hint: 'Bids invited, deadline ahead' },
+    { id: 'extended', label: 'Extended', icon: '🟠', hint: 'Deadline pushed back' },
+    { id: 'coming', label: 'Coming up', icon: '🔜', hint: 'Survey/consultant stage, bid not out yet' },
+    { id: 'closed', label: 'Bidding closed', icon: '⚪', hint: 'Deadline passed, bids being evaluated' },
+    { id: 'result', label: 'Result', icon: '🏆', hint: 'Winner announced' },
+  ];
+  const STAGE = Object.fromEntries(STAGES.map(x => [x.id, x]));
+  function countdown(iso) {
+    const d = new Date(iso), days = Math.ceil((d - Date.now()) / 86400000);
+    if (days < 0) return { txt: 'closed ' + fmtDate(d), cls: 'past' };
+    if (days === 0) return { txt: 'due today', cls: 'urgent' };
+    return { txt: (days === 1 ? '1 day left' : days + ' days left') + ' · ' + fmtDate(d), cls: days <= 3 ? 'urgent' : days <= 10 ? 'soon' : 'ok' };
+  }
+  function cardMatches(c) {
+    if (st.stage && c.stage !== st.stage) return false;
+    if (st.scope && c.scope !== st.scope) return false;
+    if (st.kv.size && !(c.kv || []).some(k => st.kv.has(k))) return false;
+    if (st.q) {
+      const hay = (c.name + ' ' + c.agency + ' ' + (c.states || []).join(' ') + ' ' + (c.winner ? c.winner.companies.map(x => CO[x]?.name || '').join(' ') : '')).toLowerCase();
+      if (!st.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w))) return false;
+    }
+    return true;
+  }
+  function trackerSteps(c) {
+    const steps = [['coming', 'Planned'], ['open', 'Bids open'], ['closed', 'Evaluation'], ['result', 'Winner']];
+    const at = { coming: 0, open: 1, extended: 1, closed: 2, result: 3 }[c.stage] ?? 1;
+    return `<ol class="steps">${steps.map(([id, l], i) => `<li class="${i < at ? 'done' : i === at ? 'now s-' + c.stage : ''}"><span></span>${i === 1 && c.stage === 'extended' ? 'Extended' : l}</li>`).join('')}</ol>`;
+  }
+  function cardHTML(c, idx) {
+    const sg = STAGE[c.stage] || STAGE.open;
+    const facts = [...(c.kv || []).map(k => `<span class="chip kv">${esc(k)}</span>`), ...(c.cap || []).map(k => `<span class="chip cap">${esc(k)}</span>`),
+      c.len ? `<span class="chip cap">${esc(c.len)}</span>` : '', c.est_cost_cr ? `<span class="chip val" title="Estimated cost stated in the notice">est. ${money(c.est_cost_cr)}</span>` : ''].join('');
+    const dl = c.deadline ? countdown(c.deadline) : null;
+    const win = c.winner ? `<div class="winner">🏆 <b>${c.winner.companies.map(x => CO[x] ? `<a href="#company/${x}">${esc(CO[x].name)}</a>` : esc(x)).join(', ')}</b>
+        <a href="${esc(c.winner.url)}" target="_blank" rel="noopener" class="muted">${esc(c.winner.title.slice(0, 90))}</a></div>`
+      : c.result_doc ? `<div class="winner">🏆 <a href="${esc(c.result_doc.url)}" target="_blank" rel="noopener">${esc(c.result_doc.label)} (PDF)</a></div>` : '';
+    const isOpen = open.has('c' + c.id);
+    return `<article class="tcard s-${c.stage}" data-idx="${idx}" data-id="c${c.id}">
+      <div class="tc-top"><span class="stage s-${c.stage}" title="${esc(sg.hint)}">${sg.icon} ${esc(sg.label)}</span>
+        <span class="muted">${esc(c.agency)} · ${esc(c.route)}${c.scope ? ' · ' + (c.scope === 'ISTS' ? 'Inter-state' : 'Intra-state') : ''}${c.states?.length ? ' · ' + esc(c.states.join(', ')) : ''}</span></div>
+      <h3><a href="${esc(c.page)}" target="_blank" rel="noopener">${esc(c.name)}</a></h3>
+      ${facts ? `<div class="tc-facts">${facts}</div>` : ''}
+      ${trackerSteps(c)}
+      <dl class="tc-dates">
+        ${c.rfp_date ? `<dt>Bid out</dt><dd>${fmtDate(new Date(c.rfp_date))}</dd>` : ''}
+        <dt>Bid due</dt><dd>${dl ? `<span class="due ${dl.cls}">${esc(dl.txt)}</span>${c.deadline_doc ? ` <a class="muted" href="${esc(c.deadline_doc.url)}" target="_blank" rel="noopener" title="Where this date comes from">source</a>` : ''}` : '<span class="muted">not stated on the agency page</span>'}</dd>
+        ${c.updated ? `<dt>Last update</dt><dd>${fmtDate(new Date(c.updated))}</dd>` : ''}
+      </dl>
+      ${win}
+      <button class="toggle" data-toggle="c${c.id}">${isOpen ? '▾ Hide documents' : '▸ Documents (' + (c.docs || []).length + ')'}</button>
+      ${isOpen ? `<ul class="docs">${(c.docs || []).slice().reverse().map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)}</a>${d.date ? ` <span class="muted">${fmtDate(new Date(d.date))}</span>` : ''}</li>`).join('')}</ul>` : ''}
+    </article>`;
+  }
+  function renderTracker() {
+    if (!CARDS.length) return '<div class="empty">The tracker fills in after the next hourly run.</div>';
+    const counts = {}; CARDS.forEach(c => counts[c.stage] = (counts[c.stage] || 0) + 1);
+    const list = CARDS.filter(cardMatches);
+    const strip = `<div class="stage-strip">${[{ id: '', label: 'All', icon: '◎' }, ...STAGES].map(x => `<button class="stage-pill s-${x.id || 'all'} ${st.stage === x.id ? 'on' : ''}" data-stage="${x.id}" title="${esc(x.hint || '')}">${x.icon} ${esc(x.label)} <b>${x.id ? counts[x.id] || 0 : CARDS.length}</b></button>`).join('')}</div>`;
+    return strip + (list.length ? `<div class="tgrid">${list.map(cardHTML).join('')}</div>` : '<div class="empty">No scheme matches.</div>');
+  }
+
   function renderFilters() {
     const kinds = [...new Set(ITEMS.map(i => i.kind).filter(Boolean))].sort();
     const chip = (f, v, label, on) => `<button class="fchip ${on ? 'on' : ''}" data-f="${f}" data-v="${esc(v)}">${esc(label)}</button>`;
@@ -271,7 +337,8 @@
     renderTabs();
     renderFilters();
     let html;
-    if (st.tab === 'companies') html = st.company ? renderCompany() : renderCompanies();
+    if (st.tab === 'tracker') html = renderTracker();
+    else if (st.tab === 'companies') html = st.company ? renderCompany() : renderCompanies();
     else html = renderList(filtered(), st.tab === 'saved');
     $('#main').innerHTML = html;
     if (!keepSel) st.sel = -1;
@@ -279,7 +346,7 @@
   }
 
   // ------------------------------------------------------------ selection & actions
-  const rows = () => [...document.querySelectorAll('#main .item, #main .card')];
+  const rows = () => [...document.querySelectorAll('#main .item, #main .card, #main .tcard')];
   function highlight(scroll = true) {
     const r = rows();
     r.forEach((el, i) => el.classList.toggle('sel', i === st.sel));
@@ -337,11 +404,12 @@
 
   // ------------------------------------------------------------ events
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-closefilters],#filters-backdrop,[data-toggle],[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
+    const t = e.target.closest('[data-stage],[data-closefilters],#filters-backdrop,[data-toggle],[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
     if (!t) return;
     if (t.matches('a.chip.co')) return; // normal hash link
     e.preventDefault();
-    if (t.id === 'filters-backdrop') toggleFilters(false);
+    if (t.dataset.stage !== undefined) { st.stage = st.stage === t.dataset.stage ? '' : t.dataset.stage; render(); }
+    else if (t.id === 'filters-backdrop') toggleFilters(false);
     else if (t.dataset.toggle) toggleOpen(t.dataset.toggle);
     else if (t.dataset.tab) setTab(t.dataset.tab);
     else if (t.dataset.star) toggleSave(t.dataset.star);
@@ -394,9 +462,9 @@
       case 'k': case 'arrowup': e.preventDefault(); move(-1); break;
       case 'o': case 'enter':
         if (el?.dataset.co) openCompany(el.dataset.co);
-        else if (el) { const a = el.querySelector('a.t'); if (a) window.open(a.href, '_blank', 'noopener'); }
+        else if (el) { const a = el.querySelector('a.t, h3 a'); if (a) window.open(a.href, '_blank', 'noopener'); }
         break;
-      case 'b': if (el?.dataset.id) toggleSave(el.dataset.id); break;
+      case 'b': if (el?.dataset.id && !el.classList.contains('tcard')) toggleSave(el.dataset.id); break;
       case 'e': case ' ': if (el?.dataset.id) { e.preventDefault(); toggleOpen(el.dataset.id); } break;
       case 'c': if (el?.dataset.id) { const it = findItem(el.dataset.id); if (it?.companies?.length) openCompany(it.companies[0]); else toast('No tracked company on this item'); } break;
       case 'f': toggleFilters(); break;
@@ -404,7 +472,7 @@
       case 'n': if (lastVisit) { st.onlyNew = !st.onlyNew; render(); toast(st.onlyNew ? 'Showing only new items' : 'Showing all items'); } else toast('First visit: everything is new'); break;
       case 's': renderSources(); break;
       case 't': cycleTheme(); break;
-      case 'h': setTab('tenders'); break;
+      case 'h': setTab('tracker'); break;
     }
   });
 
@@ -416,9 +484,10 @@
   window.addEventListener('hashchange', () => { fromHash(); render(); });
 
   // ------------------------------------------------------------ load
-  Promise.all([fetch('data/items.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/meta.json', { cache: 'no-cache' }).then(r => r.json())])
-    .then(([items, meta]) => {
-      ITEMS = items; META = meta;
+  Promise.all([fetch('data/items.json', { cache: 'no-cache' }).then(r => r.json()), fetch('data/meta.json', { cache: 'no-cache' }).then(r => r.json()),
+    fetch('data/tracker.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : { cards: [] }).catch(() => ({ cards: [] }))])
+    .then(([items, meta, tracker]) => {
+      ITEMS = items; META = meta; CARDS = tracker.cards || [];
       CO = Object.fromEntries(meta.companies.map(c => [c.id, c]));
       SEG = Object.fromEntries(meta.segments.map(s => [s.id, s.label]));
       const fails = Object.values(meta.health || {}).filter(s => s.status === 'error').length;
