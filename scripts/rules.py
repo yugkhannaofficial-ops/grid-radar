@@ -10,11 +10,11 @@ GRID_RE = rx(r"\btransmission\b|\bsubstations?\b|\btransformers?\b|\breactors?\b
              r"\bpooling station\b|\bevacuat\w*|\bgrid\b|\bswitchgear\b|\bMVA\b|\bCTUIL\b|\bNCT\b|\bT&D\b")
 
 AWARD_RE = rx(r"\b(order|orders|contract|contracts|LoI|LoA|letter of (award|intent)|wins?|won|bags?|bagged|secures?|secured|"
-              r"awarded|bagging|receipt of (order|contract)|emerges? (as )?(the )?(successful|lowest)|lowest bidder|L-?1 bidder|"
+              r"awarded|allotted|allocated|bagging|receipt of (order|contract)|emerges? (as )?(the )?(successful|lowest)|lowest bidder|L-?1 bidder|"
               r"successful bidder|acquires? .*SPV|SPV .*(transfer|acquisition)|order inflow|order book)\b")
 # words that look like awards but are not (court/regulator orders etc.)
 NOT_AWARD_RE = rx(r"\b(CERC order|tariff order|court|tribunal|APTEL|SEBI order|penalty|GST order|tax demand|show cause|"
-                  r"interim order|order dated|purchase order for shares)\b")
+                  r"interim order|order dated|purchase order for shares)\b|\b(gold|silver|excellence|best|recognition|honou?r|CSR)\b.*\bawards?\b|\bawards? (at|for)\b|ICQCC")
 
 TENDER_RE = rx(r"\b(tenders?|RFP|RfQ|NIT|bids? invited|invites? bids|bidding|EOI|expression of interest|"
                r"request for (proposal|qualification)|bid (submission|due date|deadline))\b")
@@ -30,7 +30,7 @@ NOISE_RE = rx(r"trading window|newspaper (publication|advertisement)|loss of sha
               r"change in (directorate|director)|resignation of|appointment of (company secretary|secretarial auditor)|"
               r"postal ballot|scrutinizer|e-voting|transcript of|audio recording|intimation of (analyst|investor) meet|"
               r"schedule of analyst|copy of newspaper|statement of deviation|related party transactions disclosure|"
-              r"cessation|KMP|issue of duplicate|SEBI \(LODR\) .*Regulation 7\(3\)|annual secretarial compliance")
+              r"cessation|KMP|allotment of (securities|shares|equity)|ESG rating|confirmation of redemption|payment of interest|record date|loss of share|analysts?/institutional investor meet|change in registered office|issue of duplicate|SEBI \(LODR\) .*Regulation 7\(3\)|annual secretarial compliance")
 
 RESULTS_RE = rx(r"financial results|quarterly results|results for the quarter|outcome of board meeting|investor presentation|"
                 r"earnings call|conference call|credit rating|rating action|annual report")
@@ -64,8 +64,8 @@ STATE_RES = [(s, rx(r"\b" + re.escape(s) + r"\b")) for s in STATES]
 
 KV_RE = rx(r"(±\s?)?(\d{2,4})\s?/?\s?(?:\d{2,4}\s?)?kV")
 
-VALUE_RE = rx(r"(?:Rs\.?|INR|₹)\s?([\d,]+(?:\.\d+)?)\s*(crore|cr\.?|lakh|billion|bn|million|mn)\b"
-              r"|([\d,]+(?:\.\d+)?)\s*(crore|cr)\b")
+VALUE_RE = rx(r"(?:Rs\.?|INR|₹)\s?([\d,]+(?:\.\d+)?)[\s-]*(crore|cr\.?|lakh|billion|bn|million|mn)\b"
+              r"|([\d,]+(?:\.\d+)?)[\s-]*(crore|cr)\b")
 
 
 def voltages(text):
@@ -122,13 +122,23 @@ def compile_companies(companies):
             regs.append(re.compile("|".join(r"(?<![A-Za-z0-9])" + re.escape(a) + r"(?![A-Za-z0-9])" for a in loose), re.I))
         if strict:
             regs.append(re.compile("|".join(r"(?<![A-Za-z0-9])" + re.escape(a) + r"(?![A-Za-z0-9])" for a in strict)))
-        out.append((c, regs))
+        excl = re.compile("|".join(re.escape(x) for x in c.get("exclude", [])), re.I) if c.get("exclude") else None
+        out.append((c, regs, excl))
     return out
 
 
 def match_companies(text, compiled):
     found = []
-    for c, regs in compiled:
-        if any(r.search(text) for r in regs):
+    for c, regs, excl in compiled:
+        t = excl.sub(" ", text) if excl else text
+        if any(r.search(t) for r in regs):
             found.append(c["id"])
     return found
+
+# low-value news (stock tips, price chatter)
+NEWS_NOISE_RE = rx(r"share price:|stocks? to buy|target price|buy or sell|multibagger|dividend history|stock picks?|"
+                   r"technical(s)? view|stocks? in focus|stocks to watch|top gainers|top losers|penny stock")
+FOREIGN_RE = re.compile(r"\b(Finland|Saudi|UAE|Abu Dhabi|Dubai|Germany|UK|United Kingdom|Britain|US|USA|United States|Australia|"
+                r"Sweden|Norway|Denmark|Netherlands|Brazil|Canada|Mexico|Chile|Spain|Italy|France|Poland|Egypt|Oman|Qatar|"
+                r"Kuwait|Bangladesh|Nepal|Sri Lanka|Philippines|Vietnam|Indonesia|Malaysia|Africa|Europe|Middle East)\b")
+INDIA_RE = rx(r"\bIndia|Indian\b|crore|₹|\bRs\.?\s|" + "|".join(STATES))

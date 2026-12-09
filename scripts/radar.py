@@ -164,6 +164,11 @@ def fetch_rss(src):
     return out
 
 
+SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|undertaking|affidavit|checklist|"
+                         r"declaration|power of attorney|bank guarantee|draft)\b|^(click here|download|view|more|read more|"
+                         r"home|back|top|login|sitemap|faq|contact us?)$", re.I)
+
+
 def fetch_page(src, state):
     """Record links on a page the first time they appear. First visit only keeps links dated in the last 90 days."""
     r = S.get(src["url"], timeout=40)
@@ -173,21 +178,30 @@ def fetch_page(src, state):
     seen = state.setdefault("page_links", {}).setdefault(src["id"], {})
     first_visit = not seen
     out = []
-    for a in soup.find_all("a", href=True):
-        href = urljoin(src["url"], a["href"].strip())
+    anchors = soup.find_all("a", href=True)
+    log("   page %s: %d bytes, %d links" % (src["id"], len(r.text), len(anchors)))
+    for a in anchors:
+        href = urljoin(r.url, a["href"].strip())
         if not href.startswith("http") or href in seen:
             continue
-        text = clean(a.get_text(" "))
-        context = text
-        if len(text) < 25:  # short labels like "RFP" or "English": use the row/list item text
-            parent = a.find_parent(["tr", "li", "p", "div"])
-            if parent is not None:
-                ptxt = clean(parent.get_text(" "))
-                if ptxt and len(ptxt) < 400:
-                    context = ptxt if text.lower() in ptxt.lower() else (ptxt + " · " + text)
-        if not flt.search(href + " " + context):
+        text = clean(a.get_text(" ")) or clean(a.get("title", ""))
+        if SKIP_DOC_RE.search(text):
+            seen[href] = iso(NOW)
             continue
-        if len(context) < 6:
+        context = text
+        if len(text) < 40:  # short labels like "RFP": add the row's title (bold text or first words of the row)
+            row = a.find_parent(["tr", "li"]) or a.find_parent(["p", "div"])
+            heading = ""
+            if row is not None:
+                h = row.find(["b", "strong", "h3", "h4", "h5", "h6"])
+                heading = clean(h.get_text(" ")) if h is not None else ""
+                if not heading or heading.lower() == text.lower():
+                    heading = clean(row.get_text(" "))[:180]
+            if heading and text.lower() not in heading.lower():
+                context = heading + " · " + text
+            elif heading:
+                context = heading
+        if not flt.search(href + " " + context) or len(context) < 6:
             continue
         seen[href] = iso(NOW)
         d = date_in(href + " " + context)
@@ -211,8 +225,13 @@ def fetch_bse(src, state):
                "&strScrip=&strSearch=P&strToDate=%s&strType=C&subcategory=-1" % (page, prev, to))
         r = S.get(url, headers=hdr, timeout=30)
         r.raise_for_status()
-        rows = (r.json() or {}).get("Table") or []
+        try:
+            rows = (r.json() or {}).get("Table") or []
+        except ValueError:
+            raise RuntimeError("BSE did not return JSON (%s): %s" % (r.status_code, r.text[:150]))
         if not rows:
+            if page == 1:
+                log("   bse page 1 empty:", r.status_code, r.text[:200])
             break
         fresh = 0
         for row in rows:
@@ -248,6 +267,8 @@ def fetch_nse_rss(src):
     for e in feed.entries:
         title = clean(e.get("title"))
         desc = clean(e.get("description") or e.get("summary"))
+        desc = re.sub(r"^.*?has informed the Exchange (about|regarding|that)\s*", "", desc, flags=re.I)
+        desc = re.sub(r"\s*\|?SUBJECT:.*$", "", desc, flags=re.I) or desc
         out.append({"title": title + (" – " + desc[:200] if desc and desc.lower() not in title.lower() else ""),
                     "url": e.get("link"), "published": entry_date(e), "summary": desc[:400],
                     "publisher": "NSE", "company_text": title})
@@ -269,17 +290,23 @@ def tag(raw, src, ccomp, by_id):
         comps = rules.match_companies(text, ccomp)
         if raw.get("require_company") and not comps:
             return None
+        if rules.NEWS_NOISE_RE.search(text):
+            return None
+        if src["type"] == "gnews_companies" and not rules.GRID_RE.search(text) and \
+                not any(by_id[c]["segment"] in ("transformer", "conductor", "tower") for c in comps):
+            return None
         if src["type"] in ("gnews", "gnews_companies", "rss") and not rules.GRID_RE.search(text) and not comps:
             return None
         if src.get("require_grid") and not rules.GRID_RE.search(text):
             return None
 
     award = bool(rules.AWARD_RE.search(text)) and not rules.NOT_AWARD_RE.search(text)
+    foreign = bool(rules.FOREIGN_RE.search(text)) and not rules.INDIA_RE.search(text)
     tab = src["tab"]
     if tab == "filings":
         if award or re.search(r"order|contract", raw.get("category", ""), re.I):
             tab = "awards"
-    elif tab == "news":
+    elif tab == "news" and not foreign:
         if award and (comps or rules.ROUTE_TAGS[0][1].search(text)) and rules.GRID_RE.search(text) or \
                 (award and any(by_id[c]["segment"] in ("transformer", "conductor", "tower", "epc") for c in comps)):
             tab = "awards"
@@ -333,11 +360,17 @@ def tokens(title):
 
 
 def near_duplicate(item, recent):
+    """Same story from another outlet: similar title, or same company + same value/strong overlap within 4 days."""
     t = tokens(item["title"])
-    if len(t) < 4:
+    if len(t) < 3:
         return None
-    for other in recent:
-        if other["tab"] != item["tab"] or other["source"] in ("bse", "nse"):
+    when_ = parse_iso(item.get("published")) or parse_iso(item["first_seen"])
+    for other in reversed(recent):
+        if other is item or other["tab"] != item["tab"] or "bse" in (other["source"], item["source"]) \
+                or "nse" in (other["source"], item["source"]):
+            continue
+        ow = parse_iso(other.get("published")) or parse_iso(other["first_seen"])
+        if when_ and ow and abs((when_ - ow).total_seconds()) > 4 * 86400:
             continue
         o = other.get("_tok")
         if o is None:
@@ -345,9 +378,30 @@ def near_duplicate(item, recent):
         if not o:
             continue
         j = len(t & o) / len(t | o)
-        if j >= 0.6:
+        same_co = item["companies"] and set(item["companies"]) & set(other.get("companies") or [])
+        same_val = item.get("value_cr") and other.get("value_cr") and \
+            abs(item["value_cr"] - other["value_cr"]) <= 0.08 * max(item["value_cr"], other["value_cr"])
+        if j >= 0.6 or (same_co and (same_val or j >= 0.25)):
             return other
     return None
+
+
+def merge_into(dup, it):
+    also = dup.setdefault("also", [])
+    if len(also) < 8 and it["url"] not in [a["url"] for a in also] and it["url"] != dup["url"]:
+        also.append({"publisher": it["publisher"], "url": it["url"]})
+
+
+def dedupe_all(items):
+    kept, out = [], {}
+    for it in sorted(items.values(), key=lambda x: x.get("published") or x["first_seen"]):
+        d = near_duplicate(it, kept[-600:])
+        if d is not None:
+            merge_into(d, it)
+            continue
+        kept.append(it)
+        out[it["id"]] = it
+    return out
 
 
 # ---------------------------------------------------------------- main
@@ -359,6 +413,13 @@ def load_archive():
                 for it in load_json(os.path.join(ARCHIVE_DIR, fn), []):
                     items[it["id"]] = it
     return items
+
+
+def save_archive_full(items):
+    for fn in os.listdir(ARCHIVE_DIR):
+        if fn.endswith(".json"):
+            os.remove(os.path.join(ARCHIVE_DIR, fn))
+    save_archive(items)
 
 
 def save_archive(items):
@@ -381,6 +442,10 @@ def run(offline=False):
     health = state.setdefault("health", {})
     items = load_archive()
     log("archive items:", len(items))
+    if "--dedupe" in sys.argv:
+        items = dedupe_all(items)
+        save_archive_full(items)
+        log("after dedupe:", len(items))
 
     recent = sorted((it for it in items.values()
                      if parse_iso(it["first_seen"]) and parse_iso(it["first_seen"]) > NOW - dt.timedelta(days=5)),
@@ -417,9 +482,7 @@ def run(offline=False):
                         continue
                     dup = near_duplicate(it, recent)
                     if dup is not None:
-                        also = dup.setdefault("also", [])
-                        if len(also) < 8 and it["url"] not in [a["url"] for a in also]:
-                            also.append({"publisher": it["publisher"], "url": it["url"]})
+                        merge_into(dup, it)
                         continue
                     items[it["id"]] = it
                     recent.append(it)

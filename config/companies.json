@@ -66,6 +66,10 @@
    "nse": "TATAPOWER",
    "aliases": [
     "Tata Power"
+   ],
+   "exclude": [
+    "Tata Power Renewable",
+    "Tata Power Solar"
    ]
   },
   {
@@ -144,16 +148,6 @@
    "aliases": [
     "Megha Engineering",
     "MEIL"
-   ]
-  },
-  {
-   "id": "ntpc",
-   "name": "NTPC",
-   "segment": "owner",
-   "listed": true,
-   "nse": "NTPC",
-   "aliases": [
-    "NTPC"
    ]
   },
   {
@@ -305,6 +299,14 @@
     "Larsen and Toubro",
     "L&T",
     "L&T Power Transmission"
+   ],
+   "exclude": [
+    "L&T Finance",
+    "L&T Technology",
+    "LTIMindtree",
+    "L&T Infotech",
+    "L&T Realty",
+    "L&T Mutual"
    ]
   },
   {

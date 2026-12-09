@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:54:44Z",
+ "generated": "2026-12-09T10:57:27Z",
  "last_run": "2026-12-09T10:54:44Z",
  "segments": [
   {
@@ -38,7 +38,7 @@
    "segment": "owner",
    "nse": "POWERGRID",
    "listed": true,
-   "count": 17
+   "count": 8
   },
   {
    "id": "adani-energy",
@@ -46,7 +46,7 @@
    "segment": "owner",
    "nse": "ADANIENSOL",
    "listed": true,
-   "count": 10
+   "count": 2
   },
   {
    "id": "tata-power",
@@ -54,7 +54,7 @@
    "segment": "owner",
    "nse": "TATAPOWER",
    "listed": true,
-   "count": 20
+   "count": 2
   },
   {
    "id": "resonia",
@@ -70,7 +70,7 @@
    "segment": "owner",
    "nse": "INDIGRID",
    "listed": true,
-   "count": 4
+   "count": 1
   },
   {
    "id": "pginvit",
@@ -86,7 +86,7 @@
    "segment": "owner",
    "nse": "TORNTPOWER",
    "listed": true,
-   "count": 17
+   "count": 1
   },
   {
    "id": "apraava",
@@ -102,7 +102,7 @@
    "segment": "owner",
    "nse": "JSWENERGY",
    "listed": true,
-   "count": 15
+   "count": 1
   },
   {
    "id": "meil",
@@ -110,15 +110,7 @@
    "segment": "owner",
    "nse": null,
    "listed": false,
-   "count": 1
-  },
-  {
-   "id": "ntpc",
-   "name": "NTPC",
-   "segment": "owner",
-   "nse": "NTPC",
-   "listed": true,
-   "count": 21
+   "count": 0
   },
   {
    "id": "rvpn",
@@ -142,7 +134,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 2
+   "count": 1
   },
   {
    "id": "tantransco",
@@ -174,7 +166,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 3
+   "count": 2
   },
   {
    "id": "tgtransco",
@@ -246,7 +238,7 @@
    "segment": "epc",
    "nse": "LT",
    "listed": true,
-   "count": 22
+   "count": 4
   },
   {
    "id": "kec",
@@ -254,7 +246,7 @@
    "segment": "epc",
    "nse": "KEC",
    "listed": true,
-   "count": 11
+   "count": 2
   },
   {
    "id": "kalpataru",
@@ -262,7 +254,7 @@
    "segment": "epc",
    "nse": "KPIL",
    "listed": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "tata-projects",
@@ -270,7 +262,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 21
+   "count": 2
   },
   {
    "id": "techno-electric",
@@ -278,7 +270,7 @@
    "segment": "epc",
    "nse": "TECHNOE",
    "listed": true,
-   "count": 2
+   "count": 0
   },
   {
    "id": "transrail",
@@ -286,7 +278,7 @@
    "segment": "epc",
    "nse": "TRANSRAILL",
    "listed": true,
-   "count": 3
+   "count": 0
   },
   {
    "id": "bajel",
@@ -302,7 +294,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 5
+   "count": 2
   },
   {
    "id": "power-mech",
@@ -310,7 +302,7 @@
    "segment": "epc",
    "nse": "POWERMECH",
    "listed": true,
-   "count": 5
+   "count": 0
   },
   {
    "id": "taril",
@@ -342,7 +334,7 @@
    "segment": "transformer",
    "nse": "CGPOWER",
    "listed": true,
-   "count": 12
+   "count": 10
   },
   {
    "id": "bhel",
@@ -350,7 +342,7 @@
    "segment": "transformer",
    "nse": "BHEL",
    "listed": true,
-   "count": 20
+   "count": 16
   },
   {
    "id": "hitachi-energy",
@@ -358,7 +350,7 @@
    "segment": "transformer",
    "nse": "POWERINDIA",
    "listed": true,
-   "count": 13
+   "count": 8
   },
   {
    "id": "ge-vernova-td",
@@ -366,7 +358,7 @@
    "segment": "transformer",
    "nse": "GVT&D",
    "listed": true,
-   "count": 8
+   "count": 4
   },
   {
    "id": "siemens-energy",
@@ -374,7 +366,7 @@
    "segment": "transformer",
    "nse": "ENRIN",
    "listed": true,
-   "count": 19
+   "count": 17
   },
   {
    "id": "siemens",
@@ -390,7 +382,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "indo-tech",
@@ -398,7 +390,7 @@
    "segment": "transformer",
    "nse": "INDOTECH",
    "listed": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "danish-power",
@@ -414,7 +406,7 @@
    "segment": "transformer",
    "nse": "QPOWER",
    "listed": true,
-   "count": 10
+   "count": 8
   },
   {
    "id": "toshiba-ttdi",
@@ -438,7 +430,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": false,
-   "count": 6
+   "count": 4
   },
   {
    "id": "kirloskar-electric",
@@ -462,7 +454,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 21
+   "count": 9
   },
   {
    "id": "kei",
@@ -478,7 +470,7 @@
    "segment": "conductor",
    "nse": "POLYCAB",
    "listed": true,
-   "count": 10
+   "count": 7
   },
   {
    "id": "universal-cables",
@@ -494,7 +486,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 3
+   "count": 1
   },
   {
    "id": "skipper",
@@ -550,7 +542,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 5
+   "count": 3
   },
   {
    "id": "cerc",
@@ -775,5 +767,5 @@
    "seconds": 0.5
   }
  },
- "total_archive": 468
+ "total_archive": 212
 }
