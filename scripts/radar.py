@@ -108,8 +108,23 @@ def date_in(text):
 
 
 # ---------------------------------------------------------------- fetchers
+_last_gnews = [0.0]
+
+
 def fetch_feed(url, timeout=30):
-    r = S.get(url, timeout=timeout)
+    gnews = "news.google.com" in url
+    for attempt in range(3):
+        if gnews:  # be gentle with Google News: at most one request every 4 seconds
+            wait = 4 - (time.time() - _last_gnews[0])
+            if wait > 0:
+                time.sleep(wait)
+            _last_gnews[0] = time.time()
+        r = S.get(url, timeout=timeout)
+        if r.status_code == 429 and attempt < 2:
+            log("   429 from", urlparse(url).netloc, "- waiting", 30 * (attempt + 1), "s")
+            time.sleep(30 * (attempt + 1))
+            continue
+        break
     r.raise_for_status()
     return feedparser.parse(r.content)
 
@@ -149,7 +164,6 @@ def fetch_gnews_companies(src, companies):
             out += fetch_gnews(src, q)
         except Exception as ex:  # one bad batch should not stop the rest
             log("   batch failed:", names, ex)
-        time.sleep(1.5)
     for it in out:
         it["require_company"] = True
     return out
@@ -169,13 +183,17 @@ SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|NIT notif
                          r"home|back|top|login|sitemap|faq|contact us?)$", re.I)
 
 
+NAV_RE = re.compile(r"About Us.{0,80}(Mission|Vision|Board of Directors)|^(TBCB|Tenders?|Home)( · .*)?$|Know More$", re.I)
+
+
 def tidy_heading(h):
     """Shorten boilerplate like 'Request for Proposal ... for the project i.e., "X" through TBCB' to the project name."""
     m = re.search(r"[“\"]([^”\"]{8,200})[”\"]", h)
     if m:
         kind = "Intra-state" if re.search(r"intra-?state", h, re.I) else ("Inter-state" if re.search(r"inter-?state", h, re.I) else "")
         return (m.group(1).strip() + (" (" + kind + " TBCB)" if kind else ""))
-    h = re.sub(r"^request for proposal document for selection of bidders? (as|for) (transmission (of )?service provider )?(to establish )?",
+    h = re.sub(r"^request for proposal (document )?for (the )?selection of bidders? (as|for) (the )?(transmission (of )?service provider )?"
+               r"(on build,? own,? operate and (transfer|maintain) \((BOOT|BOOM)\) basis )?(for |to establish )?(the )?(project )?(i\.e\.,? )?",
                "", h, flags=re.I)
     return h[:1].upper() + h[1:] if h else h
 
@@ -214,6 +232,9 @@ def fetch_page(src, state):
                 context = heading + " · " + text
             elif heading:
                 context = heading
+        context = tidy_heading(context)
+        if NAV_RE.search(context):
+            continue
         if not flt.search(href + " " + context) or len(context) < 6:
             continue
         seen[href] = iso(NOW)
