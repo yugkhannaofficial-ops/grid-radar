@@ -462,7 +462,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Live Law",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeU1PblZUcmJhQnM0czlRU2VhYklaZWk2TTVYcGZ5eHozaFlPbkFMUVA5cGhiRmtpbHdNei1oanlPcFNNWVM4UE0zenNkQjRTQzE3aXVhcjkyYnlYaTB3bF9FV21WbEpfWGtXVTdvalJxWDB5RXRHUE9HX0txUDhWZUw3Qk44emFUVHdpRTZPZGVSeU1tQWhPQ29UcXFzWDBueFF6dtIBqgFBVV95cUxQQjhQMHFJa0ZPelo0Rm1HQ1oyZGFna0VFN0U3Mi1vTFU4VVZYLXNhYVRfeElLV3A1Mzc3WFB0VFNpb3V5czVxMU5aVnlZTlFHWHU4eUlJbUZYbkxucEs1RVNUU3ExT1JBRkVQUjFuRFpjWG5pRGszQVZBSTQxSlpLdWN0bDMzRkEzN252T3lYV1RXWk9fMGdhNXhUODV4SU03QllEdng1YUc1dw?oc=5"
+   }
+  ]
  },
  {
   "id": "029ef3098b42d7",
@@ -1653,6 +1659,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9zWnh1bU1kVmttSDctcnVLNVdJV2NvLTkzRUtQakpJTTR6QURuVG1vYVY0T2tsbldHWFp2em5EX0QwcWZKRDZ5UVFrZUdVdEFFUFR2XzNmQ3hPcFNxTWhMUm1lWHVuOTVhVkFvRC1uTHdXM0NaWUtKOTVB?oc=5"
+   },
+   {
+    "publisher": "Utilities Middle East",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QWVXMDNXNVoxS1gzSGM4LVRTRzVzTGpEdWRVcHg0all3QWVxNnhNZmFOU3lFOHEwMkRsbjVucU1jX0tXSVFQTWNEWEIyN0tZOVlPaFNfdENFRE1Xc1o4NHJaRHpuZzI4MGs0M3RFaw?oc=5"
    }
   ]
  },
@@ -2303,6 +2313,37 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "c9c45b7352a398",
+  "title": "Shri Pankaj Pandey assumes charge as Director (Operations), POWERGRID",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcDF3eWNvWmEwWld1NVo2LVkxdG14NEFqZnhDZkg1TE9IYjgtRVZ5RzJ6c0NZX3oyc3I3TU5ZNFpzLTZRaVkydWJFS1o2eVJIcmIzaGMyTTQ2Y2NLRzBJYjlaRWFUa2t4emk2by1vNk5xRWRGM0ZkSkVFMl9CV1ByRy1IX09JeW1WNmFOUm9CMDc0NmlYT3ZPNFpCWFNrdEZmb3U4U1R0d3psTE1taWNlRnllMFZEVXM4QWNFODhDeFHSAcABQVVfeXFMTXAxd3ljb1phMFpXdTVaNi1ZMXRteDRBamZ4Q2ZINUxPSGI4LUVWeUcyenNDWV96MnNyN01OWTRacy02UWlZMnViRUtaNnlSSHJiM2hjMk00NmNjS0cwSWI5WkVhVGtreHppNm8tbzZOcUVkRjNGZEpFRTJfQldQckctSF9PSXltVjZhTlJvQjA3NDZpWE92TzRaQlhTa3RGZm91OFNUdHd6bExNbWljZUZ5ZTBWRFVzOEFjRTg4Q3hR?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Metro Vaartha",
+  "published": "2026-12-05T13:11:49Z",
+  "first_seen": "2026-12-09T11:05:12Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Daijiworld",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WVy1lWFhUOTJwT1pyM2hOc0lXNndQNk52UU1tcDg2STRWUWRHQm1GNWt6NWNGY0pmUGJYOHVjZGFNVXhZWHExV1N4NlpEakJWTzM5U25Hc0kzd2VoZElyT18td1FBZS1nWnNHU1NwS0VBa2h4STlJ?oc=5"
+   }
+  ]
  },
  {
   "id": "992b4a90630491",
@@ -3266,6 +3307,35 @@
   "states": [],
   "kv": [],
   "value_cr": 1143.0,
+  "category": ""
+ },
+ {
+  "id": "d26f4582b7ca70",
+  "title": "POWERGRID Test Charges Siachen Base Camp Substation at 12,300 Feet in Ladakh, Boosts Border Power Connectivity",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWNpQUFVTkF6Y2VNVlY5LTRNSDNDQ2hjdGRNYzU5dko0aFJvT0pURmxhWGVPZjhoVHpCNHRhRnA5M1VQcVllME5VZFNndkNiY1d6bkNDNVd2YTBRdUp6X0RaWGJCUi1uX1NSbnNzTkRkV3ZzTGpDZnhYOXotZWRFOXdXaGJ3NHE1b0JkVWdiYTVpcGxkOW9MbUZ2bEZWVlB5UFQ4?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Indian Masterminds",
+  "published": "2026-12-03T11:28:14Z",
+  "first_seen": "2026-12-09T11:05:12Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Ladakh"
+  ],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4328,6 +4398,32 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1ec74d4bbca636",
+  "title": "PGInvIT can raise Rs 16,000 crore debt but needs POWERGRID to bid",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVlNdkFZS1QxWWNjVWY2SlBRbHZlay0wVjRoT3RCYUtUUWRJSHRpb1g1OVRwdnpQVXNaeGZVcWZHcjdGOE5RZjYzY3RXVTlwdTJ0WUFsWGtZS1NjNXRnQ3ktcXlURXR0Mjh0TC1tQXBpcUE0bWxsVlNLVUtQS3NCWFYzU2ZubWl2QmJycVdjc0JWWDVSME85OGV5VS1ib0dmWm9ub0FncEdZOHpiYUpNV3RR?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-01T11:14:21Z",
+  "first_seen": "2026-12-09T11:05:12Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid",
+   "pginvit"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 16000.0,
   "category": ""
  },
  {
