@@ -21,6 +21,77 @@
   "category": ""
  },
  {
+  "id": "5ac2c6b1607406",
+  "title": "Approval of ISTS Schemes Advisory to TSPs -Instructions for Handling Force Majeure (FM) and Change in Law (CIL) Events Bidding Calendar CTU URJA METER Consultation Meetings for IST",
+  "url": "https://ctuil.in/ists-schemes",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": null,
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "48aca9ef0ab332",
+  "title": "TBCB · Know More",
+  "url": "https://ctuil.in/install-energy",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": null,
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "93c30da6e3d17d",
+  "title": "CG Power and Industrial Solutions Limited – Allotment of 18000 Shares.",
+  "url": "https://nsearchives.nseindia.in/corporate/CGPOWER_09122026105742_Disclosure_-_ESOP_Allotment-091226.pdf",
+  "summary": "Allotment of 18000 Shares.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": null,
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "first-seen",
+  "tab": "filings",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "2e2d639a8c656f",
   "title": "Universal Cables Limited – Intimation under Regulation 30 of SEBI LODR Regulations, 2015 ESG Rating",
   "url": "https://nsearchives.nseindia.in/corporate/UNIVCABLES_09122026162142_Intimation_of_ESG_Rating.pdf",
@@ -149,7 +220,13 @@
   "states": [],
   "kv": [],
   "value_cr": 31428.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "NewsIP",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92Wms2akZOc0VJTFA3bFdxLTlsTDFuR0xxT1BSZGdqZTNwSHhMRVl6ZzRjenVWZkhlZGgzOVhEc3B0cG1WYnJERkNQUlV6UnBLUU1qeXJJMml0dUlmdGYyZE1hbVlCdw?oc=5"
+   }
+  ]
  },
  {
   "id": "6a2267be6e3bf1",
@@ -424,6 +501,10 @@
    {
     "publisher": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRk1NR2pmTzVmakZfV3ZsSXUyUEdWd3Z0cm9xNW05ejdzaTR0TFRLWEh2RElLLTZBbTlnNWhYQTAtbnV4cXowVVRYVFV4MU9GSWExc1pWQS1MQnIwV0hxNnRNYTVfSlh1aE9nVGlCd3k5YkpBWDFYT0l3Q256T2h2ZWZOdFM0aVFEaUFsTS1YMXZfc3VXMVllWHlYbnhqX29UVU81b0VpY001LURoWTRLa1lSMjktZnh1STQwTzBTOTc1TWFlYTlCbGduTkF4a0wtbVZKQjRiUDA0U0ROOHNyLQ?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX0VHckdiOElqcktMZnpxM3J6WEFTVjlqOUhNZVo1dVpWOHFjTVhJdzV5Z2tTVHZrTkhjcWQ4dU9RV0poTTJ4WEFxdktpRDZGTEx6ZWc3ZmZmN2VYWFVwcGV3VHg5QzJ5RVR3ekdkQ2g3Qi1vd3ZFdW9OaUpWQk9vOS1CSXc2cThqdmZPTXR0a1NiUXkxRjgxYmdONDBzemk3Y3JjYUxOQXJRaHZ0TVdYaVRDdEh0ZGdwTFA5VGRaOHlYWnc5TmQxYl9GSS12Sldtdloza0c4aHVUUQ?oc=5"
    }
   ]
  },
@@ -482,6 +563,14 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZjdjUVhtcVFFVjFyNnEyUGxnS0ZKcUxNYlFWYk1hbmxwMUVhSlBlYWdiZ3RzczkzbnRuNXFTcTlETTUwM1Jxc2JkYk5aSjNZT1RBdmw0M1RUV3M1bXIzc2dvbmNaYXMzYmp2N2tNdzJBM2o3TEJLUXk0TkNsdm00RjZMZDZscGo2V3phdlg0LWV2Qk1hNTB6X2V6S21XS1YxLUZ3WExkV09zb0l2OWZRYUE0dHJNNTUw?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0c0aVJRRUxxTlVjTnJIVnVnWlpQZXJjbjlnVGhDeldtT25CbE5MRGV5N0lVc2hnRHBNdTEzR1l6eFFsbGVpX3M3WGJvMGw5dXhLNlBaNDVKMUk4cEd2TUV1SjhPUGRlWGM0T05jVElfRDFVWXhOM2JCMUF6OG5VcjUwTVE3NXRMQk4zdEI5LVlPMndpMERjYkxKa1lpNUY2alpyTnBWRXJGcVFwWUJTMlpmaS1uM2ZyaUYxaEtvVQ?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1zcHJBb0J5MnNBR0hVV1Nmb1A3WHZUbE90YXJrX3c3RktKSnFoUURzYmlWaU1sX3NqS1c4?oc=5"
    }
   ]
  },
@@ -620,6 +709,33 @@
   "category": ""
  },
  {
+  "id": "83bfd69dae9227",
+  "title": "Power Grid Approves ₹373.86 Crore OPGW Fibre Project to Upgrade Northern Region Grid Communication",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ0gwSU1uVkZnZXpyYVJvUXVyYUF2TFVzS29MQnB2QkxiSGNmbS1LUnNZaFpJak5PcUNaNU1ST21jOGZpX0lBUG5NNjB5SG1iMFBXejdJVG1RRHlaSjVRNnhNbzVOOFcxUVhHNnVFQmtRTWliZWgtR2xRUkxlYWg5R3NHbkY4US12c3VzWGxYb21LSFZXNHNJUHg1dW1wU3B5N1k1VDZxSVJTN1hpaGUtRHVJNUdLOGp0TFpFWEQ1SmZKbV93Y1pxb0JqOXZJX1JNMElJUklR?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "PSU Connect",
+  "published": "2026-12-08T17:45:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 373.86,
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMnZqM2pQWGpOQjhvMHVqckd6ZkREUmRuMVV5YUxUcFFVNjYxVHp1aVh4TjRDUXUyUDVBa1JCTGZtUkpmbTE4MllIdEhKb2tYa3VEeGkwYzA5ZXl0MDlIZUkyMkhqZ1FqbVE4dndXWFN1RkYwYVdjbjBqdno5bEtGQkVSMHhiaWRMeGFUSUxkNUhqUm9kMDlCdV9KVDZzUG9YRmdsOENCUk5QRzY4dXMza05YNnBDbTFic2JhQlU1RXY?oc=5"
+   }
+  ]
+ },
+ {
   "id": "f477c78207f208",
   "title": "Power Grid (NSE:POWERGRID): What Is the Rs 373.86 Crore OPGW Project Approval?",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmYyTUl0LWFJQ0xuQl94YzVIa2VVaEctNGpDYWpGejYzMVhNUGFfaVA5UjNxTThlQ2N5emNlSVY5VjBISGVzUEVUdUllVlJYZld3dFU4ekpqd0hQbjdWdFZjZzhEV1pzQ0locEZMVElKQXhjM3o1bnZmdlQ3a2FQeEMtUXpMOHkzcHdEVGhxS1FJSmN6YjFQNlpuMU9BQ1hpUlE0ejNZYzRuYTlLY2tzeFdCWWt0WWpHUVVfNg?oc=5",
@@ -655,6 +771,10 @@
    {
     "publisher": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0Q1MzlXX0NMT3lLTmdFLUhZXzd2NElGOHNUbEVxbF9OLUVsOUp1YXYzcnFkeEVQOU10V09tb3ZJZ2dIZk8yYVFJbElTenQ4b0t4clVHNHVtU2JRVkpkN3pxRTZHNE40VGthbW1oTVFERkl6cmljR243QUdWUVVJeUZwb0Rqb2F3NVdjRm0wQzQzbFd3WHNFWTcwZVFhRko4aHNR?oc=5"
+   },
+   {
+    "publisher": "Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWVnZ296a2xOU0RJcllhaF81a2p1N3pIcnAxS19NVmF6aTJWR0JOcHRVU2puYU84aDctMk5TYnh1c0tSanpiYi13LXV6NmYtREZUczNveFJ4OEZCLWpUQXZQSjJ6V21OYlcwTDNDbW55RHRSZkc1LTgtQkFXQ3JTSUJaS1Z0cDFEMG1QaEpaWUExdFBjcUhvZDZsM3hIckktRm0tQkJodERYWC1mdWJIdTlR?oc=5"
    }
   ]
  },
@@ -765,6 +885,53 @@
   "category": ""
  },
  {
+  "id": "26895eacb8ed35",
+  "title": "GE Vernova T&D India Inaugurates HVDC Valves Facility in Chennai",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWREQWo1dXpuRHY1dFhLZzFJV3ZsdEctdUk5RWswQ0VRNVNTb0lTWjVWR0Z3clBjcjlRM2JhbmFqbjc0OEQ5U3YyS2JsaTNxR0k4SGpSRmlCSndRb1A1cjVXZUd4SHE2c1Rzekc1U0wybGJQYmhlcDhhZ185WnN6TXBMUmgzaENMdEtNZFdVbHkyNE10T1FMRGZOOUxjUEZLYUd3RGxsc1U3ZGowYTNpcnpiNDhod3VDMnFrM0VLbFhCTFJaOFNGM0lCM2Q5ajd0aHc?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Construction World",
+  "published": "2026-12-08T10:46:37Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTd1TXdEaGp3TWgwREdjeTRXNGNVQk16YzlHT0pJZ0l3U2tpQ1YwT2U2ZjVSVjF5WVdwMVNzZTk1alNJdDRlSGNwN0xKUllZQkM1MF8xNVZycmtldGtWbnFsT191TURRMEJneWh0eURHSmdrVmpialJjaU1tMzd0Mk1OV1otMGp1Z3BYaU1xb0E2NzlkdmY2aEhYMGh2QloxdzkxMlR2SHVfU0lTQkFCeWJicVU1UQ?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeHlWZTRMWWE3NlV6X01LRHdJRkxqZVNWaTRPME1Mb0prc0tjVXZoeGtvbEJ2YWVNS1F3TzloZGNHV0tkOVZDbnFqX2dZTjVfcGUxMnlCLS1GS3prRWNfaS1ldDhZWnZUcVJ6Tm9MMU1YbGswTnNTbFlRNUh0Q0x5LTFENEdUaXhFRzlQWTZlWUJOem1ZYjExTmFLVFc2dWpCZEZmcWZnMGZEZzlSN09tZWp0bnl2Tng3UVM0dW4tZkpxZ3NRT3fSAcsBQVVfeXFMT2JDQmRncVE0bDYtVDZ5V1BUNUZzbkR6MV9sSjFCVEx6MS1RTUFISnl3RTg5LXZiUUJYdHBIZXlHTF9nLVVEUDlxMUpzZnRFbC1DOThMX0xmWVZEX1BpcGd4VGh6RUNSWVB3dkpNaEducDVUUmN1aHlQT0ZtNW5YWmhYdF93VndIc05pcXZnMEMzekJzRURNQmdxdWJfa2pqMXRSR3JVQzdFNWxha1llbFh4aEJUR1pWZVAtMTlzR0llMTZBS1Uta0JSRFk?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQlRDRC03QXRLZ0luMTdFenY1MVRNMjNYcUxlcE52REJiRFF2a1pQX0RObGR3SjU4V0pxRVVyS0FGV1VxVmxOd3FweWd2T090OFFTQmRucTAwRXRlUGtIWFVNOUxmLVJRSnlUMVlVX0FyX01zVnRLNjllVFo1MzN3bC1CRWZUeDJjSlFUbm10ZjkzS0U5Z1JxS0gwZ0VHWDFCekIzTHpzVzlaN0FmeTNEdGdBUzVEYjJoZy1FR1hMLVhXV3FldmV2X3NpdXl4c3UxOXBwcdIB2gFBVV95cUxNeWMwOUNiQ2YxWUlNaWVvVS10U3VxR0pGR3M0dnNwcTVhWnI1Sm9wVGlNU2FxOGNVZlFCUVhHd1N0enpSd2dZdnpTdHR4RDZHOGhjQXVkSm81SUdQM3BRMGx3d1lsZzNvREpNRWpFWkhVaTI3b25JbU9vWEdpVUIxNDBLcENPN1ZGYnN4d3BrMTZXbnFDM0V0bjZfdWFJd2IxalAtdGRtTGpJRUhwWDZ3YUhWaUtGTVlndmJWaUhjOE1BWVcxSHJyRkRTSUpIbEVhT1l1XzUtUW1fdw?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcG12UHZoM1pZM3hiYVR0ZElVRDM2X1M3UEhtdFI5N3pwVlMwSGNOMFI3NkxWMUNYNTB0bDlfeHpyc19GZGJWSzRvYUJhYjNBdlBvMnQ4REZRYlhZQVFpei1KeWl5dV8zaEF3dVpIM2NYYzdkdmw5TWcwQ1VTZlFkMmJvQWJFQmM3VGpLeGhNMWFWTDBMX2dJdWZRM0V0RktJRllxUTVTXzh2V1FzUl9udmdaMGNIN3lyVkRyV002SjUtdU0xcHFHREJjM21fVVJDUjE3V0h1SFdZVUdJZHFxRmRQb3ZtM1dEdlZrTVR2S2FQWGFqX00xSHhRdDhHTDU5aUxMaHVqaVU?oc=5"
+   }
+  ]
+ },
+ {
   "id": "7cca54fdd15cf6",
   "title": "Vikran Engineering Reports ₹6,246 Crore Order Book, Solar and Power T&D Lead Project Pipeline",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLThmRWdTRjRBRk5rS0tXeXliaDBYMk1EV2JtSUU1bjdGeEktS21yTVp0Zm9NM0hJWTdmb0tOa0R3Qm9RVE5qSmtvNkRvODRwUERMb3BaQWNlR2k4cW5PWGllcWJBVE5kSWZiWmZjX253c2Q5SWJFTl9pU0lkQzlITUxRNS13LTBIakNnYTdqcXZvUWhUc0tNMTNzRVUtY01aUmhoMzhRckJ4MVp0LUdmaHVpZ3YtbGtlTjgzTC1tdlpCT0NXc2RB0gHHAUFVX3lxTE0tOGZFZ1NGNEFGTmtLS1d5eWJoMFgyTURXYm1JRTVuN0Z4SS1LbXJNWnRmb00zSElZN2ZvS05rRHdCb1FUTmpKa282RG84NHBQRExvcFpBY2VHaThxbk9YaWVxYkFUTmRJZmJaZmNfbndzZDlJYkVOX2lTSWRDOUhNTFE1LXctMEhqQ2dhN2pxdm9RaFRzS00xM3NFVS1jTVpSaGgzOFFyQngxWnQtR2ZodWlndi1sa2VOODNMLW12WkJPQ1dzZEE?oc=5",
@@ -783,7 +950,13 @@
   "states": [],
   "kv": [],
   "value_cr": 6246.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVFXMjMwX0x3UGs2ejRSaDFEZkRYeTVzS2tqT2M3UHlhYk1BT1gwZTRfRy1OTXRXSzJqclZ1MFF4YXoxaWFLWFFvUE1FQ0dqRFJGS0Y5T0tFc3hkdDFuRUQ5MGVsWk16bzRKcGs4SUY0TmVzWnRIT1U5ellwbzJFZlBYS2l1Y2hiY0dLRDJfeHFxZHVjZDBDaHVuUzV3cHh5R010RVhvbkY4Q2RWeGVaUjVqYmJGVWhSaldxVVYwUHZqQdIBxwFBVV95cUxNLThmRWdTRjRBRk5rS0tXeXliaDBYMk1EV2JtSUU1bjdGeEktS21yTVp0Zm9NM0hJWTdmb0tOa0R3Qm9RVE5qSmtvNkRvODRwUERMb3BaQWNlR2k4cW5PWGllcWJBVE5kSWZiWmZjX253c2Q5SWJFTl9pU0lkQzlITUxRNS13LTBIakNnYTdqcXZvUWhUc0tNMTNzRVUtY01aUmhoMzhRckJ4MVp0LUdmaHVpZ3YtbGtlTjgzTC1tdlpCT0NXc2RB?oc=5"
+   }
+  ]
  },
  {
   "id": "70ad3d3f143160",
@@ -801,6 +974,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0a4e0ffc4ad3db",
+  "title": "Ritu Shree Joins Hitachi Energy as Hub Asia Pacific Supply Chain Leader for HV Products",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR3ByMm1Ec3Z5ZmtpN2trRDltNHh2aUVkbFZjQzNtUk1zaVMzRi1JV2xPWUZvRFJjV3M3NEJSUU8tNGEycEZDRlVzemNFQ3BFVUlGeE81M3BHYUExOHpzcjREQkxWMHZMQ0Fod1l4eXotVlNuUXpwVXVWS1RNbEpBNmRQMVdXMkZTX3ZOWE9nbXBHTEhZNzRjamhiNHNpS3ZqSVpKOTkzU1o3MXM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "https://hrtoday.in/",
+  "published": "2026-12-08T08:23:54Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -887,6 +1085,29 @@
   ],
   "topics": [],
   "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "da05b35c71c09d",
+  "title": "Qualified",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Bikaner_08122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-08T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
   "scope": [],
   "states": [],
   "kv": [],
@@ -987,6 +1208,52 @@
   ]
  },
  {
+  "id": "c3b0e793625432",
+  "title": "Quality Power: The Indian Supplier Inside the World's Grid Equipment",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc0U2S29ySVF2RmJidWstbmY5OWRMV2dqVk9DN1RnektGYnJORFV1SnJ3RnN1YWxzOFQ4ZkdkVm8taHZETzJ3Z2RWa29NOFg2SFVnOEVNaldCUGVhS2l2V1BkZWZSc2JJWktMcHA2QTliSmxwbmY1S3hucHpVMUpwV05uMzZ5ei1yUUJqejNBMjZwVERaNTllU0dmSEFGX09UT25vZE53?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Smartkarma",
+  "published": "2026-12-07T23:26:08Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d14ad73055f7af",
+  "title": "NERPC meet under Mizoram minister reviews northeast transmission projects",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3Ricnc0YTdiLXhxRXNzbVkxd01yQ3VKSlUyczdBZUFtelRrSGtnbVM3c1ZOMll0aVhGbVhiWV9JcHFLS1dDMW9QV3I3bWJZSkJ4N0pyVWZaUFJ0OTlTbmpQWTI3N2FwOWl1RElHai1PNE5MV3Y5MENVamlMX2FlU0g0NWtNVThHUFlWbnlhcy1WamhrSTdlZ281aGdHaFpnV1BjR1h0Wlo4OWhiTUJHVDN3SnNSOF9wazFFWHlITmlrOGM?oc=5",
+  "summary": "",
+  "source": "gn-policy",
+  "publisher": "PropNewsTime",
+  "published": "2026-12-07T15:03:03Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d9fee45ab80aa7",
   "title": "Bihar’s Electricity Demand May Reach 18,708 MW by 2035: What the CEA Report Says",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSk9EcDBwTmpNalRva2xtTFNHQXdlOVdwTHhodU9KZVUtT3dFUzVTZkRCX1JEN3EybldNV2diZHk1bnRKSUF4RWs3TkJvbDJ2QUNSMmVKc3hob05xWmV0LVB5Z3Y1YW9UenBjejNQem9uc0tVUUszTTFEeEllazNrMXpFWGVDNS04TC1KYVBkT3lyVUkydXRXemIxNNIBoAFBVV95cUxPeHdjU3lvRmhDQURlcUVVTFAwSWhuZzl1NTJfU01MbWhIYkRWXzg5anF4ZzNFMS1YUGcyMGE4NnRZUTlTeUFKeWljMG5oNVFZbGZfcDdyQURVaEg4bEtMYTMtU2hHVDJKdTdVNlZlb0JsdWEwaFdpY2d4TTNUNy1VeC1qYkpCaklORnprMjZob0VSNDhyQkZja2JoMkZ2SVFE?oc=5",
@@ -1009,6 +1276,31 @@
   "states": [
    "Bihar"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "84306b8ccb1d8a",
+  "title": "What Hitachi Energy India Holders Bought Into",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmsyOEdCVnd4b0VWNXg3bktCQW5VWmJnZ0hHN1dmcEgyb0hxeUVTZ0pscTJVSXBDT2h4bHVNSmZBdjlIenRKMUFNbDZxNk1nOUhDUDdrMS1YclEyc0t1dURWa1l1dTNPRWN1VlpkUUFJbnhCVkFEaTdpTEdodHV5ZnZ3NUQ0NTczcjlIN0xIYkZ4aGhRWUpacWF3SjRaWnRNVDRERUxSbUNUWG9FTEhFMktseVhIMFJSbXFoc3JPa0RONGdSMi1aclVwZEppS1lMUDJlYUtn0gHbAUFVX3lxTFBtenYydmJTTi1NWkxRVXZWRnNZTUJZWFBBdzlNMEVQTHlFMFNwcFdfcWZSSUNyMEs4LThvNWZRYjJQUXIzcEZoMEhsbEtQcVRDb3JIbHpQLXo5cEdEWXU1WVk3S0NlR2lLMWxGSUd5Ry1sOTJscEpFS1JQMzNNdVhsU2VOX1l6b3pET2FDT1hXUlQ5Q1FUWVFYMzhKdGVTSkZSY2JvUjdhZVlleDNaRXNEaDZTaGM4V1JGQzVZM0VnYkJnSDB5QzIzYjV3RXlkZWVKOGVETThaaE96TQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-07T13:11:48Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -1140,6 +1432,33 @@
   "category": ""
  },
  {
+  "id": "67c369fb0a33fa",
+  "title": "Central Regulator Directs CTUIL to Return Wind Developer’s Bank Guarantee",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTZTSjJrZlJUUGY3eW5zWl9hTnRpMXBBS0RFcUxmcWVmVUdjaXRlcVJQbndXbjVNQi1uOWVDRzBHZ043SFRjb1Y0RGoxN3JUbk1CYmpYdDFRWkJ0T1ZGTzhPZDA2WmRfRzlGMUMwOG1uUWNMTFhGT0VMcmRPRm41MjBOWDRTU0dOdDlTMml3enJVNGlUY3JaTkhGTFJOOVZIakE?oc=5",
+  "summary": "",
+  "source": "gn-ctuil",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-07T09:00:23Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "ctuil"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "8b3839a12b4187",
   "title": "BHEL Recruitment 2026 Out, 415 Vacancies, Apply Online for Engineer & Supervisor Trainee Posts",
   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRbU5CYzUtVVpQdVdrUk11SGlsTnN4NUVlTndkdExLb0JLRmRqbC1ydjduOWxZM0dwd1BSVE8ydWlFa0pnaUZEMUlzYXhkbWtSMXBadGhzckQwU3lZdU5nM2M0eHhRV2RyYkxYZGVqSmhlcEt0TWlKckxR?oc=5",
@@ -1171,6 +1490,31 @@
   ]
  },
  {
+  "id": "07cd72e748109e",
+  "title": "GE Vernova T&D India Share Price Fall Streak, valuation",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkUyTjRHLWRDSGxlZ2IzUnNTaDc2bXd2WkFqa0N3T2JWYzRyY1g3ci1vdkMtV2NkckVvdmpQbVBnNllwTHRJcmxmNDRvOXNISTlOWHFXRTdaSVVrVFJqQWN6TU9WNEFSMmhCTDFnbGExcGwtMThzRFNETEJiZ2FVVzEzOU1fVU1mbVhMVGNmR0I?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-07T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "6c2bc33cc31b14",
   "title": "JSW Energy adds 1,858 MW capacity in FY27, installed base crosses 15 GW",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaU9KS3ZCZkFQNmZBUmZjdUdFOVhLeWNfZU1FQ1cyRExmaFZnd1hvcUZydGwtZUlybl9YT2pmX0hMZUxpQW9LMkFYdEVoSTBlcDk1MW5xTm1aQU1tUTd3NEMyeGhuTG1NNTYzQndmaUFkUkJ6ZkxyYVh6SmRGenh4Wk5JdkpNLUluS2I4bWtuWkYzUzZoSGVtd3lpVmJqb2dZVUM5Vl9NcVJqbnd1cjNPN0g2aHNGOEk5aklTZkZKd2xVbTF6bTlIU1Y3d3RYMVXSAdQBQVVfeXFMT0V1Q2Y5Q3ZZdWZjY2VhcVA3NU1rM1RkRlB2UnlPV1VZckdGN2hCODMzUExUR0E5LWNlZmpRWUpBc3h0a1Y4RS1Dam80bk9NSERkbnFxRHlJcXB6MXROS0NTQjJaMk9YTndvRmFCZTI0ZllpRERWRFF0SWU2ZS1nWTBubU1GSjNuV1hGc3lNeFdkeFhXQjVWaTlTdzBEa3hkdXItVTVlWWtPcmROZlBtYTRwdHJMOTNacnRHeDUxOFl1WV84ampvenNvVlIxZDZmaUcwX0E?oc=5",
@@ -1189,6 +1533,98 @@
   ],
   "topics": [],
   "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "898f01bc427de2",
+  "title": "NIT Notification (English)",
+  "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_(English_Jaisalmer_07122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-07T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "38c48dc81b9f55",
+  "title": "RFP Document",
+  "url": "https://www.recpdcl.in/assets/data/pdf/RFP_Jaisalmer_07122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-07T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "2135cfc77f4465",
+  "title": "Appendix_A",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Appendix_A_Jaisalmer_07122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-07T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7e07ce1b86c32f",
+  "title": "Appendix_B",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Appendix_B_Jaisalmer_07122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-07T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
   "scope": [],
   "states": [],
   "kv": [],
@@ -1258,6 +1694,36 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaE1XYVV1UGVCV1VJaWlKdmVhMkRaSHRyT1pXNDNwYkRKZHplRnlGY3NhWWdGNXNDS0xSNUVTN3lpWHBEeHgxVnI2QUYwSXc1YXNPaXU5bDFfYW9RZElJVXk2Ym5xRWZtcHpCcG1ZcDZaVW9xN19haWlUaUw2NkktUEJBNXk4V3U1TFBpcDJjeUNhLWItdUI3dTNtMGdDSmVhenBxejV0UFc4c1VKX1EzbmtYZjdONFZhZ1FnNEx2RGtRcUR0MzBneWxwbXFiSjdDNDk2N25n?oc=5"
    }
   ]
+ },
+ {
+  "id": "6b22991d4f9057",
+  "title": "CERC Restores Connectivity For 100 MW Solar Project In Rajasthan, Quashes CTUIL Revocation Notice",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzlab2YxbUEzQmdDR2ZsNWRDQW1PRjRJZDZIR0FyUW5UYUdFazBnU1dXNjJZVFBweVgxQkdKTGZqTWhnWWp1X0JoMnlRTFF6enEzVEZFSTZwWkpZbEZVRHJsR3FoUHRnaGQtMmVrRlg2NHFGUDdTWndmQ0lMWUFTWFMyV1pmTVBRajJMLUdRQi1aVjJuMEhrQ2NMbEE4Umo3Q2RQVXNzVnh6c1BfMG92YUM1QXVhMHFleldKWllBSWxQTzhiUy03cU5Zc1Fkdw?oc=5",
+  "summary": "",
+  "source": "gn-ctuil",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-07T06:02:02Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "ctuil",
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "931bd73e025ddd",
@@ -1381,6 +1847,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b8279424805495",
+  "title": "Quality Power raises INR 570 crore through qualified institutions placement",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQURLYl94U3FJN1pVRWY4eXhnY1Q3U1g3OVFwZ0RSS01BbU5TQko1YnlmMW5GckN1Y1I2ZWZPVjlhdTRMY0ZjcmR5WDdXeVdLaTdQRGVybmM0NWRQMFFWc3pMVzloTjVwVnR3cUt1ZDF2TlZhc1NGTTBMQzFneWR6b3ZBcUdyV1NVZ1Zna0EyRTB5d055Zl92bUNnX25mM0NxQTdUOVJweWFBbEdtaTRpZVc0bTg0SE4xOGw2SjhKQmsxTW9paVE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "PropNewsTime",
+  "published": "2026-12-06T04:03:57Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 570.0,
   "category": ""
  },
  {
@@ -1665,6 +2156,31 @@
   "category": ""
  },
  {
+  "id": "d4f0c15ecd5e5d",
+  "title": "Schneider Electric Infrastructure Limited (SCHNEIDER.NS) Stock Price, News, Quote & History",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oMGJxVkxtTjczbG5wVG1yMHQyZWNqaktnWmlhdEFidW55cEt2dmNDVUh3QzM1S2l2U0ZXaWlFdkozS2ZGeG9wSkRaVTV5dl9kN3dTY3ZnNUtnVjVf?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo! Finance Canada",
+  "published": "2026-12-04T21:50:53Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "schneider-infra"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "aa07ada117f5ce",
   "title": "Hitachi Energy and Nesma sign 3,000 MW contract",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWxFejFmdmhiN1pDcVlFVGVwMG5JNjIxYjhoQldEN3lxNHlSLTBGeFFRdmxQRTdWSUNhQm9oMzF6bi1iZVNHTTE4cmtrSFhlQ1FQcmJXWTMxNFo3ZE1KM0ZWcXVsbEpYZ0g5SmtFMWh4OGtVQlRqdjBwTEZrUnExUVduOHEyNUFZYko2SnpuYw?oc=5",
@@ -1904,6 +2420,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "65dd93a615c37e",
+  "title": "Danish Power (NSEI:DANISH) - Stock Analysis",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcFdLTERwWDJNcUlhZ1pUdU9SeXNBbTN3MDlWZlNnWlVXUnJMRTJkQ0JEenJNYWlhLVpWQlY0QXJ1SFMxdG9uV2plQXljbGthZVBsckp1VlozcFNBVlpCUnFFZzdkdEdOb1I2Y1V3QWRxdW1lQmdZMm5XanBVRFlIN2Rn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-04T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "danish-power"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -2188,6 +2729,22 @@
    {
     "publisher": "Hitachi Energy",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW9DRXNYamZyNWRKeDhGQWdObUgxVTVBRFZ0b0l0b3JQSTZMc0FVb2hHaTIyVTZkOEM2bzdsVk8ybUhOU2hjb3BxSHA1SDQ4Y2JWeEV5N2hBVnFUcTZ4UW5aQUgyc1RRTjJ6RkVmby1TSEVxMmNURE5xY2tHdWJDZUFyb0szT1Z0WFctcTRGd1FPT0tCM3c1MWxKY2xzWE1UbEwzMWY3VkhiREJnaGp0SW5rM2VQMTBSbXVZNEpRbw?oc=5"
+   },
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU09HZms1Qm9NaWsxaTVvQWFNSTVHaWp6QXBwQm53MkhYczZ2NXJHNmtvaS0ycU44SDdSNGhPaU9iTlNZNVBIc1NkcnRTOFlNNDA5Rm5nZ1pDMTFqU2xNNWdYcTlQNE5vOFZKQmJzcTFIeWJaWl84OHMwek95elVhNnZ4MkZGRjJFVVNmeEI2bUhOVkFjUzJhYXRKUkFYM05rSzlvRjIzS0FpSzBSb0NoTGRtdWJpdnF4SlBMdXdqODFnS3JzSFBvQUtvMUVOenRKTG42dVFNS3JCWFN1dkVMeGo5R01HQkpOWVHSAe8BQVVfeXFMT0pnenFGRmMtM09KVUIwV1BCWWllcGtOcUkxNjAxQWhsNWVkcTFONFdtcHlWRFBZcGNzN0tDajdXQlRrZHo3RHRMVlVHaWtGZWN1YW5IRHFVVWRhX0VHRGp5SWp3aUZkTGRuT2Z6VWg1Tk43ZWNRZzVTTkJULWRHTzJoano1MExKTy1Ma0k3S1R4ZTBwaXlYazFTVVpBS0ctYmFKaE1YOGNlRE4xQWs3MU54Y2Z4TWNzZVVEZ1FFaGo3b1pLS0djdWVNVVBPOHdNZ3pMR3JOZ29mRUZlczdDZTF3WDJHb0hKZUpIczZGRnc?oc=5"
+   },
+   {
+    "publisher": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXFYbkt1Z1I0SGwwY2oxTlB1Y1ZsUXo2MVhheFJvR2ZLSndEOGZmV0dPQ1Vvb3FHSzNkVUwxX293cXM0elVrblVNOEJ2VWVVdVZSY3NWanVtNThza1BWVng2QVJJSUFSOXE0Q0RET3NubnhJdUUtWV9PUHBtaEpaQ05MYmNYamd5VVFCdXF3SGJmVHR2U2tTc1NZNF9ZTzlzelE?oc=5"
+   },
+   {
+    "publisher": "Canadian Manufacturing",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSXFicTJ0enZ0bXZySUg0enFmVkEtZmU3Wlp5aG1NMVpIMl9rdW42QzBqY2N3WlJsOExxdDlMWDBGOWEtZXNvVXBSd0o3UzJqVWttdURuOXhGSUtoLXFFUWNyVkhrcVJDbHd2eWRxS2piRVR0ZXkzN2w4N0FXU0FvM3BFZmllLU5XLVQwRUNhZ3JtT0l2WGdES0RPN0dwRnVCYVhsYWE0Z0tmZWx3bEpNVHFrRlprMEJDNlV3S0VwYnJkRXowVHotV0RiYkROdXZuSWZmSjBkeTJ1c2NhZHZxRGlDRzJkeHpoXzViNg?oc=5"
+   },
+   {
+    "publisher": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVl80c3RRWUlEZy1wdHhHdERmQ0RLbUtlUVlWNXdoeTZuZzhqYW81R2NGSkE3Y1UyTFVZOXVibmU1eEx4WjNGdGVaMlpic1J3VXgtaWJIZG1QelhVLV9paXVySHlvOFZ1TzVGNEJfWXdyMUdsN3JEY0hFWTlxWmlocG5SRkxDS2tFSTZxckZnYUFsQTJ4TmZ5dXhOQzFKNW0wbk5JZVgyOEN1ZmVld09LSEhNZ2xFM3JiTUM5S3I2cHZyaHZ2ejRIbllYQ1pIUWNVUGJFVjZyRmRNWW1QV0VSSTJYblYxVEYyd1k2a1VLbUR5c2U2aFEwU0dLdE9MUlFyaTk0QjJhbG05UzR0Sk9lNE5CODV4QU9qdGkzamJvTWFhbjRwYm1pcHZPMWgtWmd6eDJVVGhDbkowbzNUQno2aDZhcDdCaEZBMkNUelhVS2FfM0w3X19BREx0bHNkdXRFOTFxeDhjVnNxbU90SnRwRl9pY1RDUTdjN3pOVXVZYlV0M1RCakdGY3RZUFhQa2o4MFpRQUNWTlFEWjZBc0RCaQ?oc=5"
    }
   ]
  },
@@ -2231,6 +2788,60 @@
   "states": [],
   "kv": [],
   "value_cr": 11000.0,
+  "category": ""
+ },
+ {
+  "id": "71f2c31c003f08",
+  "title": "Quality Power QPOWER Preferential Allotment for Winwin Acquisition",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb1NtQkhLUzJZenpqYUJvVUFNc0xfdWFlS0R2R25xRUNoUFJhaGpSbnpQNUR3VllKZm1scUdSSlNBRC1sb28xWTdRbDQ4aU1vS2hNQXhvTWotdGhidUxQVHlWZU0wNUc4Q1JKWTVfTFIyX0JVMUZDVVRwa3dXb2hxWE5OaWYxX1p5QXMzeEltb0FXbHZrclQ5YlR1Z2FIb1lKYW5pR2dWZjB3NE50V01wSFJNZUtRa3c?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-03T12:56:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1a4d2e35f2dbd5",
+  "title": "Hitachi Energy and Nesma Sign 3,000 MW Saudi HVDC Link Contract",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjhkM0w4N1MxZTdRLURBR1FwY0tmUHdwcGRaQ2QtQ01haUc5SS1vem5rcHQ5VEU3UzMzbG1kZHMtLUl5WmZUc3VzMHE2ejlZcVpRLVU4b0I1MW5YZlRwZlpUcE5aaXlWNHVhNmJiejFZcDVrWXhmQ2p0RmlaSUJUakZLT1lXQWZQWGJXU2dnZ3VKSHhiZG8tMWkweTJDaTFtMG8wcjN0cElDbDF0T3FlTmppWW5peGZEcTM4MHRVaDBZZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "SaudiGulf Projects",
+  "published": "2026-12-03T12:24:01Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -2552,6 +3163,31 @@
   "category": ""
  },
  {
+  "id": "b0be3a339c0baf",
+  "title": "Divi's Labs, Hitachi Energy and 6 Other Large-Cap Stocks That Delivered Up to 95% Returns in 2026",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTzJfUW94NHdLZTF6TkV2T3NjOFpjVXBmdzlsRHVCYngzNDRpcDBuWHFadXFoNlFHUmpRbWRINFNfUW1uNTNORVY5QTcxQWs3bGE0VDV2UzRqZ3dSQTJJZlc2SlFKamViSVlBT1hjR2dXMkljWTJxUFl6Z0xxdUllcFN3RktZTFF5ZGtqd1F4WHdVUlh0dXZCWk52bVBNal9lRWFUNnJ1dUVLR0dqdUJ1NTdjdDczUEdxRVFZNW9OUG1qWkFfdTU2dURHTkdzZkkwLXVBLUVteXk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Trade Brains",
+  "published": "2026-12-03T04:30:38Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "5183e520c9921a",
   "title": "PGCIL invites bids under Raipur-Chandrapura transmission project",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVhOUWRUd3Y4QjhkalVXbHZmajhQQS1Jdk9ma3ZSdVotX1V0S3pBYXNnVk5WUGhfaXN5b2FfVmk5amd6MF9USW5PQ0VhV1JiOTdEQkNhamQ4RGxaMW41RDlDNG9lWnJ1X1BucnJDU3RfcmZGQjIyTTJYLUFpYjRWRkktT3ZsQ091ejA4dVByRlZ3aWc4c3Z1aEJmbllHSUhPUjN4YQ?oc=5",
@@ -2577,6 +3213,57 @@
   "category": ""
  },
  {
+  "id": "cdaae97e79e4ad",
+  "title": "Diamond Power signs ₹2,314 crore MoU with Adani Energy Solutions for conductor supply",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOc3dTYnM5Yjh3UllvNzdSNjdDYjNPd0JkeDVtd1hsZFk3WXVBWEI2N3VHck80R3NHNHlhOGVRM1hvTjd4NmNOal9RRnhidVdmS2U1cnZSRUZxSm1UbkZ4UWxhT29TQlg5N1dnempLZTVFRjRsdlFsSC1HT0pvbjI2d09pNVhMOUlDSV9CdjQ5SEJIdEI4VFJzM2hLckExaFVLRDRPekJ2aHBNbEs4Zm9ScG9ER19penp2d0FXcF9PSnhjMl93c3d0QnJXRXB6R2hwZHdjMHpJcHZ2SVZNN3JLd2l30gHnAUFVX3lxTE1pUDB2Tnl4U1c2M0xmOTJCa2J3VTBQQTlkQTQ3MXFrZi10Q0otN0N4X0hRMGw2eWlOSHNkQ1psbjJ5ZVA0WkFTN25qZHdPdU41LU0xUEM5a2xPRUwxVkdaazdXZEtkbFdEUHFndTlhdGpWS3JkY2hwSi1zZFQybDVJNlJpUXJVcUs1anZ5TWl1S25HbjdsNXNMOW1XbjRJZ3IyeWd2bVZVM1h0cUdQaE1TTGx5anBWaU5KU1pFRHQ0RU02cnE3bXNTVllHZnpKYVpLazlVR1RSUXYyOHpoVThndVllWHdZVQ?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-03T00:23:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "adani-energy",
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor",
+   "owner"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2314.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KX096ZXlzcXFEamZhSF9yMkgzVDZDY3NBbDhUZkc4Wm9sYndUMGdGcHhrNkRPZ2tzNFhnUVNWSzJUS0haenJ0U2J3ZWYwSXBrSVlQYnpSbUV2WjJsakVuYkdJeHB2RGM2VWJmUQ?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUndZY2RqMk10Wi1ZNzAxYUhvTVVPRHRPRVU1U3dkbG1CMkRqRlNCUW1HdjAyRUxzaS1nYV91NTJmclZqQm9Ma01xSDc3MTY5ZmFxRTYzMUZobElzNzZ5Qkg5amkzVVpsLVQ5SXZadVNRSFEzazZLajA0WF9HY24zczR1cWZSbmItZ3RuM0oxZ3B2N2xfTk5kM1Q1YXlqeU8tME5nUnFCaS1hdFpMTEtMWGhtcTZRT1BlUko0V2JvSkZMTEU?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmxJTTZiSEQyeHFrbU1nOHB5UmJITGR1TjR2ZXRTQXFyUlhkcExqbVcwYjI2TGwxUFFqTEZQQkRUQnZRa3Jqa0VTNTFUYllsb3VjWVZUU1REcmZBa0Y2NnZjUm9HclFZbG5keHVVa3NmWm5ZbUxZUFJmVnpTa2Qxc1B5UEZwcjkwRXZyS1NlY2N6U0oyMVNIaTZ4X3VPV1BrTzFFXzZrMHNkQklI?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjdqSFRCNktWNkw3X1FOVkFGNVRicEJnRkpUcGx2eUZJQk5udUl6RDJ6ZFlmS0JXSFpCWmdwdjJDb3NGeEhFLVd2b1BjYVdDMlV3RUNnekVmWVVqX0c0YUhaa3N6SHVDenhWVzF1cTNzQ19MU0NVM01fQTBvSW1HRnJ1bXJWVjBSenp3RmYtYlpBeUNQQXpZdXN6YkxxM2tYa2I5elY5OXlvS0pIcGpZVE42bzdFcWNqRWRDMW1aUWN0dmwwSkgwVlVHSE85YVhHcXI0WFM5dFVCQdIB3wFBVV95cUxOOWxJZ3luWjQ4S180QzVtMGRkdlNOdEVBbXZ0Q2hEOWhocHBKTUhvOVQ3ZDhydTVmSU1DNVc5SEdvY1ZVTWNaSXdUR3c1Sl9seTN1Q1IwZVg1dkNoaVJnTXFDWnU5WUJpbUhNdHZWRmVVNWlndER4M3l2YXBsYkpOYWFaaUk1aFBNdDBnWVgyVmp1ejRTTnlJZTBxNWJVZm5MZjlQcXg4NWR5OWlnR3ZQSWFqZnUxZi0xLU9iSDd6YTRTNDhPUm45b3VyQmc5dVBaZnJtX3BjaXFxVEV0VnJJ?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hSlZYOWJZR3l5bTZ4bV9HbEUzLWxQMHdIdl90UkVsZ1FfU0hJRF9lYmtkNWdzeW5aRTlIdUNBSmxVTVNvUlJHMV84QWQ2ZVVXcGlYMnJwS2dBMDY5V2dVeTMwUFJ1dkNDdEUtU29jeXJIZVdjNld6cjhR?oc=5"
+   }
+  ]
+ },
+ {
   "id": "d9d8756a82b526",
   "title": "Hyosung GT250R vs QJ Motor SRK 400",
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kUU9vSjNELWJTUDYxeHNLR3V1QjN5bElUUF84cUxxY0p2cUp1OGVGalJZcm1RejZFQXl4WXpjam15RHBfM0pmaW5lTWtkT1V1c0taNUhoRUdSa3VTbk4wekxoTG00SGg1eDcwUVFXVGczXzBjclEzejlKckxLQQ?oc=5",
@@ -2599,7 +3286,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "BikeWale",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQS1uam5sVGtBbzBwUXhIVnpsLTk5TzBERm53aDZsTjd5d3k1VkxQUTVhNGlIMTFoUlYwSklqdjZiS2hmdlFfaW1IWDN3UmR2M2gtc3RLWFZFOHhpVkU3R012b1c2TzY0RVhuaDZDUjBoWjFlVDJ6RXpUQWxRRlFiUnR5RjhhWkFONHRMbg?oc=5"
+   }
+  ]
  },
  {
   "id": "1d4bce8f496077",
@@ -2954,6 +3647,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdGpJN1I0UDExUW85MjNFeDlmUnZoOE9zaUdaMTdrblhSbW9QNGViRk8wOG03MmNYNTE0OVZVVmlETWtHWkxKMWJiOG5lcVpGZkFPUzd1Z00yS184SkVLODRWMF85Mk1zOG1XSFZOYWdKOVNSWTM5OGdtQmRTZEJnd2tLZFBLRFhVT2tQMzk5WGlvc2xRc2hkVFlneFFSQXhOYV9jNUozOExCbmhzdWtScjZJSUV2eElMOExj?oc=5"
+   },
+   {
+    "publisher": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdEJfWDVnc3BoSG9mbjR3Y2NVZVFaUXI3WFU2amw2bmpsTnJCcGRNalRIeEVvelF1b0hCd085QkVSZ0xla2VCNWc1SnRuQWNMYVY5dzBfUUsta0h0LWRkMUJGSTZlamZwbnB3c2ZyVWl4emM0TThvWU1hM3JCQVM4MWhJTVpkWE5LUTVkelhDT0thX3FaME9IV2xhVVM2U2o4RWU2YmkzMFN1ZVVTcW1ENEV4dU9XOWg2bGtxaGRrOVRNUF9mNFFpRkVOQ3YySVo4VFlCT0tPYTRReXZaMFhjSUgzc0FvLU1FamRyUk8tUkFTM09tVldZTGFLY0wyTE12TUdMZ0NMQnpsRVo2UDBDTFZqanpZVVlmVnVhS1lIdw?oc=5"
    }
   ]
  },
@@ -3068,6 +3765,52 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzhXMTdBanlMSzNxeDRQajFNenEyR0c2LVU5VEFKSDJHbGhUNEZ6Y2dNYjlZNzlOb1JfcU9adl9WYmNBOF9LMVhxRkZJNVpTRTg3R0tPVlVtaWVNVGdBY3lBNDA2VTFhYzlERDdzcWcxRUc3YXRQUHNwaU9raHdlUmJrRE9teVRhaG5CMzhwVEhGR1JuRlJYODdLNXd4eWxLUFh4RVlYNkZaZw?oc=5"
    }
   ]
+ },
+ {
+  "id": "5ea42b1859b0a9",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_Nabinagar_Aurangabad_02122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-02T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7493ad1209abf4",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Kukshi_02122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-02T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "189c3b6b3b50ed",
@@ -3190,7 +3933,17 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEsyRWZGd0pkNExuNnV6WHBoZi02N0RQSHREWGxZRU5vdXlKSGhweGY2SXZMLVIzVDVUUWdqNUg4dDBhejgzMTN5RVdxaXJrbDFMRm9iQnRjb1c2TG9VQm9kZm9obU5tdTFzdFdtLThocTN6LUZqNVlTZ3dLTWZmbDZwMFJ6RGxiSXdjTkgtSUNsTjFueDVYWkJlamJ6eWd2OXJnS2dCY2Z6VmxrNjFLem1MTXdoY2pMRFRXeHFKV0RyQW1WNGRjTDVR?oc=5"
+   },
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2F6VU1kTUdCcTZabTFLVmRNTURwNmFLZ3BwX191THJneVF3YzNaU1JPS0lCWjFQR05icFY2U3NGcFBRUmFOVkR3bWM4Rm81blZhdWl0ZV9uWlB3V21wZ0k4Q21qMFJsVWg5RUJqaER0SC1jSHdYQWlqaDNlRmZabnNpM3ZKR2cxQm1JLTU1N2FyMUVQ?oc=5"
+   }
+  ]
  },
  {
   "id": "1476cf17f404cd",
@@ -3245,6 +3998,77 @@
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUxUVWNaY2hYR2U5VlhNQkROZXlhWjZpcHFaeVVnaWlORDlEaHV1V1BQdWpmNy1HWW5jaTdLVlJQUlphdmVLeEdYSF9MUlhiV1pGbnByb1NBVV92YjlkZDRYNjJZVDlfcmtMQmYzMENuQy1iRW93VFZEOVYxbEdrUGpQRjQ1blR0R0hWMXN2R2pqT3Fn?oc=5"
    }
   ]
+ },
+ {
+  "id": "2d3a9544028e37",
+  "title": "Video | Quality Power Targets 50% Growth Next Year; Here's What's Driving The Outlook",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZGMtVlMtbjFMcmxFMl9LbjdXRFBCT2VWdXJzXzBfcWJRZjRkd1dNakY5V21JOFBDb0V2ZjhqVGcycllScExObzVCdnRlS2JOZGR6QnVUc09lcjhEdEVhNU5RYWFUMnhucUxsdzhrX1lGeGpPLXRQMkhJZlcwYlFvWUZuc3dOX0N3TWNvNllqZHlqNHVIcmI3YzFUbVAwT1lRNGVNbUJqY3BYTlVDaTVVUWFFVnR2YWY2VXEyYTVId3dyZ3Jz?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "NDTV Profit",
+  "published": "2026-12-01T07:06:25Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6ccf016f319bb5",
+  "title": "NIT Notification (English)",
+  "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification)_(English)_Ramgarh-Bhadla_III_01122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-01T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d9da65950ac847",
+  "title": "RFP Document",
+  "url": "https://www.recpdcl.in/assets/data/pdf/RFP-Bhadla-III_01122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-01T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "01a581441704e4",
@@ -3389,6 +4213,31 @@
   "category": ""
  },
  {
+  "id": "cd7eeb33b89870",
+  "title": "Quality Power to complete WSIL acquisition this quarter, expand manufacturing capacity: Joint MD",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYm1ETl9HUFhtUUZzQ1pvZXZWblNIQkRZel9FV3JFckJqOHAyQ0hzMUExY0M4VmN0UnZ0VFcwRERWOUlqckdCU0hILUdzUktyY0hYckNXSVNMX2RwRGhhRkl0WTlqN3dSNGhycDdhTERwQjYta0NLSVhxbjZFc05PVy1sS05jcjlHZVVnZlQ0RWVvQURFdUJBMUdKbFNtVDZNNENSdTVqSU8xeGpiZWR0XzdIZETSAboBQVVfeXFMTU9ITUhQSXVSUmVFM094U1lyb1ROckVTYllEZVpQZlZGaXNJLWF3MG01OEtjNXlreVJrUUZ3N2hJMDU5Z0o3UFJPRVNkWTFTTGVjbTVVZVYtQUhaVGtWdmxXT3ZVWkx0SDAzVHZNV0QxZmJaWExkR0drUW1lYkJZaFpJWmF2TGNDOXRSdDB3ZDVCWTdoejVkYm5MNl84XzhrazNzNWpjSlBmUGFUYnlEdUdScmhOQjZaUll3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-11-30T09:47:44Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "eb2c25e54f9265",
   "title": "Siemens Energy surges 8%, up 5th straight day; brokerages remain upbeat",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV3hjUGNJVURYblNkYWVwNjBNOERxZFZyN2dHdHFvV25DcXp2Vk1pRGVfX0w5QmRwWTJBRTB3ZE9BTUxBbXNrdGZya0tXSFJMQnU4bko3RVVtWmE3Uk5KZ2p1RFJjWlhmYzQwMmNKQi1GSVBjNGJqT0hwVDV3TjM3SHE0ZGgwczVOelR6U0tseGd0d2V1dW1aUGRmTGhpd2w0LTIzUVVVLXpzSGtBbGl0Ty1vVEdjUkc1aEFfRFh2bUJZOWRFN0IyWGlXU0FCT3pw0gHWAUFVX3lxTE1VRXMzNlpDRVU5NzVsc2RsNFNZYkoxa0JoblpuSFZWWkNaVzJ5UDViUno4d2RFQUFVRG5TSHVIZk9sUTB6NXdlbkdKQWZkVjdzdWQ3aHZka2hob0k5UGFDSnBOQWl3Q2N5bWRKOUVPdEZsRHViamdpOHE1UVc4d2o4UzNSdjJhUFIybkg5YnlZZjNQeFYwUXEzeHF3YklLbGdOaHJHYy1aa21LNzhfRV9GY1VMZndCRElad1U2UjNBV3JoTElNRlhNeWtFaTNUSlFEZlFVc2c?oc=5",
@@ -3464,6 +4313,31 @@
   "category": ""
  },
  {
+  "id": "00f173886b4f9c",
+  "title": "Siemens Energy India shares: JP Morgan upgrades while Citi stays on the sidelines",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHlJbWNNMFhmZXhzZE14dUxSSENmb2dOWXRJV3lkV0tTUHZCYVQtZUo2YkZ6bDdSYjV1dy1PSlUtUzl5VUZ6OHFGNm9LYThkS0hGelQ5UTZ1Rk9la2ltNk9pN1hBN0kydzVkaWJLYVFVVmNrSmNxdjFzbFZYVHBjWXpCTGFjSUZuVVhmT1JaM2lzNUFOaXBzZDlfTHo4RFVzMjZCbzJoQ2xUYWFOaE1CcEN3ZTd5QmhDOXVIQ2dBalk5UzJpMUZDLVlwWWdwOUJhNmFJRDRB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-11-30T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "27320ec92af3c9",
   "title": "CG Power shares rise as Citi sees 37% upside; here's what’s driving the bullish call",
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVG5HVllTenpWd2FlelAwSmNRdjFuTXRBMFJkN0JmbUxpQ3Q4eDFYOWQtMmlZVlBEcG5OLUJYbksxd01ybFFUQmNMclpPMmJTaU8wdS1OY1VGWnRnbEdpM1UtdDM4Q29BZGtEZzkzbU95d19MMUMtNVlBaGdTaldEaFRVYjZMTXJQSGhDejhUT2x4ZEFHU3JhcmxRZ1U5OW9TREdQamkzMVJyU3dqaWhlRHFfVVc4d2tKNlNIdVJFbkRvemJjMlhUSzFxb09vd9IB0wFBVV95cUxOa0pXUmZpS2lyTlVvT29YOWRlQWZZZlBCT3BFTEJUS3k5blNXZXFJSTNrbVdKa0tQRVJiUGNkUTNoNkJRc2FqWHpBbTVJN21ueFRrWnpBQTMzenlidTByZWF1V0tjWFczb1R1SGhrWUdwZDU4elF1UTZ2dE9ucFlFeWFNLXdOaERIOE5fcG9FTmpuUEIwejlSM09MRERNSXhIU2IxWDlTX3FKZVFqQjlaNXEtMzlEME40YUpMV2M2akdnWjU1YXdPTWxkdXBkcWNtaTVN?oc=5",
@@ -3516,6 +4390,29 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd0l6b3B1SXB3ZEF2UVprWElDbWNPTjVldk9FbTZ6TVBDU3NRNUxhcGE3YzdyVFVneHpBdEtoNk9Lbi1ObFRYdUdjSlk5Nl84Nnc5emM5LUJnOTh1WUlXemxaYnhSdHNCaDhpZ1FPRDNzUnJBYjZ2VWlRMmxKUG1ibXFXZEQwZw?oc=5"
    }
   ]
+ },
+ {
+  "id": "16b234fad2d5e8",
+  "title": "Amendment VI",
+  "url": "https://www.recpdcl.in/assets/data/pdf/SPA_Dholpur_Amendment-VI_30112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-30T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "4ca2752c4ee18d",
@@ -3840,6 +4737,18 @@
    {
     "publisher": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG9MWExTN1dzaXE5MWU0Wm93NHl2QjlOTWlBaXJsbVdvUGoyY2pyTmFwMzdnRXVUb081TzBfWDNsNXhWTS1WNVpmeEtseTRLRFF2cXpzOXZqUGVjZDJublI5aDBMbUUxVEoyMHFJLWdrLWVLRXFvNFBCa0dWd2dKSzZiTjVZTHBveFoxbnVIN2tRc0lSemc2VzFiUU9aSkR6LTBnNkRlVEFqdXRrUVJPMVRlazlfYnFVU2FfM1VaeDRYSE56?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa25yXzF1bGw3THZweVRrM3gtX3FGM1N3dHY2WEY1YWZyWTlrOVNpWGVJTkRDZk5hZ3R1LVpiampTSnpXbWUtV01pdlpCemFicWcyVDh3bF9tb2Z4Tm5icFVnZWVfdnQ4amc4cmdzOFdJRVF3YjNNU1hGVDlmUWFjcFBtOGlMeUppX2RhWG5vS0tIM19KanJiMUFXRnVsYW5YbEY5U2x2a2VPelRsUkhrMzVqTkR0WDdaNURqSWlTNmEtT0s5RHdmdHhqRW1YdFczQ3EyRE5yV0tOLU5PV1dv0gHkAUFVX3lxTFAtMDN0bndZMXVEVzJuMTlmTU5PSzAyaUJmbldta2R3R0NGN3pnYlM5bU81ZFVrVm1mWEpjQUlFVVNWQ1RvOFUweTVHZmxUTkhzbDFEeGZpbUp2R2RReE9PYWJ2SmRsMkNINndzSU53N1haQVVkT1dJNXlNei1XSWFhaXc1MGM3NXAtRlV6T3BGRXZlUTI3X0EtWFpVWHUzdldlOTgtSkh3Zk11ZVFDNFpydjEzTXZYcEhZYzk5UE1iZE5IT3hMOW5YR2owME8yeFIwN2FGTkh0dFZrV0RWUmlpdFdWVw?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNb2tSWUlJQWJrT3ppRy0xSkZwdG9wVGdiVFlubmtFUzZJWE9lU1k4ZGwzVnRPZ19vZXZSczM4V3VtQS1qbjBmdHpMRl81SUx3X3lzdlVkRUJ4QjJkQzh1MU5WLVZmempWejUtNXduTkRDY2J5ZkNYdEgxQlB2Qmk4aVJUMkRFRFE4SjJGdzBxMU1LR0N5NndsY1BPQ0xHeFpONUd6NEIzRzl1V2VmdFBvMjY2VVdITVlQWWNtQjNYZmQySWE5MXItTmtwb1VsSmRCVFlhWVh3UVIyUVM3TzlQdDRSN1NLbV9iUHpOWTJFVURyMDBkM0x0UkFRdGtpWkdVQndnaNIBigJBVV95cUxPd1lfNTAteXBER0xGNTNWNkV6TDA1cUpSdm5KNW10MlA0Y2NyVmYzNUZFbkJ3cFh0VU9CeHZ3SkJZcG9IZUM1X3p1Z0haVzYtTGZXV2J6Vlh3U2NPdzAyMDVIbDFHR1NteHFrQldlSmlMdTZ5MGpZT053TWpnNFhQUXkyWVB6NDZhZWxGSGs1a29VcmV6UTNEWWtpZmhfZXRUaXlBVGFDdkV6cXg3dlZXaUw0bzYwM3lGQTZSOU9CTWZTNEtwZjRPNEpJYVVlVXM1bV9lcXM0VFpsSldZVVFPSGMxSnJBYmpUX1pqOGl5SHF2RHJYam1McERpQXRIY1RYQmhwQ1dyeFllUQ?oc=5"
+   },
+   {
+    "publisher": "The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSmdtUnB4WmNnbDBOMVZNVGtMZXUwTklRWVJxM3BCY0ZGZk16RjZhcWJ6Mnc5UjliWDl5SGFYMUNscFNSWXNGS2N3Q1pqRVFoV2ozblFYaE9RNEZDa3I0dWVicHNLeHAzUnF0OVlOZVJDNGVpUFluMFFneWhyYlV0cTJzSHlqandfeUc4YjVNTWFoM1BPRVAyU2FlT3pCV1o0TnRGb0NPbkVpb3RvaVluc1ZfVHZHLTVTZ1E5SGxRelZGanZlRVprMzJheVMwT2REWVFVMy1ncWdNSjhaa25jWdIB5wFBVV95cUxPQ2dHR3ExWi1LS3FqUmdvUFBTS09WeHpFSzBhanJnU3V0aE96MldueFlSZ2dFd3FfZjVpYVN5aG5GdWdqZ3JqanZOcUl0Qmprdm5COFdLT2hMV3RoWTRLZ0w4cDJqX056V09VcmJsXzViWDdCM19nSTFXUk1JekpzbWRtREotTS1raFpOMlAzSE9qcWxMTnVKSHpjc2N0Xzd3cWR0THpIUHhmT0lUTkFVeGpCOVprV0FUSXduZFRGNGxBMS1OemZjd0NONm9jMllCeGhWOHg0STVDZ1JXXzYxNzhKVlVSeDg?oc=5"
    }
   ]
  },
@@ -3867,6 +4776,45 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "c7cde83c958256",
+  "title": "Quality Power Raises ₹570 Crore Through QIP at 5% Discount, Allots 39.07 Lakh Shares at ₹1,458.76 a piece",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV2lIVTNCOEJfbkdpLW92bEJYeE9NaHowMm1xeFIyNnhKLWxjaV9SLTlpYW04RGZNZHhjUWlvY29mN2hDMnRxZ1RqMHpCaUx1SGZ2TDR6aFNIX0c1Sm50RDVjak1IQjAzQlF3dldJUUN1TmphODRpUDdhTDkyLUpucF9JeGE2T3k3V19jbHF6c2lFRHZIS21BSWs5QVd3LVoxMnJB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kotak Neo",
+  "published": "2026-11-28T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 570.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZFhwdVp3NjVuWmktMzZzTXRTV3RBcXVWM0QwcWl3N1ZFbTFvZURkLTVGcVZ1eDJEYVk3bVQxcHJ5b3lXeWxzbTVTU1diTC1OS2VEekRYYnoyWUVCMXEyVUFfenFhc2YwaVhDdHNsLVpoVFJQc2czUHNON0VfaTFBY09fVkt1OTUzSWtJck5SWEdUbFJndjBCX1NrUG52VFRQUmlvLWtSbkgtVm9uMkZWbGRlTjVnVDA1SmxiUnRINUxiYm9xYkhIa0l6cWowREt4LUFrS21oT0ZpZUEzSmfSAeMBQVVfeXFMUHJxWVozbmNrdUtNNlNRV2tiWmdmTVRsVm1NUVlqdWxtRDM3TEFnLURXcFZ4dVVjVjkyUUVqNXduMVdsbmliMGducGo0VU9mZkRWRU5KT3lDN3dxQUQxc3gzSVFNSVBaUGx6RzVOYnh4djRPNmI3S096SjQwYzdmN0t3bUw2V3pNbFRjZmg4NW02MVhMbU1VdkkzSXhYMFRNU2lFeldFOFZRRFBPZy1xOWxQV3ZIY2t1MUNpWF9rY2JjYTJPUHN6SGxwRlg5aW41SzAzb1hSTlBzbmVOZWo3SlVRUnM?oc=5"
+   },
+   {
+    "publisher": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQURhcDE5SXZoZzZZR1d6blhBOWJOSWVUbHA2UlJINVVBUzRKS1NoMVZhOW1DdzlDOFl1X25rbWgwUktXSHFpbmNjQURta2VDdnBLSTBXbFpacE1VWDZCd2ZfbUw2VFRDZHdnVzl6X1ZLT0NseW14ZWN6ZmhuTndwVUhrb0pldGRLZDJtX2U5ak82c1REMHdCYjRvc2l0bEh2NzVEd0NBU2lHQzZTazlfMnA3cmwzV1JCRzd4d09HbHctVE9relV2aHNzMEM2Y1lsdUhiNXJqMFFremPSAeABQVVfeXFMTzNrUDhGWEJ0QmtsV3FJOHIwOFBPY1FNNUlJSS1HaTRpUlZhMTJUV0RPMXV3NjhPUjJKcFRUckd5eFN0LWpwS0M3T2xuSzhSYU5JVkRmT25ZSHppV095UFRLTnRMbkdMV3BLeGhnNzdWb1ZTVzMwdzU2cUZJd3dZOWJnYkZIcWRSOFg5Zk5lZWR5b0JIcnpwcjd4eGZ5elZvQTQ2NHlPQWN6ZGRBN09HM1dfYXRHVW5PN21Edl9iXzJXbGZxLXZhY1FEamJiVmwwYjJfRklrMlhpVkt0dTd1RV8?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0ExVVpUZjJmcV9Ka3plUlFRNXpSTzVjX1ZlaGZIaGVzNjU2c19KTzZQZERuTVJvLUZyQ1BrdHpRMUEzVmpCeUhZNTBXVXBabmlCUkkyUXdKbmZwdE8yNjJQa2FZd2w2UkhKTjloM0wzUzRremVEX1B2c1FyNHZLaGtteUJ3ZjBOMjZ2ZnVfalBpUS0zaHYtbW03RUp2bml1am9xLVBtWTc5LVRJT2Nn?oc=5"
+   }
+  ]
  },
  {
   "id": "73d45fce2da0ff",
@@ -4120,7 +5068,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRTNUbkxJcmd6VHFWTjVVNURyS2R4TG5pNXFzMl9rT1pYakNvMFg4REl4ekNsaXpjdnA2LW4xSV8zTDQ3dFVCcGs5TXBTckcycHlTMlNoYUhvUWxrRUFYLUdOZlpQZkNYbTNGYk1VNzZCbWdJME8zc2NZSWdJRDlUeVhnQVktWkpCMGl4Nm9kdkVfaHk2ZjV6UTZMd2xnTjFfdnItZ2JTVjZ1UnpBb2JDZzlUdTFTLXo1VVduVE05SXRib2RvMU90OTFaQ19ORDg?oc=5"
+   }
+  ]
  },
  {
   "id": "3691c2949eb3c0",
@@ -4358,6 +5312,92 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGExcmdZNVZHT2tOUnpzdF9TYmtUNFBFaDNsbzk0a3JtcEdSV1lGamVPR0J2eXR2MHp3Z0lnNzBlZWdRdDEzMkRNTUtnd3A4YWVXMFo3MWFJMk9Nc1hRTDVqZzF0RHBoemJlRzJPcllxZGU3WUt0N3FyMldHRUpiOXJ3MzlDWFhXc2gtR1g3THhYZklIQ3dIU3dHbG83ZFRCa0R0OXBYb2xoUUx4RFNvaDFfdU5OX1lQRnNVb2hUSUNjcTBF0gHKAUFVX3lxTE90VUhxUU5zbjhRcmxfeEFSWnBMNG5ZcklZWFlGMnJaSWtDMXJlN1gyRlBldlFlbjZJZTBQZDNIbkVMREIzT2d2YmFEZzdSbURMYnhjMjRZaXB4UU5zb0R0UFdpdGQyaS1WNXB2T0V4bkJ1anRPWWxMdk8xa3ktUkFjT2hsRXBFRFRCQWpvUXFxODV2eUVKVFZYLWlVRkJENXZNR2h3RUM5MWNGYUZIOERKS3RCUS1SeVlJbmFMN0FvM2h0alBETklmRkE?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQN0ZiSmJWRENYZUV4Nm1RSXk4djltejNXZEt5dGhlcUdCN2pjaW9aMmFhNERQaFEzZEswckxBX1RrXzJHWHhaVlI0R0JyTVQ2ZmhBRDdWNnREN0FhS2hDNkNNYjBFZ0dhdnlONkxSUmh4eDBZYnRlOC03a0VuUHB5ZHJnYTQ4dzRDeXBYcl8wZVE3WXEwRzdOaXZJM1VCWnJ1cmp4ei1scFVJNFA3UFBFOVV0eEdFbm9ha3Z3SC02WnRYUUdGRkhvbFpLV2EwaG1IWjJLdXJNSWphWVJ0WjY1ajhlMzhRMWJ1YkZDNEJpN2t1Wm5RSGJhSDQxVGd6SnRsenpqSGdQM2lBWnFS0gGSAkFVX3lxTE9RWXJoUG9XZHpDa0FnQjJ6QmtGZVFKTmJEckdSRk9GRGhmcGRXNnVDMWNaS0xlZktjTnBYQ2I4VVdyMk5Ha2Y0b21HVTBnQUFJZ0thZEVBMVRlVzlIYmV6clkwYW9PQVJsTlBESEJCRE9vY0poa3Q1WVJsNVdvTmF5TTIyOEl2c0Z5M0hrXzdrZ2trc1lrbGZxZFU3SjZqQnJYTkd5WnNvby1EXzE5ekZBMDZhU1kzS3ZhWV9mN1hUQ3BmX3pQTldUM1FRUm5QRUdKaUFTRUtUR2dmQmFleTlOWUtPdVZuVlc5YU1LdGZmMkhXb3F2UGM0dzJfajFTWXlCakc4WHRvZGRqT0FnNEdqTFE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2f445106e4ab08",
+  "title": "Siemens Energy India shares surge 10% after strong Q4 operating performance; Check upside potential",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQTVqZ2NDbUlJbUMyQzZsYU1IRVdIMlNLbFJEMWhnZjBsS3ltTmc2QWR2cmM1VEUzdHptaF9oZVF3QkJRRVhSMWk4a3ZGenhXR1NQWGdZRkdUSnozN0RHSEtGSVdRS1RBTHZQR2FMLVZmNUpfdDNQN2MzQnhpQzh4RWhLNHp1dy1sdU9lYjlvWjFxWTZSTkF6b2tpeThkaXJwYkJxRno0b1RCTW9sbGI5N0FGeGxnQmlVaW9EN0FKeEVmVW1ZWVItaVFTSDNHLVdNbm5MYmJkX3JmVFc40gHiAUFVX3lxTE15S19ySDZGR25jaFpGVmhKc2xJbFV0SndDaU00UmxiZnB3Xzc2b0xMd2JrVDMzR05PaEZUOENxQ0s1Qk1fclVOVzJPY2IzRGJ6QzdERmJnTTZnM3puVnJPSjNfV3hxa3FRUGJHT2tzVXZwRDdKSm9XU29nY1pGaGRwX3JvS1RpOEI4ZjdGZXhqNnZDSGpaZnUxRURnM2M1TDNVVmE2NWpFZUdzbDd6aFpkQTRFRTFIdi13Mk9kR3B2NlJER2ZIU3NfWUEzTE5OcU83djhoMzdXbndtZTBXUE5oQVE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-11-26T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "326664e8c26e2a",
+  "title": "Siemens Energy India Jumps 7% After Company Reports 82% Rise In Q4 Net Profit",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTdRSE9DeEtWQnhWZkNhMHhFTGdhVmpBVERSOUNQYkdNSmswWm5mLWJPMHdFdS00S2pGS05pT0tvRzRac0w1YUIxX0FYS0VEUmFfbzBfeXU1X0tnMXNGWU5xN0tBbG9CemZ5UmZ0dGFmQlhCVk1PQ1lqb3dmN1hVcG5QR1pSZUREOHRZeE9yblhHVU1GVm5YZ3dBQmpkZUIyMVVnbVdtRHVUZV9jWURRVFJ5VU1xdTE4QmNHd1ZsZ0VhU2RzTWFsWNIBzgFBVV95cUxNOWUzQjdzSmFkRDYtcTJrWHdtUVNEUi11TE1fd2xhMDloTUpVVFp1UG9FMGk1dGdqN21BVFY2c2tIdzBHRmVkdkR0TzM1bTlBcEVQWDQyTlpPU3FZZDVFRVhWRlhvMmt5dmJua251aEp0NnMyM054azd4ZGtzTE8xaGtBWVV6YW9KMlZmTjBVX01Gd09kWHBzUENNYml4QkN3Q1E0b2s3SEN3emJ1a3FvVVlSaktYb0dwcjBIOU9ZYzNHS3JwOUZIWi1oRmE4Zw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "News18",
+  "published": "2026-11-26T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9a9c2b2439336c",
+  "title": "IT Stocks Power Market Gains, Wipro Surges 4% As Siemens Energy & Atlanta Electricals Rally Up To 9%",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWU1MSXo2OHhiRl9uN2VveGRtME9GajRPYklGRDZUeXFvUHdhcGdnSlYzaWxHZzF2aS1mQmpJZGNONVo3YmxMN3N3eEZ1OVQ2bFo0RDhoRXpOQmpnbV93LUQxVUp4clVIcDI0bTNwc2h1eU9uTUdMWDlTWklsMkNOUHpxdmtMRms4SThyaTVXLXVmLW5pN3g5bmxMUGFIdmtaNnZMZEwtaU1YdS0zTXFGcGJ2cnVnTzdfd2lOSGhmRGxGVmxyOWhwalkxWWNkaW53QlHSAdcBQVVfeXFMUE1fVHBvRDNmSU84VFZEbnJmdHhlTGZrdFNMRnRYYjRqOXJMWDVEYzVWMmhpSG9KSndIVXRodElGNWpfUC1pMVV4cXJPNGZjQkpZa0FmUWFBT3ZrRlB3VUozZDhva3R1MmtfYjI3X0plakJBTVBiMFJSbll4RDk2djc3cnVQWDZoSUxsWlY3YTJsYUxGcjVtV2g2V3ozQmhhbmlDTmI1a0s2eWlORVFWaE5JNjVTckFXdWJ4cXFUa3htSllXY2JiUW8zamNaSy1JbzVLMXlta28?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Free Press Journal",
+  "published": "2026-11-26T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4379,6 +5419,29 @@
   "states": [],
   "kv": [],
   "value_cr": 272.0,
+  "category": ""
+ },
+ {
+  "id": "4c77427bab5c79",
+  "title": "Amendment-VI",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VI_Bikaner_V_Part C_26112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-26T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4465,6 +5528,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYU1qakdKbW9PVVh1Z3ZYbWhTNlRiOVhmVHJPT01OT01EMmVpc3c3QS1oajRJMHVLVlBWY0ozay1hemdlLU8ybUwtWnkxalk3M0tXZVdIZTlDVzdtWXl5a1BBdWFHWFlDMHpjazBwOUdTU0tCbnN6bk1TengwWGMxOHBodlNiaW1hdTBnWDdxSWV0TVVUZTRDcXF3bW52TGNwckEzcjFObkxWb3phV0Z4ZWxJVWl0ejd3bHdDZ2hlNzNMSE15U25FT0ppb2PSAdIBQVVfeXFMTXpaNkNrb0llM2E2UExMN0NnSmFvSG40Z1ROYndiMjNVN0F6TVMxV3pMMTBmWG5XUWNGSTZieWZDVFhONmtEb0pQRmgyRk1DZ1NWeVZKMkNhSThQUVBZRzFfQVFHWkJ1WDhZYmxTd3ExNFRhR3ZMNUxWang4MGpxVERhTVk1dFNlV3RjNU8yUnpSYU80Y19BeUo1MnZBQVBrcFA3eVZ0dFAtN3BlZTBaS2N2TnNYcVVQU2tsT3ZKTi1lZWF4WHhMZ09nLVNPRUd3aDBR?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU0pjaW5fM1JzMG1jamdjWmI5dVprMXZSUUlvLWdVOXFLMUtzcGsxOTB5aml0MzAwcWZWa1ZyYm5GYmlyX1hzMlV3SWlaUm1BZ2d3Rkw2VTNUbHhGTTdiZXExTlppb2V4STdCdHR3VDRnNFdRZDlxaTk1Z2FyT1FIUHBCNHJGRENRQXU4bDNLWkFsZWwwTWczQkYybzF4NExrUlVibzhYWDBBSnNjSkg3ZGtTVzF1cENLQXdXVElLQjJlYVFvbTJaQXpidEpPU2pTNFdwVzNDRnbSAd4BQVVfeXFMUGVWOHp5allUX3hIXzlDWEw5U1d0ZDJWY19ScDczR2ZJQk5hcE1ROEhGVm95TlQxTlNQOGpZUVZrUElzSTlRdm1iOWE1OWI5SU9NTlgyQlFfZmpqcXYtTmY3RWVDMUlqUjExT05wbWhyU0RSbEM5NTJHQncwek1SUnZaT1VKODhFelhaTnVOZkc0MjMzazY3aVZjMFZmamZPMmFwMXc2N21ob003RWZOaVh3bUFIQ2NhaWtKNGNkb0U0U0laTGdrX09sUnBVcjZpSTFIT0JhdXJlTFlZbDdR?oc=5"
    }
   ]
  },
@@ -4508,6 +5575,100 @@
   ]
  },
  {
+  "id": "7fd8a3504c5ed6",
+  "title": "Siemens Ltd makes Nov 25 analyst call recording available online",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGJPc3BGTkZPeV9aRnQxTWJhWlltUmYwUzUxcE10b0JNdWFVd3hBbDBBc1VPYUZHMlhXYktobmFTd0F0ZEhmekNuQUpHdTZGb0h2NzRFcWtxMWE3ZERMS1Y0ZXlmWWthUzMxbXVzVzN6c1dVTk9zbHMxSXJZS3NaWEFvVXplQVFNeFBlYnJ2VUtwN1IwSlI0NzFFUFlUQ1pPazBVemN4RXNCU0dZaWZCZ1hJem5maHBrRlNTUkhB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-11-25T13:08:05Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f17cd62baf0b44",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_YEIDA_25112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-25T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "368ac583485365",
+  "title": "Result for 01 No.",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Result_Pirpainti_25112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-25T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e73fbd6293837e",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/AmendmentIII_YEIDA_dated_16112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "72fd1f69227615",
   "title": "Danish Power plans Rs 200 crore expansion into 400 kV transformers",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmhKNHd2M01mdENpU0RCV0hZdG5tV2J2VFVXSEszN3VJLUJoTDZhemV4STRmLXNaZjEtMnFrVjZPQUVFVmMySzhXeHNaWnVEVk1ZdlV4WUdBak1MX2JtWUw1TFlpd1VaSThSaDRDQzVQRjdMYXRqVGRZcS1CaXM4R2hXb2JXdmFIMHpNRVFCWXp4NXlzTW9HQWZZcEVYYTFudkRQNGx0cVN3OEh6M0E?oc=5",
@@ -4537,6 +5698,127 @@
   "category": ""
  },
  {
+  "id": "27b4b44ca900a2",
+  "title": "Amendment-VII",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VIIdt13112026_BikanerVPartA.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-13T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "03f0d9fc999344",
+  "title": "Amendment-VII",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VIIdt13112026_BikanerVPartB.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-13T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9246237c4ddfa9",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-Vdt13112026_BikanerVPartC.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-13T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "50d65b6589a7b6",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-Vdt13112026_BikanerVPartD.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-13T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "59f996004b1551",
+  "title": "Sterlite Electric Energises 16 km Underground 220 kV Cable Network in Dholera",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HUW4teHN6NE9NbFVEMnAwdllNM2c2NkdZZ29NSHVjVl9PVVNhU1VkQzBKT3NndVlwZHpZc0NoQm5rX0xXaWhMbGNxa3pJQTE3SjVRd3FNdnZxNVd2eVNmeDZBQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-11-12T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "db3b09b48dc5ac",
   "title": "Quality Power Reports 80% Profit Growth and 142% Order Book Surge: Is Its 51× Valuation Justified?",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLVdMVXA2UE10YmpBSE9xSTI0cVVHSERpTWpkem1XbFJUSlljZVMxeEhjMHByelN0V1NtVVlqT1M5dDczTGNmX0xyOXlsRzFGVklmZHh4bWFhUE1jd3ZmaFBUcTYwWW85Vl9DQ2FBYkppdVpVS0p1TDNuNm95LXdWdU5fNjRJZE1pMDAyeW0yeC1qZm5zeTBweXJNQTdHYUZ1Y3daSE1hNmNXdUZhdi1HSzBFYVdMb3dpa1RPdU1aQmFFUWVnWmlaOHB1R0duM184aWRyQ0Jmbw?oc=5",
@@ -4555,6 +5837,121 @@
   ],
   "topics": [],
   "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "191470cb41fed2",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_11.11.2026_Bikaner_Part_C.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-11T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "22e74b8f7a6650",
+  "title": "Amendment-VI",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VI_dated_09112026_Bikaner_Part_A.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-09T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "db311352fa752a",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-V_dated_09112026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-09T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "71b2740029e19c",
+  "title": "Amendment-VI",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VI_dated_09112026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-09T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b7ae40a01ea2c7",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_09112026_Bikaner_Part_D.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-09T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
   "scope": [],
   "states": [],
   "kv": [],
@@ -4670,6 +6067,77 @@
   "category": ""
  },
  {
+  "id": "4d556d3640c831",
+  "title": "Bajel Projects cites ₹9.84 lakh crore grid estimate for 2027-36",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRDdpVFBUcVo0LUdKdmRhRE1qc1VLOG1yekQ4b3dZcEp6bDhjNGdvN2NQVTYtbU1RdHJ4VEtfcW5KZ1NuVE1mUjlldm8wYlpUQ2VFY3BNNEdJcldYN05jQkFmdXkzVVJmaldRaTJ6RWl4OEZGRXNOby1KLVBNMUktQjJVcXlIRFQ3SjQ3VU1nNk9wWm12VDRKR3hoT0kwM0NJYmVfajVqcTJtdTFzaXVtSjM5SQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-11-06T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.1,
+  "category": ""
+ },
+ {
+  "id": "0e29095f348dd6",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_06112026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-06T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "82149480a8e12a",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Alkud-II_Amendment-IV_05112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-05T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d556f03561fc56",
   "title": "Danish Power Bags ₹57 Crore Worth of Inverter Duty Transformer Orders",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdEFPdTNkbmxNbTl2RFpZS2dZdDFiX1NtTG1HNGFIZE1xYzEtc0NycW1xS3NTTnFpQmxuQ2xOeDBINGloU3h4czN0Qld6eWtkNnVtczNMakdNdmI2RDFJOGdIZjg0cUNXYlF5ZlFTOE5ZNXliZHNrRHZnNFJlN2RxNGd4emlIbC1TQUVmNGx6UU5kYldsQUdLNE12eUxqSHpNNmtzQ0dTdExBVG42ZXdvdnVFQktMdw?oc=5",
@@ -4722,6 +6190,104 @@
   "category": ""
  },
  {
+  "id": "b2ef308f11626f",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_YEIDA_03112026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-03T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "5b829b62608173",
+  "title": "Transrail Lighting Completes 765 kV Koppal–Narendra Transmission Line",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrRk1aTERBVW5OQmRpOGp6Ny1DTU81X09oRENNZ2Z6M1VCc0ktNVI2RUNpcXRDNmtWWG56Q1dXX1JKckllaWJ3eE5xWVc4bTROalY0SVFGUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-11-02T08:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "18258d16850aca",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-V_dated_02112026_Mirzapur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-02T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0506379152eb62",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-V_dated_02112026_Bikaner_Part_A.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-11-02T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d90dd41f6d69f1",
   "title": "Quality Power reports Rs 2,010 crore order book and early US orders",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa01yM01CREZ3NkVYcXRXb2o5bGctOV9BLVJXV0FEb1JoR2txMDdFSzZmZ2Npc0VxOHRyaDZ5VF96YWc5d25fdGFfa1ZvMGtBS0pIdUY5ZnU4S05NZk1SU1FUSTFLOEVfNDNIR3NSZGxpWUdTay1PSWdJTnBsbWJfU2pJYjVBcE9kaXgwV2thc3BKMGVQYTN0ekViVkE5RTNUbk9HQXZSR2t4RmtOM2ZIUw?oc=5",
@@ -4757,6 +6323,350 @@
   ]
  },
  {
+  "id": "5bd76a744044dc",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_YEIDA_30102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-30T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f941bfb8e5a629",
+  "title": "NIT Notification (English)",
+  "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_Nabinagar_(English)_29102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-29T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e0c564c68768c7",
+  "title": "RFP Document",
+  "url": "https://www.recpdcl.in/assets/data/pdf/RFP_Nabinagar_Aurangabad_29102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-29T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "04511007523a87",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/SPA_Alkud-II_Amendment-III_28102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-28T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a34200079ee259",
+  "title": "Bajel Projects Secures INR 1,500 Crore Transmission Order in Gujarat",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUXY3LTUyUHRqem9YMS1Vci1Id1JuTkJZMkRMNE9Qc3EzbmJXUHFlSjh4X1JqVlEwN0FuS2V3aFY0UmQzNWtWN29PS0FINE1NQWFUaTFzQ01wLVB3QlNXVXNNWUl5bTVZcnB5M2tvMkI2UGRGbmlhZElWYjdHbF9uTDN1c0VBRE9jVV9idEpablFZTndEeDJuYlY1eDVuNGdHcmhSeFNPU08?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-10-27T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": 1500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMTZPbnlsbGtFOWduejlpTnJmbVdFUDJ1MzZMeER0b01Lbi1Dc20tX1F6NzlDTG9hWjFoVktkdWJzWjVLUDhmUHdRYmpmSUNZVjRXNVJZSkhJUXJ0MEJpZ0U1djFYM3BlODQ1X1FncGlubzdnLWhrY0xVemVLdVF0dFI5cHlGOVMtWlVPM0l2RU5uazJ5SGZfQ3FEX05xMXh2d0NXcndkSVc4OGZaZEI5Mm1HWGk3cUFpTzFhT2hDbk9sTUxhVUtjWUNkbzFJU2Y3WkE5cg?oc=5"
+   },
+   {
+    "publisher": "Manufacturing Today India",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KZWZvY29uY1NFcFFOLVU5SEpjYTRrVWFkalNDbHI0aU1yMzFUR3NnZkQxM0NBcHBpRUlkZXFwZ2xmOUNWemdBcmZfU1M5bmFKNEhGUEhRR1FEOFZ3Y2Y4Y2Q4VnBja2k3NENha05TVlBSM0ZLNnFrTnJnV1ItZw?oc=5"
+   },
+   {
+    "publisher": "Fortune India",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDVjazRLNy1NN09LalphbWN0UEktdWN3d253MkYwZjBvN1liVnlwRTRPOTlZMTFXRDZ0YkFsNHlfaV9TMnl3aTdobjllQnpTbFZXamdzQ0ZHUm0tZVduaGtFNkphVUdHeWVzQlZpTmRPTktacnozeGFsS25lbjBvT0VXU08weTc5Y0NWWkVHUTRaM3I2cG9fdWQ1VGxHSld2ZXhvbjl0UjhJdmRULXZhb1FwUXhfVXBiajZ1T0p6bkZoVjhNYVJzb2Q4eDViRjE3QXktTll3Q1FrNXPSAegBQVVfeXFMUFZqY0JUNkRKQU1DZm5KMGFjYTBlLUE2dUZTTmVLcy1Hd2luMDI1SXljaDJpd0VWZFlVSXlDc1BiVVlzeFo0b1ByTGY2NXRLdGJqbUFzdUZ0Mmh3SDEtTkZ3RmthblpVMS1jN2h5YktfLTd6djhqR1Y4R2Jkc0JNdWJScGs3MXFVTnlhcDBwQ2NxWE9kVVZjZ1hCTEY0VXNUancyNGwzQ2J5MkdyYWU1dktZWnpnU0FLaWRyaHRIalJYaDItQktLekQyMElFYms2NDY5ekRqcnhLRkE4N0VOa19iYkFESFd0bA?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTlwXzZQTjlBcEd0bEJVenh1bzhtMkI0aVNudjhfaE43SWdNLWx4elJEUVlFdkplTHdPLUlhMlRwSTVRdW5IZDFEV25qN1F6UDVYSGItbzlIWFphVUdxM002SmgtLTYwcWgyc1EzQ2JfeHRUQmhRYjZKUTZjT05uS0gta2tGYUNPclFHWFhoZjJCeHJRLTkwanBDNjdsSGs4VDdmMEtkc01PUUdMMWQwZ1I0cXFtUGp0dnVpRkhJTkhreVBwMjIw0gHMAUFVX3lxTE1pekVXVHluWDdyZi1LYWJHRnZVSmpuZHRlamFmZjZEempmNW96RER2X2lQZVV5V0otdndEeGhqSWFtRFNTQkdSQzRZSDRlcTU2SDMyZGNvYXFqY3JsQ0N5Y2tDbkFkbi1YVWotZXp0UGxRM1ExbURldTVlbDBVVnUwYVp6Qy16eENPbncxX29UZDFhSG9fbjhiQTRCSzhBX01SdjF5czdFUnhxQUItNVVzMmNJZXpDQ2ZEMTlDenBaZVpBRkJjaU42X2NTag?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnlqMEFsaVpvSTNtQjJXQThXNTZDeXZVb0dpd005dnZiTHQ3UlVYX0E3OTU0WmdnY0JwUXpPT1V2R1VvTGZJT0RKbkJIbUZGaF8yT25PLXh2Z3Bib2s4WlZwc2QwVUpvQmVoaEVEWE5CbjZhcUxXV3c5Y0RKcnRpT1huZkwyMzJWQk1HN1FQeXJHd1REUnk2cjd5SW5wV2hDdkhtemI0YXFReDBJ0gGyAUFVX3lxTFB4RG1WR2Q4ZXNyNmN6VXFBTm9aUjJPelh5NEpzdS1PRmlXYkg0aWFCclJqTkg0VllrVk95TXZrNDhrdjc4NW0tNmRDNDhEYmg5UGllRklqNThLNS1VbTVUVDBhVU5fSC0tYXExMGhmQkd2SEVkLUNSNHU4djVKUFRZNUNjcWxRWWs3LVFBZmdWOHZEMzkzaTRhbUt0OGtDTVRTMDhLbkh6TWxWLUJuU0RoLUE?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlKSld6RlU0aUp0ZnZ5VEhJcUI1ZWs4UnVHV19BQjFTSEdIZ013b0hTeWpHTWpJNDJTay1ucVEyUERfNGd0Zkx4X2ZOQk1BblRrOVB3TWQ0T01GSjZ3X1Bpel9oNTBvdHM4NktpZHpxZFpFSXlBaVJKa1N3RlVxLUoxUnRlVGFMVW84THIyS2NVMXh0aGo5elJFTDI3cUVHSlBoRXYyWTcxck9XQnJWSm9hWGEyQkM4VnlEdg?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVS1Ud3NrWnB2MHdzTF9YLVZ0cVlqMFdZbHEzblZDaVFaQ0VJN1NaMlZ1RTNhaGRWdEZoNWd0RmdzanBjcUh4TklOVmxzREVuR3pQMEJTeS02V0Jucm53bFdORDhOcnIxZG1LUXFvelBOd2tBZXUxS3o4T0JuSnpwY3FBUF9LSnd0X3E3ZFg3aklGaXVZcUVQeHVKdmoyU1ZSZm9kMWVRMVFjVFNSalpTczQ4c1FvTjM2djlxbGxaR3FKQWU5Z2FBLThkSmYxYTQ1ZmVwOFlpYS1yS1BVUGZULQ?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkdOSGlnYngydE1WVXlxR0c3emJ3UFo4WmdaUTBuVFJKWkFsTDFjNmVwRFBIUjNUZnpVRmpHRG92SkNtWnJIbXRzdlVCejlOZ1dTQnpOSVdpT3pzeEZmS096WWRWWmlwOEUzSU5xV3ZORnp2bFhMV3hMNnNHRE9LTmUtT1BncW9mak9fa05WVGNWVmlhYnVsWFVxeVZ3b0l0ZzBSZlpTeU5sWGFZX2J6NUQtUW9RS0NuTjJMb18xNzRBMGM1ek82d1dveHcySDVreTJPNHdmVWhzY1RtNWZrQVVHd1pKV2ZpYUw4aDNB0gHzAUFVX3lxTE1ucW1adkZhOEpqWHVBdUNNTjhVTlljU3BydFFYY0JhcnVmM01sQkJaS2daVWM2QTd5b2dDdmc3RTBJTjFmbVc5ZVVqbTZCUTVwZFBuYk9MZVZOZFVlMDc0dWNlMU91ZFJOM1JvZC1ETzlHQzAtOTJ5SUswZkR6YXNIZ0doZ25GOUg2Smd5TDBkQmI0UzR3c0F3NnRYQXZydnQxTGRzajdwN2p1UmNCME95ams4bXBaQ1MwcExqQ1J2MGdSbWE5Mm9rWUdHb0xGYXQtNVJjSmkwcDNxR0dYZDN2TEhzMmJRRHVWYXhtOGN6dnpfaw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "6921dc4710f66b",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_27102026_Mirzapur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-27T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "fffa77d03bf5bf",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_27102026_Bikaner_Part_C.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-27T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9001f5a65d4d0a",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_27102026_Bikaner_Part_D.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-27T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d3acc2f8cc0a0f",
+  "title": "Bajel Projects bags ₹200 crore order from Tata Power for 400 kV substations in Mumbai",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRFdTNDTWp1dkpjSWIxWThhV2FobFdnRFhfaEl4M1NQdXphRzZpQ1Jmdmw5aGNSTGhsMUMxVzUyNGczcjFLbWQ4RV9lYlNzUkJZWGJOd2FMZkRMZVdIZjJMVGFvWGhmS0R5V0dwSjByOVd3bU8wQU9RTmtWZmZtS05tN3gwQTZUeTFXWFQ0Uks0dGw0M2xacG9rR091eW96SU44RVo4eVhISzZvOFA5czNxa2licjI3blNaRlBNVVI2WWRraFktbzh6Q0M2RGlqU0ZUWmF4eDVFeXllYU8tcjJlRmNGZ9IB6wFBVV95cUxPR1plOEc0TVljaHhHZ1dlX1c2aVc1dmZGQ09WcjFIUlkzU0ZiSWtuUG0zc05ET1ZVMUZqcXJKd0RsRm82YXRUUXBrNlNORzN3bkI1NnVwcllfMnRwcW9JUUJqU2ZvWHdzSmJWSDFvREFvajJ0SWZBb0ZvU2Rjd0ZYRlhXTVA5WE5la2o1LXBvSjFCZk9UQVNRX2VmakZuc3paSy14dEFHUFZuTllZalVQQkg4WE1hUWY3SVEwRWhQWXVkakJydzhRSHZ2dWlseXFfSnFRNV9fZXBacTRmWWFHcEotNzhEdjBhM0ZN?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-10-26T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "tata-power",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": 200.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhrRkJmUk93bExaRV85SXJDeFpCWFhJeWMyMkZsZ3lCZE9TNFFKdFZ0QlNEcnBrdnNCeU1wVDhTLUU5SlExYW1PQ2NDcS1Oa2pLbXVDVmU0RjVQemxGZWNkRTJkWjdYNzZKVmVZVkZlVjRpU1RLTzlBN1RSY2ZmVDdQN0FOcUwxdWNIOTZUVjRacTlzN0U4UFY2cDBSNWR2bHVFN3pXTnJITTBXSVhyYg?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUjFVVXJ2WjllSTY2NjlSbHRfUnZMTVlMLUVSdFpZM193WDBsbkJnUUg1S1pVSkJoTGhDeDJXTXhzdFU0S2NSOGh2YTkyTXQxR09FMTBaemEySmJ0cGdKVnpEOVVRNEF1MWVNa3NZSmNFWk9lNERqZjBkQUxENGNsS3M3blBkQWVwNmk5aGJuTDBFNWlOX3hqWDlNRDNCenhsXzVXMmU0bnVZTmRmLWdvUmRlVkdiMU13MTB5ZzYxSkhuUk1hWmtF?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZmhvUzNSUGExLVVBMUpocGYtNG9wNFppanJWd3ppZW1DVXEwMGxIcHp3NnlsZzBOVlhsYnRMMlEtM3hNOVdLdHZTUkJ2OWJSSG5RNjc5a1c0RWlKak5KbmYyY1Nzam9GYWZ5ZTRJMXFzRVNfcHhIVW9QSFV3eWo2Yjg2YmNyYk9yR3NYblQyZTJBX0JvS3VKcTdjLWYyX1NYZlRpaGdaN1lKZXVJR2tXYjdVZlZ1UU5SRDdZeHREZk4xR2lUSGFkeDV2TDY1Q0xfbzd4RXhFS2VNSmFCYUktNEY3RzZ6bW1Jcjk1VGdFdy00YW9VcU4xTVJB?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxbWFEMlJ6dU16Mms1b2VreWV6aGsyUGlXVTU3SEk4bGNta3JRenBPNGtrbHYwZHltNFZ5TEhRYTlUMkpXNjQ0ZEIzTG1fXzUyaGxyY2RuYVgxZFdXNEhETWxkczYyS3BwRnYtTzJtbHFmdHJodE5pbFB1bTk?oc=5"
+   },
+   {
+    "publisher": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGkxeEMtcjhxYUE4ZHh2dEhtVzY1YjJycHNtdm9QVElyYWVxVmxsN01hTzRqR1V3dUFMRFp3ZU8tR2lodDNxdHFfOTlEZXNyWkNaX0NhX01NLWdaYXp1WUVyeWFXeXF3T3N1Xy1IY19KT29ZUDJaOEhuMVY2Yl8zRGFxbE9DZHFUWEQ5dGoya3E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "4cbbbc4ce587f0",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_26102026_Bikaner_Part_A.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-26T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ae1c4a9a164d3a",
+  "title": "Amendment-VII",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VII_dated_26102026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-26T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6a8a72fed8f58c",
+  "title": "Amendment-VIII",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VIII_dated_26102026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-26T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "34f71b6e2c62f5",
   "title": "Indo Tech Transformers Wins ₹42.88 Crore Renewable Order",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR3dBWnJSbDdubTVzemx1anM3cWVIRmhRN2x3TGlYZ3lPTzR4SjJ6SkpUcXRSaThiblNqZ0RRc0haeHlGajdlX2l0YmtYc3p1SG1fR2VGZXpINEMtcmZqZ2MtTFdvZmVTTjNSVjFETnZYeDBYQ2lUZ2FKdUZWbTFZMzlVcFNpaWl5bE55V1k4TWQtRk5PQ1VOWTZJZzl5cWFOT2FQenMxY01PZEZoZEhr?oc=5",
@@ -4781,6 +6691,526 @@
   "states": [],
   "kv": [],
   "value_cr": 42.88,
+  "category": ""
+ },
+ {
+  "id": "ff502a8a4e169e",
+  "title": "Transrail Lighting secures Rs 9.27 billion power transmission orders",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeFliSU1FbzhGNTJfY0dLX193cWFPMFBsOEV1YUhOTGFCZFNaWGdKczVTT1dGc0xiam1aZ0RUN0NGSWFScTJaZThnODVxTDE0SGUzS2tCTnlhdGVqTFlOWVB3cTRINDBLSllpQzVubzJaRmVtNTZWVUhPY0VPSmo1NjVuLWc1TWxhM1ppZEJsNUVQdXhmclRaNndfQjVOX01USURXczVoa2NqUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Power Magazine India",
+  "published": "2026-10-22T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 927.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZkR4WTc3Y0hzVEV4NHAxdjFpaFNGNEpDc2hqVndTcEdIVTUzNDU5X2RpUm4wQjhpWllCUTNHQ0NDOUV4THVjWEREUkg5VGJBcFlscl9wSzNNV2sxTVd1ZGtwdzhGbmxqMlZUU212R3lPZUhjRDYtTS1YR3BZdlM3Rm1OblRwTW9uMFl3RnRBbEZXYzZNaWphbzN5ek03Ri1VUGg3QWRsZXVaeXVwOXVhVDh3X1A3b21XbGZFZUNfcDRGQTJURHRWRDBKRURGLXBY?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bc6fad90a9079a",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_20.10.2026_Bikaner_Part_C.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-20T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d0589eb8c7c462",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_20102026_Bikaner_Part_D.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-20T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6026482b47fe00",
+  "title": "Gujarat-based Transformers and Rectifiers weighs setting up of a transformer factory in UK",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPYzJKRkVSRU00eWY0Q1VPMmN1aGNvUjJwRlVBQmFzZWlqeWZMa3pOWHNZUUdVR08xV2s0QWhTa1h4aVFDMnIxZEZJNi02dTB0MTU0d0ViREtDcnppcURvalhMN2dSSzJSRUxFV25RMlBNMVJPOVU4NGwydjUzY0JCNllreG9NcWlqaDhISElmcXJpSk1LZks0aFRoUnMwWlE4N3RWR1FyMFVOemJVZElteDFUMXBFZUhkeThDV3djaTBwckZTS1pSaHdzXzlYNFRUbm5YMm1QenJtYVI3REdXX3VFLUR3UFBERVlEYWZB0gH0AUFVX3lxTE5VeEp4Y2hTQ1VyaS1PNkF2cThsdGJ3Z3AtWUdYRUZQOUlxNUZlNUQwQXdzWk1nYWZZMkNtNG93M18xRzJ1bU1PWWIzYl9RUGg5blZzRUVTamJZV05ZbE5qMHg0anFPUnBIeWZTYXAzLUd0UlRhMkVQamNFZW5jcml3d3U3cVJzYW1JbW5pejE4UFdCZXdySmJTa1M2c2Q1N2JHTkNmRk5aR09IUUlvMnVudHQtRTE4bmEySkkzb25JZjc2RXNjRmltNzlCUkQtTUs0b0VSRDhycGJlZDViRGxqbHZwR1VRWGRHMjctQXRTXzdNdmg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BusinessLine",
+  "published": "2026-10-18T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "taril"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f0bf78b07e98a8",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_16102026_Mirzapur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1fc1e7997bb692",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_16102026_Bikaner_Part_A.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "637a1c01b125a6",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_16102026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "988247d602f221",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Results_ERES-47_16102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ecaa5f0389a680",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified Bidders_Pirpainti_STPP_Bhagalpur_15102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-15T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bcb6ea3a50c0a0",
+  "title": "Transrail Lighting wins GIS substation project in MENA region",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcGh0QnpvdmZCd041dnBJV3pMTVVWYkl1UGFoeU5LWTN1ZnhqVS1Ibk0ydDNRV1A1ZVFCb0lOUUgzUzRPNWVoTXdMSmNmTVpTaklneXNHOWs1eTZ3VEdGSzVhTk1BdWtpcGdMSnkxbl9CUXhBNkJzNi1XUUtuRzBjblZBUmFiOEJhTy1DVi1McHXSAZYBQVVfeXFMTXpDRFhOdllFR3g2bWhjWHZEZ3Y0VW5EUk9Tbk1TRmo4VHlWRVVpLWs2emVyNjZ6YUNIYUcxbi05RjZCaXhUelZhSElWZUd6cmtFeERDZlhvSk0wZ29VVmJGMHFNTGpNTkpkZVNfdjk2T2tUTjVsbkt5WUJ2MlZyMWFEQklmMWhTM3JERWpWaG1zT3VGYklB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "T&D India",
+  "published": "2026-10-14T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1578b80a8f3050",
+  "title": "Transformers and Rectifiers soars 14% on strong Q2; stock up 28% in October",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbVBCejFHRW51bVh6Z1h5NFdMcHRMdU1fdHlGY0E2N09qT1dUdHFDbXJGZXJLWG1fWU9KcThCbU9GOXNjRC04VEF0ZG9HdzhoTmlCd1E4bVNzQjJJSGVkU01MekN2S2Q1b1V1VGVMWHlNajFoXzFiSkxQdDB1N2dRNmxUR00xQU1TT05uQlVCUGw0SXNEbTJPTDVzaTlKdnZKZjFDbnQ1dnl4TmhtZ0VHWkJQeEFuakppcHZWdVpjT2ZiQmZsS2NuaGV3NWl4bUxCWXNjQWFn0gHbAUFVX3lxTE9qSElxbGNydWptOGZ1d1NSSkZkeHA5dGhRdHBISldwZU1aN0tBenAycmdKTmVDd00zVVdIRFdNTF84U2dSMVhseHduYUk3T3pLU3dEWHROQWh5Q2ItVXdDaXdBTkc5bEhJQ3BrZ2x1dDZyQWYyN2dDUy1seVhWRGxIbUNQYjYzVzRXV2FteDBEenF0UkVSek9ZcU5ZWlZaeVNtandjSE1tbTJjQk1ER1F2cEtCVEVNbk5SQldIdFNnS2l5MnNiUHRVOVdpWFFMMU5rTVU3TG1FRXRFMA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Standard",
+  "published": "2026-10-14T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "taril"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dcca4996092252",
+  "title": "Amendment-VI",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VI_dated_14.10.2026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-14T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dd535fa740d335",
+  "title": "Amendment V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/SPA_Dholpur_Amendment-V_14102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-14T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dc6657e1e87df9",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/results_CTS-Jam_Khambaliya_12102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-12T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "39a8123c435a24",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/results_Lakadia-II_12102026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-12T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "01fb7d17d75b0e",
+  "title": "Bajel Projects bags ₹200–300 crore order from Tata Power for Mumbai substations",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjc1ZXNwM0pHd1VISWdPUUs0aDlJb1l3Q1Y2VUIwektUdnl1ejhuNXhDbDZHMEttLXlVcHlEZTk4WWh2cmNBaDZNZlNwZ3pOdlRBeXl4ZDZ5UHR6clZCbTZCWGNSRHVJLTA2M25VZExPVUFIY2pvOHdfM0daTjF5VktnRlNLZ29tOW9xS1RWdFVyOWVfNzNlLUxWUHVXeXMwckhzTmtGb3ZJNmJYR2J4eWhqN2ZBcklEWVFaSEFmTmZfbXJIN3FmalRBS3RKTUl2MXFuaWZZcmhQMTVZRVHSAeMBQVVfeXFMUFNvRkVVNGFqNWwzNlVEODBVS1YtZ2ZRcGFzRl9TcFg4SFQxcEV0MkhuTG15WWtRcVZwTTlDMTNER2dGODVLdUYyaUpVdDE0VHkxUjBQZk45WVJDdmdwdFQwNFdFVks2SG03TnVvNUdFRzBNcUdRc25tNVdyRUpucDJUUVdwZmFkdDRONFFUTWZacFFZNXI5RkFUM19FNmZabjlDRzJUNEctTFRBRUNSUFJCNFE4NWJUWHZ0T0xfUDNJaUFLcXJaOVlSR3d3NlJabXhoV01aUGtueHd4YUM0T3ByUVk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-10-09T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "tata-power",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 300.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblFXcXZlcmQ4b1g0WnNHRzFvV3ctVmlJTGRIRkVoUHE0U3dPNTJCd1NtYXM2UjFlcXBDQjZWOEF3Um1uenVqR3JBUjdqZ0Y2X3pVZmYwZHV5akpRVTFPWnByOGdkZmh3cFNyeUNtMmFMb3pjQUxDeGh6bFVNZ0NQSFFkMWw1ZEdCWDNHaWtVMFU2c0NjVWZmT3Zjc9IBoAFBVV95cUxPVV9zOXJWV1RxdTdFZnlwalY2dUVfckVsQzdTNUN5X1lqX0Z6NkY3bkF4VFhhZllHZE41LTFGcmNoajRvWVJvTzBDajFMM0NjSjd4TGxqZHlGTURhN3RkMVEyc095TzM1ZV9SZzNPeVR3UTBLSUd6Y25qOEpQYU9YcXVwOFhZV05ndmRBeGlES3B1bFIwMUdDRlBwQlpXdFRL?oc=5"
+   },
+   {
+    "publisher": "Power Magazine India",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVdwUGhicThsMDhrTHlFTE0xbE5NT2JRTXk5Mlh1VVBsTnhCT0J0U1k2WTBuYkhsRXJSZUdxM0wwdFNBV0FTV0ZadDJzcVBBME03QmVIQ1lBZ2hsNloxZVZndmJJbVg5SzNnakFCUnNpQ2xWRXE3RXpLdDVpdjFMUTV0bGRBdEtnYXlPR1NBMDgzMUlocEx2dlNEU1R1dkJkd3gw?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGE3WnNRYXlrWjJzc2h3a2hQYl92eHBZdHlIQ2dlMHJYQTdRcU5mUWQ0OG1oN3llMHRaUmNVVW9KUHYyd2lpTGZFYjM0RDVVc3MwLXRJTmVqYjg3SldOWFdGTGRONXJMVGxjeDZkM1VJc0Q1c0xtVW80RnhmTk1UZU94b2xnMUFjRWo3Z1BPcnk4Rnl0U1o0M1BDdFJHVHRraEI2aVRxbGYxTlByRjJ6OFlKZ2FOT2JXdHB1Nml1QkphLS1YNThzT2ExTjA3bU5FTFNPVEtLV09hX0Q1UzNwNmp4ZFp1UkdNU1pidGItWkM0WmtU?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGNqc2l3LVd6bXJoY2F3YjBrTmZBNHBBZ25QUkxjQkptNGVrZTZOMjhDZkYwUm4zZzBndVBRMTdsVjVPZVp2aG1ZdFNMd2xtZGJQRFkyNmRxWXlRUzZ0NFhtMGdHZ3NTUEwtc01wS2RRMFN1azVOZEVOTk1FaVROMA?oc=5"
+   },
+   {
+    "publisher": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RXRk5xbW9BRFhkOVBwNm5xeG1LVTZBLV90M3RJakp5Mm5rWWJSR1E3X0tGTkJNTDdUcGxzeHY1Z3B0S20weE5TNHd3MDFjakdHTzRRaU91d3RQUWVnT2hBbVpwTVhiQVRxNmFUQnUtbnVBdWJzNGN2QUJFZUVaLWtIUlhYS3REdFkxM3hLcTRJVDIyUkRFaTVPNFZrSGQwbWpSWktNblY1b0pWMnBETFZSZXRPY0I1?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "1b4b2018431441",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_08.10.2026_Mirzapur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-08T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c1c6de72c3be5b",
+  "title": "Transrail Lighting Secures New T&D Orders Worth INR 412 Crore",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQck5QYTZKSFd3THNaVUx6YXUzckdmZWZHMnJObzljVTQyLUJUeWhKMGFnS3hfUGNULVRZTlRpZ0FLYnF3NlcwRUFoN3dUcHJhUERSeUV4UkpnLUZRTGpFVzNKSV9mMGJ1ZkVfQlFGQ3ZMb2FWRXRtQjRGbzBlazNhcDYzYU5YdERkRktYZGtNaFV1bE0zaDU2cmp0NmlZeHFRZTJxTTZn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-10-07T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 412.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Upstox",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN3VMMkVSbDY5OWNCM2Q0M0N0eFFVaE52R2ZFRV9Za002ekNQVzljSFY5X0g2RU03YldKdE9mc3Q4eElRNnFmeUdyNkpZYUlLYnVkbnZkSHJ0ZUlNZWVKTDBFWFRxYkxreG1TTkdtdUkyT3FOT1RYQjktQ0pGZnBseXFHNG1hUWN4U0l6cURFaGx3VXZzVnlLRHNXTEpmZl9odlVnLUxab1J4UVUzRFQzbzd1MVVBcWpBWi1zV2Y2a3ZEV2U5VHJmQU1NQ1NJWmR5LXJsb2tjUDl3bFhXWUt2ZGhqR3dRZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "f61971f6b98b3e",
+  "title": "Transrail Lighting targets 10-15% share in ₹4,000 crore transmission upgrade market",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONjhncTZ5Q29lTkNSdTFlYzh3UG03NUtBMTB0akRfYWhjWjJXWmpaRjVVUk9JT29rUEVSeFFpN0pXS2hPSE1HSTVBdWRvUTVnZ2xXa0pZa1RwV19ncmRTYjhWcFBwZ1Voc0xUR0Fac0lkcUZiV285SDBtU19IQTlVMnBBVzJtanRsQ2pBOG1hMEtweWFNdVVORlowOURlUFZraUpSWU1qQTlERWtWVXhGZG9GRWpLTWVYNG5uaEUwSzVNX1BidnRMdUV2X1dOYkxIUXBIQXFVVnJrTXfSAeABQVVfeXFMTmVNalpXb3FQakdDUDlkOFJNRVV5LUpLek9xaHR4T1U5OWNCelNReVRmVWlkcUpWVUVuU0ZuYnFSUHhUOXlQN1VDd2NJUVdIeERDLXd1MU9fSG5tWGdySEdLTDRjYUtteXU2cG80Y3pyMjY5VC04LTYtRWZhTWtramtpMlg2MnJzdWtmSklqOHhzRnJfTlFyeWhqdmF2Tng1Q1ppTUhpaGNsLTg3SzFDRFZ6b3ZUOWNKb1BFNjRiT3pxajFyUkF5QVVPcmJZWUFSS280ZmZpX3RfeHhIRDE2RW0?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-10-07T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4000.0,
+  "category": ""
+ },
+ {
+  "id": "0778171022b163",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_dated_06.10.2026_Mirzapur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-10-06T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4809,6 +7239,104 @@
   "category": ""
  },
  {
+  "id": "e2524523b66a7d",
+  "title": "Notice for Pre-Bid meeting",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_30.09.2026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-30T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_30.09.2026_Bikaner_Part_D.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c23c81e21d1521",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/SPA_Alkud-II_Amendment-II_30.09.2026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-30T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f20dba5faf53a3",
+  "title": "Amendment-V",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-V_dated_30.09.2026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-30T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bb3ef9ba2436eb",
+  "title": "Amendment-IV",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_29.09.2026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-29T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "51ddecc3988587",
   "title": "Quality Power Shares at 88x PE: Is Its ₹1,945 Cr Order Book and 20% Growth Enough to Justify the Valuation?",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQlpBYmUtb1VPNXJIUE52aEJMbUNRdy1xRkExa2JiODVrbFJjSXpxQXAxSDhmTGNVWVkxYnBZNjVJMkRjUTJVSkxWZGY5UlFIVkR5ZFJwRmZreno3R0VyM3NCXzJ6TUlMbkFzVmgyYWQwWkdvNmptaEk4ZHVJWXU5UHR4LUhVSW1CeUFOMU9WNjhIeXpKNFhTd1hGMlNVdzFwMDNSWTc4cV9JTzBJdDZsM1RuVUtaUHNWUEZidHotenJ2aThuM2k2aGZsZUZYUTNPdmUtdXh4bUNVbHBodFhLZ1ZqRQ?oc=5",
@@ -4831,6 +7359,52 @@
   "states": [],
   "kv": [],
   "value_cr": 1945.0,
+  "category": ""
+ },
+ {
+  "id": "58bae149ef2f38",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Results_Balsane_28092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-28T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "cc9f33712db783",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Chunar_(Mirzapur)_Result_Ranipur_28092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-28T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4867,6 +7441,52 @@
   ]
  },
  {
+  "id": "db42b072574dfb",
+  "title": "Result",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Result_Barmer_23092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-23T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4575e6365b963b",
+  "title": "Results",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Result_Sakoli_23092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-23T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "03b0d9c86e6ad9",
   "title": "Danish Power: Data Centres and 5 Other Reasons to Keep This Transformer Stock on Your Radar",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTVNZeTNtSkhEbWtYYXp0TC1VUy02NUQxOENaWWMwb0RpV0szenY0dDREU0dMQlc3aW9ZV1Z2TXlMWkFvU001YlJ3RjB3dE5LOW0wdDVuZWJndHJ1QkpKQzdRUWF1bkdpUDN0cF9SR1gxY3VzQmlTZ2RtRUhNOE5LNWRjcUZyajB4VnRtcnpjcEpJNlYyYnBGNUVabzZWcm51eXJnS0w3VkpiYVNiWWdWdzlmbXVEOHVJY0FDZTB4LXZQbHo4SzNTdUlEbXJ6THN4Vm5n?oc=5",
@@ -4888,6 +7508,431 @@
   ],
   "route": [],
   "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a513cbe2645c98",
+  "title": "Postponement of Pre-Bid meeting",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Notice-Postponement_of_Pre-bid_meeting_YEIDA_22092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-22T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/Notice_for_Pre-bid_Meeting_Bikaner_Part_A_18092026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f4a0099a3314ab",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified Bidders_Yavatmal_22092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-22T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "731a95c7f599c8",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_dated_21.09.2026_Bikaner_Part_A.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-21T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b2062402b8bbdb",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_dated_21.09.2026_Bikaner_Part_B.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-21T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "566abb0398a6c2",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_dated_21.09.2026_Bikaner_Part_C.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-21T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9ed8e33bc82412",
+  "title": "Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_dated_21.09.2026_Bikaner_Part_D.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-21T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "28437422a2a462",
+  "title": "Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_dated_18.09.2026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-18T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ba7fbbc7c59c2f",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Parli-18092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-18T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c47d50eb8183f2",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_dated_18.09.2026_Kesurdi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-18T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "613014d017a8c7",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Solapur_16092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-16T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "96e0960b13a51f",
+  "title": "Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_dated_14.09.2026_Kukshi.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-14T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c90181b59ba797",
+  "title": "Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_ERES-47_11092026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-09-11T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0e2a91bd941995",
+  "title": "Bajel Projects Wins ₹600 Crore+ 765kV Transmission Order",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaHJINE50TlZXMGQ2OWlyOXE4NkpqSmtOcXlHcUFnaXNnMXFaN1VtSkFnU0xTbE11amVvNEd6eGZCblhVMXRqZ2JvaTh3NEZXLTBkb0JlMXJ6U1M2Sk5ZQkNPMmtOdi1KcEFxSjFyMWxjeW01MHZCU28yWnBzcW5hTEt4UE9wUTNFTTdHWmphazFLamhmcHotWXRQVmlhZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Machine Maker",
+  "published": "2026-08-19T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 600.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMnUyTFdBYUp2THEwaFNvVW00UzZtSzF3MUxhSHprejR1MS1XODJKajV6TXp1blJfLWRRTklraXc3YUc0b0VkeUNFWGlseGNXa1Y5M2tVNkpVQmV1anY0R1RtWFJsd1lXNmhTSXF0S1ZGUFVlSTFJX0hlRVd4ZXRlRE1LN1BzeXJsd0VjU25oZEZQV1Z2bUtFbnlVTTJVaXdidmE2M2prdHdjOHFhQXJsZVc5RnZ3dWo3ekl2djZGYTJqbjVucFkyZVdtVFlnYmtpWnhDUU5aQVRMSHU1QWfSAeMBQVVfeXFMTXR1el9FNWJ0STVxdnVmUUFkR2dBSUxFaXNmaElNMjg1a1NzZnhlRE1DMUFnOFNQQXdtZ3o3TE9XS1pYNkhHaFJGczg2eTRMQ1RVazNfZ19MSVlsOWxJZEJwWVFUcVFoVE81OGgwLTI4RW9maHlCMldiYUVsZ0dBQy1DNldOZWpkUXRyRnR1WWlrQ1FJaUx5bUcyMTBSMWdrRjlDVWNiYy05VWpRbEoyS3JZZXBFUkNCcUFVTGJKZFNPTnBjUDN2QkNmZVFlVnFTdno1Y3BOMWxGZlYwQ1Z6aUlxaTA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "05a6adee9311d7",
+  "title": "APTRANSCO Awards Large Transformer Order to Transformers and Rectifiers",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0YxSU4zaWhFeWkxOUt5UkZGQ2RqYS1mcy1maHp2ak5rM0pPLVpSMWdUdVNJYmNscG83ZkFFMTZOdmJYeXZJS2JnUE9JSGFISVlkd2hHaTZvc3o5U0VyNDJwZFlQVVJVaTlnRDBlWVJXcWktOGhIejVKRGFQelNsRi1idndiQ01XbXBTSnVKQTlGcGV5U2dxUFBOZENHRzQ1ell1ak1nZWNzMFZYTmFsQm5XS1JDX01ZZlB1SFFnQkY2OGM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Saur Energy",
+  "published": "2026-08-17T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "aptransco",
+   "taril"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZXNFaG53Z3hFRk05X3JwTXhqeVlrN2I3SnpSZldvd1dfUVNTSFY4ZUxOcVRpZ0Q2RzhEckpkd0VNU1dNUF91MGt1U2xYeDhjWnBVRTJXUzF5LVkzSGJ0R1NYQ2w4Ty1kRS1Ua2NSZHE3MHpWVFptQXJJbGlVYTRiZ29vQTNYc0Z4RlNpU1NGa1dJYjJKU0ZBai1PdUozdUlYRFkyZDZsRURHMnc?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUmpWMTg2N3I1LWxVNVJWV1o0bXlFWGlWVXZVZldVV3lqaENiRF9hM2dUbW05NmxZWlpIZmpoTDZzeWptWUFLZmN1QnhkZFcwZW9FOWljc013bl8xUU9BcmZRVERXWnVwdkdWbXlQWVhCWlZmdU1LdFJPUHdFSnQxZWFWODA0MGgydmQzZDF6LVBENXhjRXYyZm16X0FCSVdJbmxONGRFVnZTMzU3ZnhGQTk4TGNjNlIxajRmZDM5em1YcjJpSjR2TjJaaXU1U2d5MWVoOTh5SnZQZmhZRkh6UEdCdEhSZ2FQWlZEZdIB8gFBVV95cUxQeldDQWNhSDJkT3h4RFlybGhqZDFuM1ctd2dkbVdPaWg5RzkwcFFWcmtic1NmbEcwY1hQc1JHNTFsWUk2M2JqU3pPT3FtbEpvbzRLUG9WNnV5RGdURWFyVXpHTi1lMTBhdlBQNXRNMkpFR3hULTNrWUtvaG1XNFllblZ6QzRXVVMwNFd4MG1NZUJxNU1yMGZ0MGxOSzBLOVVyeTVfVm5FZXRhS3dWcllHY0R3VnNwZDZURVFhRXd4TGxkWFFwbHZIQlVFTDVONU0wN2pIU1VCNmJBVHdFeGV1S1o4NTl0a0U5bHBqVnpqVEpPdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "0d1be1519d5d8b",
+  "title": "Bajel Projects Wins Two Major EPC Orders for 400kV and 765kV Transmission Lines",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUFlLTmRhTGdKUkVtN283RklXYXJKMWdqaFdBM0ZEc3hCdlR3VDBIbG1naE9xR01QS1l5LWoycEsyaExXWW02Wi13Y2RtclMxTW9zS1dzamhYcVFtUnRLUk1lMXI1QkZpVTRRWVoxME15elg1eEpIcXlkMmxSQlJwMXQxZkhXeC1kS1RvY0ROdU1FalVuNVBwWXlYS2RPeTRxT3JmUDFXY3E2d0xUWFlCZk8ycXYzTjh5?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-08-10T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQbmxyQmI4YVJxUm53akU1aWdiMEMwWmJvbkVsY202YS1VdFdlOFhlejk5LUdKV3JNa2ZkR3RtTFl1VEZQUWVPTk9uS0dsM1EyaTY5aXV1eDJLbUVwaGRDV1VsSjZvYVpGRUVYQ2xyeXZuc1UyRlppNVAwQzJBdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "51eef932b47f73",
+  "title": "Bajel Projects land transmission line orders from PGCIL for interregional-TBCB scheme",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2dQeGtNN3NGUHllS3NJZG1vRmFudl80RURCTFZwcEhaS2VPNk1tSWNjby0zRy1aZHJZVU9FbU5TVkZfenpoblBnQXNxY1U1V1FOZFhDY0FJb2piZUxMNmpKTjFFeGZua0FYaG13NlByVVJSenZCcmhQUnRRQU0ySnFyYlMtTW9vdkJOMHpRUmEzTmNSZ1pCeXVkLXd6MHM2NndZMnNLeXdDT3otWHRwVdIBtgFBVV95cUxQU0Q4UDdvaERIRVVmMExSQWFxZHhINTJiZGUzQXNGandJNTNpOF9ldlZwaWs2eEhXbjAwREZWbGtvcnMxUDR5Wmk4VTFxU1JzR1JfMVhVU2hqX241RE5waHVLUGJBeE9NRnd3Mm9KQm1kSEVLZlpMbjNVUW9ybW90dGZrekZVMUxWZm1nLVZtYUFkaTRta1Y4Q21aUzQzQXgyQjNqVkdXM1RRaDQySlN1aDRLN0VRZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "T&D India",
+  "published": "2026-08-10T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
   "states": [],
   "kv": [],
   "value_cr": null,
@@ -4971,6 +8016,64 @@
   "category": ""
  },
  {
+  "id": "df2cb7ae9cfa70",
+  "title": "Bajel Projects Secures Over INR 400 Crore Order for 500 kV Transmission Line in Egypt",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSE1XT05IVTdlRjZYWTFHTElmUzIyQ0h3dFdLSDJJd3dEOERGeW1QV0dCeWc1Zmw1UzFncnJZMEUyME9iVjhFMWVjZlZzUHZuRy1lZGtBbDRka252cnlEbHdOT0hkSUJNQWk4cmR2V19rY25hRTAtU1gzT21jOElmV3dEZ1Izb093ODR1UHppSUZOUnROQlJOSWZpU2lxS0dfVUZmSWtmTzYwb3hIOU1JNHFoSkdaeC1VVkFsYUdWMTg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-07-23T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": 400.0,
+  "category": ""
+ },
+ {
+  "id": "46b4f075874cad",
+  "title": "Bajel Projects concludes 500kV transmission line agreement in Egypt",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzFSdXNzZ0lNUVVvbWxWU0h2T1RrQkdtQ3hBd0toQ0hGSkhuOTV4TGZLN0hGdnRYOVl2TWRKYXE5TnVadHMwbXBsT1pnQzF6Ui14MWp2Z1I5d2VqMGdDOHJfYUdWU0hueHYxTnJkaDBpZEgzWVpfejRJVGNLYXJRY3E1c1lDZXBSdDBkWmdqbnNKcGlnbHpJWtIBngFBVV95cUxQZnlZdzhXcnVYblEwSXVyaWRwODZFUXNoTDJfZFBIUnNfUjdVcHhweXA3YTFOVTRtc09LSzJrX1hBWEZPN05DZnFCU0paN2locml4ZkNuWVFhTnhaeVlmaVZqYzBEN2tNdVZSQWY4bWg5YTRvOXUzMjZxNXpFTlU4OUxKcjV0MVVsMUJTRnhxRUpsWldEWE9QM2J5SFFtdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "T&D India",
+  "published": "2026-07-22T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "0a0ffe14393b56",
   "title": "Quality Power Electrical Equipments unit wins Japan order worth ₹40.9 Cr",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3dWQUtwbzYzdTdUSU9VV2lSOVBGNGgyMWVQbVdmUFJKYWNGUVZPS3dMOFkzNFJIR3lxX2NkUU1Oc3ZzTDRBMVRZbXprRWNtNHF0TDZoVExQMUFNR21UMGh6bnNsTERmbmtfSHA5TEJNbjNEWEE4UVVaOTE1TDJmbzQ0RjJnMzJBeHBJN0I4ZlVrTzliTndIMkN5Tl9yQURsTTJsdUNvYWNITFJYM1E3cUIyT290bFc5bWVGUFFfOVAzaTJTaUdGcQ?oc=5",
@@ -5020,6 +8123,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "3162712c28d2e0",
+  "title": "Transrail Lighting Secures New T&D Orders Worth INR 459 Crore",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzZwREMta2RKY2ZqSFY1ZGRJcjhOUEhZWC1ibHgzYkU3aFhvNHFzdmk1eEFGTmdtYXZGM0txbkZCQmZ1TkxPanNrNDVCZEMzWUpvakFjMXBaSHNDbHVoQU1HUEI5VUE3bFBpVnYwUm05akEwMWJ4WDdqQmI1bnM3cENZLTZfWjdhZTkzT1NKTkFHMGlMZWc1MnRnWVAwaDQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-06-30T07:00:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 459.0,
   "category": ""
  },
  {
@@ -5641,6 +8769,61 @@
    {
     "publisher": "Value Research",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamQ1emNHVGVKMDZRNTgyRDh3Tml6UEsxMW9qMmNWT3dydDh2Q2duWEF3aUU1VEVMU2dqTUlKMHNad2ZnOUV6MmpUVGtVM01BSmpCN3V4RnJ6Wi1feVBvLXF6SnROblhLeVV2RnM2cURoOUg1OEpqZEZOV1p6ZVBQWVV0ME16RmRkQUJoVi1KY9IBjwFBVV95cUxNamQ1emNHVGVKMDZRNTgyRDh3Tml6UEsxMW9qMmNWT3dydDh2Q2duWEF3aUU1VEVMU2dqTUlKMHNad2ZnOUV6MmpUVGtVM01BSmpCN3V4RnJ6Wi1feVBvLXF6SnROblhLeVV2RnM2cURoOUg1OEpqZEZOV1p6ZVBQWVV0ME16RmRkQUJoVi1KYw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "00023c6e11bc64",
+  "title": "• Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission System for Integration of Kadapa-II REZ (Phase-I)\" • Request for Proposal Document for selection of Bidder as Transmission of Service Provide",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2355",
+  "summary": "",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": "2024-04-01T06:30:00Z",
+  "first_seen": "2026-12-09T10:57:42Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2275"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=1677"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=1625"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=760"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=741"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=678"
+   },
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=669"
    }
   ]
  },
