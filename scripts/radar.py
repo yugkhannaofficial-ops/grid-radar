@@ -535,7 +535,9 @@ def load_archive():
     if os.path.isdir(ARCHIVE_DIR):
         for fn in sorted(os.listdir(ARCHIVE_DIR)):
             if fn.endswith(".json"):
-                for it in load_json(os.path.join(ARCHIVE_DIR, fn), []):
+                with open(os.path.join(ARCHIVE_DIR, fn), encoding="utf-8") as f:
+                    month = json.load(f)  # fail loudly: never overwrite a damaged archive with less data
+                for it in month:
                     items[it["id"]] = it
     return items
 

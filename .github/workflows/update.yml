@@ -39,8 +39,30 @@ jobs:
           git config user.email "grid-radar-bot@users.noreply.github.com"
           git add data site/data site/feed.xml
           git diff --cached --quiet || git commit -m "Data update $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git pull --rebase --autostash origin main || true
-          git push || echo "push skipped"
+          # never merge: if main moved meanwhile, skip this push (the next run starts from the new main)
+          git push || echo "push skipped: main changed during the run"
+      - name: Check data is valid before publishing
+        run: |
+          python - <<'PY'
+          import json, glob, sys
+          bad = []
+          for f in glob.glob("site/data/*.json") + glob.glob("data/*.json") + glob.glob("data/archive/*.json"):
+              txt = open(f, encoding="utf-8").read()
+              if "<<<<<<<" in txt or ">>>>>>>" in txt:
+                  bad.append(f + ": merge markers")
+                  continue
+              try:
+                  json.loads(txt)
+              except Exception as e:
+                  bad.append(f + ": " + str(e))
+          items = json.load(open("site/data/items.json")) if not bad else []
+          if not bad and len(items) < 20:
+              bad.append("site/data/items.json has only %d items" % len(items))
+          if bad:
+              print("NOT publishing, the live site keeps its last good version:\n" + "\n".join(bad))
+              sys.exit(1)
+          print("data OK:", len(items), "items")
+          PY
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
