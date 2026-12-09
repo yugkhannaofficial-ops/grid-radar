@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T11:00:38Z",
- "last_run": "2026-12-09T10:59:35Z",
+ "generated": "2026-12-09T11:00:52Z",
+ "last_run": "2026-12-09T11:00:52Z",
  "segments": [
   {
    "id": "owner",
@@ -54,7 +54,7 @@
    "segment": "owner",
    "nse": "TATAPOWER",
    "listed": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "resonia",
@@ -502,7 +502,7 @@
    "segment": "tower",
    "nse": "SALASAR",
    "listed": true,
-   "count": 2
+   "count": 3
   },
   {
    "id": "utkarsh",
@@ -534,7 +534,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 2
+   "count": 3
   },
   {
    "id": "cea",
@@ -550,7 +550,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 4
+   "count": 8
   }
  ],
  "health": {
@@ -558,21 +558,21 @@
    "name": "RECPDCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "fetched": 70,
+   "new": 44,
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "fetched": 12,
+   "new": 8,
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 4.2
+   "seconds": 4.4
   },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
@@ -580,9 +580,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 3.4
+   "seconds": 2.9
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -593,7 +593,7 @@
    "seconds": 0.9,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z"
+   "last_ok": "2026-12-09T11:00:52Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -601,9 +601,9 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   "nse": {
    "name": "NSE corporate announcements",
@@ -611,17 +611,17 @@
    "status": "ok",
    "fetched": 873,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
    "fetched": 27,
-   "new": 1,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "new": 0,
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
    "seconds": 0.3
   },
@@ -629,71 +629,74 @@
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 7,
+   "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 66,
+   "fetched": 67,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
    "seconds": 0.5
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
-   "status": "ok",
+   "status": "error",
    "fetched": 28,
    "new": 0,
    "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 0.3
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=HVDC%20India%20OR%20%22765%20kV%22%20OR%20%22400%20kV%22%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "seconds": 0.4,
+   "last_error": "2026-12-09T11:00:52Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
    "seconds": 0.3
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
-   "status": "ok",
+   "status": "error",
    "fetched": 14,
    "new": 1,
    "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 0.4
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28GETCO%20OR%20RVPN%20OR%20MSETCL%20OR%20TANTRANSCO%20OR%20KPTCL%20OR%20UPPTCL%20OR%20APTRANSCO%20OR%20MPPTCL%20OR%20HVPNL%20OR%20OPTCL%29%20%28substation%20OR%20transmission%20OR%20tender%29%20when%3A14d&h",
+   "seconds": 0.3,
+   "last_error": "2026-12-09T11:00:52Z"
   },
   "gn-trade": {
    "name": "Google News: T&D trade press",
    "tab": "news",
-   "status": "ok",
+   "status": "error",
    "fetched": 100,
    "new": 0,
    "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 0.5
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Amercomindia.com%20OR%20site%3Atndindia.com%20OR%20site%3Aenergy.economictimes.indiatimes.com%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "seconds": 0.5,
+   "last_error": "2026-12-09T11:00:52Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 499,
-   "new": 4,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "fetched": 346,
+   "new": 2,
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 18.8
+   "seconds": 16.8
   },
   "mercom": {
    "name": "Mercom India",
@@ -701,9 +704,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -711,20 +714,39 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
    "tab": "policy",
-   "status": "ok",
+   "status": "error",
    "fetched": 5,
    "new": 0,
    "last_ok": "2026-12-09T10:59:35Z",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=CTUIL%20OR%20%22National%20Committee%20on%20Transmission%22%20OR%20%22NCT%20meeting%22%20transmission%20scheme%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "seconds": 0.2,
+   "last_error": "2026-12-09T11:00:52Z"
+  },
+  "gn-mop": {
+   "name": "Google News: Ministry of Power & CEA",
+   "tab": "policy",
+   "status": "error",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28%22Ministry%20of%20Power%22%20OR%20%22Central%20Electricity%20Authority%22%29%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "last_error": "2026-12-09T11:00:52Z",
+   "seconds": 0.3
+  },
+  "gn-cerc": {
+   "name": "Google News: CERC orders",
+   "tab": "policy",
+   "status": "ok",
+   "fetched": 14,
+   "new": 7,
+   "last_ok": "2026-12-09T11:00:52Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   }
  },
- "total_archive": 264
+ "total_archive": 325
 }
