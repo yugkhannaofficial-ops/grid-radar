@@ -414,7 +414,13 @@
   "states": [],
   "kv": [],
   "value_cr": 31427.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb21FM19icmp2aXRWQ01UcnBnQVZuMXVocjBUbV9IRy1aUDVHMnBJTDNmV2picl9iS18yN3VMcEwyZkpZaFlicS1zNEdGZ0hJdktBanBuX1RlYVV4MGlmazlBdmNTWW5xZWJRTzlaa2F5X29DX3hIZkhZdlpOLTZ4X0dDRFJjekpSRmt3UHFxeW50TzdnSHZHeGNsaFlScVh5bVdHT0Z6eEc4SUxOYm9tM1NrTGV6MDljVzU5Q0hUOUZGUlU?oc=5"
+   }
+  ]
  },
  {
   "id": "4e063ca66ffd17",
@@ -805,6 +811,31 @@
   "category": ""
  },
  {
+  "id": "5541e33b837455",
+  "title": "APAR Industries FY26 Results: Revenue ₹22,902 Cr; U.S. Target $0.5 Bn in 3 Years",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFhT0hjUnRTTlRXV1M0OUM1RVpIRng2aTd6anY0OHo3cEU0Z01tcEpKajhMeDVBZ0xIdGY3NTk3WEJwY2JkcmFSNXR3X0VBZVlxdHVjWEtJMS1MeGF1Mi03UWI1YVVEWFB2ell3X1FuRWcwMkVUNzRmcW1kbzloZnpkQXVqZ3JfZzA5ZWpuNmtFN3VHM09kR0ZzMFZRMl85d0c5U3Z6TWZmZk9q?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-08T23:00:50Z",
+  "first_seen": "2026-12-09T11:23:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 22902.0,
+  "category": ""
+ },
+ {
   "id": "bd871431b3d662",
   "title": "Danish Power Wins ₹41.94 Crore Solar BESS Transformer Orders",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0o2WTJDZmczLTlJd1VzTU1RS1lVXzdNbmxUa3VoSzZIR0M5XzM2SngzRHRYajNFWWVfMFlQN2Roc2ZGR1BUdXJNRVBuM1VLMDVqNWthTzdsVEUxcnFxeUVqUFFaTEp0anFGdmNhR19YQlI4WlRLUE5hRGFPeHpTZEhUNlVjMDNoTGxFaWFxVmc1bUVXZ3lvdU9mY1F5OVNpc1dhM3Qtcw?oc=5",
@@ -891,6 +922,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "558709c233adbe",
+  "title": "Quality Power board approves ₹700 Cr QIP and Winwin acquisition",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEFqOVdDX3FtZDRBVFQ2SWFJODJvZ1Zub2FLaVVPZEk0TFVpbl9wOWk2ZF9NYVNoUmx5SnpPWUVwS0NzUVVIUlZkeDRuckluRllyQURiSmw5UXpXd1dfWHpnZUtwWU10OTVRNVJraXlrYkNpOFpEbFV1MG1uWHBmUUVjd3Bzck1WakM1RzNXZXVNRG02bkxFM1JrTDd2eUJCb2RkOExTaGpmMjdqWUM0Zk5pOFRqVDIwbWdn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-08T21:27:37Z",
+  "first_seen": "2026-12-09T11:23:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 700.0,
   "category": ""
  },
  {
@@ -1071,6 +1127,10 @@
    {
     "publisher": "Indian Masterminds",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWVnZ296a2xOU0RJcllhaF81a2p1N3pIcnAxS19NVmF6aTJWR0JOcHRVU2puYU84aDctMk5TYnh1c0tSanpiYi13LXV6NmYtREZUczNveFJ4OEZCLWpUQXZQSjJ6V21OYlcwTDNDbW55RHRSZkc1LTgtQkFXQ3JTSUJaS1Z0cDFEMG1QaEpaWUExdFBjcUhvZDZsM3hIckktRm0tQkJodERYWC1mdWJIdTlR?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb21FM19icmp2aXRWQ01UcnBnQVZuMXVocjBUbV9IRy1aUDVHMnBJTDNmV2picl9iS18yN3VMcEwyZkpZaFlicS1zNEdGZ0hJdktBanBuX1RlYVV4MGlmazlBdmNTWW5xZWJRTzlaa2F5X29DX3hIZkhZdlpOLTZ4X0dDRFJjekpSRmt3UHFxeW50TzdnSHZHeGNsaFlScVh5bVdHT0Z6eEc4SUxOYm9tM1NrTGV6MDljVzU5Q0hUOUZGUlU?oc=5"
    }
   ]
  },
@@ -1583,6 +1643,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8608d94794a998",
+  "title": "Supreme Court upholds Power Grid’s transmission charges claim against Moxie Power",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTDBIWHcwRFljMS1tcGY4R195TGRMSHpneXVCNGhHS0pfUkxiaTVpVkpKRGpjREVYM2dKOEVLdFk2VFlDcEsyOGRBNnIxbVRNa3MzdEVpVVZ3anVrVmVZUVJYVV9xcmQ0cmhTRUFMSzZ4S1AyNkNHa0FvdkNhc1NKSUFETXc3VWl0UGJsNzlXWkhNdHFkRW1jWGZVTlFOc1R1c2gxckk2cXRfemlvNzFpWUFDMNIBwAFBVV95cUxNdGZtaDR1XzlMVmg2QmFUdDRhTWxpZkM2eTFzeTQ5M1RQT3dfcm1TTEdVaFR3dVBrRThabDlWM180eE9KOVRaY3cxU3E2UzBrX0NaV0pVRGhQSURtQmxnM0t0aVRCUC1uay1DdGlsWDNNaE80NVV3by01Si1pdnFGVjRVWHhQdVlITXh1UVFwQXRWaHNyN1dLTU1FOXVDYUlXRGpQSkE3REo3c1phQ1hhUVpabnRMdHpXTXNGYmhXYWU?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "PSU Watch",
+  "published": "2026-12-07T15:22:53Z",
+  "first_seen": "2026-12-09T11:23:36Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
