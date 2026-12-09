@@ -69,10 +69,10 @@
   "category": ""
  },
  {
-  "id": "6c04d5e6b4f437",
-  "title": "Transmission System for Integration of Kadapa-II REZ (Phase-I)",
-  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2425",
-  "summary": "",
+  "id": "f342122cd3ec04",
+  "title": "“Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Sola",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2424",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS\" Notice for extension of RFP bid submission; Amendment No. 3; Notice for extension of RFP bid submission; Amendment No. 2; Notice for extension of RFP bid submission; Amendment No. 1; ITP 142 RFP Solapur; ITP 142 TSA Solapur; ITP 142 SPA Solapur; NIT English & Hindi",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -92,43 +92,13 @@
   "kv": [],
   "value_cr": null,
   "category": "",
-  "also": [
-   {
-    "publisher": "PFCCL (TBCB bids)",
-    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2417"
-   }
-  ]
- },
- {
-  "id": "f342122cd3ec04",
-  "title": "“Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Sola",
-  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2424",
-  "summary": "",
-  "source": "pfccl-tenders",
-  "publisher": "PFCCL (TBCB bids)",
-  "published": null,
-  "first_seen": "2026-12-09T11:00:52Z",
-  "dated_by": "first-seen",
-  "tab": "tenders",
-  "companies": [],
-  "segments": [],
-  "topics": [
-   "Renewable evacuation"
-  ],
-  "route": [
-   "TBCB"
-  ],
-  "scope": [],
-  "states": [],
-  "kv": [],
-  "value_cr": null,
-  "category": ""
+  "detail_checked": true
  },
  {
   "id": "f4a2274de86490",
   "title": "Creation of 400/220 kV, 2x315 MVA S/S at Siot (earlier Akhnoor/Rajouri) as ISTS",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2423",
-  "summary": "",
+  "summary": "Request for Proposal Document for selection of Bidders as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for \" Creation of 400/220 kV, 2x315 MVA S/S at Siot (earlier Akhnoor/Rajouri) as ISTS” Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; RFP SIOT; TSA SIOT; SPA SIOT; NIT English & Hindi; Notice for Annulment of Bidding Process; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP Bid Submission; Notice for extension of RFP Bid Submission; Amendment No. 06 ",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -151,13 +121,14 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "f5ca096b529e10",
   "title": "“Common Transmission System Augmentation for Evacuation of Power from 2x800 MW Gadarwara TPS-II (NTPC) and an Additional 1500 MW RE power at Mandsaur PS - Pa",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2422",
-  "summary": "",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Common Transmission System Augmentation for Evacuation of Power from 2x800 MW Gadarwara TPS-II (NTPC) and an Additional 1500 MW RE power at Mandsaur PS - Part B\" Amendment No. 4; Notice for extension of RFP bid submission; Amendment No. 3; Amendment No. 2; Notice for extension of RFP bid submission; Amendment No. 1; Notice for extension of RFP bid submission; Corrigendum NIT English & Hindi; ITP 145 RFP Mandsaur Part B; ITP 145 TSA Mandsaur Part B; ITP",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -182,13 +153,14 @@
     "publisher": "PFCCL (TBCB bids)",
     "url": "https://www.pfcclindia.com/newsDetails.php?ID=2419"
    }
-  ]
+  ],
+  "detail_checked": true
  },
  {
   "id": "6207106fc0c859",
   "title": "Establishment of 400/220 kV Malegaon (Saundane) S/s, (Dist-Nashik).",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2421",
-  "summary": "",
+  "summary": "Establishment of 400/220 kV Malegaon (Saundane) S/s, (Dist-Nashik). Qualification Status of RFP (Technical) Bids and opening of Initial Offer; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Amendment No. 3; Notice for extension of RFP bid submission; Amendment No. 2; Amendment No. 1; Notice for Pre Bid Meeting; RFP Malegaon; TSA Malegaon; SPA Malegaon; NIT Malegaon",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -207,13 +179,14 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "d940f186239e46",
   "title": "Appointment of Advanced Metering Infrastructure (AMI) Service Provider for Implementation of Smart Prepaid Metering in the Union Territory of Lakshadweep under RDSS.",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2415",
-  "summary": "",
+  "summary": "Appointment of Advanced Metering Infrastructure (AMI) Service Provider for Implementation of Smart Prepaid Metering in the Union Territory of Lakshadweep under RDSS. GeM Bid Document - Request for Financial Proposal for Appointment of AMISP for Implementation of Smart Prepaid Metering in the Union Territory of Lakshadweep; Request for Financial Proposal for Appointment of Advanced Metering Infrastructure (AMI) Service Provider for Implementation of Smart Prepaid Metering in the Union Territory of Lakshadweep under RDSS; Annexure to Price Bid Format (xlsx file)",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -230,13 +203,14 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "7ca0eeef77212b",
   "title": "Ultra High-Capacity Transmission Corridor (1150 kV) for Interconnection of Western Region (WR) and Eastern Region (ER) and Associated Interconnections (Part-C)",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2414",
-  "summary": "",
+  "summary": "Appointment of Survey Agency for Survey & Preparation of Report for “Ultra High-Capacity Transmission Corridor (1150 kV) for Interconnection of Western Region (WR) and Eastern Region (ER) and Associated Interconnections (Part-C)” using LiDAR Survey Techniques. Bid Document Part C; GeM Bidding",
   "source": "pfccl-tenders",
   "publisher": "PFCCL (TBCB bids)",
   "published": null,
@@ -255,7 +229,8 @@
    "765 kV+"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "5ac2c6b1607406",
@@ -7910,6 +7885,38 @@
   "kv": [],
   "value_cr": 35.0,
   "category": ""
+ },
+ {
+  "id": "6c04d5e6b4f437",
+  "title": "Transmission System for Integration of Kadapa-II REZ (Phase-I)",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2425",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission System for Integration of Kadapa-II REZ (Phase-I)\" Notice for extension of RFP bid submission; Amendment No. 2; Notice for extension of RFP bid submission; Amendment No. 1; 20261001 RFP Kadapa; 20261001 TSA Kadapa; 20261001 SPA Kadapa; NIT English; NIT Hindi; SLD & Layout",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": "2026-10-01T06:30:00Z",
+  "first_seen": "2026-12-09T11:00:52Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2417"
+   }
+  ],
+  "detail_checked": true
  },
  {
   "id": "e2524523b66a7d",
