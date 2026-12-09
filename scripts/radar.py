@@ -325,6 +325,38 @@ def label_of(tag):
     return words[:1].upper() + words[1:].lower()
 
 
+def find_nse_pdf(it, sym):
+    """Look up the same filing in NSE's announcement list for the company and return its PDF, if NSE has one."""
+    try:
+        r = S.get("https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=" + quote(sym), timeout=30,
+                  headers={"Referer": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"})
+        r.raise_for_status()
+        rows = r.json()
+    except Exception as ex:
+        log("   nse lookup failed:", sym, ex)
+        return None
+    when_ = parse_iso(it.get("published")) or parse_iso(it["first_seen"])
+    subject = (it["title"].split(" – ", 1)[-1]).lower()
+    best = None
+    for row in rows[:60]:
+        pdf = row.get("attchmntFile") or ""
+        if not pdf.lower().endswith(".pdf"):
+            continue
+        try:
+            d = dt.datetime.strptime(row.get("an_dt", ""), "%d-%b-%Y %H:%M:%S").replace(tzinfo=IST)
+        except ValueError:
+            continue
+        gap = abs((d - when_).total_seconds()) if when_ else 0
+        if gap > 2 * 86400:
+            continue
+        desc = (row.get("desc") or "").lower()
+        words = set(re.findall(r"[a-z]{4,}", desc))
+        score = len(words & set(re.findall(r"[a-z]{4,}", subject))) - gap / 86400
+        if words and score > 0 and (best is None or score > best[0]):
+            best = (score, pdf)
+    return best[1] if best else None
+
+
 def enrich_xbrl(it, by_id):
     """NSE sometimes links the machine-readable XBRL file. Point the item at the company's NSE announcements page
     instead, and copy the useful XBRL fields (order value, counterparty, description) into the item."""
@@ -333,6 +365,10 @@ def enrich_xbrl(it, by_id):
     it["xbrl_url"] = xml_url
     it["url"] = ("https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=" + quote(sym)) if sym \
         else "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    if sym:
+        pdf = find_nse_pdf(it, sym)
+        if pdf:
+            it["url"], it["pdf_found"] = pdf, True
     try:
         r = S.get(xml_url, timeout=30, headers={"Referer": "https://www.nseindia.com/"})
         r.raise_for_status()
@@ -544,6 +580,12 @@ def run(offline=False):
         for it in items.values():  # repair older items that still point at raw XBRL files
             if (it.get("url") or "").lower().endswith(".xml") and not it.get("xbrl_url"):
                 enrich_xbrl(it, by_id)
+            elif it.get("xbrl_url") and not it.get("pdf_found") and \
+                    parse_iso(it["first_seen"]) > NOW - dt.timedelta(days=3):  # NSE may add the PDF a bit later
+                sym = next((by_id[c].get("nse") for c in it.get("companies", []) if c in by_id and by_id[c].get("nse")), None)
+                pdf = find_nse_pdf(it, sym) if sym else None
+                if pdf:
+                    it["url"], it["pdf_found"] = pdf, True
         for src in cfg["sources"]:
             h = health.setdefault(src["id"], {})
             h["name"] = src["name"]

@@ -122,7 +122,7 @@
         <span title="${firstSeen ? 'No date on the source: this is when Grid Radar first saw it' : 'Published'}">${firstSeen ? 'first seen ' : ''}${fmtTime(d)}</span>
         ${it.category ? `<span class="dot">·</span><span>${esc(it.category)}</span>` : ''}
         ${chipsFor(it) ? '<span class="dot">·</span>' + chipsFor(it) : ''}
-        ${it.xbrl_url ? `<span class="dot">·</span><a href="${esc(it.xbrl_url)}" target="_blank" rel="noopener" title="Machine-readable filing data">XBRL data</a>` : ''}
+        ${it.xbrl_url ? `<span class="dot">·</span><a href="${esc(it.xbrl_url)}" target="_blank" rel="noopener" title="Machine-readable filing data">XBRL data</a>${it.pdf_found ? '' : ' <span title="NSE has no PDF for this filing yet; the title opens the company\'s NSE announcements page">(no PDF yet)</span>'}` : ''}
         ${also.length ? `<span class="dot">·</span><span class="also">also: ${also.slice(0, 4).map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.publisher)}</a>`).join(', ')}</span>` : ''}
       </div>
     </article>`;
