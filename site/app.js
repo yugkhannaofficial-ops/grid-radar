@@ -114,7 +114,7 @@
     return `<article class="item" data-idx="${idx}" data-id="${it.id}">
       <div><a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${isNew(it) ? '<span class="isnew">NEW</span>' : ''}${esc(it.title)}</a></div>
       <div class="side"><button class="star ${saved[it.id] ? 'on' : ''}" data-star="${it.id}" title="Save (B)">${saved[it.id] ? '★' : '☆'}</button></div>
-      ${it.details ? `<dl class="details">${it.details.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
+      ${it.details ? `<dl class="details">${it.details.map(([k, v]) => `<dt>${esc(k)}</dt><dd title="${esc(v)}">${esc(v.length > 220 ? v.slice(0, 220) + '…' : v)}</dd>`).join('')}</dl>` : ''}
       ${!it.details && it.summary && it.summary.length > 20 && !it.title.includes(it.summary.slice(0, 40)) ? `<p class="summary">${esc(it.summary.slice(0, 240))}</p>` : ''}
       <div class="meta">
         ${showTab ? `<span class="chip tabtag">${esc(TAB_LABEL[it.tab])}</span>` : ''}
