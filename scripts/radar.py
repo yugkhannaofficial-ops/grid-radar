@@ -312,6 +312,58 @@ def fetch_nse_rss(src):
     return out
 
 
+# ---------------------------------------------------------------- NSE XBRL filings
+XBRL_KEEP = re.compile(r"order|contract|consideration|size|value|amount|awarding|awarded|counter ?party|nature|description|"
+                       r"period|execution|domestic|international|project|scope|customer|entity", re.I)
+XBRL_SKIP = re.compile(r"symbol|isin|scrip|code|date|time|identifier|schema|whether|signatory|designation|"
+                       r"^name of (the )?company$|reporting|currency|unit|decimals", re.I)
+
+
+def label_of(tag):
+    tag = tag.split("}")[-1].split(":")[-1]
+    words = re.sub(r"(?<=[a-z])(?=[A-Z])|_", " ", tag).strip()
+    return words[:1].upper() + words[1:].lower()
+
+
+def enrich_xbrl(it, by_id):
+    """NSE sometimes links the machine-readable XBRL file. Point the item at the company's NSE announcements page
+    instead, and copy the useful XBRL fields (order value, counterparty, description) into the item."""
+    xml_url = it["url"]
+    sym = next((by_id[c].get("nse") for c in it.get("companies", []) if by_id[c].get("nse")), None)
+    it["xbrl_url"] = xml_url
+    it["url"] = ("https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=" + quote(sym)) if sym \
+        else "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+    try:
+        r = S.get(xml_url, timeout=30, headers={"Referer": "https://www.nseindia.com/"})
+        r.raise_for_status()
+        soup = BeautifulSoup(r.content, "xml")
+    except Exception as ex:
+        log("   xbrl fetch failed:", xml_url, ex)
+        return
+    details, seen = [], set()
+    for el in soup.find_all(True):
+        if el.find(True) is not None:
+            continue  # only leaf elements
+        val = clean(el.get_text(" "))
+        lab = label_of(el.name)
+        if not val or len(val) > 500 or val.lower() in ("na", "nil", "-", "not applicable", "false", "true"):
+            continue
+        if not XBRL_KEEP.search(lab) or XBRL_SKIP.search(lab) or (lab, val) in seen:
+            continue
+        seen.add((lab, val))
+        details.append([lab, val])
+        if len(details) >= 8:
+            break
+    if details:
+        it["details"] = details
+        txt = " ".join(v for _, v in details)
+        it["summary"] = "; ".join("%s: %s" % (k, v) for k, v in details)[:400]
+        it["kv"] = sorted(set(it.get("kv", [])) | set(rules.voltages(txt)))
+        v = rules.value_crore(txt)
+        if v and not it.get("value_cr"):
+            it["value_cr"] = v
+
+
 # ---------------------------------------------------------------- tagging
 def tag(raw, src, ccomp, by_id):
     text = " ".join(x for x in (raw["title"], raw.get("summary", ""), raw.get("category", "")) if x)
@@ -489,6 +541,9 @@ def run(offline=False):
                     key=lambda x: x["first_seen"])
     added = 0
     if not offline:
+        for it in items.values():  # repair older items that still point at raw XBRL files
+            if (it.get("url") or "").lower().endswith(".xml") and not it.get("xbrl_url"):
+                enrich_xbrl(it, by_id)
         for src in cfg["sources"]:
             h = health.setdefault(src["id"], {})
             h["name"] = src["name"]
@@ -517,6 +572,8 @@ def run(offline=False):
                     it = tag(raw, src, ccomp, by_id)
                     if it is None or it["id"] in items:
                         continue
+                    if it["url"].lower().endswith(".xml"):
+                        enrich_xbrl(it, by_id)
                     dup = near_duplicate(it, recent)
                     if dup is not None:
                         merge_into(dup, it)

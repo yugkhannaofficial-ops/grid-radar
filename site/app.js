@@ -114,13 +114,15 @@
     return `<article class="item" data-idx="${idx}" data-id="${it.id}">
       <div><a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${isNew(it) ? '<span class="isnew">NEW</span>' : ''}${esc(it.title)}</a></div>
       <div class="side"><button class="star ${saved[it.id] ? 'on' : ''}" data-star="${it.id}" title="Save (B)">${saved[it.id] ? '★' : '☆'}</button></div>
-      ${it.summary && it.summary.length > 20 && !it.title.includes(it.summary.slice(0, 40)) ? `<p class="summary">${esc(it.summary.slice(0, 240))}</p>` : ''}
+      ${it.details ? `<dl class="details">${it.details.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>` : ''}
+      ${!it.details && it.summary && it.summary.length > 20 && !it.title.includes(it.summary.slice(0, 40)) ? `<p class="summary">${esc(it.summary.slice(0, 240))}</p>` : ''}
       <div class="meta">
         ${showTab ? `<span class="chip tabtag">${esc(TAB_LABEL[it.tab])}</span>` : ''}
         <span>${esc(it.publisher)}</span><span class="dot">·</span>
         <span title="${firstSeen ? 'No date on the source: this is when Grid Radar first saw it' : 'Published'}">${firstSeen ? 'first seen ' : ''}${fmtTime(d)}</span>
         ${it.category ? `<span class="dot">·</span><span>${esc(it.category)}</span>` : ''}
         ${chipsFor(it) ? '<span class="dot">·</span>' + chipsFor(it) : ''}
+        ${it.xbrl_url ? `<span class="dot">·</span><a href="${esc(it.xbrl_url)}" target="_blank" rel="noopener" title="Machine-readable filing data">XBRL data</a>` : ''}
         ${also.length ? `<span class="dot">·</span><span class="also">also: ${also.slice(0, 4).map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.publisher)}</a>`).join(', ')}</span>` : ''}
       </div>
     </article>`;

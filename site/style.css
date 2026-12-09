@@ -122,3 +122,5 @@ main { padding: 4px 24px 40px; max-width: 1180px; outline: none; }
   .top { padding: 10px 14px; position: static; } .tabs { padding: 0 8px; top: 0; } main, .tab-intro { padding-left: 12px; padding-right: 12px; }
   .search input { width: 140px; } .filters { margin: 0 12px 8px; } .frow > label { width: 100%; } .tagline { display: none; }
 }
+.details { grid-column: 1 / -1; display: grid; grid-template-columns: max-content 1fr; gap: 2px 12px; margin: 2px 0; font-size: 13px; }
+.details dt { color: var(--muted); } .details dd { margin: 0; }
