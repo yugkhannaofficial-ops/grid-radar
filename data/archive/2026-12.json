@@ -1,5 +1,28 @@
 [
  {
+  "id": "c80a2c9df895ef",
+  "title": "NTPC Subsidiary Floats Tender for Solar Project in Odisha",
+  "url": "https://www.mercomindia.com/ntpc-subsidiary-floats-tender-for-solar-project-in-odisha",
+  "summary": "NTPC Vidyut Vyapar Nigam (NVVN) has invited bids to develop a grid-connected ground-mounted solar power project at NTPC Darlipali in the Sundargarh district of Odisha.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-09T17:40:43Z",
+  "first_seen": "2026-12-09T12:30:14Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "1eed8904549aea",
   "title": "Tribunal Quashes CERC’s Rejection of Wind Project’s Change-in-Law Claim",
   "url": "https://www.mercomindia.com/tribunal-quashes-cercs-rejection-of-wind-projects-change-in-law-claim",
@@ -67,6 +90,41 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "cc42576a31d866",
+  "title": "Hitachi Energy opens $140M HVDC simulation hub in Montreal",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2xLMllSdDBWYnZBUEhPZ2k4S0ZEaklHazdhZFJPSGp4WTlTbFhlZWttSmotR1FZX09IZ0M2UjBOQ19xTWFqREtZTWhKZmZEZGNjT1hVNDZMNEFTd25kZHg1a3dfUGZpT1Q5cF9LemU5RnZGbXNaeVZjTWllelN2dV9vaDFOWlZzRzJ4azVvcnBxZy1TVFJwN0RUZUtyMzljMG80RGg3R2FOTWZod1JJcjdQaEZPNXZHemlqVF9uWWREcUU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "constructconnect.com",
+  "published": "2026-12-09T11:52:16Z",
+  "first_seen": "2026-12-09T12:30:14Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHdoUFhHbFVreW5ZUWNVV09McHJCTmFTaUlldXFoYzFKU0NudmNSblA1QTBIbV9aZ3hGLVdCNjJibTAyUVpIZDNhdGVPYTE0cHNGdlNxTzU4dHZNdE9ENzFMWm0xQlNxMjN3QXJvSXlZT1NwRks3YndZTjJiUEw1S1N4bGZNY3JwQzhDT01oeF9QYVROZWtqc1BIRWQ0d3p4WWc?oc=5"
+   }
+  ]
  },
  {
   "id": "f342122cd3ec04",
@@ -477,6 +535,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1B4bGJMWTZRWUl3RXZxcE9SNERmcEl1MWlxMnBvUGhSTnJEeGwyREJ5S0E4NXFJalBVTWowZHdzWWk5V2EyUXVLV0IxaUMxLVl4cVRDeDNwMWVrN2d5dkdkNDl2QlJhMEdRVEkxSEdqU2tGZzM4U3VneHFmejdlU1Vlay01X2Qtamo4aVJ0MjJMcHpLbFEycHphWWNidEg1M0NkTklRMEl4cTJqRUJ5bUZGcS1WTGd3WUE5VllOaDU0R2fSAcgBQVVfeXFMTkh0aHExZ2Z0dzg5Z3pjOFRJamtrRG5USXFPOVJkN29qSGIzWkJRcUhUdUVPU3N5ckhiOTFYRkJjd2RLOGszNXRYam4xMFZraWVRaVVNdUZ6LXV4OXhxY3BUeXV6UjJaanA5YkI5Q2xwSW1YTlVrRkdwUmJzMEFsbGNoel8tdW5JNVJDWmJQcXB1VXBPSW5rR0tjOUM1NjhoQXZ3X211Q2lfbWtyM1RWUDNYU2RZWl9KUjBwSl94cHNlY0d1WXJIaXE?oc=5"
+   },
+   {
+    "publisher": "PSU Connect",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMUFKV2Eyb2VEbW1OekpCYmZXSThTLWdLMWNVX3hXQkFsRWlGTVZxZ19NeENqMkMyNm56X1BibjA3VHVOdVZDdDZ0QzBFQ2N0RlBRT0psLWlCVTFSQ2R1eE94YWZ4Z1FJdFJ4NnY5c1lzUS1TRXc3UHU0SXRBd1VhWnY0OFNJNVdMdWVCZ0p6bnRGZVpDcE1JaENGVDVxT3BVNGo0ZnE5SXBJZ2R0QUZoNVhHS2dZcm96TEx0YzlnLU03dw?oc=5"
    }
   ]
  },
@@ -788,6 +850,10 @@
    {
     "publisher": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUEk5cUdoVlgzY25zUGFzeXRPakhVNDVYQUNNWDVTQ0ZDN2g0aDM0R05KcjdNRHBIblZGTjhnRlRBWFZ2ZXNFcmQ3Z3JiTVhpTXVadzUxSlJaUlpFY0NFLWtnb2hXb2MwTGZiaFNCN3V6OTVyc21vU3FJaVVKQlJSckkxYlR5TXA4QmxGeVk5WTV0SDhCTmVpVDJSSHRkd05FaGFGYVUzM1lzWmlfTVRudHRINnBHNWxJVlU3WHZMeGNKV0EzbS1HbmRCMUVLOTk3YXpQRFZ1YkZ4UXUxQWE0VXQxZw?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkd0VzFNTEI5MUZ1eGNTWHZ0WXl6WWhjaS1jVGRLaS1XLWhHMG16UUdkQzZieTFiUV9nZWNqLVZNNHpIZnN4RmdZZkdfdVppRUtWSEljdlRHd3lHa0VrUldjVkNJVHZjYjdzXzl6eUkxOTNOT3FLUTNweVNZYk5VM1dzYWVhYkRWOGpJeTlsY0VnX2RjY2dxSjU5T21aWFBMNFJwWU9EaTl0V0xnVDQtU0FBVUQ3SW9ySUZrSHlvVnptTkV1bk1IOVhGWjczVkZfZWNCZDlYOW8?oc=5"
    }
   ]
  },

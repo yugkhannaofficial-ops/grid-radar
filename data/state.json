@@ -6,9 +6,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 1.2
+   "seconds": 1.3
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
@@ -16,9 +16,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 2.1,
+   "seconds": 4.1,
    "last_error": "2026-12-09T11:27:41Z"
   },
   "ctuil-home": {
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 3.0
+   "seconds": 16.2
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -37,128 +37,128 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T10:54:44Z",
-   "seconds": 0.8,
+   "seconds": 0.9,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z"
+   "last_ok": "2026-12-09T12:30:14Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
    "tab": "policy",
-   "status": "error",
+   "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apib.gov.in%20%28transmission%20OR%20%22power%20grid%22%20OR%20substation%20OR%20%22Ministry%20of%20Power%22%29%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 5.9,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 0.6,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 1019,
+   "fetched": 1039,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 0.6
+   "seconds": 1.1
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
-   "status": "error",
-   "fetched": 27,
+   "status": "ok",
+   "fetched": 28,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=TBCB%20OR%20%22tariff%20based%20competitive%20bidding%22%20OR%20%22inter-state%20transmission%22%20OR%20ISTS%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 8.3,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 2.0,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28transmission%20OR%20substation%20OR%20transformer%29%20%28tender%20OR%20RFP%20OR%20%22invites%20bids%22%29%20India%20kV%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 8.2,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 65,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28transmission%20OR%20substation%20OR%20transformer%20OR%20reactor%20OR%20HVDC%29%20%28order%20OR%20contract%20OR%20%22letter%20of%20award%22%29%20India%20crore%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 6.9,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 27,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=HVDC%20India%20OR%20%22765%20kV%22%20OR%20%22400%20kV%22%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 8.4,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
-   "status": "error",
-   "fetched": 15,
+   "status": "ok",
+   "fetched": 16,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22National%20Committee%20on%20Transmission%22%20OR%20%22Central%20Electricity%20Authority%22%20transmission%20OR%20CERC%20transmission%20OR%20%22transmission%20plan%22%20India%20when%3A14d&hl=en-IN&gl=IN&",
-   "seconds": 5.3,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28GETCO%20OR%20RVPN%20OR%20MSETCL%20OR%20TANTRANSCO%20OR%20KPTCL%20OR%20UPPTCL%20OR%20APTRANSCO%20OR%20MPPTCL%20OR%20HVPNL%20OR%20OPTCL%29%20%28substation%20OR%20transmission%20OR%20tender%29%20when%3A14d",
-   "seconds": 7.2,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-trade": {
    "name": "Google News: T&D trade press",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amercomindia.com%20OR%20site%3Atndindia.com%20OR%20site%3Aenergy.economictimes.indiatimes.com%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 7.9,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "fetched": 495,
+   "new": 1,
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 61.9
+   "seconds": 96.2
   },
   "mercom": {
    "name": "Mercom India",
    "tab": "news",
    "status": "ok",
    "fetched": 10,
-   "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "new": 1,
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -166,41 +166,41 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-09T12:21:56Z",
+   "last_ok": "2026-12-09T12:30:14Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
    "tab": "policy",
-   "status": "error",
-   "fetched": 7,
+   "status": "ok",
+   "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=CTUIL%20OR%20%22National%20Committee%20on%20Transmission%22%20OR%20%22NCT%20meeting%22%20transmission%20scheme%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 8.8,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-mop": {
    "name": "Google News: Ministry of Power & CEA",
    "tab": "policy",
-   "status": "error",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22Ministry%20of%20Power%22%20OR%20%22Central%20Electricity%20Authority%22%29%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "status": "ok",
+   "error": null,
    "last_error": "2026-12-09T12:21:56Z",
-   "seconds": 9.7,
-   "fetched": 42,
+   "seconds": 3.3,
+   "fetched": 43,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z"
+   "last_ok": "2026-12-09T12:30:14Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
-   "status": "error",
-   "fetched": 15,
+   "status": "ok",
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-09T11:46:50Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=CERC%20transmission%20%28order%20OR%20petition%20OR%20adoption%20OR%20regulations%29%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 6.5,
+   "last_ok": "2026-12-09T12:30:14Z",
+   "error": null,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   }
  },
@@ -1777,5 +1777,5 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=646": "2026-12-09T11:00:52Z"
   }
  },
- "last_run": "2026-12-09T12:21:56Z"
+ "last_run": "2026-12-09T12:30:14Z"
 }
