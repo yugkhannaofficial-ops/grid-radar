@@ -303,7 +303,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Smartkarma",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUk4dmpkWFF2akFramM5WkZQV3Q5aU5aVnV6dkVtX0JZU0VZZ0JaVUtLUEwxN2RqNkpJaFl2VDBHbXk2MmlJMU9FVHFoUkZEd0J2em51QkZOVVZ4bURYZm5YdmlHN3p1Y1ptcTA5OFpkSlE0ejJnd2VtSnB4RDlzTU9lRGxzUjI4dGpWdkJKLXk2LW9zZzJ0MDZNSFR4TXJKUVprZ2tXNDI0cU1q?oc=5"
+   }
+  ]
  },
  {
   "id": "25d7f64215e349",
@@ -1206,6 +1212,35 @@
   "route": [],
   "scope": [
    "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e00893950fdec2",
+  "title": "GERC Directs GETCO To Expedite Open Access Approvals For Three Bullet Train Sub-Stations",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUZxVlFURUY3aXlnWGlhcmtEOVpESjF4akRmbmhpcU53RkgyR2tMbkdnWXhVLTBsR0F4N3pzQ3lyVl9fN0pjNTVzZkgzdGVHNlljUzJmRExCb0xWUXVsNkJnQzBkVW9LYm81OGVhcDlmdGk2Ml9MRG1QazVQU21uOHl3dy1OOEo2c1F6SXZBWmVNcWdERlc1MHQycUk0dFRCZXo5TC1LV0E1YUUweHFGeTQ0UUF2SVdKeUcxYm5kLU5xcmM?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-09T04:10:34Z",
+  "first_seen": "2026-12-09T22:25:45Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
   ],
   "states": [],
   "kv": [],
@@ -6442,6 +6477,35 @@
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlpoNFhQNU9DM2pZUzJWSTVzR2JxQ3FBU2tqeVJoUlFfemdfd3ZVcGwtdWJZcVp5UFMxWUlKaFFqWk1YOE1Xc1R0a3pYR08zYzd3OHdySkd2X0x0VzhtMTN6Z1dnS0pkc3hNdHR1RU9Xak1TTzFSMWc3ZFdjOUpmdFRuVkxIaVJ2U3RZMjlycENqQQ?oc=5"
    }
   ]
+ },
+ {
+  "id": "84180f1e88ef9c",
+  "title": "Siemens Energy confident of winning Rs 33,500 crore HVDC order",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLWhIRDZQNTFxejlFd203Skp2UllkYTZZTVZ3SXF0WkJnRXY3UFI3R3VudkxPS2pJZy1EbWFNMFZiU3gzR0J1OGF3a0lHLVhPdnhpcXh3TU0xTjdhZS1FU29tSDRVZVNSYjAwOGpzSFN5OXBWY3YtMGxac3V5WGVmdjVvUEpnR1dFRTZVUVRaYWRSUUlBZUtxYnFXMjExSS1WRGgyb1hCMG5nRG85VXNGTA?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Business Upturn",
+  "published": "2026-11-27T08:00:00Z",
+  "first_seen": "2026-12-09T22:25:45Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": 33500.0,
+  "category": ""
  },
  {
   "id": "c66bba495db840",

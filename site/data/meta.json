@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T20:34:56Z",
- "last_run": "2026-12-09T20:34:56Z",
+ "generated": "2026-12-09T22:25:45Z",
+ "last_run": "2026-12-09T22:25:45Z",
  "segments": [
   {
    "id": "owner",
@@ -126,7 +126,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 3
+   "count": 4
   },
   {
    "id": "msetcl",
@@ -366,7 +366,7 @@
    "segment": "transformer",
    "nse": "ENRIN",
    "listed": true,
-   "count": 21
+   "count": 22
   },
   {
    "id": "siemens",
@@ -560,7 +560,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 1.2
   },
@@ -571,9 +571,9 @@
    "fetched": 0,
    "new": 0,
    "last_ok": "2026-12-09T18:29:37Z",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pfcclindia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pfcclindia.com', port=443) at 0x7dc72e5e48f0>, 'Connection to www.pfcclindia.com timed out. (connect timeout=40)'))",
-   "seconds": 42.6,
-   "last_error": "2026-12-09T20:34:56Z"
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pfcclindia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pfcclindia.com', port=443) at 0x78a1f9428650>, 'Connection to www.pfcclindia.com timed out. (connect timeout=40)'))",
+   "seconds": 42.2,
+   "last_error": "2026-12-09T22:25:45Z"
   },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
@@ -581,9 +581,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 2.3
+   "seconds": 2.8
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -591,10 +591,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T10:54:44Z",
-   "seconds": 0.8,
+   "seconds": 1.0,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z"
+   "last_ok": "2026-12-09T22:25:45Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -602,7 +602,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 0.6,
    "last_error": "2026-12-09T12:21:56Z"
@@ -613,28 +613,28 @@
    "status": "ok",
    "fetched": 2,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 1.0
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 2.7,
+   "seconds": 2.1,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 9,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -645,7 +645,7 @@
    "status": "ok",
    "fetched": 64,
    "new": 1,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-09T12:21:56Z"
@@ -656,9 +656,9 @@
    "status": "ok",
    "fetched": 27,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-policy": {
@@ -667,7 +667,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -677,8 +677,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 14,
-   "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "new": 1,
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -689,7 +689,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -698,11 +698,11 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 495,
-   "new": 1,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "fetched": 490,
+   "new": 0,
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 35.4
+   "seconds": 35.3
   },
   "mercom": {
    "name": "Mercom India",
@@ -710,9 +710,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -720,9 +720,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
@@ -730,7 +730,7 @@
    "status": "ok",
    "fetched": 9,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -742,21 +742,21 @@
    "error": null,
    "last_error": "2026-12-09T12:21:56Z",
    "seconds": 3.3,
-   "fetched": 47,
+   "fetched": 44,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z"
+   "last_ok": "2026-12-09T22:25:45Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-09T20:34:56Z",
+   "last_ok": "2026-12-09T22:25:45Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   }
  },
- "total_archive": 356
+ "total_archive": 358
 }
