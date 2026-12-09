@@ -144,7 +144,7 @@
   function dateHTML(it) {
     if (it.published && it.dated_by !== 'first-seen') {
       const d = new Date(it.published);
-      const exact = it.dated_by !== 'link';   // dates read from a file name have no time
+      const exact = it.dated_by !== 'link' && it.dated_by !== 'notice';   // dates read from a file name have no time
       return `<span class="pub" title="Date the source published it">Published ${fmtDate(d)}${exact ? ', ' + fmtTime(d) : ''}</span>`;
     }
     const f = new Date(it.first_seen);

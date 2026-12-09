@@ -187,7 +187,22 @@ PUBLISHED_RE = re.compile(r"(published|posted|uploaded|issued|dated|date of (iss
                           r"\d{1,2}[.\-/ ]\d{1,2}[.\-/ ]20\d{2}", re.I)
 
 
-def page_description(url):
+YMD_RE = re.compile(r"(?<!\d)(20\d{2})(\d{2})(\d{2})(?!\d)")
+
+
+def earliest_ymd(text):
+    best = None
+    for m in YMD_RE.finditer(text):
+        try:
+            d = dt.datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=IST)
+        except ValueError:
+            continue
+        if d <= NOW + dt.timedelta(days=1) and (best is None or d < best):
+            best = d
+    return best
+
+
+def page_description(url, after=None, before=None):
     """Free description of a notice page: its meta description, else the first paragraph of its main text."""
     try:
         r = S.get(url, timeout=25)
@@ -202,6 +217,13 @@ def page_description(url):
             return clean(m["content"])
     for tag in soup(["script", "style", "nav", "header", "footer"]):
         tag.decompose()
+    if after:
+        text = clean(soup.get_text(" "))
+        if after in text:
+            text = text.split(after, 1)[1]
+        if before and before in text:
+            text = text.split(before, 1)[0]
+        return re.sub(r"\s*\(pdf file\)", ";", text).strip(" ;")[:600]
     main = soup.find(["main", "article"]) or soup.find(class_=re.compile("content|detail|news", re.I)) or soup.body
     text = clean(main.get_text(" ")) if main else ""
     return text[:600]
@@ -271,11 +293,11 @@ def fetch_page(src, state):
                 continue
         summary = raw_context if raw_context.strip(" ·") != context.strip(" ·") else ""
         if src.get("detail_pages") and not href.lower().endswith(".pdf"):
-            summary = page_description(href) or summary
+            summary = page_description(href, src.get("content_after"), src.get("content_before")) or summary
         dated_by = "link" if d else "first-seen"
         if not d and summary:
             m = PUBLISHED_RE.search(summary)
-            d = date_in(m.group(0)) if m else None
+            d = date_in(m.group(0)) if m else earliest_ymd(summary)
             dated_by = "notice" if d else dated_by
         out.append({"title": context[:300], "url": href, "published": d, "summary": summary[:600],
                     "publisher": src["name"], "dated_by": dated_by, "detail_checked": bool(src.get("detail_pages"))})
@@ -622,15 +644,15 @@ def run(offline=False):
         todo = [it for it in items.values() if it["source"] in detail_srcs and not it.get("detail_checked")
                 and not it["url"].lower().endswith(".pdf")][:15]
         for it in todo:  # fill in descriptions for older notices, a few per run
-            desc = page_description(it["url"])
+            sc = next(x for x in cfg["sources"] if x["id"] == it["source"])
+            desc = page_description(it["url"], sc.get("content_after"), sc.get("content_before"))
             it["detail_checked"] = True
             if desc:
                 it["summary"] = desc[:600]
-                d = PUBLISHED_RE.search(desc)
-                if d and not it.get("published"):
-                    pd = date_in(d.group(0))
-                    if pd:
-                        it["published"], it["dated_by"] = iso(pd), "notice"
+                m = PUBLISHED_RE.search(desc)
+                pd = date_in(m.group(0)) if m else earliest_ymd(desc)
+                if pd and not it.get("published"):
+                    it["published"], it["dated_by"] = iso(pd), "notice"
         for it in items.values():  # repair older items that still point at raw XBRL files
             if (it.get("url") or "").lower().endswith(".xml") and not it.get("xbrl_url"):
                 enrich_xbrl(it, by_id)

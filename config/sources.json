@@ -19,7 +19,9 @@
    "link_filter": "newsDetails|rfp|tender",
    "scope": "TBCB",
    "seed": 12,
-   "detail_pages": true
+   "detail_pages": true,
+   "content_after": "News & Events",
+   "content_before": "PFC Consulting Limited, All rights"
   },
   {
    "id": "ctuil-home",
