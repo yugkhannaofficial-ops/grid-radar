@@ -316,8 +316,8 @@
  {
   "id": "08a113f24ce706",
   "title": "Tata Power Company Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
-  "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_590_WebXMLFile_20261209_120607323.xml",
-  "summary": "Tata Power Company Limited has informed the Exchange about Bagging/Receiving of orders/contracts (Sub-para 4-Para B) |SUBJECT: Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=TATAPOWER",
+  "summary": "Name of the entity awarding the orders or contracts: SJVN Limited; Name of the country in which counterparty is exists: India; Amount of the orders or contracts: 384; Significant terms and conditions of orders or contracts is awarded: The letter of Award (LOA) from SJVN Limited is for energy storage service from the Pumped Storage Plant (PSP) of 330 MW/2640MWh capacity, for 40 Years from the Sched",
   "source": "nse",
   "publisher": "NSE",
   "published": null,
@@ -335,13 +335,40 @@
   "scope": [],
   "states": [],
   "kv": [],
-  "value_cr": null,
-  "category": ""
+  "value_cr": 1.16,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_590_WebXMLFile_20261209_120607323.xml",
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "SJVN Limited"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "384"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "The letter of Award (LOA) from SJVN Limited is for energy storage service from the Pumped Storage Plant (PSP) of 330 MW/2640MWh capacity, for 40 Years from the Scheduled Commencement of Supply Date,at an agreed fixed annual charge and cycle loss. SJVN Limited will sign the Pumped Storage Purchase Agreement (PSPA) with the Company after the Power Sale Agreement (PSA) is signed with the buying entities. Major Terms and Conditions: Storage service for 40 Years from the 330MW/2,640MWh PSP."
+   ],
+   [
+    "Nature of orders or contracts",
+    "SJVN Limited has issued a Letter of Award for the pumped storage service from a PSP of 330MW/2,640MWh capacity. SJVN Limited will sign the PSPA with the Company once the Power Sale Agreement (PSA) is signed with the buying entities."
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Annual Fixed charge of Rs 1.164 crore/MW/Year with the Annual Cycle loss of 24.61%. Total Annual Fixed charge for 330MW Capacity Rs 384 crores."
+   ]
+  ]
  },
  {
   "id": "c2491592871c17",
   "title": "CG Power and Industrial Solutions Limited – Allotment of Securities",
-  "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1241_WebXMLFile_20261209_113807601.xml",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=CGPOWER",
   "summary": "CG Power and Industrial Solutions Limited has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
   "source": "nse",
   "publisher": "NSE",
@@ -361,6 +388,32 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_1241_WebXMLFile_20261209_113807601.xml"
+ },
+ {
+  "id": "f7fbb2a49063b7",
+  "title": "POWERGRID gets Centre’s nod for Rs 31,427 crore Leh renewable energy transmission project",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObDRmVVFEZmc0S0ZtczY4Q0tqdjFhQ2RiQkFsclQ1ZnBFOFdadFE3bmFQc25NemFoRUNBRHpWcVRtcWs1aW9yOEdGX2lHeGZOMlpkQ1VZaEpZT2xwbk5JaVpreDNfbGkycko2NjN3VllEalhnN1lTRFBIVjAyYVZIb3loU194cWV2QzRmaUhXS1g2elk4Yi1MWkpEcWNubzU4N2U4RHdIaTZSR1hEOEh0bW9fWnFfZVZZNmRNajd3RDI4a3hJX3VvTzNlcDhrNzNNLWctaWx4a3QzQlMxdXVCbtIB5wFBVV95cUxPNDV0MVQyVG9TeC1pUkVpYUF6X1hEYjhEd3pjajlPRTNLdGxvY0ctOU5hVlFiOTBqdHY2UjltTUtIOFlTallzdEFmQTI4eHJJOE9tYXloWkw5Q2RXOWMzNWlDR0lGVDNWcTdRNUV0S2kxbXFJQnJlMGlKVTVEM0RSR1JITy1fT2xTTWRhN19yWW5uS01EcDVEa2g3TjVoSjVMMGNsOW1iRXVnMDk2MXFfSENmWEVHR0VIWkxxVk1XbVp5eVhyazVkYnZVeVBnanhVcGN5WEIyRTNaWkd0OFlLX204eGc0S0k?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "The Financial Express",
+  "published": "2026-12-09T10:30:25Z",
+  "first_seen": "2026-12-09T11:20:14Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 31427.0,
   "category": ""
  },
  {
@@ -698,6 +751,10 @@
    {
     "publisher": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX0VHckdiOElqcktMZnpxM3J6WEFTVjlqOUhNZVo1dVpWOHFjTVhJdzV5Z2tTVHZrTkhjcWQ4dU9RV0poTTJ4WEFxdktpRDZGTEx6ZWc3ZmZmN2VYWFVwcGV3VHg5QzJ5RVR3ekdkQ2g3Qi1vd3ZFdW9OaUpWQk9vOS1CSXc2cThqdmZPTXR0a1NiUXkxRjgxYmdONDBzemk3Y3JjYUxOQXJRaHZ0TVdYaVRDdEh0ZGdwTFA5VGRaOHlYWnc5TmQxYl9GSS12Sldtdloza0c4aHVUUQ?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUEk5cUdoVlgzY25zUGFzeXRPakhVNDVYQUNNWDVTQ0ZDN2g0aDM0R05KcjdNRHBIblZGTjhnRlRBWFZ2ZXNFcmQ3Z3JiTVhpTXVadzUxSlJaUlpFY0NFLWtnb2hXb2MwTGZiaFNCN3V6OTVyc21vU3FJaVVKQlJSckkxYlR5TXA4QmxGeVk5WTV0SDhCTmVpVDJSSHRkd05FaGFGYVUzM1lzWmlfTVRudHRINnBHNWxJVlU3WHZMeGNKV0EzbS1HbmRCMUVLOTk3YXpQRFZ1YkZ4UXUxQWE0VXQxZw?oc=5"
    }
   ]
  },
@@ -1665,6 +1722,32 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QWVXMDNXNVoxS1gzSGM4LVRTRzVzTGpEdWRVcHg0all3QWVxNnhNZmFOU3lFOHEwMkRsbjVucU1jX0tXSVFQTWNEWEIyN0tZOVlPaFNfdENFRE1Xc1o4NHJaRHpuZzI4MGs0M3RFaw?oc=5"
    }
   ]
+ },
+ {
+  "id": "a07fd46573be89",
+  "title": "800 kV HVDC Project Gets ₹4,000 Crore Order",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDRIQUxtZ3dPVkRVeWE1UHAzaExKaG5JdnJmR3FCQ2JldnEyYVBzcldDTldnYlhFNFB1Ml9tdE1oUnI4YlVyRnRhQzhrUmFEaGtiRUtLZlhEcEtHbU5xY0xRTFoxTUxleWVkNmlwbmVrWEpiWTg4NkRpMUxQMHprT0VwcUQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Urban Acres",
+  "published": "2026-12-07T10:23:32Z",
+  "first_seen": "2026-12-09T11:20:14Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+",
+   "HVDC"
+  ],
+  "value_cr": 4000.0,
+  "category": ""
  },
  {
   "id": "11f955c815a026",
@@ -3737,6 +3820,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hSlZYOWJZR3l5bTZ4bV9HbEUzLWxQMHdIdl90UkVsZ1FfU0hJRF9lYmtkNWdzeW5aRTlIdUNBSmxVTVNvUlJHMV84QWQ2ZVVXcGlYMnJwS2dBMDY5V2dVeTMwUFJ1dkNDdEUtU29jeXJIZVdjNld6cjhR?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeHJiWnhMdlBvU2E1SUdsOUppR2ExTzJVRGF4Sk0yc3NoUHNFNDY2a2wwSjVVTXpmV0gtTHJpVTE2QmtDZXdFUlNIMFdRdFpIQjhveVV1VjE0ZlJxSTFZeXlRQVF3MkNwcWZOeWhlRU55REdsMksxZVFWR3JYcDRvQkZCeU52eG9OdDR0SGMzVm04SVN0cGhJMFBBdGdQSm1sOFBoVkh1Q3UtN1JIdTR3aUItX0hxVVJoVHRMRTNoUzFvUERBWW9kbjNXSDQ4Z0Uz0gHWAUFVX3lxTE1QYXVJTEliRGVEdXN2MGc5NEUyeHVvdVJ6cnVLX2Y5QnhnOTNRQlBaaWt1MU1WVFR1NkJQRVZ1clc1VmJYbDBwdW0xdWpjbGFhM19tckhENmVUcGNMTHpRX3FMYjNwS1Y3Q2UzWjB4TGdoa1ZiNnBpa1BTekhYYUxESHZ1OGpxeVdJZmNac0wyZEZMVzR4OXBJU3R4bjk3ZFB3Zkw2d2Z2aEUxT3Y2VFNNT3I5a3JlZ0Q0Z1diZHJVY0hmOHhCQmJsZUczdHpXYnpFbmV4SXc?oc=5"
    }
   ]
  },
@@ -4128,6 +4215,10 @@
    {
     "publisher": "Moneycontrol.com",
     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdEJfWDVnc3BoSG9mbjR3Y2NVZVFaUXI3WFU2amw2bmpsTnJCcGRNalRIeEVvelF1b0hCd085QkVSZ0xla2VCNWc1SnRuQWNMYVY5dzBfUUsta0h0LWRkMUJGSTZlamZwbnB3c2ZyVWl4emM0TThvWU1hM3JCQVM4MWhJTVpkWE5LUTVkelhDT0thX3FaME9IV2xhVVM2U2o4RWU2YmkzMFN1ZVVTcW1ENEV4dU9XOWg2bGtxaGRrOVRNUF9mNFFpRkVOQ3YySVo4VFlCT0tPYTRReXZaMFhjSUgzc0FvLU1FamRyUk8tUkFTM09tVldZTGFLY0wyTE12TUdMZ0NMQnpsRVo2UDBDTFZqanpZVVlmVnVhS1lIdw?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzg1UkJCdkhlRWg3M1lsbWR4X3N6ZDV1Q0dXM2hUclJQcUg5MjBOR0h6M24zeGJXOWVQaklIN2w5b3p1cGQwaG5WYlBJWjl5UG02TVc5QVZrekkzR09zYlNiUUlhVV95ZDg3NElsdnVUOURwaVFaR1dvT0NMeGd3X1c5MHYzUWtGZldTSEg5YVg1UU1EMExNdU9GVmsyNDBRbUd2WU1CR0RncUNONzlxV20taU1PRlN2eW5ualJmQlZMclhCN0g3TnBfQ05fc1RaNWlDX3drNC1wQmRtNENTcVNGbHYxZHd6VDdTM0JsQXBaUmstQ3ZhaA?oc=5"
    }
   ]
  },
@@ -8202,6 +8293,35 @@
   "kv": [
    "765 kV+"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7ce9404078dc79",
+  "title": "Transformers and Rectifiers (India) rises after securing large order from MEIL",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdUc2a3paT2Y5WUxqTUpNQWl4bFY3d0pmQ1NFUTZRN0Ftb3VOeUNHUExfV3NYRDdrSzRlb2prYl9BZDRPNEl2dS1TTEtxNDdmMzdXaldVYVluUzVqUGZ1a1VIWlRXTWZQZjBuM0dXeHpNSFFVVnN2SkI5aUIwTFQzQzJGYi1tSkJqeHNqZW5CVWpGcW1ubmpPTEFmS2wtdlBlakZuSm5hZUFZMGl4MWxkLVNDdkxaRC16a1hyZ2hFd0JOOXJqMmprQ0wtZzFDWTNjT1BOSkI1Z1pDRW9uV3RNOWJXYl9UTGlpZDczNjkwONIB9AFBVV95cUxOeGRGdTNheEVlcjV6OW9VTUlrbkVtajBfeFNYWklVVVJnem10VWVrZU5QSGxBQVhtU2NGbHdvV3Vwa1FIY0paS3c1R0V3VkNqakRhSTIwOHdEOHhiM2pwd1lSWlltMHRfUUsyOHRybU5OdFdCWVo3Nk9HSlk2UHY4TlRacnJrSi05Wlhmakp6R1JOSGRxTV82VnNYNkRRSkYyTllIclR4SHFfaGo4UWZKa2ZfdzY1WEp5azRZX1BGOUUyTnc2SVJIWmdqaGJrNnliQW9HX2xSd0xkRzRDM1BUNFNvYVh5UVRGNXNWdDZlUkZsOUpr?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Standard",
+  "published": "2026-08-31T07:00:00Z",
+  "first_seen": "2026-12-09T11:20:14Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "meil",
+   "taril"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
