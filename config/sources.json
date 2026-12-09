@@ -7,7 +7,7 @@
    "type": "page",
    "tab": "tenders",
    "url": "https://www.recpdcl.in/rectpcltender",
-   "link_filter": "\\.pdf|rfp|nit|tender",
+   "link_filter": "\\.pdf",
    "scope": "TBCB"
   },
   {
@@ -16,17 +16,9 @@
    "type": "page",
    "tab": "tenders",
    "url": "https://www.pfcclindia.com/",
-   "link_filter": "rfp|tender|tbcb|transmission|nit",
-   "scope": "TBCB"
-  },
-  {
-   "id": "mop-tbcb",
-   "name": "Ministry of Power: TBCB tenders",
-   "type": "page",
-   "tab": "tenders",
-   "url": "https://powermin.gov.in/en/content/tenders-tbcb-transmission-projects",
-   "link_filter": "rfp|tender|invitation|tsp|transmission|\\.pdf",
-   "scope": "TBCB"
+   "link_filter": "newsDetails|rfp|tender",
+   "scope": "TBCB",
+   "seed": 12
   },
   {
    "id": "ctuil-home",
@@ -45,38 +37,6 @@
    "link_filter": "kv|substation|transformer|reactor|line|tender|ifb|nit"
   },
   {
-   "id": "cea-transmission",
-   "name": "CEA: transmission planning",
-   "type": "page",
-   "tab": "policy",
-   "url": "https://cea.nic.in/comm-trans/national-committee-on-transmission/?lang=en",
-   "link_filter": "nct|transmission|minutes|mom|\\.pdf"
-  },
-  {
-   "id": "cea-whatsnew",
-   "name": "CEA: what's new",
-   "type": "page",
-   "tab": "policy",
-   "url": "https://cea.nic.in/?lang=en",
-   "link_filter": "transmission|nct|plan|tbcb|rtm|\\.pdf"
-  },
-  {
-   "id": "mop-whatsnew",
-   "name": "Ministry of Power: what's new",
-   "type": "page",
-   "tab": "policy",
-   "url": "https://powermin.gov.in/",
-   "link_filter": "transmission|grid|tbcb|order|guideline|\\.pdf"
-  },
-  {
-   "id": "cerc-home",
-   "name": "CERC orders & notices",
-   "type": "page",
-   "tab": "policy",
-   "url": "https://cercind.gov.in/",
-   "link_filter": "transmission|tariff|adoption|petition|order|regulation|\\.pdf"
-  },
-  {
    "id": "pib-power",
    "name": "PIB: Ministry of Power (via Google News)",
    "type": "gnews",
@@ -84,17 +44,25 @@
    "query": "site:pib.gov.in (transmission OR \"power grid\" OR substation OR \"Ministry of Power\")"
   },
   {
+   "id": "gn-mop",
+   "name": "Google News: Ministry of Power & CEA",
+   "type": "gnews",
+   "tab": "policy",
+   "query": "(\"Ministry of Power\" OR \"Central Electricity Authority\") transmission"
+  },
+  {
+   "id": "gn-cerc",
+   "name": "Google News: CERC orders",
+   "type": "gnews",
+   "tab": "policy",
+   "query": "CERC transmission (order OR petition OR adoption OR regulations)"
+  },
+  {
    "id": "gn-ctuil",
    "name": "Google News: CTUIL / NCT schemes",
    "type": "gnews",
    "tab": "policy",
    "query": "CTUIL OR \"National Committee on Transmission\" OR \"NCT meeting\" transmission scheme"
-  },
-  {
-   "id": "bse",
-   "name": "BSE corporate announcements",
-   "type": "bse",
-   "tab": "filings"
   },
   {
    "id": "nse",
@@ -174,5 +142,9 @@
    "url": "https://energy.economictimes.indiatimes.com/rss/power",
    "require_grid": true
   }
- ]
+ ],
+ "_disabled": {
+  "bse": "BSE blocks GitHub's servers (HTTP 403). NSE filings cover most tracked companies.",
+  "mop/cea/cerc pages": "Return 404 / connection reset / need JavaScript from GitHub's servers; covered via Google News queries instead."
+ }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:59:35Z",
+ "generated": "2026-12-09T11:00:38Z",
  "last_run": "2026-12-09T10:59:35Z",
  "segments": [
   {
@@ -574,14 +574,6 @@
    "error": null,
    "seconds": 4.2
   },
-  "mop-tbcb": {
-   "name": "Ministry of Power: TBCB tenders",
-   "tab": "tenders",
-   "status": "error",
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.powermin.gov.in/en/content/tenders-tbcb-transmission-projects",
-   "last_error": "2026-12-09T10:59:35Z",
-   "seconds": 2.8
-  },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
    "tab": "tenders",
@@ -603,42 +595,6 @@
    "new": 0,
    "last_ok": "2026-12-09T10:59:35Z"
   },
-  "cea-transmission": {
-   "name": "CEA: transmission planning",
-   "tab": "policy",
-   "status": "error",
-   "error": "HTTPError: 404 Client Error:  for url: https://cea.nic.in/comm-trans/national-committee-on-transmission/?lang=en",
-   "last_error": "2026-12-09T10:59:35Z",
-   "seconds": 1.3
-  },
-  "cea-whatsnew": {
-   "name": "CEA: what's new",
-   "tab": "policy",
-   "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 1.0
-  },
-  "mop-whatsnew": {
-   "name": "Ministry of Power: what's new",
-   "tab": "policy",
-   "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 0.3
-  },
-  "cerc-home": {
-   "name": "CERC orders & notices",
-   "tab": "policy",
-   "status": "error",
-   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "last_error": "2026-12-09T10:59:35Z",
-   "seconds": 1.0
-  },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
    "tab": "policy",
@@ -648,16 +604,6 @@
    "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.6
-  },
-  "bse": {
-   "name": "BSE corporate announcements",
-   "tab": "filings",
-   "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-09T10:59:35Z",
-   "error": null,
-   "seconds": 0.8
   },
   "nse": {
    "name": "NSE corporate announcements",
@@ -780,5 +726,5 @@
    "seconds": 0.2
   }
  },
- "total_archive": 336
+ "total_archive": 264
 }

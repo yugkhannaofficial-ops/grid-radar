@@ -164,9 +164,20 @@ def fetch_rss(src):
     return out
 
 
-SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|undertaking|affidavit|checklist|"
+SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|NIT notification|undertaking|affidavit|checklist|"
                          r"declaration|power of attorney|bank guarantee|draft)\b|^(click here|download|view|more|read more|"
                          r"home|back|top|login|sitemap|faq|contact us?)$", re.I)
+
+
+def tidy_heading(h):
+    """Shorten boilerplate like 'Request for Proposal ... for the project i.e., "X" through TBCB' to the project name."""
+    m = re.search(r"[“\"]([^”\"]{8,200})[”\"]", h)
+    if m:
+        kind = "Intra-state" if re.search(r"intra-?state", h, re.I) else ("Inter-state" if re.search(r"inter-?state", h, re.I) else "")
+        return (m.group(1).strip() + (" (" + kind + " TBCB)" if kind else ""))
+    h = re.sub(r"^request for proposal document for selection of bidders? (as|for) (transmission (of )?service provider )?(to establish )?",
+               "", h, flags=re.I)
+    return h[:1].upper() + h[1:] if h else h
 
 
 def fetch_page(src, state):
@@ -178,6 +189,7 @@ def fetch_page(src, state):
     seen = state.setdefault("page_links", {}).setdefault(src["id"], {})
     first_visit = not seen
     out = []
+    seeded = 0
     anchors = soup.find_all("a", href=True)
     log("   page %s: %d bytes, %d links" % (src["id"], len(r.text), len(anchors)))
     for a in anchors:
@@ -190,13 +202,14 @@ def fetch_page(src, state):
             continue
         context = text
         if len(text) < 40:  # short labels like "RFP": add the row's title (bold text or first words of the row)
-            row = a.find_parent(["tr", "li"]) or a.find_parent(["p", "div"])
+            row = a.find_parent("tr") or a.find_parent("li") or a.find_parent(["p", "div"])
             heading = ""
             if row is not None:
                 h = row.find(["b", "strong", "h3", "h4", "h5", "h6"])
                 heading = clean(h.get_text(" ")) if h is not None else ""
                 if not heading or heading.lower() == text.lower():
                     heading = clean(row.get_text(" "))[:180]
+            heading = tidy_heading(heading)
             if heading and text.lower() not in heading.lower():
                 context = heading + " · " + text
             elif heading:
@@ -206,7 +219,10 @@ def fetch_page(src, state):
         seen[href] = iso(NOW)
         d = date_in(href + " " + context)
         if first_visit and (d is None or d < NOW - dt.timedelta(days=90)):
-            continue
+            if seeded < src.get("seed", 0):
+                seeded += 1
+            else:
+                continue
         out.append({"title": context[:300], "url": href, "published": d, "summary": "",
                     "publisher": src["name"], "dated_by": "link" if d else "first-seen"})
     return out
