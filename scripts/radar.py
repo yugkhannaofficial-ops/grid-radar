@@ -719,6 +719,12 @@ def run(offline=False):
         save_archive(items)
     log("new items:", added, "total:", len(items))
     build_site(items, cdoc, state)
+    try:
+        import tracker
+        tracker.run(items, online=not offline)
+    except Exception as ex:  # the tracker must never stop the main site from updating
+        log("ERR tracker", type(ex).__name__, ex)
+        traceback.print_exc(limit=3)
 
 
 def add_facts(row):
