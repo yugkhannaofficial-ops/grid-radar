@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09T10:57:42Z",
- "last_run": "2026-12-09T10:57:42Z",
+ "generated": "2026-12-09T10:59:35Z",
+ "last_run": "2026-12-09T10:59:35Z",
  "segments": [
   {
    "id": "owner",
@@ -126,7 +126,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 2
+   "count": 3
   },
   {
    "id": "msetcl",
@@ -350,7 +350,7 @@
    "segment": "transformer",
    "nse": "POWERINDIA",
    "listed": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "ge-vernova-td",
@@ -382,7 +382,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "indo-tech",
@@ -446,7 +446,7 @@
    "segment": "conductor",
    "nse": "APARINDS",
    "listed": true,
-   "count": 6
+   "count": 7
   },
   {
    "id": "diamond-power",
@@ -454,7 +454,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "kei",
@@ -558,39 +558,39 @@
    "name": "RECPDCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 73,
-   "new": 71,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.3
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 8,
-   "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 4.1
+   "seconds": 4.2
   },
   "mop-tbcb": {
    "name": "Ministry of Power: TBCB tenders",
    "tab": "tenders",
    "status": "error",
    "error": "HTTPError: 404 Client Error: Not Found for url: https://www.powermin.gov.in/en/content/tenders-tbcb-transmission-projects",
-   "last_error": "2026-12-09T10:57:42Z",
-   "seconds": 3.1
+   "last_error": "2026-12-09T10:59:35Z",
+   "seconds": 2.8
   },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 2,
-   "new": 2,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 6.5
+   "seconds": 3.4
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -601,15 +601,15 @@
    "seconds": 0.9,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z"
+   "last_ok": "2026-12-09T10:59:35Z"
   },
   "cea-transmission": {
    "name": "CEA: transmission planning",
    "tab": "policy",
    "status": "error",
    "error": "HTTPError: 404 Client Error:  for url: https://cea.nic.in/comm-trans/national-committee-on-transmission/?lang=en",
-   "last_error": "2026-12-09T10:57:42Z",
-   "seconds": 1.1
+   "last_error": "2026-12-09T10:59:35Z",
+   "seconds": 1.3
   },
   "cea-whatsnew": {
    "name": "CEA: what's new",
@@ -617,7 +617,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 1.0
   },
@@ -627,17 +627,17 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.3
   },
   "cerc-home": {
    "name": "CERC orders & notices",
    "tab": "policy",
    "status": "error",
    "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-   "last_error": "2026-12-09T10:57:42Z",
-   "seconds": 0.7
+   "last_error": "2026-12-09T10:59:35Z",
+   "seconds": 1.0
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -645,9 +645,9 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "bse": {
    "name": "BSE corporate announcements",
@@ -655,17 +655,17 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.8
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
    "fetched": 873,
-   "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.7
   },
@@ -673,9 +673,9 @@
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 26,
+   "fetched": 27,
    "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.3
   },
@@ -685,7 +685,7 @@
    "status": "ok",
    "fetched": 7,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.2
   },
@@ -693,19 +693,19 @@
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 65,
+   "fetched": 66,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
    "fetched": 28,
-   "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.3
   },
@@ -713,41 +713,41 @@
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 15,
-   "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "fetched": 14,
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
    "fetched": 14,
-   "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "new": 1,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   "gn-trade": {
    "name": "Google News: T&D trade press",
    "tab": "news",
    "status": "ok",
    "fetched": 100,
-   "new": 1,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 498,
-   "new": 37,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "fetched": 499,
+   "new": 4,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 16.9
+   "seconds": 18.8
   },
   "mercom": {
    "name": "Mercom India",
@@ -755,9 +755,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -765,20 +765,20 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
    "tab": "policy",
    "status": "ok",
    "fetched": 5,
-   "new": 2,
-   "last_ok": "2026-12-09T10:57:42Z",
+   "new": 0,
+   "last_ok": "2026-12-09T10:59:35Z",
    "error": null,
    "seconds": 0.2
   }
  },
- "total_archive": 330
+ "total_archive": 336
 }
