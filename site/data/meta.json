@@ -1,0 +1,779 @@
+{
+ "generated": "2026-12-09T10:54:44Z",
+ "last_run": "2026-12-09T10:54:44Z",
+ "segments": [
+  {
+   "id": "owner",
+   "label": "Owners & developers"
+  },
+  {
+   "id": "state",
+   "label": "State utilities"
+  },
+  {
+   "id": "epc",
+   "label": "EPC contractors"
+  },
+  {
+   "id": "transformer",
+   "label": "Transformers & substation equipment"
+  },
+  {
+   "id": "conductor",
+   "label": "Conductors & cables"
+  },
+  {
+   "id": "tower",
+   "label": "Towers & structures"
+  },
+  {
+   "id": "agency",
+   "label": "Bid agencies & planners"
+  }
+ ],
+ "companies": [
+  {
+   "id": "powergrid",
+   "name": "Power Grid Corporation",
+   "segment": "owner",
+   "nse": "POWERGRID",
+   "listed": true,
+   "count": 17
+  },
+  {
+   "id": "adani-energy",
+   "name": "Adani Energy Solutions",
+   "segment": "owner",
+   "nse": "ADANIENSOL",
+   "listed": true,
+   "count": 10
+  },
+  {
+   "id": "tata-power",
+   "name": "Tata Power",
+   "segment": "owner",
+   "nse": "TATAPOWER",
+   "listed": true,
+   "count": 20
+  },
+  {
+   "id": "resonia",
+   "name": "Resonia (Sterlite Power)",
+   "segment": "owner",
+   "nse": null,
+   "listed": false,
+   "count": 1
+  },
+  {
+   "id": "indigrid",
+   "name": "IndiGrid",
+   "segment": "owner",
+   "nse": "INDIGRID",
+   "listed": true,
+   "count": 4
+  },
+  {
+   "id": "pginvit",
+   "name": "PowerGrid InvIT",
+   "segment": "owner",
+   "nse": "PGINVIT",
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "torrent-power",
+   "name": "Torrent Power",
+   "segment": "owner",
+   "nse": "TORNTPOWER",
+   "listed": true,
+   "count": 17
+  },
+  {
+   "id": "apraava",
+   "name": "Apraava Energy",
+   "segment": "owner",
+   "nse": null,
+   "listed": false,
+   "count": 0
+  },
+  {
+   "id": "jsw-energy",
+   "name": "JSW Energy",
+   "segment": "owner",
+   "nse": "JSWENERGY",
+   "listed": true,
+   "count": 15
+  },
+  {
+   "id": "meil",
+   "name": "Megha Engineering (MEIL)",
+   "segment": "owner",
+   "nse": null,
+   "listed": false,
+   "count": 1
+  },
+  {
+   "id": "ntpc",
+   "name": "NTPC",
+   "segment": "owner",
+   "nse": "NTPC",
+   "listed": true,
+   "count": 21
+  },
+  {
+   "id": "rvpn",
+   "name": "Rajasthan RVPN",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "getco",
+   "name": "Gujarat GETCO",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 2
+  },
+  {
+   "id": "msetcl",
+   "name": "Maharashtra MSETCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 2
+  },
+  {
+   "id": "tantransco",
+   "name": "Tamil Nadu TANTRANSCO",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "kptcl",
+   "name": "Karnataka KPTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 4
+  },
+  {
+   "id": "upptcl",
+   "name": "Uttar Pradesh UPPTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "aptransco",
+   "name": "Andhra Pradesh APTRANSCO",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 3
+  },
+  {
+   "id": "tgtransco",
+   "name": "Telangana TGTRANSCO",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "mpptcl",
+   "name": "Madhya Pradesh MPPTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "pstcl",
+   "name": "Punjab PSTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "hvpnl",
+   "name": "Haryana HVPNL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "wbsetcl",
+   "name": "West Bengal WBSETCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 1
+  },
+  {
+   "id": "optcl",
+   "name": "Odisha OPTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "bsptcl",
+   "name": "Bihar BSPTCL",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "kseb",
+   "name": "Kerala KSEB",
+   "segment": "state",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "lt",
+   "name": "Larsen & Toubro",
+   "segment": "epc",
+   "nse": "LT",
+   "listed": true,
+   "count": 22
+  },
+  {
+   "id": "kec",
+   "name": "KEC International",
+   "segment": "epc",
+   "nse": "KEC",
+   "listed": true,
+   "count": 11
+  },
+  {
+   "id": "kalpataru",
+   "name": "Kalpataru Projects International",
+   "segment": "epc",
+   "nse": "KPIL",
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "tata-projects",
+   "name": "Tata Projects",
+   "segment": "epc",
+   "nse": null,
+   "listed": false,
+   "count": 21
+  },
+  {
+   "id": "techno-electric",
+   "name": "Techno Electric & Engineering",
+   "segment": "epc",
+   "nse": "TECHNOE",
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "transrail",
+   "name": "Transrail Lighting",
+   "segment": "epc",
+   "nse": "TRANSRAILL",
+   "listed": true,
+   "count": 3
+  },
+  {
+   "id": "bajel",
+   "name": "Bajel Projects",
+   "segment": "epc",
+   "nse": "BAJEL",
+   "listed": true,
+   "count": 0
+  },
+  {
+   "id": "gpt-ie",
+   "name": "Sterlite Electric / EPC",
+   "segment": "epc",
+   "nse": null,
+   "listed": false,
+   "count": 5
+  },
+  {
+   "id": "power-mech",
+   "name": "Power Mech Projects",
+   "segment": "epc",
+   "nse": "POWERMECH",
+   "listed": true,
+   "count": 5
+  },
+  {
+   "id": "taril",
+   "name": "Transformers & Rectifiers (India)",
+   "segment": "transformer",
+   "nse": "TARIL",
+   "listed": true,
+   "count": 3
+  },
+  {
+   "id": "voltamp",
+   "name": "Voltamp Transformers",
+   "segment": "transformer",
+   "nse": "VOLTAMP",
+   "listed": true,
+   "count": 1
+  },
+  {
+   "id": "shilchar",
+   "name": "Shilchar Technologies",
+   "segment": "transformer",
+   "nse": "SHILCTECH",
+   "listed": true,
+   "count": 0
+  },
+  {
+   "id": "cg-power",
+   "name": "CG Power & Industrial Solutions",
+   "segment": "transformer",
+   "nse": "CGPOWER",
+   "listed": true,
+   "count": 12
+  },
+  {
+   "id": "bhel",
+   "name": "BHEL",
+   "segment": "transformer",
+   "nse": "BHEL",
+   "listed": true,
+   "count": 20
+  },
+  {
+   "id": "hitachi-energy",
+   "name": "Hitachi Energy India",
+   "segment": "transformer",
+   "nse": "POWERINDIA",
+   "listed": true,
+   "count": 13
+  },
+  {
+   "id": "ge-vernova-td",
+   "name": "GE Vernova T&D India",
+   "segment": "transformer",
+   "nse": "GVT&D",
+   "listed": true,
+   "count": 8
+  },
+  {
+   "id": "siemens-energy",
+   "name": "Siemens Energy India",
+   "segment": "transformer",
+   "nse": "ENRIN",
+   "listed": true,
+   "count": 19
+  },
+  {
+   "id": "siemens",
+   "name": "Siemens Ltd",
+   "segment": "transformer",
+   "nse": "SIEMENS",
+   "listed": true,
+   "count": 0
+  },
+  {
+   "id": "atlanta-electricals",
+   "name": "Atlanta Electricals",
+   "segment": "transformer",
+   "nse": null,
+   "listed": true,
+   "count": 4
+  },
+  {
+   "id": "indo-tech",
+   "name": "Indo Tech Transformers",
+   "segment": "transformer",
+   "nse": "INDOTECH",
+   "listed": true,
+   "count": 4
+  },
+  {
+   "id": "danish-power",
+   "name": "Danish Power",
+   "segment": "transformer",
+   "nse": null,
+   "listed": true,
+   "count": 7
+  },
+  {
+   "id": "quality-power",
+   "name": "Quality Power Electrical Equipments",
+   "segment": "transformer",
+   "nse": "QPOWER",
+   "listed": true,
+   "count": 10
+  },
+  {
+   "id": "toshiba-ttdi",
+   "name": "Toshiba Transmission & Distribution India",
+   "segment": "transformer",
+   "nse": null,
+   "listed": false,
+   "count": 0
+  },
+  {
+   "id": "schneider-infra",
+   "name": "Schneider Electric Infrastructure",
+   "segment": "transformer",
+   "nse": "SCHNEIDER",
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "hyosung",
+   "name": "Hyosung Heavy Industries",
+   "segment": "transformer",
+   "nse": null,
+   "listed": false,
+   "count": 6
+  },
+  {
+   "id": "kirloskar-electric",
+   "name": "Kirloskar Electric",
+   "segment": "transformer",
+   "nse": null,
+   "listed": true,
+   "count": 1
+  },
+  {
+   "id": "apar",
+   "name": "Apar Industries",
+   "segment": "conductor",
+   "nse": "APARINDS",
+   "listed": true,
+   "count": 6
+  },
+  {
+   "id": "diamond-power",
+   "name": "Diamond Power Infrastructure",
+   "segment": "conductor",
+   "nse": null,
+   "listed": true,
+   "count": 21
+  },
+  {
+   "id": "kei",
+   "name": "KEI Industries",
+   "segment": "conductor",
+   "nse": "KEI",
+   "listed": true,
+   "count": 3
+  },
+  {
+   "id": "polycab",
+   "name": "Polycab India",
+   "segment": "conductor",
+   "nse": "POLYCAB",
+   "listed": true,
+   "count": 10
+  },
+  {
+   "id": "universal-cables",
+   "name": "Universal Cables",
+   "segment": "conductor",
+   "nse": null,
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "modern-insulators",
+   "name": "Modern Insulators",
+   "segment": "conductor",
+   "nse": null,
+   "listed": true,
+   "count": 3
+  },
+  {
+   "id": "skipper",
+   "name": "Skipper",
+   "segment": "tower",
+   "nse": "SKIPPER",
+   "listed": true,
+   "count": 3
+  },
+  {
+   "id": "salasar",
+   "name": "Salasar Techno Engineering",
+   "segment": "tower",
+   "nse": "SALASAR",
+   "listed": true,
+   "count": 2
+  },
+  {
+   "id": "utkarsh",
+   "name": "Utkarsh India",
+   "segment": "tower",
+   "nse": null,
+   "listed": false,
+   "count": 0
+  },
+  {
+   "id": "pfccl",
+   "name": "PFC Consulting (PFCCL)",
+   "segment": "agency",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "recpdcl",
+   "name": "REC Power Development (RECPDCL)",
+   "segment": "agency",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "ctuil",
+   "name": "CTUIL",
+   "segment": "agency",
+   "nse": null,
+   "listed": null,
+   "count": 0
+  },
+  {
+   "id": "cea",
+   "name": "Central Electricity Authority",
+   "segment": "agency",
+   "nse": null,
+   "listed": null,
+   "count": 5
+  },
+  {
+   "id": "cerc",
+   "name": "CERC",
+   "segment": "agency",
+   "nse": null,
+   "listed": null,
+   "count": 3
+  }
+ ],
+ "health": {
+  "recpdcl-tenders": {
+   "name": "RECPDCL (TBCB bids)",
+   "tab": "tenders",
+   "status": "ok",
+   "fetched": 93,
+   "new": 83,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 1.4
+  },
+  "pfccl-tenders": {
+   "name": "PFCCL (TBCB bids)",
+   "tab": "tenders",
+   "status": "ok",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 4.5
+  },
+  "mop-tbcb": {
+   "name": "Ministry of Power: TBCB tenders",
+   "tab": "tenders",
+   "status": "error",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.powermin.gov.in/en/content/tenders-tbcb-transmission-projects",
+   "last_error": "2026-12-09T10:54:44Z",
+   "seconds": 2.3
+  },
+  "ctuil-home": {
+   "name": "CTUIL (bidding calendar & notices)",
+   "tab": "tenders",
+   "status": "ok",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 3.2
+  },
+  "powergrid-tenders": {
+   "name": "POWERGRID tenders",
+   "tab": "tenders",
+   "status": "error",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.powergrid.in/en/tenders",
+   "last_error": "2026-12-09T10:54:44Z",
+   "seconds": 1.1
+  },
+  "cea-transmission": {
+   "name": "CEA: transmission planning",
+   "tab": "policy",
+   "status": "error",
+   "error": "HTTPError: 404 Client Error:  for url: https://cea.nic.in/comm-trans/?lang=en",
+   "last_error": "2026-12-09T10:54:44Z",
+   "seconds": 1.1
+  },
+  "cea-whatsnew": {
+   "name": "CEA: what's new",
+   "tab": "policy",
+   "status": "ok",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.9
+  },
+  "mop-whatsnew": {
+   "name": "Ministry of Power: what's new",
+   "tab": "policy",
+   "status": "ok",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.5
+  },
+  "cerc-home": {
+   "name": "CERC orders & notices",
+   "tab": "policy",
+   "status": "error",
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "last_error": "2026-12-09T10:54:44Z",
+   "seconds": 0.8
+  },
+  "pib-power": {
+   "name": "PIB: Ministry of Power (via Google News)",
+   "tab": "policy",
+   "status": "ok",
+   "fetched": 100,
+   "new": 3,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.5
+  },
+  "bse": {
+   "name": "BSE corporate announcements",
+   "tab": "filings",
+   "status": "ok",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.3
+  },
+  "nse": {
+   "name": "NSE corporate announcements",
+   "tab": "filings",
+   "status": "ok",
+   "fetched": 870,
+   "new": 7,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.6
+  },
+  "gn-tbcb": {
+   "name": "Google News: TBCB / ISTS",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 26,
+   "new": 16,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.3
+  },
+  "gn-tenders": {
+   "name": "Google News: transmission tenders",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 7,
+   "new": 5,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.3
+  },
+  "gn-orders": {
+   "name": "Google News: grid orders",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 66,
+   "new": 41,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.4
+  },
+  "gn-hvdc": {
+   "name": "Google News: HVDC & 765 kV",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 28,
+   "new": 13,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.3
+  },
+  "gn-policy": {
+   "name": "Google News: grid planning & policy",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 14,
+   "new": 8,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.3
+  },
+  "gn-state": {
+   "name": "Google News: state transmission",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 14,
+   "new": 9,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.2
+  },
+  "gn-trade": {
+   "name": "Google News: T&D trade press",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 100,
+   "new": 9,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.5
+  },
+  "gn-companies": {
+   "name": "Google News: tracked companies",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 469,
+   "new": 270,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 18.6
+  },
+  "mercom": {
+   "name": "Mercom India",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 10,
+   "new": 1,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.2
+  },
+  "et-energy": {
+   "name": "ET EnergyWorld",
+   "tab": "news",
+   "status": "ok",
+   "fetched": 20,
+   "new": 3,
+   "last_ok": "2026-12-09T10:54:44Z",
+   "error": null,
+   "seconds": 0.5
+  }
+ },
+ "total_archive": 468
+}
