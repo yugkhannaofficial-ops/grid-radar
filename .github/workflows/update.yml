@@ -32,7 +32,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Fetch sources and rebuild data
-        run: python scripts/radar.py
+        # code pushes only rebuild the site from the archive; the hourly schedule does the fetching
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then python scripts/radar.py --offline; else python scripts/radar.py; fi
       - name: Save archive
         run: |
           git config user.name "grid-radar-bot"

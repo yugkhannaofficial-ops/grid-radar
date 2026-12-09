@@ -109,10 +109,13 @@ def date_in(text):
 
 # ---------------------------------------------------------------- fetchers
 _last_gnews = [0.0]
+_gnews_blocked = [0]
 
 
 def fetch_feed(url, timeout=30):
     gnews = "news.google.com" in url
+    if gnews and _gnews_blocked[0] >= 2:
+        raise RuntimeError("Google News is refusing requests this hour; skipped (will retry next hour)")
     for attempt in range(3):
         if gnews:  # be gentle with Google News: at most one request every 4 seconds
             wait = 4 - (time.time() - _last_gnews[0])
@@ -120,7 +123,9 @@ def fetch_feed(url, timeout=30):
                 time.sleep(wait)
             _last_gnews[0] = time.time()
         r = S.get(url, timeout=timeout)
-        if r.status_code == 429 and attempt < 2:
+        if r.status_code in (429, 503) and gnews and attempt == 2:
+            _gnews_blocked[0] += 1
+        if r.status_code in (429, 503) and attempt < 2:
             log("   429 from", urlparse(url).netloc, "- waiting", 30 * (attempt + 1), "s")
             time.sleep(30 * (attempt + 1))
             continue
