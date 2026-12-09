@@ -1,0 +1,489 @@
+"""Grid Radar: fetch every source, tag items with rules, keep a permanent archive, and write the website's data.
+
+Run:  python scripts/radar.py            (normal hourly run)
+      python scripts/radar.py --offline  (rebuild site data from the archive only)
+"""
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import traceback
+from email.utils import format_datetime
+from urllib.parse import quote, urljoin, urlparse
+
+import feedparser
+import requests
+from bs4 import BeautifulSoup
+
+sys.path.insert(0, os.path.dirname(__file__))
+import rules  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARCHIVE_DIR = os.path.join(ROOT, "data", "archive")
+STATE_PATH = os.path.join(ROOT, "data", "state.json")
+SITE_DATA = os.path.join(ROOT, "site", "data")
+SITE_DAYS = 180
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/124.0 Safari/537.36")
+S = requests.Session()
+S.headers.update({"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, json.JSONDecodeError):
+        return default
+
+
+def save_json(path, obj, compact=False):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        if compact:
+            json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
+        else:
+            json.dump(obj, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def iso(d):
+    return d.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z") if d else None
+
+
+def parse_iso(s):
+    if not s:
+        return None
+    try:
+        return dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def clean(text):
+    text = html.unescape(BeautifulSoup(text or "", "html.parser").get_text(" "))
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def item_id(url, title):
+    return hashlib.sha1((url or title).encode("utf-8")).hexdigest()[:14]
+
+
+# Dates written inside links/file names, e.g. 07122026, 07.12.2026, 07-12-2026
+DATE_PATTERNS = [
+    (re.compile(r"(?<!\d)(\d{2})[.\-/_](\d{2})[.\-/_](20\d{2})(?!\d)"), "dmy"),
+    (re.compile(r"(?<!\d)(\d{2})(\d{2})(20\d{2})(?!\d)"), "dmy"),
+    (re.compile(r"(?<!\d)(20\d{2})[.\-/_](\d{2})[.\-/_](\d{2})(?!\d)"), "ymd"),
+    (re.compile(r"/(20\d{2})/(\d{2})/"), "ym"),
+]
+
+
+def date_in(text):
+    for rx_, kind in DATE_PATTERNS:
+        for m in rx_.finditer(text):
+            try:
+                if kind == "dmy":
+                    d = dt.datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), 12, tzinfo=IST)
+                elif kind == "ymd":
+                    d = dt.datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=IST)
+                else:
+                    d = dt.datetime(int(m.group(1)), int(m.group(2)), 1, 12, tzinfo=IST)
+            except ValueError:
+                continue
+            if dt.datetime(2010, 1, 1, tzinfo=IST) <= d <= NOW + dt.timedelta(days=2):
+                return d
+    return None
+
+
+# ---------------------------------------------------------------- fetchers
+def fetch_feed(url, timeout=30):
+    r = S.get(url, timeout=timeout)
+    r.raise_for_status()
+    return feedparser.parse(r.content)
+
+
+def entry_date(e):
+    for k in ("published_parsed", "updated_parsed"):
+        if e.get(k):
+            return dt.datetime(*e[k][:6], tzinfo=dt.timezone.utc)
+    return None
+
+
+def gnews_url(query):
+    return ("https://news.google.com/rss/search?q=" + quote(query + " when:14d") + "&hl=en-IN&gl=IN&ceid=IN:en")
+
+
+def fetch_gnews(src, query=None):
+    feed = fetch_feed(gnews_url(query or src["query"]))
+    out = []
+    for e in feed.entries:
+        title = clean(e.get("title"))
+        publisher = (e.get("source") or {}).get("title") or ""
+        if publisher and title.endswith(" - " + publisher):
+            title = title[: -len(" - " + publisher)]
+        out.append({"title": title, "url": e.get("link"), "published": entry_date(e),
+                    "summary": "", "publisher": publisher or "Google News"})
+    return out
+
+
+def fetch_gnews_companies(src, companies):
+    picks = [c for c in companies if c["segment"] in ("owner", "epc", "transformer", "conductor", "tower")]
+    out = []
+    for i in range(0, len(picks), 5):
+        batch = picks[i:i + 5]
+        names = " OR ".join('"%s"' % c["aliases"][0] for c in batch)
+        q = "(%s) (order OR contract OR transmission OR substation OR transformer OR tender)" % names
+        try:
+            out += fetch_gnews(src, q)
+        except Exception as ex:  # one bad batch should not stop the rest
+            log("   batch failed:", names, ex)
+        time.sleep(1.5)
+    for it in out:
+        it["require_company"] = True
+    return out
+
+
+def fetch_rss(src):
+    feed = fetch_feed(src["url"])
+    out = []
+    for e in feed.entries:
+        out.append({"title": clean(e.get("title")), "url": e.get("link"), "published": entry_date(e),
+                    "summary": clean(e.get("summary"))[:400], "publisher": src["name"]})
+    return out
+
+
+def fetch_page(src, state):
+    """Record links on a page the first time they appear. First visit only keeps links dated in the last 90 days."""
+    r = S.get(src["url"], timeout=40)
+    r.raise_for_status()
+    soup = BeautifulSoup(r.text, "html.parser")
+    flt = re.compile(src.get("link_filter", "."), re.I)
+    seen = state.setdefault("page_links", {}).setdefault(src["id"], {})
+    first_visit = not seen
+    out = []
+    for a in soup.find_all("a", href=True):
+        href = urljoin(src["url"], a["href"].strip())
+        if not href.startswith("http") or href in seen:
+            continue
+        text = clean(a.get_text(" "))
+        context = text
+        if len(text) < 25:  # short labels like "RFP" or "English": use the row/list item text
+            parent = a.find_parent(["tr", "li", "p", "div"])
+            if parent is not None:
+                ptxt = clean(parent.get_text(" "))
+                if ptxt and len(ptxt) < 400:
+                    context = ptxt if text.lower() in ptxt.lower() else (ptxt + " · " + text)
+        if not flt.search(href + " " + context):
+            continue
+        if len(context) < 6:
+            continue
+        seen[href] = iso(NOW)
+        d = date_in(href + " " + context)
+        if first_visit and (d is None or d < NOW - dt.timedelta(days=90)):
+            continue
+        out.append({"title": context[:300], "url": href, "published": d, "summary": "",
+                    "publisher": src["name"], "dated_by": "link" if d else "first-seen"})
+    return out
+
+
+def fetch_bse(src, state):
+    """BSE corporate announcements for yesterday and today. Pages until it meets announcements already seen."""
+    seen = set(state.setdefault("bse_seen", []))
+    today = NOW.astimezone(IST)
+    prev = (today - dt.timedelta(days=1)).strftime("%Y%m%d")
+    to = today.strftime("%Y%m%d")
+    hdr = {"Referer": "https://www.bseindia.com/", "Origin": "https://www.bseindia.com", "Accept": "application/json"}
+    out, new_ids = [], []
+    for page in range(1, 120):
+        url = ("https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=%d&strCat=-1&strPrevDate=%s"
+               "&strScrip=&strSearch=P&strToDate=%s&strType=C&subcategory=-1" % (page, prev, to))
+        r = S.get(url, headers=hdr, timeout=30)
+        r.raise_for_status()
+        rows = (r.json() or {}).get("Table") or []
+        if not rows:
+            break
+        fresh = 0
+        for row in rows:
+            nid = str(row.get("NEWSID"))
+            if nid in seen:
+                continue
+            fresh += 1
+            new_ids.append(nid)
+            att = row.get("ATTACHMENTNAME")
+            link = ("https://www.bseindia.com/xml-data/corpfiling/AttachLive/" + att) if att else \
+                   ("https://www.bseindia.com/stock-share-price/x/x/%s/corp-announcements/" % row.get("SCRIP_CD"))
+            d = parse_iso(row.get("NEWS_DT") or row.get("DissemDT"))
+            if d and d.tzinfo is None:
+                d = d.replace(tzinfo=IST)
+            subject = clean(row.get("NEWSSUB") or "")
+            headline = clean(row.get("HEADLINE") or "")
+            out.append({"title": subject or headline, "url": link, "published": d,
+                        "summary": headline[:400] if headline != subject else "",
+                        "publisher": "BSE", "company_text": row.get("SLONGNAME") or "",
+                        "category": " / ".join(x for x in (row.get("CATEGORYNAME"), row.get("SUBCATNAME")) if x)})
+        if fresh == 0:
+            break
+        time.sleep(0.4)
+    state["bse_seen"] = (new_ids + list(state.get("bse_seen", [])))[:8000]
+    return out
+
+
+def fetch_nse_rss(src):
+    r = S.get(src["url"], timeout=30, headers={"Referer": "https://www.nseindia.com/"})
+    r.raise_for_status()
+    feed = feedparser.parse(r.content)
+    out = []
+    for e in feed.entries:
+        title = clean(e.get("title"))
+        desc = clean(e.get("description") or e.get("summary"))
+        out.append({"title": title + (" – " + desc[:200] if desc and desc.lower() not in title.lower() else ""),
+                    "url": e.get("link"), "published": entry_date(e), "summary": desc[:400],
+                    "publisher": "NSE", "company_text": title})
+    return out
+
+
+# ---------------------------------------------------------------- tagging
+def tag(raw, src, ccomp, by_id):
+    text = " ".join(x for x in (raw["title"], raw.get("summary", ""), raw.get("category", "")) if x)
+    is_filing = src["type"] in ("bse", "nse_rss")
+    if is_filing:
+        comps = rules.match_companies(raw.get("company_text", ""), ccomp)
+        if not comps:
+            return None  # filing from a company we do not track
+        if rules.NOISE_RE.search(text):
+            return None
+        comps = list(dict.fromkeys(comps + rules.match_companies(text, ccomp)))
+    else:
+        comps = rules.match_companies(text, ccomp)
+        if raw.get("require_company") and not comps:
+            return None
+        if src["type"] in ("gnews", "gnews_companies", "rss") and not rules.GRID_RE.search(text) and not comps:
+            return None
+        if src.get("require_grid") and not rules.GRID_RE.search(text):
+            return None
+
+    award = bool(rules.AWARD_RE.search(text)) and not rules.NOT_AWARD_RE.search(text)
+    tab = src["tab"]
+    if tab == "filings":
+        if award or re.search(r"order|contract", raw.get("category", ""), re.I):
+            tab = "awards"
+    elif tab == "news":
+        if award and (comps or rules.ROUTE_TAGS[0][1].search(text)) and rules.GRID_RE.search(text) or \
+                (award and any(by_id[c]["segment"] in ("transformer", "conductor", "tower", "epc") for c in comps)):
+            tab = "awards"
+        elif rules.TENDER_RE.search(text) and rules.GRID_RE.search(text):
+            tab = "tenders"
+        elif rules.POLICY_RE.search(text) and rules.GRID_RE.search(text):
+            tab = "policy"
+
+    topics = [name for name, r in rules.TOPICS if r.search(text)]
+    route = [name for name, r in rules.ROUTE_TAGS if r.search(text)]
+    if src.get("scope") == "TBCB" and "TBCB" not in route:
+        route.append("TBCB")
+    scope = []
+    if rules.ISTS_RE.search(text):
+        scope.append("ISTS")
+    if rules.STATE_RE.search(text) or any(by_id[c]["segment"] == "state" for c in comps):
+        scope.append("State")
+    states = [s for s, r in rules.STATE_RES if r.search(text)]
+    segs = sorted({by_id[c]["segment"] for c in comps})
+
+    pub = raw.get("published")
+    return {
+        "id": item_id(raw.get("url"), raw["title"]),
+        "title": raw["title"],
+        "url": raw.get("url"),
+        "summary": raw.get("summary", ""),
+        "source": src["id"],
+        "publisher": raw.get("publisher") or src["name"],
+        "published": iso(pub),
+        "first_seen": iso(NOW),
+        "dated_by": raw.get("dated_by", "source" if pub else "first-seen"),
+        "tab": tab,
+        "companies": comps,
+        "segments": segs,
+        "topics": topics,
+        "route": route,
+        "scope": scope,
+        "states": states,
+        "kv": rules.voltages(text),
+        "value_cr": rules.value_crore(text),
+        "category": raw.get("category", ""),
+    }
+
+
+# ---------------------------------------------------------------- dedupe
+STOP = set("the a an of to in for and on at by with from as is are be its india indian ltd limited rs crore cr".split())
+
+
+def tokens(title):
+    return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in STOP and len(w) > 1}
+
+
+def near_duplicate(item, recent):
+    t = tokens(item["title"])
+    if len(t) < 4:
+        return None
+    for other in recent:
+        if other["tab"] != item["tab"] or other["source"] in ("bse", "nse"):
+            continue
+        o = other.get("_tok")
+        if o is None:
+            o = other["_tok"] = tokens(other["title"])
+        if not o:
+            continue
+        j = len(t & o) / len(t | o)
+        if j >= 0.6:
+            return other
+    return None
+
+
+# ---------------------------------------------------------------- main
+def load_archive():
+    items = {}
+    if os.path.isdir(ARCHIVE_DIR):
+        for fn in sorted(os.listdir(ARCHIVE_DIR)):
+            if fn.endswith(".json"):
+                for it in load_json(os.path.join(ARCHIVE_DIR, fn), []):
+                    items[it["id"]] = it
+    return items
+
+
+def save_archive(items):
+    months = {}
+    for it in items.values():
+        m = (it.get("first_seen") or "")[:7] or "unknown"
+        months.setdefault(m, []).append({k: v for k, v in it.items() if not k.startswith("_")})
+    for m, lst in months.items():
+        lst.sort(key=lambda x: x.get("published") or x["first_seen"], reverse=True)
+        save_json(os.path.join(ARCHIVE_DIR, m + ".json"), lst)
+
+
+def run(offline=False):
+    cfg = load_json(os.path.join(ROOT, "config", "sources.json"), {})
+    cdoc = load_json(os.path.join(ROOT, "config", "companies.json"), {})
+    companies = cdoc["companies"]
+    by_id = {c["id"]: c for c in companies}
+    ccomp = rules.compile_companies(companies)
+    state = load_json(STATE_PATH, {})
+    health = state.setdefault("health", {})
+    items = load_archive()
+    log("archive items:", len(items))
+
+    recent = sorted((it for it in items.values()
+                     if parse_iso(it["first_seen"]) and parse_iso(it["first_seen"]) > NOW - dt.timedelta(days=5)),
+                    key=lambda x: x["first_seen"])
+    added = 0
+    if not offline:
+        for src in cfg["sources"]:
+            h = health.setdefault(src["id"], {})
+            h["name"] = src["name"]
+            h["tab"] = src["tab"]
+            t0 = time.time()
+            try:
+                typ = src["type"]
+                if typ == "gnews":
+                    raws = fetch_gnews(src)
+                elif typ == "gnews_companies":
+                    raws = fetch_gnews_companies(src, companies)
+                elif typ == "rss":
+                    raws = fetch_rss(src)
+                elif typ == "page":
+                    raws = fetch_page(src, state)
+                elif typ == "bse":
+                    raws = fetch_bse(src, state)
+                elif typ == "nse_rss":
+                    raws = fetch_nse_rss(src)
+                else:
+                    raise ValueError("unknown source type " + typ)
+                new = 0
+                for raw in raws:
+                    if not raw.get("title") or not raw.get("url"):
+                        continue
+                    it = tag(raw, src, ccomp, by_id)
+                    if it is None or it["id"] in items:
+                        continue
+                    dup = near_duplicate(it, recent)
+                    if dup is not None:
+                        also = dup.setdefault("also", [])
+                        if len(also) < 8 and it["url"] not in [a["url"] for a in also]:
+                            also.append({"publisher": it["publisher"], "url": it["url"]})
+                        continue
+                    items[it["id"]] = it
+                    recent.append(it)
+                    new += 1
+                added += new
+                h.update(status="ok", fetched=len(raws), new=new, last_ok=iso(NOW), error=None,
+                         seconds=round(time.time() - t0, 1))
+                log("ok  %-22s fetched=%-4d new=%d" % (src["id"], len(raws), new))
+            except Exception as ex:
+                h.update(status="error", error=("%s: %s" % (type(ex).__name__, ex))[:300], last_error=iso(NOW),
+                         seconds=round(time.time() - t0, 1))
+                log("ERR %-22s %s" % (src["id"], h["error"]))
+                traceback.print_exc(limit=1)
+            time.sleep(0.5)
+        state["last_run"] = iso(NOW)
+        save_json(STATE_PATH, state)
+        save_archive(items)
+    log("new items:", added, "total:", len(items))
+    build_site(items, cdoc, state)
+
+
+def build_site(items, cdoc, state):
+    cutoff = NOW - dt.timedelta(days=SITE_DAYS)
+    keep = []
+    for it in items.values():
+        d = parse_iso(it.get("published")) or parse_iso(it["first_seen"])
+        if d and d >= cutoff:
+            row = {k: v for k, v in it.items() if v not in (None, "", []) and not k.startswith("_")}
+            keep.append(row)
+    keep.sort(key=lambda x: x.get("published") or x["first_seen"], reverse=True)
+    save_json(os.path.join(SITE_DATA, "items.json"), keep, compact=True)
+    counts = {}
+    for it in keep:
+        for c in it.get("companies", []):
+            counts[c] = counts.get(c, 0) + 1
+    meta = {
+        "generated": iso(NOW),
+        "last_run": state.get("last_run"),
+        "segments": cdoc["segments"],
+        "companies": [{"id": c["id"], "name": c["name"], "segment": c["segment"], "nse": c.get("nse"),
+                       "listed": c.get("listed"), "count": counts.get(c["id"], 0)} for c in cdoc["companies"]],
+        "health": state.get("health", {}),
+        "total_archive": len(items),
+    }
+    save_json(os.path.join(SITE_DATA, "meta.json"), meta)
+    write_feed(keep)
+    log("site items:", len(keep))
+
+
+def write_feed(items):
+    top = [i for i in items if i["tab"] in ("tenders", "awards")][:60]
+    parts = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
+             "<title>Grid Radar: tenders and orders</title>",
+             "<link>https://example.invalid/</link>",
+             "<description>New power grid tenders and order wins in India</description>"]
+    for i in top:
+        d = parse_iso(i.get("published")) or parse_iso(i["first_seen"])
+        parts.append("<item><title>%s</title><link>%s</link><guid isPermaLink=\"false\">%s</guid><pubDate>%s</pubDate>"
+                     "<category>%s</category></item>" % (html.escape(i["title"]), html.escape(i["url"]), i["id"],
+                                                         format_datetime(d), i["tab"]))
+    parts.append("</channel></rss>")
+    with open(os.path.join(ROOT, "site", "feed.xml"), "w", encoding="utf-8") as f:
+        f.write("\n".join(parts))
+
+
+if __name__ == "__main__":
+    run(offline="--offline" in sys.argv)

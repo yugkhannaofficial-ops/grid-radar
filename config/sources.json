@@ -1,0 +1,31 @@
+{
+  "_note": "Every source the hourly run checks. 'tab' is where items go by default (rules can move news items to Tenders/Awards/Policy). Types: gnews = Google News search RSS, rss = any RSS/Atom feed, page = web page whose new links are recorded the first time they are seen, bse = BSE corporate announcements, nse_rss = NSE announcements RSS.",
+  "sources": [
+    {"id": "recpdcl-tenders", "name": "RECPDCL (TBCB bids)", "type": "page", "tab": "tenders", "url": "https://www.recpdcl.in/rectpcltender", "link_filter": "\\.pdf|rfp|nit|tender", "scope": "TBCB"},
+    {"id": "pfccl-tenders", "name": "PFCCL (TBCB bids)", "type": "page", "tab": "tenders", "url": "https://www.pfcclindia.com/", "link_filter": "rfp|tender|tbcb|transmission|nit", "scope": "TBCB"},
+    {"id": "mop-tbcb", "name": "Ministry of Power: TBCB tenders", "type": "page", "tab": "tenders", "url": "https://powermin.gov.in/en/content/tenders-tbcb-transmission-projects", "link_filter": "rfp|tender|invitation|tsp|transmission|\\.pdf", "scope": "TBCB"},
+    {"id": "ctuil-home", "name": "CTUIL (bidding calendar & notices)", "type": "page", "tab": "tenders", "url": "https://ctuil.in/", "link_filter": "bidding|calendar|tbcb|rtm|tender|nct|\\.pdf"},
+    {"id": "powergrid-tenders", "name": "POWERGRID tenders", "type": "page", "tab": "tenders", "url": "https://www.powergrid.in/en/tenders", "link_filter": "kv|substation|transformer|reactor|line|tender|ifb|nit"},
+
+    {"id": "cea-transmission", "name": "CEA: transmission planning", "type": "page", "tab": "policy", "url": "https://cea.nic.in/comm-trans/?lang=en", "link_filter": "nct|transmission|minutes|mom|\\.pdf"},
+    {"id": "cea-whatsnew", "name": "CEA: what's new", "type": "page", "tab": "policy", "url": "https://cea.nic.in/?lang=en", "link_filter": "transmission|nct|plan|tbcb|rtm|\\.pdf"},
+    {"id": "mop-whatsnew", "name": "Ministry of Power: what's new", "type": "page", "tab": "policy", "url": "https://powermin.gov.in/", "link_filter": "transmission|grid|tbcb|order|guideline|\\.pdf"},
+    {"id": "cerc-home", "name": "CERC orders & notices", "type": "page", "tab": "policy", "url": "https://cercind.gov.in/", "link_filter": "transmission|tariff|adoption|petition|order|regulation|\\.pdf"},
+    {"id": "pib-power", "name": "PIB: Ministry of Power (via Google News)", "type": "gnews", "tab": "policy", "query": "site:pib.gov.in (transmission OR \"power grid\" OR substation OR \"Ministry of Power\")"},
+
+    {"id": "bse", "name": "BSE corporate announcements", "type": "bse", "tab": "filings"},
+    {"id": "nse", "name": "NSE corporate announcements", "type": "nse_rss", "tab": "filings", "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"},
+
+    {"id": "gn-tbcb", "name": "Google News: TBCB / ISTS", "type": "gnews", "tab": "news", "query": "TBCB OR \"tariff based competitive bidding\" OR \"inter-state transmission\" OR ISTS transmission"},
+    {"id": "gn-tenders", "name": "Google News: transmission tenders", "type": "gnews", "tab": "news", "query": "(transmission OR substation OR transformer) (tender OR RFP OR \"invites bids\") India kV"},
+    {"id": "gn-orders", "name": "Google News: grid orders", "type": "gnews", "tab": "news", "query": "(transmission OR substation OR transformer OR reactor OR HVDC) (order OR contract OR \"letter of award\") India crore"},
+    {"id": "gn-hvdc", "name": "Google News: HVDC & 765 kV", "type": "gnews", "tab": "news", "query": "HVDC India OR \"765 kV\" OR \"400 kV\" transmission"},
+    {"id": "gn-policy", "name": "Google News: grid planning & policy", "type": "gnews", "tab": "news", "query": "\"National Committee on Transmission\" OR \"Central Electricity Authority\" transmission OR CERC transmission OR \"transmission plan\" India"},
+    {"id": "gn-state", "name": "Google News: state transmission", "type": "gnews", "tab": "news", "query": "(GETCO OR RVPN OR MSETCL OR TANTRANSCO OR KPTCL OR UPPTCL OR APTRANSCO OR MPPTCL OR HVPNL OR OPTCL) (substation OR transmission OR tender)"},
+    {"id": "gn-trade", "name": "Google News: T&D trade press", "type": "gnews", "tab": "news", "query": "site:mercomindia.com OR site:tndindia.com OR site:energy.economictimes.indiatimes.com transmission"},
+    {"id": "gn-companies", "name": "Google News: tracked companies", "type": "gnews_companies", "tab": "news"},
+
+    {"id": "mercom", "name": "Mercom India", "type": "rss", "tab": "news", "url": "https://www.mercomindia.com/feed", "require_grid": true},
+    {"id": "et-energy", "name": "ET EnergyWorld", "type": "rss", "tab": "news", "url": "https://energy.economictimes.indiatimes.com/rss/power", "require_grid": true}
+  ]
+}

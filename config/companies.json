@@ -1,0 +1,708 @@
+{
+ "_note": "Tracked companies. 'aliases' are matched as whole words, case-insensitive. 'segment' drives the Companies tab grouping. Edit freely.",
+ "segments": [
+  {
+   "id": "owner",
+   "label": "Owners & developers"
+  },
+  {
+   "id": "state",
+   "label": "State utilities"
+  },
+  {
+   "id": "epc",
+   "label": "EPC contractors"
+  },
+  {
+   "id": "transformer",
+   "label": "Transformers & substation equipment"
+  },
+  {
+   "id": "conductor",
+   "label": "Conductors & cables"
+  },
+  {
+   "id": "tower",
+   "label": "Towers & structures"
+  },
+  {
+   "id": "agency",
+   "label": "Bid agencies & planners"
+  }
+ ],
+ "companies": [
+  {
+   "id": "powergrid",
+   "name": "Power Grid Corporation",
+   "segment": "owner",
+   "listed": true,
+   "nse": "POWERGRID",
+   "aliases": [
+    "Power Grid Corporation",
+    "Power Grid Corp",
+    "POWERGRID",
+    "PGCIL",
+    "Power Grid Corpn"
+   ]
+  },
+  {
+   "id": "adani-energy",
+   "name": "Adani Energy Solutions",
+   "segment": "owner",
+   "listed": true,
+   "nse": "ADANIENSOL",
+   "aliases": [
+    "Adani Energy Solutions",
+    "Adani Transmission",
+    "AESL",
+    "ADANIENSOL"
+   ]
+  },
+  {
+   "id": "tata-power",
+   "name": "Tata Power",
+   "segment": "owner",
+   "listed": true,
+   "nse": "TATAPOWER",
+   "aliases": [
+    "Tata Power"
+   ]
+  },
+  {
+   "id": "resonia",
+   "name": "Resonia (Sterlite Power)",
+   "segment": "owner",
+   "listed": false,
+   "aliases": [
+    "Resonia",
+    "Sterlite Power",
+    "Sterlite Grid",
+    "Sterlite Power Transmission"
+   ]
+  },
+  {
+   "id": "indigrid",
+   "name": "IndiGrid",
+   "segment": "owner",
+   "listed": true,
+   "nse": "INDIGRID",
+   "aliases": [
+    "IndiGrid",
+    "India Grid Trust",
+    "Indigrid InvIT"
+   ]
+  },
+  {
+   "id": "pginvit",
+   "name": "PowerGrid InvIT",
+   "segment": "owner",
+   "listed": true,
+   "nse": "PGINVIT",
+   "aliases": [
+    "PowerGrid InvIT",
+    "Powergrid Infrastructure Investment Trust",
+    "PGINVIT"
+   ]
+  },
+  {
+   "id": "torrent-power",
+   "name": "Torrent Power",
+   "segment": "owner",
+   "listed": true,
+   "nse": "TORNTPOWER",
+   "aliases": [
+    "Torrent Power"
+   ]
+  },
+  {
+   "id": "apraava",
+   "name": "Apraava Energy",
+   "segment": "owner",
+   "listed": false,
+   "aliases": [
+    "Apraava Energy",
+    "Apraava",
+    "CLP India"
+   ]
+  },
+  {
+   "id": "jsw-energy",
+   "name": "JSW Energy",
+   "segment": "owner",
+   "listed": true,
+   "nse": "JSWENERGY",
+   "aliases": [
+    "JSW Energy",
+    "JSW Neo Energy"
+   ]
+  },
+  {
+   "id": "meil",
+   "name": "Megha Engineering (MEIL)",
+   "segment": "owner",
+   "listed": false,
+   "aliases": [
+    "Megha Engineering",
+    "MEIL"
+   ]
+  },
+  {
+   "id": "ntpc",
+   "name": "NTPC",
+   "segment": "owner",
+   "listed": true,
+   "nse": "NTPC",
+   "aliases": [
+    "NTPC"
+   ]
+  },
+  {
+   "id": "rvpn",
+   "name": "Rajasthan RVPN",
+   "segment": "state",
+   "aliases": [
+    "RVPN",
+    "RRVPNL",
+    "Rajasthan Rajya Vidyut Prasaran Nigam"
+   ]
+  },
+  {
+   "id": "getco",
+   "name": "Gujarat GETCO",
+   "segment": "state",
+   "aliases": [
+    "GETCO",
+    "Gujarat Energy Transmission Corporation"
+   ]
+  },
+  {
+   "id": "msetcl",
+   "name": "Maharashtra MSETCL",
+   "segment": "state",
+   "aliases": [
+    "MSETCL",
+    "MahaTransco",
+    "Maharashtra State Electricity Transmission"
+   ]
+  },
+  {
+   "id": "tantransco",
+   "name": "Tamil Nadu TANTRANSCO",
+   "segment": "state",
+   "aliases": [
+    "TANTRANSCO",
+    "Tamil Nadu Transmission Corporation"
+   ]
+  },
+  {
+   "id": "kptcl",
+   "name": "Karnataka KPTCL",
+   "segment": "state",
+   "aliases": [
+    "KPTCL",
+    "Karnataka Power Transmission Corporation"
+   ]
+  },
+  {
+   "id": "upptcl",
+   "name": "Uttar Pradesh UPPTCL",
+   "segment": "state",
+   "aliases": [
+    "UPPTCL",
+    "Uttar Pradesh Power Transmission Corporation"
+   ]
+  },
+  {
+   "id": "aptransco",
+   "name": "Andhra Pradesh APTRANSCO",
+   "segment": "state",
+   "aliases": [
+    "APTRANSCO",
+    "Transmission Corporation of Andhra Pradesh"
+   ]
+  },
+  {
+   "id": "tgtransco",
+   "name": "Telangana TGTRANSCO",
+   "segment": "state",
+   "aliases": [
+    "TGTRANSCO",
+    "TSTRANSCO",
+    "Transmission Corporation of Telangana"
+   ]
+  },
+  {
+   "id": "mpptcl",
+   "name": "Madhya Pradesh MPPTCL",
+   "segment": "state",
+   "aliases": [
+    "MPPTCL",
+    "MP Power Transmission"
+   ]
+  },
+  {
+   "id": "pstcl",
+   "name": "Punjab PSTCL",
+   "segment": "state",
+   "aliases": [
+    "PSTCL",
+    "Punjab State Transmission Corporation"
+   ]
+  },
+  {
+   "id": "hvpnl",
+   "name": "Haryana HVPNL",
+   "segment": "state",
+   "aliases": [
+    "HVPNL",
+    "Haryana Vidyut Prasaran Nigam"
+   ]
+  },
+  {
+   "id": "wbsetcl",
+   "name": "West Bengal WBSETCL",
+   "segment": "state",
+   "aliases": [
+    "WBSETCL",
+    "West Bengal State Electricity Transmission"
+   ]
+  },
+  {
+   "id": "optcl",
+   "name": "Odisha OPTCL",
+   "segment": "state",
+   "aliases": [
+    "OPTCL",
+    "Odisha Power Transmission Corporation"
+   ]
+  },
+  {
+   "id": "bsptcl",
+   "name": "Bihar BSPTCL",
+   "segment": "state",
+   "aliases": [
+    "BSPTCL",
+    "Bihar State Power Transmission"
+   ]
+  },
+  {
+   "id": "kseb",
+   "name": "Kerala KSEB",
+   "segment": "state",
+   "aliases": [
+    "KSEB",
+    "KSEBL"
+   ]
+  },
+  {
+   "id": "lt",
+   "name": "Larsen & Toubro",
+   "segment": "epc",
+   "listed": true,
+   "nse": "LT",
+   "aliases": [
+    "Larsen & Toubro",
+    "Larsen and Toubro",
+    "L&T",
+    "L&T Power Transmission"
+   ]
+  },
+  {
+   "id": "kec",
+   "name": "KEC International",
+   "segment": "epc",
+   "listed": true,
+   "nse": "KEC",
+   "aliases": [
+    "KEC International",
+    "KEC"
+   ]
+  },
+  {
+   "id": "kalpataru",
+   "name": "Kalpataru Projects International",
+   "segment": "epc",
+   "listed": true,
+   "nse": "KPIL",
+   "aliases": [
+    "Kalpataru Projects",
+    "Kalpataru Power Transmission",
+    "Kalpataru",
+    "KPIL"
+   ]
+  },
+  {
+   "id": "tata-projects",
+   "name": "Tata Projects",
+   "segment": "epc",
+   "listed": false,
+   "aliases": [
+    "Tata Projects"
+   ]
+  },
+  {
+   "id": "techno-electric",
+   "name": "Techno Electric & Engineering",
+   "segment": "epc",
+   "listed": true,
+   "nse": "TECHNOE",
+   "aliases": [
+    "Techno Electric"
+   ]
+  },
+  {
+   "id": "transrail",
+   "name": "Transrail Lighting",
+   "segment": "epc",
+   "listed": true,
+   "nse": "TRANSRAILL",
+   "aliases": [
+    "Transrail Lighting",
+    "Transrail"
+   ]
+  },
+  {
+   "id": "bajel",
+   "name": "Bajel Projects",
+   "segment": "epc",
+   "listed": true,
+   "nse": "BAJEL",
+   "aliases": [
+    "Bajel Projects",
+    "Bajel"
+   ]
+  },
+  {
+   "id": "gpt-ie",
+   "name": "Sterlite Electric / EPC",
+   "segment": "epc",
+   "listed": false,
+   "aliases": [
+    "Sterlite Electric"
+   ]
+  },
+  {
+   "id": "power-mech",
+   "name": "Power Mech Projects",
+   "segment": "epc",
+   "listed": true,
+   "nse": "POWERMECH",
+   "aliases": [
+    "Power Mech Projects",
+    "Power Mech"
+   ]
+  },
+  {
+   "id": "taril",
+   "name": "Transformers & Rectifiers (India)",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "TARIL",
+   "aliases": [
+    "Transformers and Rectifiers",
+    "Transformers & Rectifiers",
+    "TARIL"
+   ]
+  },
+  {
+   "id": "voltamp",
+   "name": "Voltamp Transformers",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "VOLTAMP",
+   "aliases": [
+    "Voltamp"
+   ]
+  },
+  {
+   "id": "shilchar",
+   "name": "Shilchar Technologies",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "SHILCTECH",
+   "aliases": [
+    "Shilchar"
+   ]
+  },
+  {
+   "id": "cg-power",
+   "name": "CG Power & Industrial Solutions",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "CGPOWER",
+   "aliases": [
+    "CG Power",
+    "Crompton Greaves Power"
+   ]
+  },
+  {
+   "id": "bhel",
+   "name": "BHEL",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "BHEL",
+   "aliases": [
+    "BHEL",
+    "Bharat Heavy Electricals"
+   ]
+  },
+  {
+   "id": "hitachi-energy",
+   "name": "Hitachi Energy India",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "POWERINDIA",
+   "aliases": [
+    "Hitachi Energy",
+    "ABB Power Products"
+   ]
+  },
+  {
+   "id": "ge-vernova-td",
+   "name": "GE Vernova T&D India",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "GVT&D",
+   "aliases": [
+    "GE Vernova T&D",
+    "GE Vernova",
+    "GE T&D India",
+    "GE T&D"
+   ]
+  },
+  {
+   "id": "siemens-energy",
+   "name": "Siemens Energy India",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "ENRIN",
+   "aliases": [
+    "Siemens Energy India",
+    "Siemens Energy"
+   ]
+  },
+  {
+   "id": "siemens",
+   "name": "Siemens Ltd",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "SIEMENS",
+   "aliases": [
+    "Siemens Ltd",
+    "Siemens Limited"
+   ]
+  },
+  {
+   "id": "atlanta-electricals",
+   "name": "Atlanta Electricals",
+   "segment": "transformer",
+   "listed": true,
+   "aliases": [
+    "Atlanta Electricals"
+   ]
+  },
+  {
+   "id": "indo-tech",
+   "name": "Indo Tech Transformers",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "INDOTECH",
+   "aliases": [
+    "Indo Tech Transformers",
+    "Indo-Tech Transformers"
+   ]
+  },
+  {
+   "id": "danish-power",
+   "name": "Danish Power",
+   "segment": "transformer",
+   "listed": true,
+   "aliases": [
+    "Danish Power"
+   ]
+  },
+  {
+   "id": "quality-power",
+   "name": "Quality Power Electrical Equipments",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "QPOWER",
+   "aliases": [
+    "Quality Power"
+   ]
+  },
+  {
+   "id": "toshiba-ttdi",
+   "name": "Toshiba Transmission & Distribution India",
+   "segment": "transformer",
+   "listed": false,
+   "aliases": [
+    "Toshiba Transmission",
+    "TTDI"
+   ]
+  },
+  {
+   "id": "schneider-infra",
+   "name": "Schneider Electric Infrastructure",
+   "segment": "transformer",
+   "listed": true,
+   "nse": "SCHNEIDER",
+   "aliases": [
+    "Schneider Electric Infrastructure"
+   ]
+  },
+  {
+   "id": "hyosung",
+   "name": "Hyosung Heavy Industries",
+   "segment": "transformer",
+   "listed": false,
+   "aliases": [
+    "Hyosung"
+   ]
+  },
+  {
+   "id": "kirloskar-electric",
+   "name": "Kirloskar Electric",
+   "segment": "transformer",
+   "listed": true,
+   "aliases": [
+    "Kirloskar Electric"
+   ]
+  },
+  {
+   "id": "apar",
+   "name": "Apar Industries",
+   "segment": "conductor",
+   "listed": true,
+   "nse": "APARINDS",
+   "aliases": [
+    "Apar Industries",
+    "APAR"
+   ]
+  },
+  {
+   "id": "diamond-power",
+   "name": "Diamond Power Infrastructure",
+   "segment": "conductor",
+   "listed": true,
+   "aliases": [
+    "Diamond Power"
+   ]
+  },
+  {
+   "id": "kei",
+   "name": "KEI Industries",
+   "segment": "conductor",
+   "listed": true,
+   "nse": "KEI",
+   "aliases": [
+    "KEI Industries"
+   ]
+  },
+  {
+   "id": "polycab",
+   "name": "Polycab India",
+   "segment": "conductor",
+   "listed": true,
+   "nse": "POLYCAB",
+   "aliases": [
+    "Polycab"
+   ]
+  },
+  {
+   "id": "universal-cables",
+   "name": "Universal Cables",
+   "segment": "conductor",
+   "listed": true,
+   "aliases": [
+    "Universal Cables"
+   ]
+  },
+  {
+   "id": "modern-insulators",
+   "name": "Modern Insulators",
+   "segment": "conductor",
+   "listed": true,
+   "aliases": [
+    "Modern Insulators"
+   ]
+  },
+  {
+   "id": "skipper",
+   "name": "Skipper",
+   "segment": "tower",
+   "listed": true,
+   "nse": "SKIPPER",
+   "aliases": [
+    "Skipper Ltd",
+    "Skipper Limited"
+   ]
+  },
+  {
+   "id": "salasar",
+   "name": "Salasar Techno Engineering",
+   "segment": "tower",
+   "listed": true,
+   "nse": "SALASAR",
+   "aliases": [
+    "Salasar Techno",
+    "Salasar"
+   ]
+  },
+  {
+   "id": "utkarsh",
+   "name": "Utkarsh India",
+   "segment": "tower",
+   "listed": false,
+   "aliases": [
+    "Utkarsh India"
+   ]
+  },
+  {
+   "id": "pfccl",
+   "name": "PFC Consulting (PFCCL)",
+   "segment": "agency",
+   "aliases": [
+    "PFCCL",
+    "PFC Consulting"
+   ]
+  },
+  {
+   "id": "recpdcl",
+   "name": "REC Power Development (RECPDCL)",
+   "segment": "agency",
+   "aliases": [
+    "RECPDCL",
+    "REC Power Development",
+    "RECTPCL"
+   ]
+  },
+  {
+   "id": "ctuil",
+   "name": "CTUIL",
+   "segment": "agency",
+   "aliases": [
+    "CTUIL",
+    "Central Transmission Utility"
+   ]
+  },
+  {
+   "id": "cea",
+   "name": "Central Electricity Authority",
+   "segment": "agency",
+   "aliases": [
+    "Central Electricity Authority",
+    "CEA"
+   ]
+  },
+  {
+   "id": "cerc",
+   "name": "CERC",
+   "segment": "agency",
+   "aliases": [
+    "CERC",
+    "Central Electricity Regulatory Commission"
+   ]
+  }
+ ]
+}

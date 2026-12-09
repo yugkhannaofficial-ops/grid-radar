@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grid Radar · India power grid tenders, orders and news</title>
+<meta name="description" content="Free tracker of India's power transmission tenders, contract awards, company filings, policy and news. Updated every hour.">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="Grid Radar: tenders and orders" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23f59e0b'/><path d='M17 5 9 18h6l-1 9 8-13h-6z' fill='white'/></svg>">
+<script>document.documentElement.dataset.theme = localStorage.getItem('gr-theme') || 'auto';</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">⚡</span>
+    <div>
+      <h1>Grid Radar</h1>
+      <p class="tagline">India power grid: tenders, orders, filings and news, in one place</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <label class="search">
+      <span aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="Search  (press /)" autocomplete="off" aria-label="Search">
+    </label>
+    <button class="icon-btn" id="btn-filters" title="Filters (F)">Filters <kbd>F</kbd></button>
+    <button class="icon-btn" id="btn-theme" title="Theme (T)">Theme <kbd>T</kbd></button>
+    <button class="icon-btn" id="btn-help" title="Keyboard shortcuts (?)">?</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs" aria-label="Sections"></nav>
+<p class="tab-intro" id="tab-intro"></p>
+
+<section class="filters" id="filters" hidden></section>
+<div class="active-filters" id="active-filters"></div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <span id="updated">Loading…</span>
+  <span>·</span><a href="#" id="link-sources">Source status <kbd>S</kbd></a>
+  <span>·</span><a href="feed.xml">RSS</a>
+  <span>·</span><span>Free, no ads, no tracking. Public sources only; always check the original document.</span>
+</footer>
+
+<div class="modal" id="help" hidden role="dialog" aria-label="Keyboard shortcuts">
+  <div class="modal-box">
+    <h2>Keyboard shortcuts</h2>
+    <table class="keys">
+      <tr><td><kbd>1</kbd>–<kbd>7</kbd></td><td>Switch tab (Tenders, Awards, Filings, Policy, News, Companies, Saved)</td></tr>
+      <tr><td><kbd>/</kbd></td><td>Search</td></tr>
+      <tr><td><kbd>J</kbd> / <kbd>K</kbd></td><td>Move down / up the list</td></tr>
+      <tr><td><kbd>O</kbd> or <kbd>Enter</kbd></td><td>Open the selected item's original source</td></tr>
+      <tr><td><kbd>B</kbd></td><td>Save / unsave the selected item</td></tr>
+      <tr><td><kbd>C</kbd></td><td>Open the company page of the selected item</td></tr>
+      <tr><td><kbd>F</kbd></td><td>Show / hide filters</td></tr>
+      <tr><td><kbd>X</kbd></td><td>Clear all filters and search</td></tr>
+      <tr><td><kbd>N</kbd></td><td>Show only items new since your last visit</td></tr>
+      <tr><td><kbd>S</kbd></td><td>Source status</td></tr>
+      <tr><td><kbd>T</kbd></td><td>Theme: auto / light / dark</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Close panel / leave search</td></tr>
+      <tr><td><kbd>?</kbd></td><td>This help</td></tr>
+    </table>
+    <h3>How items are sorted</h3>
+    <p>Every item is placed and tagged by fixed keyword rules (no AI guesses), so you can always see why it is there.
+       <b>Tenders</b>: open bids and bid notices. <b>Awards &amp; Orders</b>: who won what. <b>Company Filings</b>: results,
+       presentations, ratings and other exchange filings. <b>Policy &amp; Planning</b>: CEA, NCT, CTUIL, CERC, Ministry of Power.
+       <b>News</b>: everything else relevant.</p>
+    <p class="muted">Dates show when the source published the item. Items marked “first seen” had no date, so the date is when Grid Radar first found them.</p>
+    <button class="btn" data-close>Close <kbd>Esc</kbd></button>
+  </div>
+</div>
+
+<div class="modal" id="sources" hidden role="dialog" aria-label="Source status">
+  <div class="modal-box wide">
+    <h2>Source status</h2>
+    <p class="muted">Checked every hour. A red source failed on its last run; its older items are still kept.</p>
+    <div id="sources-body"></div>
+    <button class="btn" data-close>Close <kbd>Esc</kbd></button>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
