@@ -285,6 +285,27 @@
   "category": ""
  },
  {
+  "id": "25d7f64215e349",
+  "title": "Power Grid gets Rs 31,428-cr transmission project to integrate 7.5 GW of renewable power from Leh",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTG9DOHRaM285WHpGeGhVanlDV193RWliX0tTcW0zVG1wOVZfWk85RXhHQjJ4aVNKZmFsWWRWTHk2TkVOMUFWdktGb1g4aHlSTngtM01jQTczMGZVNEdfX0xteExlMkJfY0c2QjRabEZOQ3FJb29VVUFaQml0M2VwTzNVaUZ3T1owSkw1dHRMQ3QzZGFYdFRxWldHNGNnU0Y3TkEwenRXLUd4TWZ3OU15aUN5LXg0OTNrUWlPdWRTTWVaTGpFNWfSAdMBQVVfeXFMT05tNUtDTUxoZzVZcXozQmJrVUhkTTRJcDMzempJaWdkcXBIWlJVcE90ME5ubEs0Z29IZk9fLVJRelZUeC1KV3RmTnp0VnlwTFg0ZEtLSjFnWHpGQTdScm84TEpqY2ttRGhCRGZUYVhJR1hFVkJzVlkxa2FrYzFjbXZ6b2FBc1h1Z09hUmNxRW5vaDNmTmhSOWxlRWRQRS04ZGZ3elVwWVJWRW1PcDRMNmZNVWRldUN3Sk0wNnVXM19JNVpoT3JVc2R4UVhiYW4zcEIzOA?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "PSU Watch",
+  "published": "2026-12-09T11:57:43Z",
+  "first_seen": "2026-12-09T16:55:41Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 31428.0,
+  "category": ""
+ },
+ {
   "id": "cc42576a31d866",
   "title": "Hitachi Energy opens $140M HVDC simulation hub in Montreal",
   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2xLMllSdDBWYnZBUEhPZ2k4S0ZEaklHazdhZFJPSGp4WTlTbFhlZWttSmotR1FZX09IZ0M2UjBOQ19xTWFqREtZTWhKZmZEZGNjT1hVNDZMNEFTd25kZHg1a3dfUGZpT1Q5cF9LemU5RnZGbXNaeVZjTWllelN2dV9vaDFOWlZzRzJ4azVvcnBxZy1TVFJwN0RUZUtyMzljMG80RGg3R2FOTWZod1JJcjdQaEZPNXZHemlqVF9uWWREcUU?oc=5",
@@ -344,7 +365,13 @@
   "states": [],
   "kv": [],
   "value_cr": 31000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1QwUU5fcVkzUGM0Tmc0T18xVkFscnI1RVJEQkNYdjd0aFhHUm9hYkJORDJMb1NxQXgtcnJRdFV2dUc4NGVOcTU1UWhZQUlsRnhpZnNHdWJuX0VzWU9XbVBCc3kySUVEbWZ5b2pwMV9wOFVoYjE5Z0paMnJOT2MtcnRqS0ZUVWVkX3BCekFadGRZTFhWWmdUNXlpbVBTMUFPS21oZXphUVRMY0M5TW1sR1Vld3oyZkEwbVVPYmlMWHBKOHM5VEowUkRVWlZscHPSAdQBQVVfeXFMTjEwOTVXMmdmUE9YRHJsQnE3TUtVWHlxTVpCcFczT010N2xrRFZ1Yktyb1FhSm9Rc1h1OWVJWWt4ZVY2enozSjFXTmEyal9DbUVRQW1SUGVjelpLMVpxSzFLckw4Z3o0NVhFTlVDNGdkMHlEM3dXcVMxNDhRMUpvT1E2dkdJR19jZHlKOXpTRGcyRDMyWHZBQ0k1Njl0cE15Q1o5SkpqSm55MzZLS0VfVjRtdHhZUjhOTWNIeFlLdmZYTmNZRGpKRFM4MEI2X3JGLUxPY2g?oc=5"
+   }
+  ]
  },
  {
   "id": "04446d76e17de9",
@@ -947,6 +974,42 @@
   "category": ""
  },
  {
+  "id": "7c3765051efe94",
+  "title": "Augmentation of Transformation Capacity at 765/400 kV Dharamjaigarh Substation by 765/400 kV 3x1500 MVA ICTs on Bus Section-B (Inter-state TBCB) · RFP Document",
+  "url": "https://www.recpdcl.in/assets/data/pdf/RFP_Dharamjaigarh_Augmentation_09122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-09T06:30:00Z",
+  "first_seen": "2026-12-09T16:55:41Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/Appendix-A_09122026.pdf"
+   }
+  ]
+ },
+ {
   "id": "4b6622e973ce10",
   "title": "Saudi Energy awards 3,000 MW HVDC link contract to Hitachi Energy and Nesma",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVdRUkhKaGRqa050bFNJX0VWN0pHQkJpSlE3bXBrUEIwcWg0RXRPWTlTYlp1VGN3NTF3elVTUXplQTRETzViMmtkODNHSEVxcHhodW9XdjBIQ1ROa0l3N2otdUFTM3NFWkx2RFJzTGtlTXZwVlk1NW9tekxLTURYSEZRNDBLSUNWelNGeVI5aFh5bV9iSnF3VzNuWVo0TEtuUFVvMWlDcWo3Y054N0tTMHhvNA?oc=5",
@@ -1105,6 +1168,10 @@
    {
     "publisher": "The Economic Times",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUkd0VzFNTEI5MUZ1eGNTWHZ0WXl6WWhjaS1jVGRLaS1XLWhHMG16UUdkQzZieTFiUV9nZWNqLVZNNHpIZnN4RmdZZkdfdVppRUtWSEljdlRHd3lHa0VrUldjVkNJVHZjYjdzXzl6eUkxOTNOT3FLUTNweVNZYk5VM1dzYWVhYkRWOGpJeTlsY0VnX2RjY2dxSjU5T21aWFBMNFJwWU9EaTl0V0xnVDQtU0FBVUQ3SW9ySUZrSHlvVnptTkV1bk1IOVhGWjczVkZfZWNCZDlYOW8?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ0VNT01LVFBHWUdFQXRURVlpLWJsTFJfWHYtN0ZvSlNvXzdITTJXOFZES0R5amk1WGNLcEhoaEd2VnRUaXpHLVNkbWZtbGI1U0NQZWxxZ3dtc0tZWHRBSU00SFVFWkxDRzRuTU1GR1ZCQnZJRnMzU1RqRTkwTzAzTVhWUVJUOFg4MTRUMVJudXFrYy1CaVkwb1M3Y2hTa0RxYlFrYUxTbmxuazdtYVJsZGRuNU4yTGU3REJxaWZoVlRrZVJqdEE?oc=5"
    }
   ]
  },
@@ -1906,7 +1973,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf"
+   }
+  ]
  },
  {
   "id": "e72f501e62f6e6",
@@ -2094,6 +2167,35 @@
   "scope": [],
   "states": [
    "Bihar"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "10f1ba0142ad0c",
+  "title": "RECPDCL Issues Tender for Renewable Energy Transmission Project in Rajasthan",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcmJpcVozUzdfdF9kZEJjODgwY1R5R1poT05JWldaVlY5WUNMdmRZdFR3aFNJNExKRGlVRTR5NnBsVHVzQTdsMTlCRVlUWUV5UDNoOVpDVW95WEJPMnlFaWUtNWVXRWVDRDVqUXlBb3VIVy1xVlZWTFVWczRYMVVCQm8wclg1ZmlWZXdsTjJFUjA0U2RLNk9ZRDItSk44b2tOUUgwWHIxYw?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-07T13:13:59Z",
+  "first_seen": "2026-12-09T16:55:41Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "recpdcl"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [
+   "Rajasthan"
   ],
   "kv": [],
   "value_cr": null,
@@ -9066,6 +9168,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQbmxyQmI4YVJxUm53akU1aWdiMEMwWmJvbkVsY202YS1VdFdlOFhlejk5LUdKV3JNa2ZkR3RtTFl1VEZQUWVPTk9uS0dsM1EyaTY5aXV1eDJLbUVwaGRDV1VsSjZvYVpGRUVYQ2xyeXZuc1UyRlppNVAwQzJBdw?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFV6QXlwYVQ1MGRiZG5Xc0t3UHpQaXpWS1czRUdPUE1YSkc0dlp5Si1XWFF5dnpBV2JraHZJYWM0LXFEMkl1MThiMXpVenNuQzZkS19jSVVLb3VYZTMxU3ZyZUZzNVg4TUlYcHlsdGxzNHhJQnF5elpFVTJvdXJIYkZBVjM1N1VEZ2FaWHdEb0ZvTi1SaTNFdFhMdjY2dzRuWDRUN01xWXA3cGhZdTdhcUFoY2xSREpIXzNlVTBJdldRUlhsbFHSAcsBQVVfeXFMTklNdmUxTzlGWlpDdUdzbE53VDRlLW5VOGU4SzZVQ0dDUVVQdTlQQ2FhbXdVbzhDQ2EzUXdEdG1mZEltd1o1dlI3R2lPVmRWdjR1X19CTWl4R1A3anRaV0pBbGxuLUQxTU04THhxUDZsdEZheUFPNE5FaEJSaGlKV3ZqRmlJVGxQcUprRl8tU3A4SS0wbU9vVEtTR0Vnams3SE84UEJhb25yeUtkOFROQllPVUlXNDhTdXRSUXRDY3BnUVplcXB2TVdYU1U?oc=5"
    }
   ]
  },

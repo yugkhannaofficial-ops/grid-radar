@@ -349,7 +349,8 @@
   "https://www.pfcclindia.com/download/successful-bidder-solapur-sez-ph-II-10-8-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 27/07/2026 This is with reference to the RFP Issued on 21.07.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “Transmission System for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s Pratik Surveyors Pvt Ltd ",
   "https://www.pfcclindia.com/download/successful-bidder-kadapa-ii-10-8-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 27/07/2026 This is with reference to the RFP Issued on 21.07.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “Transmission System for Integration of Kadapa-II REZ (Phase-I)” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s MNEC Consultants Pvt Ltd ",
   "https://www.pfcclindia.com/download/gadarwara-ii_successful-bidder-10-08-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 27/07/2026 This is with reference to the RFP Issued on 21.07.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “Common Transmission System Augmentation for Evacuation of Power from 2x800 MW Gadarwara-II TPS and an Additional 1500 MW RE power at Mandsaur PS” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s GIS Data Solutions ",
-  "https://www.pfcclindia.com/download/successful-bidder-gidawara-alwar-10-08-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 13/07/2026 This is with reference to the RFP Issued on 04.06.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “765 kV GSS Rundh Gidawara (Alwar) along with associated transmission system” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s GIS Data Solutions "
+  "https://www.pfcclindia.com/download/successful-bidder-gidawara-alwar-10-08-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 13/07/2026 This is with reference to the RFP Issued on 04.06.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “765 kV GSS Rundh Gidawara (Alwar) along with associated transmission system” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s GIS Data Solutions ",
+  "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_English_Dharamjaigarh_09122026.pdf": ""
  },
  "pages": {
   "https://www.pfcclindia.com/newsDetails.php?ID=2425": {
@@ -5702,6 +5703,43 @@
  "raw": [
   {
    "agency": "RECPDCL",
+   "heading": "Request for Proposal Document for Selection of Bidder as Transmission Service Provider to establish Inter-State Transmission system for the project i.e., “Augmentation of Transformation Capacity at 765/400 kV Dharamjaigarh Substation by 765/400 kV 3x1500 MVA ICTs on Bus Section-B” through Tariff Based Competitive Bidding process.",
+   "page": "https://www.recpdcl.in/rectpcltender",
+   "docs": [
+    {
+     "label": "NIT Notification (English)",
+     "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_English_Dharamjaigarh_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
+     "label": "NIT Notification (Hindi)",
+     "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_Hindi_Dharamjaigarh_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
+     "label": "RFP Document",
+     "url": "https://www.recpdcl.in/assets/data/pdf/RFP_Dharamjaigarh_Augmentation_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
+     "label": "Transmission Service Agreement",
+     "url": "https://www.recpdcl.in/assets/data/pdf/TSADharamjaigarhAugmentation_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
+     "label": "Share Purchase Agreement",
+     "url": "https://www.recpdcl.in/assets/data/pdf/SPA_Dharamjaigarh_Augmentation_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
+     "label": "Appendix_A",
+     "url": "https://www.recpdcl.in/assets/data/pdf/Appendix-A_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    }
+   ]
+  },
+  {
+   "agency": "RECPDCL",
    "heading": "Request for Proposal Document for Selection of Bidder as Transmission Service Provider to establish Intra-State Transmission system for the project i.e., “765 kV GSS Jaisalmer (Teliwara) along with associated transmission system” through Tariff Based Competitive Bidding process.",
    "page": "https://www.recpdcl.in/rectpcltender",
    "docs": [
@@ -6144,6 +6182,11 @@
      "label": "Amendment-VII",
      "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VIIdt13112026_BikanerVPartB.pdf",
      "date": "2026-11-13T06:30:00Z"
+    },
+    {
+     "label": "Qualified Bidders",
+     "url": "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
     },
     {
      "label": "NIT Notification (English)",
@@ -6747,6 +6790,11 @@
      "date": "2026-11-13T06:30:00Z"
     },
     {
+     "label": "Qualified Bidders",
+     "url": "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
+    },
+    {
      "label": "NIT Notification (English)",
      "url": "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_(English)_Bikaner_Part-C.pdf",
      "date": null
@@ -7192,6 +7240,11 @@
      "label": "Amendment-VII",
      "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VIIdt13112026_BikanerVPartB.pdf",
      "date": "2026-11-13T06:30:00Z"
+    },
+    {
+     "label": "Qualified Bidders",
+     "url": "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf",
+     "date": "2026-12-09T06:30:00Z"
     }
    ]
   },
