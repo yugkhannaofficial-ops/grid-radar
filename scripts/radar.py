@@ -183,6 +183,26 @@ SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|NIT notif
                          r"home|back|top|login|sitemap|faq|contact us?)$", re.I)
 
 
+def page_description(url):
+    """Free description of a notice page: its meta description, else the first paragraph of its main text."""
+    try:
+        r = S.get(url, timeout=25)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+    except Exception as ex:
+        log("   detail page failed:", url, ex)
+        return ""
+    for sel in ({"property": "og:description"}, {"name": "description"}):
+        m = soup.find("meta", attrs=sel)
+        if m and len(clean(m.get("content", ""))) > 40:
+            return clean(m["content"])
+    for tag in soup(["script", "style", "nav", "header", "footer"]):
+        tag.decompose()
+    main = soup.find(["main", "article"]) or soup.find(class_=re.compile("content|detail|news", re.I)) or soup.body
+    text = clean(main.get_text(" ")) if main else ""
+    return text[:600]
+
+
 NAV_RE = re.compile(r"About Us.{0,80}(Mission|Vision|Board of Directors)|^(TBCB|Tenders?|Home)( · .*)?$|Know More$", re.I)
 
 
@@ -232,6 +252,7 @@ def fetch_page(src, state):
                 context = heading + " · " + text
             elif heading:
                 context = heading
+        raw_context = context
         context = tidy_heading(context)
         if NAV_RE.search(context):
             continue
@@ -244,7 +265,10 @@ def fetch_page(src, state):
                 seeded += 1
             else:
                 continue
-        out.append({"title": context[:300], "url": href, "published": d, "summary": "",
+        summary = raw_context if raw_context.strip(" ·") != context.strip(" ·") else ""
+        if src.get("detail_pages") and not href.lower().endswith(".pdf"):
+            summary = page_description(href) or summary
+        out.append({"title": context[:300], "url": href, "published": d, "summary": summary[:600],
                     "publisher": src["name"], "dated_by": "link" if d else "first-seen"})
     return out
 
@@ -306,8 +330,14 @@ def fetch_nse_rss(src):
         desc = clean(e.get("description") or e.get("summary"))
         desc = re.sub(r"^.*?has informed the Exchange (about|regarding|that)\s*", "", desc, flags=re.I)
         desc = re.sub(r"\s*\|?SUBJECT:.*$", "", desc, flags=re.I) or desc
+        pub = entry_date(e)
+        if pub is None:
+            try:
+                pub = dt.datetime.strptime(e.get("published", ""), "%d-%b-%Y %H:%M:%S").replace(tzinfo=IST)
+            except ValueError:
+                pub = None
         out.append({"title": title + (" – " + desc[:200] if desc and desc.lower() not in title.lower() else ""),
-                    "url": e.get("link"), "published": entry_date(e), "summary": desc[:400],
+                    "url": e.get("link"), "published": pub, "summary": desc[:400],
                     "publisher": "NSE", "company_text": title})
     return out
 
@@ -396,7 +426,7 @@ def enrich_xbrl(it, by_id):
         it["summary"] = "; ".join("%s: %s" % (k, v) for k, v in details)[:400]
         it["kv"] = sorted(set(it.get("kv", [])) | set(rules.voltages(txt)))
         v = rules.value_crore(txt)
-        if v and not it.get("value_cr"):
+        if v:
             it["value_cr"] = v
 
 

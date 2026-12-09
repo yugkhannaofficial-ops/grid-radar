@@ -64,8 +64,8 @@ STATE_RES = [(s, rx(r"\b" + re.escape(s) + r"\b")) for s in STATES]
 
 KV_RE = rx(r"(±\s?)?(\d{2,4})\s?/?\s?(?:\d{2,4}\s?)?kV")
 
-VALUE_RE = rx(r"(?:Rs\.?|INR|₹)\s?([\d,]+(?:\.\d+)?)[\s-]*(crore|cr\.?|lakh|billion|bn|million|mn)\b"
-              r"|([\d,]+(?:\.\d+)?)[\s-]*(crore|cr)\b")
+VALUE_RE = rx(r"(?:Rs\.?|INR|₹)\s?([\d,]+(?:\.\d+)?)[\s-]*(crores?|cr\.?|lakhs?|billion|bn|million|mn)\b(?!\s*/)"
+              r"|([\d,]+(?:\.\d+)?)[\s-]*(crores?|cr)\b(?!\s*/)")
 
 
 def voltages(text):
@@ -96,9 +96,9 @@ def value_crore(text):
         except ValueError:
             continue
         u = unit.lower().rstrip(".")
-        if u in ("crore", "cr"):
+        if u in ("crore", "crores", "cr"):
             cr = n
-        elif u == "lakh":
+        elif u in ("lakh", "lakhs"):
             cr = n / 100
         elif u in ("billion", "bn"):
             cr = n * 100

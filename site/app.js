@@ -92,7 +92,10 @@
     $('#tab-intro').textContent = TABS.find(t => t.id === st.tab).intro;
   }
 
-  function chipsFor(it) {
+  const open = new Set();
+  const segName = id => (SEG[id] || '').replace(/ &.*| contractors| utilities/i, '');
+
+  function chipsFor(it) {   // compact: value, companies, voltage
     const out = [];
     if (it.value_cr) out.push(`<span class="chip val" title="Largest rupee value mentioned">${money(it.value_cr)}</span>`);
     for (const c of it.companies || []) {
@@ -100,31 +103,59 @@
       out.push(`<a class="chip co" data-seg="${co.segment}" href="#company/${c}" title="${esc(SEG[co.segment] || '')}">${esc(co.name)}</a>`);
     }
     for (const k of it.kv || []) out.push(`<span class="chip kv" data-f="kv" data-v="${esc(k)}">${esc(k)}</span>`);
-    for (const r of it.route || []) out.push(`<span class="chip" data-f="route" data-v="${esc(r)}">${esc(r)}</span>`);
-    for (const s of it.scope || []) out.push(`<span class="chip" data-f="scope" data-v="${esc(s)}">${esc(s)}</span>`);
-    for (const t of it.topics || []) out.push(`<span class="chip" data-f="topic" data-v="${esc(t)}">${esc(t)}</span>`);
-    for (const s of (it.states || []).slice(0, 3)) out.push(`<span class="chip" data-q="${esc(s)}">${esc(s)}</span>`);
     return out.join('');
+  }
+
+  function detailsHTML(it) {
+    const rows = [];
+    const add = (k, v) => { if (v) rows.push(`<dt>${esc(k)}</dt><dd>${v}</dd>`); };
+    const summary = (it.summary || '').trim();
+    const showSummary = !it.details && summary.length > 20 && !it.title.toLowerCase().includes(summary.slice(0, 40).toLowerCase());
+    for (const [k, v] of it.details || []) add(k, esc(v.length > 400 ? v.slice(0, 400) + '…' : v));
+    add('Companies', (it.companies || []).filter(c => CO[c]).map(c => `<a href="#company/${c}">${esc(CO[c].name)}</a> <span class="muted">(${esc(segName(CO[c].segment))})</span>`).join(', '));
+    if (it.value_cr) add('Value mentioned', money(it.value_cr));
+    const tag = (f, v) => `<span class="chip" data-f="${f}" data-v="${esc(v)}">${esc(v)}</span>`;
+    add('Voltage', (it.kv || []).map(v => tag('kv', v)).join(' '));
+    add('Scope', (it.scope || []).map(v => tag('scope', v)).join(' '));
+    add('Route', (it.route || []).map(v => tag('route', v)).join(' '));
+    add('Topics', (it.topics || []).map(v => tag('topic', v)).join(' '));
+    add('States', (it.states || []).map(v => `<span class="chip" data-q="${esc(v)}">${esc(v)}</span>`).join(' '));
+    add('Filing type', esc(it.category || ''));
+    const d = new Date(when(it));
+    add(it.published && it.dated_by !== 'first-seen' ? 'Published' : 'First seen', esc(fmtDay(d) + ', ' + fmtTime(d)) +
+      (it.published && it.dated_by !== 'first-seen' ? '' : ' <span class="muted">(source shows no date)</span>'));
+    add('Source', `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.publisher)}</a>` +
+      (it.xbrl_url ? ` · <a href="${esc(it.xbrl_url)}" target="_blank" rel="noopener">XBRL data</a>` : ''));
+    add('Also covered by', (it.also || []).map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.publisher)}</a>`).join(', '));
+    add('Why it is in this tab', esc(whyTab(it)));
+    return `<div class="desc">${showSummary ? `<p>${esc(summary.length > 600 ? summary.slice(0, 600) + '…' : summary)}</p>` : ''}<dl class="details">${rows.join('')}</dl></div>`;
+  }
+
+  function whyTab(it) {
+    const src = (META.health[it.source] || {}).tab;
+    if (it.tab === src) return 'Comes from a ' + (TAB_LABEL[src] || src) + ' source.';
+    return { awards: 'Headline mentions an order, contract, win or award by a tracked company.',
+             tenders: 'Headline mentions a tender, RFP or bid invitation.',
+             policy: 'Headline mentions a regulator, planner or policy body (CEA, NCT, CERC, Ministry of Power).',
+             filings: 'Exchange filing by a tracked company.', news: 'General news.' }[it.tab] || '';
   }
 
   function itemHTML(it, idx, showTab) {
     const d = new Date(when(it));
     const firstSeen = !it.published || it.dated_by === 'first-seen';
-    const also = (it.also || []);
-    return `<article class="item" data-idx="${idx}" data-id="${it.id}">
-      <div><a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${isNew(it) ? '<span class="isnew">NEW</span>' : ''}${esc(it.title)}</a></div>
+    const isOpen = open.has(it.id);
+    const pdfNote = it.xbrl_url && !it.pdf_found ? ' <span class="muted" title="NSE has no PDF for this filing yet; the title opens the company\'s NSE announcements page">(no PDF yet)</span>' : '';
+    return `<article class="item ${isOpen ? 'open' : ''}" data-idx="${idx}" data-id="${it.id}">
+      <div><a class="t" href="${esc(it.url)}" target="_blank" rel="noopener">${isNew(it) ? '<span class="isnew">NEW</span>' : ''}${esc(it.title)}</a>${pdfNote}</div>
       <div class="side"><button class="star ${saved[it.id] ? 'on' : ''}" data-star="${it.id}" title="Save (B)">${saved[it.id] ? '★' : '☆'}</button></div>
-      ${it.details ? `<dl class="details">${it.details.map(([k, v]) => `<dt>${esc(k)}</dt><dd title="${esc(v)}">${esc(v.length > 220 ? v.slice(0, 220) + '…' : v)}</dd>`).join('')}</dl>` : ''}
-      ${!it.details && it.summary && it.summary.length > 20 && !it.title.includes(it.summary.slice(0, 40)) ? `<p class="summary">${esc(it.summary.slice(0, 240))}</p>` : ''}
       <div class="meta">
         ${showTab ? `<span class="chip tabtag">${esc(TAB_LABEL[it.tab])}</span>` : ''}
         <span>${esc(it.publisher)}</span><span class="dot">·</span>
         <span title="${firstSeen ? 'No date on the source: this is when Grid Radar first saw it' : 'Published'}">${firstSeen ? 'first seen ' : ''}${fmtTime(d)}</span>
-        ${it.category ? `<span class="dot">·</span><span>${esc(it.category)}</span>` : ''}
         ${chipsFor(it) ? '<span class="dot">·</span>' + chipsFor(it) : ''}
-        ${it.xbrl_url ? `<span class="dot">·</span><a href="${esc(it.xbrl_url)}" target="_blank" rel="noopener" title="Machine-readable filing data">XBRL data</a>${it.pdf_found ? '' : ' <span title="NSE has no PDF for this filing yet; the title opens the company\'s NSE announcements page">(no PDF yet)</span>'}` : ''}
-        ${also.length ? `<span class="dot">·</span><span class="also">also: ${also.slice(0, 4).map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.publisher)}</a>`).join(', ')}</span>` : ''}
+        <button class="toggle" data-toggle="${it.id}" title="Show / hide details (E)">${isOpen ? '▾ Hide details' : '▸ Details'}</button>
       </div>
+      ${isOpen ? detailsHTML(it) : ''}
     </article>`;
   }
 
@@ -229,6 +260,7 @@
   }
   const selected = () => rows()[st.sel];
   const findItem = id => ITEMS.find(i => i.id === id) || saved[id];
+  function toggleOpen(id) { open.has(id) ? open.delete(id) : open.add(id); render(true); }
   function toggleSave(id) {
     const it = findItem(id); if (!it) return;
     if (saved[id]) { delete saved[id]; toast('Removed from saved'); } else { saved[id] = it; toast('Saved ★ (tab 7)'); }
@@ -265,11 +297,12 @@
 
   // ------------------------------------------------------------ events
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
+    const t = e.target.closest('[data-toggle],[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
     if (!t) return;
     if (t.matches('a.chip.co')) return; // normal hash link
     e.preventDefault();
-    if (t.dataset.tab) setTab(t.dataset.tab);
+    if (t.dataset.toggle) toggleOpen(t.dataset.toggle);
+    else if (t.dataset.tab) setTab(t.dataset.tab);
     else if (t.dataset.star) toggleSave(t.dataset.star);
     else if (t.dataset.clear !== undefined) clearAll();
     else if (t.dataset.f) { applyFilter(t.dataset.f, t.dataset.v ?? '', !!t.dataset.remove); }
@@ -321,6 +354,7 @@
         else if (el) { const a = el.querySelector('a.t'); if (a) window.open(a.href, '_blank', 'noopener'); }
         break;
       case 'b': if (el?.dataset.id) toggleSave(el.dataset.id); break;
+      case 'e': case ' ': if (el?.dataset.id) { e.preventDefault(); toggleOpen(el.dataset.id); } break;
       case 'c': if (el?.dataset.id) { const it = findItem(el.dataset.id); if (it?.companies?.length) openCompany(it.companies[0]); else toast('No tracked company on this item'); } break;
       case 'f': $('#filters').hidden = !$('#filters').hidden; break;
       case 'x': clearAll(); toast('Filters cleared'); break;
@@ -348,6 +382,7 @@
       $('#updated').innerHTML = `Updated ${fmtAgo(meta.last_run || meta.generated)} · ${items.length.toLocaleString('en-IN')} items in the last 180 days` +
         (fails ? ` · <a href="#" id="link-sources2">${fails} source${fails > 1 ? 's' : ''} failing</a>` : '');
       fromHash();
+      if (/[?&]expand\b/.test(location.search)) items.forEach(i => open.add(i.id));
       render();
       // remember this visit (after a short delay so reloads keep the NEW badges)
       setTimeout(() => store.set('gr-last-visit', meta.generated), 60000);

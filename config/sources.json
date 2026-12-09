@@ -18,7 +18,8 @@
    "url": "https://www.pfcclindia.com/",
    "link_filter": "newsDetails|rfp|tender",
    "scope": "TBCB",
-   "seed": 12
+   "seed": 12,
+   "detail_pages": true
   },
   {
    "id": "ctuil-home",
