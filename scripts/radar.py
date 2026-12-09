@@ -716,6 +716,33 @@ def run(offline=False):
     build_site(items, cdoc, state)
 
 
+def add_facts(row):
+    """Smart chips, recomputed on every build so rule changes apply to the whole archive."""
+    det = " ".join(v for _, v in row.get("details", []))
+    text = " ".join(x for x in (row["title"], row.get("summary", ""), det, row.get("category", "")) if x)
+    row["kind"] = rules.kind_of(text, row["tab"], row["title"])
+    caps = rules.capacities(text)
+    if caps:
+        row["cap"] = caps
+    km = rules.length_km(text)
+    if km:
+        row["len"] = km
+    v, approx, annual = rules.smart_value(det or text)
+    if not v and det:
+        v, approx, annual = rules.smart_value(text)
+    if v:
+        row["value_cr"] = v
+        if approx:
+            row["v_approx"] = 1
+        if annual:
+            row["v_annual"] = 1
+    else:
+        row.pop("value_cr", None)
+    kv = set(row.get("kv", [])) | set(rules.voltages(text))
+    if kv:
+        row["kv"] = sorted(kv)
+
+
 def build_site(items, cdoc, state):
     cutoff = NOW - dt.timedelta(days=SITE_DAYS)
     keep = []
@@ -723,6 +750,7 @@ def build_site(items, cdoc, state):
         d = parse_iso(it.get("published")) or parse_iso(it["first_seen"])
         if d and d >= cutoff:
             row = {k: v for k, v in it.items() if v not in (None, "", []) and not k.startswith("_")}
+            add_facts(row)
             keep.append(row)
     keep.sort(key=lambda x: x.get("published") or x["first_seen"], reverse=True)
     save_json(os.path.join(SITE_DATA, "items.json"), keep, compact=True)

@@ -142,3 +142,119 @@ FOREIGN_RE = re.compile(r"\b(Finland|Saudi|UAE|Abu Dhabi|Dubai|Germany|UK|United
                 r"Sweden|Norway|Denmark|Netherlands|Brazil|Canada|Mexico|Chile|Spain|Italy|France|Poland|Egypt|Oman|Qatar|"
                 r"Kuwait|Bangladesh|Nepal|Sri Lanka|Philippines|Vietnam|Indonesia|Malaysia|Africa|Europe|Middle East)\b")
 INDIA_RE = rx(r"\bIndia|Indian\b|crore|₹|\bRs\.?\s|" + "|".join(STATES))
+
+
+# ---------------------------------------------------------------- smart facts (value, capacity, length, kind)
+NUM = r"(\d[\d,]*(?:\.\d+)?)"
+MULT_RE = re.compile(NUM + r"\s*[x×X\*]\s*" + NUM + r"\s*(MVA|MVAr|MW|MWh|GW|GWh)\b")
+CAP_RE = re.compile(NUM + r"\s*(MVA|MVAr|MW|MWh|GW|GWh)\b")
+LEN_RE = re.compile(NUM + r"\s*(c?kms?|circuit[ -]km|kilomet(?:er|re)s?)\b", re.I)
+APPROX_RE = rx(r"\b(over|more than|above|about|around|approx\.?|approximately|nearly|up ?to|upto|plus|worth over|in excess of)\s*"
+               r"(?:Rs\.?|INR|₹)?\s*\d|\d[\d,.]*[\s-]*(crore|cr)[\s-]*plus")
+ANNUAL_RE = rx(r"per (year|annum)|/\s?(year|yr|annum)\b|annual(ly)?\b|\bp\.a\.")
+
+
+def _num(s):
+    return float(s.replace(",", ""))
+
+
+def capacities(text):
+    """Largest capacity per unit family, as display strings like '630 MVA', '6 GW', '2,640 MWh'."""
+    best = {}
+    spans = []
+    for m in MULT_RE.finditer(text):
+        val = _num(m.group(1)) * _num(m.group(2))
+        spans.append(m.span())
+        best_add(best, val, m.group(3))
+    for m in CAP_RE.finditer(text):
+        if any(a <= m.start() < b for a, b in spans):
+            continue
+        best_add(best, _num(m.group(1)), m.group(2))
+    out = []
+    for fam in ("MVA", "MW", "MWh"):
+        if fam in best:
+            v = best[fam]
+            if fam == "MW" and v >= 1000:
+                out.append(fmt(v / 1000) + " GW")
+            elif fam == "MWh" and v >= 10000:
+                out.append(fmt(v / 1000) + " GWh")
+            else:
+                out.append(fmt(v) + " " + fam)
+    return out
+
+
+def best_add(best, val, unit):
+    fam, mult = {"MVA": ("MVA", 1), "MVAr": ("MVA", 1), "MW": ("MW", 1), "GW": ("MW", 1000),
+                 "MWh": ("MWh", 1), "GWh": ("MWh", 1000)}[unit]
+    v = val * mult
+    if 0 < v < 10_000_000 and v > best.get(fam, 0):
+        best[fam] = v
+
+
+def fmt(v):
+    return ("{:,.1f}".format(v).rstrip("0").rstrip(".")) if v % 1 else "{:,.0f}".format(v)
+
+
+def length_km(text):
+    best = None
+    for m in LEN_RE.finditer(text):
+        v = _num(m.group(1))
+        if 0 < v < 50000 and (best is None or v > best):
+            best = v
+    return fmt(best) + " km" if best else None
+
+
+KINDS = [  # first match wins: one word that says what the item is about
+    ("HVDC", rx(r"\bHVDC\b|±\s?\d{3}\s?kV")),
+    ("Transformer", rx(r"\btransformers?\b|\bICTs?\b|\bMVA\b")),
+    ("Reactor", rx(r"\breactors?\b|\bMVAr\b")),
+    ("STATCOM", rx(r"\bSTATCOM\b|synchronous condenser|\bSVC\b")),
+    ("Storage", rx(r"\bBESS\b|battery (energy )?storage|energy storage|pumped storage|\bPSP\b|\bMWh\b|\bGWh\b")),
+    ("Substation", rx(r"\bsubstations?\b|\bsub-station|\bGSS\b|\bGIS\b|\bpooling station|\bS/s\b")),
+    ("Line", rx(r"\btransmission lines?\b|\bD/C\b|\bckm\b|\bline\b")),
+    ("Conductor", rx(r"\bconductors?\b|\bHTLS\b|\bACSR\b|\bOPGW\b")),
+    ("Cable", rx(r"\bcables?\b|\bwires?\b")),
+    ("Tower", rx(r"\btowers?\b|\bmonopoles?\b")),
+    ("Switchgear", rx(r"\bswitchgear\b|\bbreakers?\b")),
+    ("Metering", rx(r"smart met(er|ering)|\bAMI\b|prepaid met")),
+    ("Solar", rx(r"\bsolar\b")),
+    ("Wind", rx(r"\bwind\b")),
+    ("Turnkey/EPC", rx(r"\bEPC\b|turnkey|engineering,? procurement")),
+    ("Transmission", rx(r"\btransmission\b|\bTBCB\b|\bISTS\b|\bRTM\b|\bT&D\b")),
+    ("Power plant", rx(r"\bthermal\b|\bhydro\b|\bnuclear\b|\bplants?\b|\bTPS\b|\bSTPP\b")),
+    ("Results", rx(r"financial results|quarterly results|results for the quarter|\bQ[1-4]\s?FY|\bFY\d\d results|\b(net )?profit\b|"
+                   r"\brevenue\b|earnings|\bEBITDA\b")),
+    ("Deal", rx(r"\bpartners?\b|\bpartnership\b|\bJV\b|joint venture|\bMoU\b|\bacquir\w+|acquisition|stake")),
+    ("Stock", rx(r"\bstocks?\b|\bshares? (rise|jump|fall|surge|gain|slip|rally)|\bRSI\b|target price|\brally\b")),
+    ("Funding", rx(r"\b(QIP|NCDs?|bonds?|ECB|loan|fund ?rais\w*|debentures?|rights issue|InvIT)\b")),
+    ("Rating", rx(r"credit rating|rating action|\bCRISIL\b|\bICRA\b|\bCARE Ratings\b")),
+    ("Planning", rx(r"\bNCT\b|National Committee on Transmission|transmission plan|\bCEA\b|planning criteria")),
+    ("Regulation", rx(r"\bCERC\b|\bAPTEL\b|regulations?|tariff order|petition")),
+]
+
+
+def kind_of(text, tab, title=None):
+    for t in ([title] if title else []) + [text]:
+        for name, r in KINDS:
+            if r.search(t):
+                return name
+    return {"tenders": "Tender", "awards": "Order", "policy": "Policy", "filings": "Filing"}.get(tab, "Company")
+
+
+USD_INR = 88  # rough rate for converting dollar figures; such values are always shown as approximate
+USD_RE = rx(r"(?:US\s?\$|\$|USD\s?)\s?([\d,]+(?:\.\d+)?)\s*(billion|bn|million|mn|m)\b")
+
+
+def smart_value(text):
+    """(value in crore, approx?, annual?) for the main rupee figure; dollar figures converted roughly."""
+    v = value_crore(text)
+    if not v:
+        m = USD_RE.search(text)
+        if not m:
+            return None, False, False
+        n = float(m.group(1).replace(",", ""))
+        usd = n * (1e9 if m.group(2).lower() in ("billion", "bn") else 1e6)
+        return round(usd * USD_INR / 1e7), True, bool(ANNUAL_RE.search(text))
+    approx = bool(APPROX_RE.search(text))
+    annual = bool(ANNUAL_RE.search(text)) and not re.search(r"total (contract|order|project) value", text, re.I)
+    return v, approx, annual

@@ -25,7 +25,8 @@
   const lastVisit = store.get('gr-last-visit', null);
   let saved = store.get('gr-saved', {});
   const st = {
-    tab: 'tenders', company: null, q: '', seg: new Set(), kv: new Set(), scope: '', route: '', topic: '', range: '90',
+    tab: 'tenders', company: null, q: '', seg: new Set(), kv: new Set(), kind: new Set(), scope: '', route: '', topic: '', range: '90',
+    minVal: 0, hasCap: false, sort: 'new',
     onlyNew: false, sel: -1, shown: PAGE,
   };
 
@@ -68,6 +69,9 @@
     if (st.scope && !(it.scope || []).includes(st.scope)) return false;
     if (st.route && !(it.route || []).includes(st.route)) return false;
     if (st.topic && !(it.topics || []).includes(st.topic)) return false;
+    if (st.kind.size && !st.kind.has(it.kind)) return false;
+    if (st.minVal && !((it.value_cr || 0) >= st.minVal)) return false;
+    if (st.hasCap && !(it.cap || []).some(c => /MVA/.test(c))) return false;
     if (st.q) {
       const hay = (it.title + ' ' + (it.summary || '') + ' ' + it.publisher + ' ' + (it.companies || []).map(c => CO[c]?.name || '').join(' ')
         + ' ' + (it.states || []).join(' ') + ' ' + (it.topics || []).join(' ')).toLowerCase();
@@ -75,7 +79,11 @@
     }
     return true;
   }
-  const filtered = () => (st.tab === 'saved' ? Object.values(saved) : ITEMS).filter(it => matches(it));
+  const filtered = () => {
+    const list = (st.tab === 'saved' ? Object.values(saved) : ITEMS).filter(it => matches(it));
+    if (st.sort === 'value') list.sort((a, b) => (b.value_cr || 0) - (a.value_cr || 0));
+    return list;
+  };
 
   // ------------------------------------------------------------ rendering
   function renderTabs() {
@@ -95,14 +103,17 @@
   const open = new Set();
   const segName = id => (SEG[id] || '').replace(/ &.*| contractors| utilities/i, '');
 
-  function chipsFor(it) {   // compact: value, companies, voltage
+  function chipsFor(it) {   // one line of smart chips: what, how much, how big, who
     const out = [];
-    if (it.value_cr) out.push(`<span class="chip val" title="Largest rupee value mentioned">${money(it.value_cr)}</span>`);
+    if (it.kind) out.push(`<span class="chip kind" data-f="kind" data-v="${esc(it.kind)}" title="Filter by ${esc(it.kind)}">${esc(it.kind)}</span>`);
+    if (it.value_cr) out.push(`<span class="chip val" title="${it.v_approx ? 'Approximate (dollar figures converted at about ₹88/$, or the source says over/about). ' : ''}${it.v_annual ? 'Per year. ' : ''}Rupee value mentioned">${it.v_approx ? '~' : ''}${money(it.value_cr)}${it.v_annual ? '/yr' : ''}</span>`);
+    for (const c of it.cap || []) out.push(`<span class="chip cap" title="Capacity">${esc(c)}</span>`);
+    for (const k of (it.kv || []).filter(k => !(k === 'HVDC' && it.kind === 'HVDC'))) out.push(`<span class="chip kv" data-f="kv" data-v="${esc(k)}" title="Voltage">${esc(k)}</span>`);
+    if (it.len) out.push(`<span class="chip cap" title="Length">${esc(it.len)}</span>`);
     for (const c of it.companies || []) {
       const co = CO[c]; if (!co) continue;
       out.push(`<a class="chip co" data-seg="${co.segment}" href="#company/${c}" title="${esc(SEG[co.segment] || '')}">${esc(co.name)}</a>`);
     }
-    for (const k of it.kv || []) out.push(`<span class="chip kv" data-f="kv" data-v="${esc(k)}">${esc(k)}</span>`);
     return out.join('');
   }
 
@@ -113,7 +124,10 @@
     const showSummary = !it.details && summary.length > 20 && !it.title.toLowerCase().includes(summary.slice(0, 40).toLowerCase());
     for (const [k, v] of it.details || []) add(k, esc(v.length > 400 ? v.slice(0, 400) + '…' : v));
     add('Companies', (it.companies || []).filter(c => CO[c]).map(c => `<a href="#company/${c}">${esc(CO[c].name)}</a> <span class="muted">(${esc(segName(CO[c].segment))})</span>`).join(', '));
-    if (it.value_cr) add('Value mentioned', money(it.value_cr));
+    if (it.value_cr) add('Value mentioned', (it.v_approx ? 'about ' : '') + money(it.value_cr) + (it.v_annual ? ' per year' : ''));
+    add('Capacity', esc((it.cap || []).join(', ')));
+    add('Length', esc(it.len || ''));
+    add('Tag', esc(it.kind || ''));
     const tag = (f, v) => `<span class="chip" data-f="${f}" data-v="${esc(v)}">${esc(v)}</span>`;
     add('Voltage', (it.kv || []).map(v => tag('kv', v)).join(' '));
     add('Scope', (it.scope || []).map(v => tag('scope', v)).join(' '));
@@ -160,7 +174,6 @@
       <div class="side"><button class="star ${saved[it.id] ? 'on' : ''}" data-star="${it.id}" title="Save (B)">${saved[it.id] ? '★' : '☆'}</button></div>
       <div class="meta">
         ${showTab ? `<span class="chip tabtag">${esc(TAB_LABEL[it.tab])}</span>` : ''}
-        <span>${esc(it.publisher)}</span><span class="dot">·</span>
         ${dateHTML(it)}
         ${chipsFor(it) ? '<span class="dot">·</span>' + chipsFor(it) : ''}
         <button class="toggle" data-toggle="${it.id}" title="Show / hide details (E)">${isOpen ? '▾ Hide details' : '▸ Details'}</button>
@@ -176,7 +189,7 @@
     }
     let html = '', day = null, open = false;
     list.slice(0, st.shown).forEach((it, i) => {
-      const d = fmtDay(new Date(when(it)));
+      const d = st.sort === 'value' ? 'Biggest value first' : fmtDay(new Date(when(it)));
       if (d !== day) { if (open) html += '</div>'; html += `<h2 class="day">${d}</h2><div class="list">`; open = true; day = d; }
       html += itemHTML(it, i, showTab);
     });
@@ -221,25 +234,35 @@
   }
 
   function renderFilters() {
-    const topics = [...new Set(ITEMS.flatMap(i => i.topics || []))].sort();
+    const kinds = [...new Set(ITEMS.map(i => i.kind).filter(Boolean))].sort();
     const chip = (f, v, label, on) => `<button class="fchip ${on ? 'on' : ''}" data-f="${f}" data-v="${esc(v)}">${esc(label)}</button>`;
     $('#filters').innerHTML = `
-      <div class="frow"><label>Segment</label>${META.segments.map(s => chip('seg', s.id, s.label, st.seg.has(s.id))).join('')}</div>
-      <div class="frow"><label>Voltage</label>${KV.map(k => chip('kv', k, k, st.kv.has(k))).join('')}</div>
-      <div class="frow"><label>Scope</label>${chip('scope', '', 'All', !st.scope)}${chip('scope', 'ISTS', 'ISTS (inter-state)', st.scope === 'ISTS')}${chip('scope', 'State', 'State', st.scope === 'State')}
-        <label style="width:auto;margin-left:14px">Route</label>${chip('route', '', 'All', !st.route)}${chip('route', 'TBCB', 'TBCB', st.route === 'TBCB')}${chip('route', 'RTM', 'RTM', st.route === 'RTM')}</div>
-      <div class="frow"><label>Topic</label><select id="topic"><option value="">All topics</option>${topics.map(t => `<option ${st.topic === t ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
-        <label style="width:auto;margin-left:14px">Dates</label>${RANGES.map(([v, l]) => chip('range', v, l, st.range === v)).join('')}
-        ${lastVisit ? chip('onlyNew', '1', 'Only new since last visit', st.onlyNew) : ''}</div>`;
+      <div class="fhead"><h2>Filters</h2><button class="icon-btn" data-closefilters>Close <kbd>Esc</kbd></button></div>
+      <div class="fsec"><label>Sort</label><div>${chip('sort', 'new', 'Newest first', st.sort === 'new')}${chip('sort', 'value', 'Biggest ₹ first', st.sort === 'value')}</div></div>
+      <div class="fsec"><label>Dates</label><div>${RANGES.map(([v, l]) => chip('range', v, l, st.range === v)).join('')}${lastVisit ? chip('onlyNew', '1', 'Only new since last visit', st.onlyNew) : ''}</div></div>
+      <div class="fsec"><label>Value</label><div>${[[0, 'Any'], [100, '₹100 cr+'], [500, '₹500 cr+'], [1000, '₹1,000 cr+']].map(([v, l]) => chip('minVal', v, l, st.minVal === v)).join('')}</div></div>
+      <div class="fsec"><label>Capacity</label><div>${chip('hasCap', '1', 'Has MVA (transformer capacity)', st.hasCap)}</div></div>
+      <div class="fsec"><label>Tag</label><div>${kinds.map(k => chip('kind', k, k, st.kind.has(k))).join('')}</div></div>
+      <div class="fsec"><label>Voltage</label><div>${KV.map(k => chip('kv', k, k, st.kv.has(k))).join('')}</div></div>
+      <div class="fsec"><label>Company type</label><div>${META.segments.map(x => chip('seg', x.id, x.label, st.seg.has(x.id))).join('')}</div></div>
+      <div class="fsec"><label>Scope</label><div>${chip('scope', '', 'All', !st.scope)}${chip('scope', 'ISTS', 'ISTS (inter-state)', st.scope === 'ISTS')}${chip('scope', 'State', 'State', st.scope === 'State')}</div></div>
+      <div class="fsec"><label>Route</label><div>${chip('route', '', 'All', !st.route)}${chip('route', 'TBCB', 'TBCB', st.route === 'TBCB')}${chip('route', 'RTM', 'RTM', st.route === 'RTM')}</div></div>
+      <div class="ffoot"><button class="btn" data-clear>Clear all <kbd>X</kbd></button><span class="muted">${filtered().length} items match</span></div>`;
     const act = [];
-    st.seg.forEach(s => act.push(['seg', s, SEG[s]]));
+    if (st.sort === 'value') act.push(['sort', 'new', 'Biggest ₹ first']);
+    st.kind.forEach(k => act.push(['kind', k, k]));
+    if (st.minVal) act.push(['minVal', 0, '₹' + st.minVal.toLocaleString('en-IN') + ' cr+']);
+    if (st.hasCap) act.push(['hasCap', '1', 'Has MVA']);
+    st.seg.forEach(x => act.push(['seg', x, SEG[x]]));
     st.kv.forEach(k => act.push(['kv', k, k]));
     if (st.scope) act.push(['scope', '', st.scope]);
     if (st.route) act.push(['route', '', st.route]);
     if (st.topic) act.push(['topic', '', st.topic]);
     if (st.onlyNew) act.push(['onlyNew', '1', 'New only']);
     if (st.q) act.push(['q', '', '“' + st.q + '”']);
-    $('#active-filters').innerHTML = act.length ? act.map(([f, v, l]) => `<button class="fchip on" data-f="${f}" data-v="${esc(v)}" data-remove="1">${esc(l)} ✕</button>`).join('') +
+    const n = act.length;
+    $('#btn-filters').innerHTML = `Filters${n ? ` <span class="fcount">${n}</span>` : ''} <kbd>F</kbd>`;
+    $('#active-filters').innerHTML = n ? act.map(([f, v, l]) => `<button class="fchip on" data-f="${f}" data-v="${esc(v)}" data-remove="1">${esc(l)} ✕</button>`).join('') +
       '<button class="fchip" data-clear>Clear all <kbd>X</kbd></button>' : '';
   }
 
@@ -270,6 +293,10 @@
   }
   const selected = () => rows()[st.sel];
   const findItem = id => ITEMS.find(i => i.id === id) || saved[id];
+  function toggleFilters(show) {
+    const open_ = show ?? $('#filters').hidden;
+    $('#filters').hidden = !open_; $('#filters-backdrop').hidden = !open_;
+  }
   function toggleOpen(id) { open.has(id) ? open.delete(id) : open.add(id); render(true); }
   function toggleSave(id) {
     const it = findItem(id); if (!it) return;
@@ -283,9 +310,12 @@
     render(); window.scrollTo({ top: 0 });
   }
   function openCompany(id) { st.tab = 'companies'; st.company = id; st.shown = PAGE; location.hash = 'company/' + id; render(); window.scrollTo({ top: 0 }); }
-  function clearAll() { Object.assign(st, { q: '', seg: new Set(), kv: new Set(), scope: '', route: '', topic: '', onlyNew: false, range: '90' }); $('#q').value = ''; render(); }
+  function clearAll() { Object.assign(st, { q: '', seg: new Set(), kv: new Set(), kind: new Set(), scope: '', route: '', topic: '', onlyNew: false, range: '90', minVal: 0, hasCap: false, sort: 'new' }); $('#q').value = ''; render(); }
   function applyFilter(f, v, remove) {
-    if (f === 'seg' || f === 'kv') { const s = st[f]; (s.has(v) || remove) ? s.delete(v) : s.add(v); }
+    if (f === 'seg' || f === 'kv' || f === 'kind') { const s = st[f]; (s.has(v) || remove) ? s.delete(v) : s.add(v); }
+    else if (f === 'minVal') st.minVal = remove ? 0 : +v;
+    else if (f === 'hasCap') st.hasCap = remove ? false : !st.hasCap;
+    else if (f === 'sort') st.sort = remove ? 'new' : v;
     else if (f === 'onlyNew') st.onlyNew = remove ? false : !st.onlyNew;
     else if (f === 'q') { st.q = ''; $('#q').value = ''; }
     else if (f === 'range') st.range = v;
@@ -307,11 +337,12 @@
 
   // ------------------------------------------------------------ events
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-toggle],[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
+    const t = e.target.closest('[data-closefilters],#filters-backdrop,[data-toggle],[data-tab],[data-star],[data-f],[data-clear],[data-co],[data-back],[data-jump],[data-close],[data-q],#more,#btn-help,#btn-filters,#btn-theme,#link-sources');
     if (!t) return;
     if (t.matches('a.chip.co')) return; // normal hash link
     e.preventDefault();
-    if (t.dataset.toggle) toggleOpen(t.dataset.toggle);
+    if (t.id === 'filters-backdrop') toggleFilters(false);
+    else if (t.dataset.toggle) toggleOpen(t.dataset.toggle);
     else if (t.dataset.tab) setTab(t.dataset.tab);
     else if (t.dataset.star) toggleSave(t.dataset.star);
     else if (t.dataset.clear !== undefined) clearAll();
@@ -323,7 +354,8 @@
     else if (t.dataset.close !== undefined) closeModals();
     else if (t.id === 'more') { st.shown += PAGE; render(true); }
     else if (t.id === 'btn-help') openModal('help');
-    else if (t.id === 'btn-filters') { $('#filters').hidden = !$('#filters').hidden; }
+    else if (t.id === 'btn-filters') toggleFilters();
+    else if (t.dataset.closefilters !== undefined) toggleFilters(false);
     else if (t.id === 'btn-theme') cycleTheme();
     else if (t.id === 'link-sources') renderSources();
   });
@@ -343,9 +375,10 @@
     const typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
     if (e.key === 'Escape') {
       if (closeModals()) return;
+      if (!$('#filters').hidden) { toggleFilters(false); return; }
       if (typing) { document.activeElement.blur(); return; }
       if (st.tab === 'companies' && st.company) { st.company = null; location.hash = 'companies'; render(); return; }
-      if (!$('#filters').hidden) { $('#filters').hidden = true; return; }
+      if (!$('#filters').hidden) { toggleFilters(false); return; }
       return;
     }
     if (typing) { if (e.key === 'Enter') document.activeElement.blur(); return; }
@@ -366,7 +399,7 @@
       case 'b': if (el?.dataset.id) toggleSave(el.dataset.id); break;
       case 'e': case ' ': if (el?.dataset.id) { e.preventDefault(); toggleOpen(el.dataset.id); } break;
       case 'c': if (el?.dataset.id) { const it = findItem(el.dataset.id); if (it?.companies?.length) openCompany(it.companies[0]); else toast('No tracked company on this item'); } break;
-      case 'f': $('#filters').hidden = !$('#filters').hidden; break;
+      case 'f': toggleFilters(); break;
       case 'x': clearAll(); toast('Filters cleared'); break;
       case 'n': if (lastVisit) { st.onlyNew = !st.onlyNew; render(); toast(st.onlyNew ? 'Showing only new items' : 'Showing all items'); } else toast('First visit: everything is new'); break;
       case 's': renderSources(); break;
@@ -393,7 +426,7 @@
         (fails ? ` · <a href="#" id="link-sources2">${fails} source${fails > 1 ? 's' : ''} failing</a>` : '');
       fromHash();
       if (/[?&]expand\b/.test(location.search)) items.forEach(i => open.add(i.id));
-      render();
+      render(); if (/[?&]filters\b/.test(location.search)) toggleFilters(true);
       // remember this visit (after a short delay so reloads keep the NEW badges)
       setTimeout(() => store.set('gr-last-visit', meta.generated), 60000);
       document.addEventListener('click', e => { if (e.target.id === 'link-sources2') { e.preventDefault(); renderSources(); } });

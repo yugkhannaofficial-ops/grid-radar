@@ -16,4 +16,4 @@ policy and planning, and news, for owners, EPC contractors and equipment makers 
 - Change sorting/tag rules: `scripts/rules.py`.
 - Manual refresh: Actions tab → "Hourly update" → Run workflow.
 
-**Keyboard**: `1`–`7` tabs, `/` search, `J`/`K` move, `O` open, `E` details, `B` save, `C` company page, `F` filters, `X` clear, `N` new only, `S` source status, `T` theme, `?` help.
+**Keyboard**: `1`–`7` tabs, `/` search, `J`/`K` move, `O` open, `E` details, `B` save, `C` company page, `F` filter panel, `X` clear, `N` new only, `S` source status, `T` theme, `?` help.

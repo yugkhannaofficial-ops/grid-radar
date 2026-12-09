@@ -47,14 +47,19 @@ h1 { font-size: 20px; margin: 0; letter-spacing: -.01em; }
 .tab .new { font-size: 11px; background: var(--accent); color: #fff; border-radius: 10px; padding: 1px 6px; font-weight: 600; }
 .tab-intro { margin: 0; padding: 10px 24px; color: var(--muted); font-size: 13px; }
 
-.filters { margin: 0 24px 8px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px;
-           display: grid; gap: 10px; }
-.frow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.frow > label { width: 92px; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+.backdrop { position: fixed; inset: 0; background: rgba(0,0,0,.25); z-index: 9; }
+.filters { position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 100vw); background: var(--panel); border-left: 1px solid var(--line);
+           z-index: 10; overflow-y: auto; padding: 16px 18px; box-shadow: -8px 0 24px rgba(0,0,0,.12); display: flex; flex-direction: column; gap: 14px; }
+.fhead { display: flex; justify-content: space-between; align-items: center; }
+.fhead h2 { margin: 0; font-size: 17px; }
+.fsec > label { display: block; color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+.fsec > div { display: flex; flex-wrap: wrap; gap: 6px; }
+.ffoot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--line); }
+.fcount { background: var(--accent); color: #fff; border-radius: 9px; padding: 0 6px; font-size: 11px; font-weight: 700; }
 .fchip { border: 1px solid var(--line); background: var(--bg); color: var(--text); border-radius: 16px; padding: 4px 11px; cursor: pointer; font-size: 13px; }
 .fchip.on { background: var(--accent-soft); border-color: var(--accent); }
 select { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; font-size: 13px; }
-.active-filters { padding: 0 24px; display: flex; gap: 6px; flex-wrap: wrap; }
+.active-filters { padding: 0 24px 4px; display: flex; gap: 6px; flex-wrap: wrap; }
 .active-filters .fchip { font-size: 12px; }
 
 main { padding: 4px 24px 40px; max-width: 1180px; outline: none; }
@@ -78,7 +83,9 @@ main { padding: 4px 24px 40px; max-width: 1180px; outline: none; }
 .chip.co[data-seg="epc"] { background: var(--epc); } .chip.co[data-seg="transformer"] { background: var(--transformer); }
 .chip.co[data-seg="conductor"] { background: var(--conductor); } .chip.co[data-seg="tower"] { background: var(--tower); }
 .chip.co[data-seg="agency"] { background: var(--agency); }
-.chip.val { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.chip.val { background: var(--accent-soft); color: var(--text); font-weight: 700; border-color: var(--accent); }
+.chip.kind { background: transparent; border-color: var(--text); font-weight: 600; text-transform: uppercase; font-size: 10.5px; letter-spacing: .04em; }
+.chip.cap { font-family: ui-monospace, Menlo, monospace; }
 .chip.kv { font-family: ui-monospace, Menlo, monospace; }
 .chip.tabtag { background: transparent; border-color: var(--line); }
 .dot { opacity: .5; }
