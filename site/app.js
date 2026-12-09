@@ -140,9 +140,19 @@
              filings: 'Exchange filing by a tracked company.', news: 'General news.' }[it.tab] || '';
   }
 
+  const fmtDate = d => d.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', year: 'numeric' });
+  function dateHTML(it) {
+    if (it.published && it.dated_by !== 'first-seen') {
+      const d = new Date(it.published);
+      const exact = it.dated_by !== 'link';   // dates read from a file name have no time
+      return `<span class="pub" title="Date the source published it">Published ${fmtDate(d)}${exact ? ', ' + fmtTime(d) : ''}</span>`;
+    }
+    const f = new Date(it.first_seen);
+    return `<span class="pub nodate" title="The source gives no date">Date not given</span><span class="dot">·</span><span title="When Grid Radar first found it">first seen ${fmtDate(f)}, ${fmtTime(f)}</span>`;
+  }
+
   function itemHTML(it, idx, showTab) {
     const d = new Date(when(it));
-    const firstSeen = !it.published || it.dated_by === 'first-seen';
     const isOpen = open.has(it.id);
     const pdfNote = it.xbrl_url && !it.pdf_found ? ' <span class="muted" title="NSE has no PDF for this filing yet; the title opens the company\'s NSE announcements page">(no PDF yet)</span>' : '';
     return `<article class="item ${isOpen ? 'open' : ''}" data-idx="${idx}" data-id="${it.id}">
@@ -151,7 +161,7 @@
       <div class="meta">
         ${showTab ? `<span class="chip tabtag">${esc(TAB_LABEL[it.tab])}</span>` : ''}
         <span>${esc(it.publisher)}</span><span class="dot">·</span>
-        <span title="${firstSeen ? 'No date on the source: this is when Grid Radar first saw it' : 'Published'}">${firstSeen ? 'first seen ' : ''}${fmtTime(d)}</span>
+        ${dateHTML(it)}
         ${chipsFor(it) ? '<span class="dot">·</span>' + chipsFor(it) : ''}
         <button class="toggle" data-toggle="${it.id}" title="Show / hide details (E)">${isOpen ? '▾ Hide details' : '▸ Details'}</button>
       </div>

@@ -127,3 +127,4 @@ main { padding: 4px 24px 40px; max-width: 1180px; outline: none; }
 .desc p { margin: 0 0 8px; font-size: 13.5px; }
 .details { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; font-size: 13px; }
 .details dt { color: var(--muted); } .details dd { margin: 0; }
+.pub { color: var(--text); } .pub.nodate { color: var(--muted); font-style: italic; }

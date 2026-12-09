@@ -183,6 +183,10 @@ SKIP_DOC_RE = re.compile(r"\b(hindi|appendix|annexure|agreement|format|NIT notif
                          r"home|back|top|login|sitemap|faq|contact us?)$", re.I)
 
 
+PUBLISHED_RE = re.compile(r"(published|posted|uploaded|issued|dated|date of (issue|publication))\s*(on|:)?\s*"
+                          r"\d{1,2}[.\-/ ]\d{1,2}[.\-/ ]20\d{2}", re.I)
+
+
 def page_description(url):
     """Free description of a notice page: its meta description, else the first paragraph of its main text."""
     try:
@@ -268,8 +272,13 @@ def fetch_page(src, state):
         summary = raw_context if raw_context.strip(" ·") != context.strip(" ·") else ""
         if src.get("detail_pages") and not href.lower().endswith(".pdf"):
             summary = page_description(href) or summary
+        dated_by = "link" if d else "first-seen"
+        if not d and summary:
+            m = PUBLISHED_RE.search(summary)
+            d = date_in(m.group(0)) if m else None
+            dated_by = "notice" if d else dated_by
         out.append({"title": context[:300], "url": href, "published": d, "summary": summary[:600],
-                    "publisher": src["name"], "dated_by": "link" if d else "first-seen"})
+                    "publisher": src["name"], "dated_by": dated_by, "detail_checked": bool(src.get("detail_pages"))})
     return out
 
 
@@ -609,6 +618,19 @@ def run(offline=False):
                     key=lambda x: x["first_seen"])
     added = 0
     if not offline:
+        detail_srcs = {x["id"] for x in cfg["sources"] if x.get("detail_pages")}
+        todo = [it for it in items.values() if it["source"] in detail_srcs and not it.get("detail_checked")
+                and not it["url"].lower().endswith(".pdf")][:15]
+        for it in todo:  # fill in descriptions for older notices, a few per run
+            desc = page_description(it["url"])
+            it["detail_checked"] = True
+            if desc:
+                it["summary"] = desc[:600]
+                d = PUBLISHED_RE.search(desc)
+                if d and not it.get("published"):
+                    pd = date_in(d.group(0))
+                    if pd:
+                        it["published"], it["dated_by"] = iso(pd), "notice"
         for it in items.values():  # repair older items that still point at raw XBRL files
             if (it.get("url") or "").lower().endswith(".xml") and not it.get("xbrl_url"):
                 enrich_xbrl(it, by_id)
