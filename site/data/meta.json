@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T03:04:59Z",
- "last_run": "2026-12-10T03:04:59Z",
+ "generated": "2026-12-10T04:59:58Z",
+ "last_run": "2026-12-10T04:59:58Z",
  "segments": [
   {
    "id": "owner",
@@ -294,7 +294,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 3
+   "count": 4
   },
   {
    "id": "power-mech",
@@ -350,7 +350,7 @@
    "segment": "transformer",
    "nse": "POWERINDIA",
    "listed": true,
-   "count": 16
+   "count": 17
   },
   {
    "id": "ge-vernova-td",
@@ -470,7 +470,7 @@
    "segment": "conductor",
    "nse": "POLYCAB",
    "listed": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "universal-cables",
@@ -560,9 +560,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.2
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
@@ -570,9 +570,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 4.4,
    "last_error": "2026-12-09T22:25:45Z"
   },
   "ctuil-home": {
@@ -581,7 +581,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 2.4
   },
@@ -594,7 +594,7 @@
    "seconds": 0.8,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z"
+   "last_ok": "2026-12-10T04:59:58Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -602,39 +602,39 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 188,
+   "fetched": 396,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 30,
-   "new": 1,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "fetched": 31,
+   "new": 0,
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 2.6,
+   "seconds": 2.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -645,9 +645,9 @@
    "status": "ok",
    "fetched": 64,
    "new": 1,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 3.8,
+   "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-hvdc": {
@@ -656,9 +656,9 @@
    "status": "ok",
    "fetched": 29,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 3.3,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-policy": {
@@ -666,8 +666,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 16,
-   "new": 1,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "new": 0,
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -676,9 +676,9 @@
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -689,7 +689,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -698,9 +698,9 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 491,
+   "fetched": 490,
    "new": 3,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 35.5
   },
@@ -710,7 +710,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 0.1
   },
@@ -720,7 +720,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
    "seconds": 0.1
   },
@@ -730,9 +730,9 @@
    "status": "ok",
    "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-mop": {
@@ -741,10 +741,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T12:21:56Z",
-   "seconds": 3.4,
+   "seconds": 3.3,
    "fetched": 44,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z"
+   "last_ok": "2026-12-10T04:59:58Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -752,11 +752,11 @@
    "status": "ok",
    "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-10T03:04:59Z",
+   "last_ok": "2026-12-10T04:59:58Z",
    "error": null,
-   "seconds": 3.3,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   }
  },
- "total_archive": 366
+ "total_archive": 370
 }

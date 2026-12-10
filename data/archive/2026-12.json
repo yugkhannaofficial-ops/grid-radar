@@ -1,5 +1,55 @@
 [
  {
+  "id": "c031e89d58ff9c",
+  "title": "Om Power Transmission Bags Contract for 220 kV Line at NTPC's Bhuj Solar Project",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWJqcGQyS0tiOXQtckNheDNPX2VPeVl6QVNEU2d2T1RkT3ZyeEtJdHBjZHFjRTc2akVKb0JZTm5FX1hPVHpTTnVpWkpvd3g1NUFialo0RThxOUtqNHdVVVlPZUV3MkNiYVBxUDN3b0JOSkdNbnB1SzFPdk9TRlUzVVkxUWM3cVAtWWlUeXRPMFFma0FQWFc4WmZjb3AtZXBxRjZlSmhfTEFOS2VidDVIOEVYUQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-10T04:24:45Z",
+  "first_seen": "2026-12-10T04:59:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "16dc35c1924efb",
+  "title": "Polycab to Finolex: Jefferies sees 46% upside in 1 stock amid copper slump, Ultravolt push",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWHh0alA1U1BmOUc4X2JtalhLMjJyM0JhWmtlQUcxZUFablFoTkZ1YnNNaWQ4V1VrbXJZMHNrOTQxdi1URE4xMzF4NmljU1ZSeXZPWjdncTEyeTlZTVFuMVVQUUhZSDRRbS1hRTAtTFZNVFB3eFVxSi0zTEIySTYyV3ZEZHZpdlB5TkVCdTduYklFcmtIRVBOVzF0MG1iRnliTG40Mk9tbnYtV3VTWV80SDEyWnhweVJlVnhPbXlnUl9DQVhCNHhUdjFRRkFoRm5IX2fSAdgBQVVfeXFMTTdpaEU0dHJZZl9mOGQya0p1QlFPQXoycC04VWdkRkduR0N2NzUwRXc4VEJta1lqV2F2OVlTYkR0VnZnZF9nOUdTbmxTY0pGZktaYm50cnBRMWlEVlZEMHVpZkI2Z0EwczlxYllZaUhvaVdGVkNhZEJJNHI4THZzV3pfbTE4a1JVRndfNXZrbXhWVkNIWEk2bm5Sb0JaaUIyc2hHQ1FXNGlYZ1FLZW8wc2pyTFRzS2hLOHUzeDI3SDNfZjN5U1dzMV9ibkdzdzJHN054RVBNMlEw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Financial Express",
+  "published": "2026-12-10T03:59:28Z",
+  "first_seen": "2026-12-10T04:59:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3cecf00554cfa1",
   "title": "Polycab Vs Finolex Cables: Jefferies Flags Weak Q3, Sees Restocking Recovery From Q4",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BVHNQd1JkdW9TVm1zTnNqX3NTNldMU2V3QURKSFp6ZlNLcENxdmVwOUVtaEpaZ2t6ZjhCZUlCdDZjYlFOdHZZQlFnMzVzYjFDWmc0?oc=5",
@@ -6732,6 +6782,31 @@
   "category": ""
  },
  {
+  "id": "bfafec2cbb4997",
+  "title": "The Bet Behind Hitachi Energy India's Rally",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82TWRwX2cydmtId1JWR3lNQ0tNaHRvaDk4UVR6SnVidGJ3VExSWE5mb2J2TmdpQlpPY3hpX3QxUFZ0bW9JeXE4eXl5N0sybklyLUxLUUQxaHo?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Webull",
+  "published": "2026-11-27T08:00:00Z",
+  "first_seen": "2026-12-10T04:59:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "c66bba495db840",
   "title": "UNIVERSAL CABLES Share Price Today Up 7%",
   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVjVnRXR3MnY4Y1ZEYnZpeVdZRkdBTzFxVzNvWXZRS2tpVEpNVFpwTUFDVkNyUzFibXkxVExVMzdJSEliYzkwUVhGdG5Ock1fZ1hJSm9NLXlOR3JjT3UwZm5MUDNWVjlRejdmbXZVbnNjQ3BiaUNJQlJWUm1GUmticmZjWGItbnR4cEdCQzJmd2Z6N1BsdC1ORGhEaW9qT3pJLVI0Y19wdmZUTHpQRENfdE03Y1h2eDYxOFNxMWVPLVBmUmpZdk5QN05rNEtSVGNqX1FfeTFPckQ5M3VfeGlVOEc5M1BCZGRkcVYtVFA1TXBTc0t4UlpYN21nZGtyTmNneVRSOHlSdFE1bzdfWFdXNUx2SlQxMjdmZ1BzZHpWbFI?oc=5",
@@ -8420,6 +8495,31 @@
   "kv": [
    "765 kV+"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c28aae8720ab05",
+  "title": "Sterlite Electric Appoints Jean Maxime Saugrain as CTO to Advance Power Transmission Technologies and Grid Innovation",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbDNCYWtNZTBkM05qRk44Rkdad1QxRkJIMzRfbTVDQnkwN2M5YXAzcG1fb0lNS0dZbWJQQXBaTnF5NGxxWE5sc2hlN0g5bHpxX1dSSWt6RHMzUnZ4cjg2QlJlNnZUTXZSN1NTb1RMdlo5R1g5UWZ0d2lFYjVmTEkyeFdHNUxaWDYwemNrNHhNaGlVWkRva0JMX1FqWXRmUmNoN2pCV3QtN0NRamgwN1RxLUNEc1hMY0VKRWRzS3B4SlQ0eHRTOVZ6TVl6WGctTzROV3BncUd3Y3NFRkswUUljV3g5bnRHbDBRNlE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "SolarQuarter",
+  "published": "2026-10-15T07:00:00Z",
+  "first_seen": "2026-12-10T04:59:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
