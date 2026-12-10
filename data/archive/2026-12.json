@@ -1,5 +1,53 @@
 [
  {
+  "id": "84773d2d00527a",
+  "title": "Maharashtra Industrial Unit Cuts Power Costs with Rooftop Solar and Storage",
+  "url": "https://www.mercomindia.com/maharashtra-industrial-unit-cuts-power-costs-with-rooftop-solar-and-storage",
+  "summary": "While rooftop solar installations help industrial consumers reduce their dependence on grid power during solar generation hours, integrating battery storage provides flexibility in meeting electricity demand outside these hours.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-10T11:25:07Z",
+  "first_seen": "2026-12-10T07:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "cc81baf97dfc14",
+  "title": "AI data centre, power capex stocks Anant Raj, Hitachi Energy, others rally up to 5%. What’s behind this?",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX1BtSTh2QWVIOVJ1YUw0Vm1nQ19KLUtyYzNodGpSUS0tendXNlIxbklpbVBrd2N1bE5lY2ZtQi1NTER3c0pEWXpoejhXTWhDVHdTbU5pY3d5UzlLUmtQenlRWjBKdE95cHpvSFYxdUFMWUVTVVAzR2JjSWk0WDhtZkRkOHZaYW9FYU1ZemlLckdSbVZETERUN2tXdkRBOXMtbGczTzFiMWRYY0kyRE1qS29SdEg1d1lKdmp5R1dma1FFMXJHanZucGhaTzZNVzZFSm9pTVFjNzZscmRxc2FXTmloVEk0aWlneWg0c2dBb21jdG1Ma0JiRFRMQmVZdUxh0gGGAkFVX3lxTFBXQVpkaE9RaXZZTzVQRXBMdGlORXNicV9SZEFnTk5HUWxBMC00OXV3X1ZCTU54STZZR0dNdkNDbXhldlRhRVdqd3dPV09NNE5ZczdHbDYwNHhFTThaWXg5NU0zV2N4RzVGNHZkTXduTHRmRlBoZklEc3psbHktYTJTN1VodWJYaXhqNXNpOHEtY1NZXzdid0Y1ZFBJUlJRSGhjaWdRVFRmU183VERwUnVMN0o2eHV4dTl0cWpkaXg4Wl9fRUI3MERkdXRDYV81VzMyWkx0ek9kejVTUFo4WDRPUmpEaU1zOHZXTzNOcm5Iblp3TGhKblpiQXBJZEdSTDNzTTYxbWc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-10T05:16:19Z",
+  "first_seen": "2026-12-10T07:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "c031e89d58ff9c",
   "title": "Om Power Transmission Bags Contract for 220 kV Line at NTPC's Bhuj Solar Project",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVWJqcGQyS0tiOXQtckNheDNPX2VPeVl6QVNEU2d2T1RkT3ZyeEtJdHBjZHFjRTc2akVKb0JZTm5FX1hPVHpTTnVpWkpvd3g1NUFialo0RThxOUtqNHdVVVlPZUV3MkNiYVBxUDN3b0JOSkdNbnB1SzFPdk9TRlUzVVkxUWM3cVAtWWlUeXRPMFFma0FQWFc4WmZjb3AtZXBxRjZlSmhfTEFOS2VidDVIOEVYUQ?oc=5",
@@ -283,6 +331,10 @@
    {
     "publisher": "https://www.mvapulse.com/",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLW81M3ZDa2p4RUZ1WG0zRmNTX2hTLXRmajBLZGU1NWNKRUszZ2tVRjZPa0pFSDRWR1I4Z2NGQVRhMWkxclU1ZEJXcnNvU3hMOWphT0tha3VOaDFvRnh0MElNckVpTzQwZEJPQU1XTGFLSUhqRGo5X1RFZDYxMHZJUEJEYkxINFVJVXc?oc=5"
+   },
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGtEVXR1dFo1S1VZNVZ3RnlYdzdSSENwUWl6ZFFVTnY4UDh1QnlHS3QzandZV1c5ZWJfcXItT3oxZWJmR19zcjFuXy0yQ2pLV3BZSFpJVFZmcGpVN2hpMXhROFo5NVA0UnV0OXpqd0UyU29hN2RsOTU5dFYwa25OQzhoVWc2Q2p4RTZISi1CeFdDeV9qTkpHM0RfUy1xUQ?oc=5"
    }
   ]
  },
@@ -305,6 +357,29 @@
   "states": [],
   "kv": [],
   "value_cr": 50000.0,
+  "category": ""
+ },
+ {
+  "id": "e2ecbc2189e3d0",
+  "title": "Power+transmission+project+karnataka | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcjdoM25YVmhCWERUc3dnLVlXOGdlZFVxSmIwZFBYaktlZnU3QjNVY0ZfNnNHejByZk1ZdURXLXdXZkoyT0t4aFdUZnZVbGM4SFF3OFJPUFltTzFBRDN0NWVTWFk2Q2dTM3FBMVhseWwzSi1zanNZVW5MMWN4bGotaFlKOTAyRy1HeVdBVg?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-09T16:00:21Z",
+  "first_seen": "2026-12-10T07:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -1093,6 +1168,10 @@
    {
     "publisher": "PSU India",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMG5JT3d1UFlYSTBDT3BKYTRDUHRmZDdBX0RXeG5uWl9IUmEwLVB2UkFqcDUzcEFGTy0xZGQ4OW5acjVhYklUMGlxd3Z1UG02UXZLT0V3V3dvRk9BX3NsSXdxU3FSY0lUa1c2WHRJUzZyNl84QzMwOVdNOFgwOGpHUlRVQWNCbWt5SlFfRHhMYThPZkdJSnI5U0JQRnZpa0Y0Z0JMSmdKdFlLd0lMWTV5QVFCWnc0WmEtZUxaQTlKY2hTM3dXcUdZcExXTkVhMm1ya3ppZ2paRnNqYnRaWTF4TEE1U3dsandaV2fSAe8BQVVfeXFMTnZ2d29oWWxOSUZ5QzZGV2xyUE0yZ2cydlpocTRiTFU5RDdyR1VVbXBQeGVKZ3dFbV9YdVlYdlpuQmVWVXFGWHNOMGdtRXZSeENMRnNGdjlkc2lRRHRFVExsbmwtNERHUnBReGJLeE9WeDNBaGZDblRLbUgwU1EtZDUtUkF0R1RndXNleUNKdThDSkFZbks1Z2ZXdkw3NDNDM0FMWG5CYmtaOGxVNkpVc2xyUjZDTHl3Z19yTmE4ZV9NT3U0OF9aZGR0YldvVkZtbmV6Mjk5N2VwSnhjOGJlWmNjR0l4WmZOTHhMdndzYlE?oc=5"
+   },
+   {
+    "publisher": "Indian Infrastructure Magazine",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzVOVElhbFlaYmFYc2lWa0pVbnlra2ZRd3cxY0NxeFE0dXBOLUtuUTN2TGtMSkpyc2ctTGRkb1MzcVJXMGVGN25TN01WUXpNQ3dhLVNEdlZLeUFNa1dGUjNmLWdOUEd3V0RfNjJVSmVYWkdGcnVJc3NJWjhYa1JpalBvLTQ0LTRtWjNuOVlnd202elNYU1JwdnF0WTl5WVJsZ2JidmlYWHl0UDU1N25wVmZ4QmllRzVZcG9iQTk2UEF4Uk1HTXZ0UUxVRC0?oc=5"
    }
   ]
  },
@@ -1156,6 +1235,10 @@
    {
     "publisher": "Indian Masterminds",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnFGX2d0VVlMOEo4TUhZYVlNLWg0TXZncFVNQ3E1MjlVejBYWWpkYUFRZVJLZmQwbXZzSGtBeWs5QVV2ZkpBZGxEZkRfSUYybkhtalFPMXoySTRnOGd3OHNHazVUelN1bDNZbzJSWWhqNFBVZVBUZ3NGWjVyWmxPQmQ2UXYzZXo5LThYZE52OXlvY1JoSW11RVU0dkZld0EwaHhtdE1HYjV0MFMyM0E?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0pqOGZEcVZrMm9aM1pEaE1ZOG4zY18xcnA5MGtZMzNFZzVMYklRa3BxS2JYbUhXZTZNQXhjUVk4dWszR2ZSYWpBaE8taTNITFQ5YktiMWNDRmZMMnJ1UkZKdGkxdC1yTnl0MUJlelNsTDFZd2t4VmdXaE9FT0pMSzg5S1ZuOVhWODRPalEzVmxWWF9JajFqU2tfc184Ni1iaW5KVjVMcTdtcVc4TlpYRWxNOVZEUXZPUkNyd1pUek85Mk1aNW55dTVsbWR0VEtoVXlla19sdlg2UlF1V25F?oc=5"
    }
   ]
  },
@@ -2456,6 +2539,10 @@
    {
     "publisher": "https://megaproject.com/",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0tuSjFueHNVeUxBakkyLWZGSFp0Wl9raG1aZkJJSGxMbFBTaC1mWDhOZFNMaU51eU9RMW1lLXhEdC1mYk9KSlhoaVpmMFh0RTRuak45T2pqbmZDMF9Nb2RPSDhPeGIwU29zUTRIcXNkLU1XV1EyQWNHWVJaTVJiZDlqN1NsTkR6RkdSNExUT2dHY3B2Q1JmdkxsLTE4OWxiTWlnU1E2OGk?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVVuSU1JNnpFclpaRjNCaVRpVDJSWmRtdS1NRzRVR1lCRndrM3RJczB0RkJrY1ptT0lOam1PY3R3Rk5OMFNLMVhhOFdiNUhiYUxNZnVmZnR4TFJmampvVkdLcVlhOXAzd0Jmbnc1WEUtcGswVkI1aWxDYWZnVjhUWkEwSVhJUlNPdGJ1aGR5RVdabWRpME5rNE5FYzhtNkdPd21aQVVGYTY0eWdOVlU1UkY0RQ?oc=5"
    }
   ]
  },
@@ -2503,7 +2590,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGZtaDR1XzlMVmg2QmFUdDRhTWxpZkM2eTFzeTQ5M1RQT3dfcm1TTEdVaFR3dVBrRThabDlWM180eE9KOVRaY3cxU3E2UzBrX0NaV0pVRGhQSURtQmxnM0t0aVRCUC1uay1DdGlsWDNNaE80NVV3by01Si1pdnFGVjRVWHhQdVlITXh1UVFwQXRWaHNyN1dLTU1FOXVDYUlXRGpQSkE3REo3c1phQ1hhUVpabnRMdHpXTXNGYmhXYWXSAcABQVVfeXFMTXRmbWg0dV85TFZoNkJhVHQ0YU1saWZDNnkxc3k0OTNUUE93X3JtU0xHVWhUd3VQa0U4Wmw5VjNfNHhPSjlUWmN3MVNxNlMwa19DWldKVURoUElEbUJsZzNLdGlUQlAtbmstQ3RpbFgzTWhPNDVVd28tNUotaXZxRlY0VVh4UHVZSE14dVFRcEF0VmhzcjdXS01NRTl1Q2FJV0RqUEpBN0RKN3NaYUNYYVFaWm50THR6V01zRmJoV2Fl?oc=5"
+   }
+  ]
  },
  {
   "id": "d14ad73055f7af",
@@ -5470,6 +5563,27 @@
   "category": ""
  },
  {
+  "id": "cd6e5c69a37604",
+  "title": "Power Grid commissions fibre optic project in Southern Region",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3VtMW0xV29DT051alI5NFJNcExmRnI0R3ZwWEE5cjVKc1lqeUhZVmJNeVJZZEVpeUlqRWlvOTJJNzVLLXBPOWVaNnNnMVBpU3hlaXZMSVlSa0c3SWVNVExHWGlTNGM3Z3pZeWxsaS0tQ2tTV2o4eHB1aHQtbXZVSkN5WUdDb05LNENIaVY3SWRORWg4YzBkNzltR0lVcW9wdWZfNXdVZ2FURTB2OUt1V19rWGFRQQ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "scanx.trade",
+  "published": "2026-12-02T04:47:01Z",
+  "first_seen": "2026-12-10T07:00:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "4fa13267893845",
   "title": "Top HVDC Transmission Technology Companies in 2026: Major Suppliers, Customers, Projects and Supply Chain Challenges",
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnNNNl9LTTFEdzhOY3BCM1owWnIxUDFRalZmbWp1ZjRpRy11MGFWUmxLNmUxRUlteWlpT0xiWFJEd3pEMzlXWWh5T3MwZWRGNjJGTVMyQ2JQdmN4RHh0ODV3eWN5UmRaU3o2TXZfazFmeFdNX21WbV9Xak1GOHFWcnBIbHhHWFZYY3QxQ2xvU09TRzNIOHZKbGRtZnA2UFBWRGdpamkwYWlGRUJDUXVRRmpqM2VYRGt2RzJFYUoyZV9yVHc4Z0FtRGZSWWFmcU1MdmtRUlA1OGFvX1g3NkluMFZNdVpiZw?oc=5",
@@ -6804,7 +6918,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzNacTUyLWo3NlQ2WnIyN01BNGY2MXpwN1pUMEZFZng4aTRZMU9KVFg2QjY5WmI2aFNkQ1A1aDJOVXhpX3ZYbXBZYk5RWk1hWjMtOFA2NGRFVVdPcXFjWjZKX3kySTM1bDlNSWp5UjBtTFJvRkhYVzFYd3ltS2xaVTJITVQtVlo3WGNmUW1wN2E2Qk5sdE1MNlFvSzQzaThtZUxJNWJmWG9BeTRRdmZoM3AxcXh3LWcyLWlGTzhxV0J6UTFtVEpNWVV0VkppSl9oMkM5QQ?oc=5"
+   }
+  ]
  },
  {
   "id": "c66bba495db840",
@@ -7203,6 +7323,31 @@
   "companies": [
    "siemens-energy",
    "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f9d9585b904e92",
+  "title": "Siemens Energy India shares pare gains post 9% rally as Q4 profit soars 82% YoY; dividend of ₹12/share recommended",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdGU4R1Bselc4b20tLVBOVkZhQWppNkVkMkQ0aHAzZEZhTjhFRXJFeE5BLWJMQVFEYV9ZZVFvaldUN3BqM1VDXzhsNkJaNzhRTDZXUGpXOUpveGdkNlh3eGxGZzFISXRzckVvWm9SRWtsU2pfNExXeVd6dE9kWnB2NG90Z1FVVTdpZ2xIRUJkNU5paU5SSjhqVWhzX2hYX1N4TW5aMXIteHNUOFNnU1ZCbUp3dlI1NHd1VWtZNlBGQnJ6amZvZGVRVXdQVlEwTHdNNEdYRmVaaTNnOXpLcERhanczaWFSTUlIMGhTOHFPWWFGTnZVaFExd3VJZ2toYWM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Upstox",
+  "published": "2026-11-26T08:00:00Z",
+  "first_seen": "2026-12-10T07:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
   ],
   "segments": [
    "transformer"
