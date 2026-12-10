@@ -4,11 +4,11 @@
    "name": "RECPDCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "fetched": 1,
+   "new": 1,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 1.2
+   "seconds": 1.3
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
@@ -16,20 +16,20 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 4.0,
+   "seconds": 4.7,
    "last_error": "2026-12-09T22:25:45Z"
   },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 1,
-   "new": 1,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "fetched": 0,
+   "new": 0,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 3.2
+   "seconds": 2.5
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -37,10 +37,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T10:54:44Z",
-   "seconds": 0.9,
+   "seconds": 0.8,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z"
+   "last_ok": "2026-12-10T14:03:05Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -48,20 +48,20 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 872,
+   "fetched": 1122,
    "new": 3,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 0.8
+   "seconds": 2.8
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
@@ -69,42 +69,42 @@
    "status": "ok",
    "fetched": 32,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 2.3,
+   "seconds": 0.3,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 63,
+   "fetched": 64,
    "new": 1,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 3.7,
+   "seconds": 3.8,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
-   "fetched": 30,
+   "fetched": 32,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.3,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-policy": {
@@ -113,7 +113,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -123,8 +123,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 15,
-   "new": 1,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "new": 0,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -134,8 +134,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 100,
-   "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "new": 1,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -144,11 +144,11 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 481,
-   "new": 2,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "fetched": 483,
+   "new": 0,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 65.9
+   "seconds": 35.4
   },
   "mercom": {
    "name": "Mercom India",
@@ -156,17 +156,17 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "et-energy": {
    "name": "ET EnergyWorld",
    "tab": "news",
    "status": "ok",
    "fetched": 20,
-   "new": 1,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "new": 0,
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 0.1
   },
@@ -176,7 +176,7 @@
    "status": "ok",
    "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -187,10 +187,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T12:21:56Z",
-   "seconds": 3.4,
+   "seconds": 3.3,
    "fetched": 48,
-   "new": 2,
-   "last_ok": "2026-12-10T11:56:48Z"
+   "new": 1,
+   "last_ok": "2026-12-10T14:03:05Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -198,7 +198,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-10T11:56:48Z",
+   "last_ok": "2026-12-10T14:03:05Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -1379,7 +1379,12 @@
    "https://www.recpdcl.in/assets/data/pdf/TSADharamjaigarhAugmentation_09122026.pdf": "2026-12-09T16:55:41Z",
    "https://www.recpdcl.in/assets/data/pdf/SPA_Dharamjaigarh_Augmentation_09122026.pdf": "2026-12-09T16:55:41Z",
    "https://www.recpdcl.in/assets/data/pdf/Appendix-A_09122026.pdf": "2026-12-09T16:55:41Z",
-   "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf": "2026-12-09T16:55:41Z"
+   "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf": "2026-12-09T16:55:41Z",
+   "https://www.recpdcl.in/assets/data/pdf/NITNotification(English)Krishnagiri_10122026.pdf": "2026-12-10T14:03:05Z",
+   "https://www.recpdcl.in/assets/data/pdf/NIT_Notification(Hindi)_Krishnagiri_10122026.pdf": "2026-12-10T14:03:05Z",
+   "https://www.recpdcl.in/assets/data/pdf/RFP_KrishnagiriPS10122026.pdf": "2026-12-10T14:03:05Z",
+   "https://www.recpdcl.in/assets/data/pdf/TSA_KrishnagiriPS10122026.pdf": "2026-12-10T14:03:05Z",
+   "https://www.recpdcl.in/assets/data/pdf/SPA_Krishnagiri PS10122026.pdf": "2026-12-10T14:03:05Z"
   },
   "pfccl-tenders": {
    "https://www.pfcclindia.com/index.php": "2026-12-09T11:00:52Z",
@@ -1785,5 +1790,5 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=646": "2026-12-09T11:00:52Z"
   }
  },
- "last_run": "2026-12-10T11:56:48Z"
+ "last_run": "2026-12-10T14:03:05Z"
 }
