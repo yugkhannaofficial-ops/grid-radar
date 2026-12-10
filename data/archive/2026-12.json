@@ -1,5 +1,65 @@
 [
  {
+  "id": "290e4e37ef401b",
+  "title": "Kirloskar Electric appoints Nitin Jain as COO of Transformer Division",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORUljYUkyNlVhYUtmMUt2akxYMHNBaEY5NHh2c05MU05VbHltR2ZsUVY2cjVuUi0zWFExZlRBd2Q4eDY4LVhJY3hKNDdBYjZacGVxQTM2aGxGUzBTck1tRjRuME9kTzJEa29mN1hITnNNYnRMd2pkTGk5SzMtMkY2OV9XMHl6ZVRTN1RjSFhFTEt2QlpMYTdJaE5kV2EwUTlQTWNsZVp6enh3bWpycFZUSFJoUUdNZDFXdGhUUg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-10T14:29:49Z",
+  "first_seen": "2026-12-10T15:58:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMEZ5ZkxuTU9JQ3dMYW9Tek1mSVJWZDRPVndGUkUwQzJfSHMtTzN5TWp1dkRHZ1RsS1FXZ3U2T0FuTDl5ZkVGNUNROVBDWkdEOVcyWlUtb1FyU0RmQ09jZ1BKeTdFb0RMM0kwd01LOFpUVF84TDZTb3lJMGpQSUdhVW85UDVtLTlKYTJteXE0Y2cyQWcwRjY2Sndmak00cDR1MkpKZkpLVUZiU3FSbGRjZC1ONkMyTmRVYjhpRjBYWGRQWmM?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "89ff5d0f809f2c",
+  "title": "Kirloskar Electric Company Limited – Mr. Nitin Jain, currently working as Senior Vice president has been promoted and appointed as Chief Operating Officer (COO) of Transformer Division of the Company leading both Mysore and Pune Transfor",
+  "url": "https://nsearchives.nseindia.in/corporate/KECL_10122026194001_Change_in_Management_Nitin_SGD.pdf",
+  "summary": "Mr. Nitin Jain, currently working as Senior Vice president has been promoted and appointed as Chief Operating Officer (COO) of Transformer Division of the Company leading both Mysore and Pune Transformer Units with immediate effect.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-10T14:11:05Z",
+  "first_seen": "2026-12-10T15:58:20Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "2f962dadef8c28",
   "title": "BESCOM Declares Winners of 500 MW Distributed Solar Projects Auction",
   "url": "https://www.mercomindia.com/bescom-declares-winners-of-500-mw-distributed-solar-projects-auction",
@@ -620,7 +680,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/cerc-grants-relief-to-36-3-mw-wind-project-delayed-by-theft-vandalism"
+   }
+  ]
  },
  {
   "id": "9a4ec6eba55c98",
@@ -1800,6 +1866,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMm13alB5WW43c1VMLU9rS2dZcDJGeTRsVDVWWXlhcjZMN3A3UjJKVWVvYWNSRGNPUmhPc0RMNmg2UUtiOXpkVVljV0Z4eC1rX1NMbTRtdjYybEpzN1ljR1RqZ1VqcFZrR1dCQkhURmtyU01yZURQNWVHbHlJc0Z2eUJVT280Yl9tRjZsY3R1VExONURFUkZvbjBQUWRjUU5tTlJDMHZB?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemxCR01YYk1zd3Z4Nmtnam4yMVdKazRNdzVkTWc4Ym9xNFZscmJUWVZLY1N6bmwyczdVMUtIcjF5cjZ3WXdGRmJOVVgwQlhtTUNJV3ZiMC1ERnBVVm44ZmFnNXlTZUdEbWdMMkJWLTVvSHFMb2dreVdqelV1N0tGTDF5MWhrMkJNOGFUbExIcEsybnp0cG1rNDV6V2RkOXNFRXNmLWdfWDBWSmJBcm1xM1VaNNIBuAFBVV95cUxQeTg0ZlZKZUJkNFpidEhHMnVIUXRhYlJqQ2VLaDM4TV8taXhwQmlsTFFWOVJacUlyVFcwcXlGTGx6NXUyRzE5bGgzYm5DbE8ySXV0enRRMTdfZXhiX0dnNmo0LVRCTDV1R0dlU2xOSXE4UmdRbDV4WHVvaktTRTFYSWhIVzdhNlh0Z3M2SVgwVGU0SWVRLUJyTEtuVzBvMTQ5cWZKdFBVcjloQ3ByWEhUbUI3TUg0UlZl?oc=5"
    }
   ]
  },
@@ -2218,6 +2288,29 @@
    "≤132 kV"
   ],
   "value_cr": 21.05,
+  "category": ""
+ },
+ {
+  "id": "5d339253060e12",
+  "title": "GERC Rejects Extension For 40 MW Hybrid Project, Puts Grid Connectivity At Risk In Gujarat",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXlVNjdQajFTU0F2ckFHcTZUSV95M0FXenY1TDFuR3hVc1lldXBEa19ZTjRYckdHcVUweThvR0l3R1Y0UXlfclNZaUtjY19FVThzS2ZJdXJMeFNLcUxMWTdNMjZRZlk0N3NobmNMRzNwc1JCNmFLX1gtdm54VTM1RFhJaGszYldGUFZNOC1kXzhjdkN1aE1XYjB6OGxKbmFtYTNKVTdXQ3JnVVdGYjhuVWhzWFRTMU5tVy04UXQwWDdPdGdE?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-09T05:40:13Z",
+  "first_seen": "2026-12-10T15:58:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -3301,6 +3394,33 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "02cbf4656e531e",
+  "title": "MEIL to pump ₹27,100 crore into Telangana, backs energy storage and EV ecosystem",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkFleEkyeEl3YU5pWFpINXFKb2Q2Y1g4LXo5WkpRM21HQjhUaTgzTTVHbFlVNGtydnh4ajVnREpnaHozT19jUEM2LWIyWTlPdTFVcC0zam9LbTFuYXNJZFg0RFJNdUwxRzlKY2dMXzNpNE5HcVUxS0RmMWIxeDM0RDF3c0hqU21ETFFxbVlKdkxWd1JXZWdKenRrcEY2UjVJbFRMTFJiX2FiY29zYzFxdkl6dEd2QkdKUUU5VFJEVW5OTjFKdzdDSjI2REhrdXRPY1ZudkhLSzh5QW5ROXE2SlhOVdIB6AFBVV95cUxNUlY3NnlORkxyeVRBdjJndFJNeEIxRXNUQ0I3ZnA4MTBhODBESnoxZFozSkpmdTlFOFNiNFJSdWhMdlkwOFFqT3MxRlcta2tCYTFXSmtPdHJJY2k5bnQ1MXRuNndHUC1lZlFabmJUODhBX21nQTYyOEt6cWgzQ2N1R0FDNUdzQmRxa3hwZFh0VXJva0ZZZTRZcVAtU00zZzlWMF9EMGhlMjU5V04ybEYxZFRfZ3pqdGVrZXAtNVN4bkZoYml5UW01TGVVOUFObXZiZjFBTWRzLXZJeUZVS3J3S0NtdFhIZ2c0?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-07T22:26:00Z",
+  "first_seen": "2026-12-10T15:58:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "meil"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [],
+  "value_cr": 27100.0,
   "category": ""
  },
  {
@@ -6059,7 +6179,13 @@
   "states": [],
   "kv": [],
   "value_cr": 284.93,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW5BdW5jWEt5eUx1M0NxaTZTaHItVGUzbDQxVWNwaEIwNmNVS28yRHlfVVlQTGQtS0VRUHI3RjJwVFhiZlpGa2EwRnpzX2dSZGJnM3h5NUF3MnJnUnRIX2ZFY3U5aDY2QVFxblZibndnUmpaVXY2MTRpUUZNS2FNT3RzZ0tpX3QwOU10ZXA2cVJfRlByYUtLeV9Mckk1a1IybndIdDA2bEhqSkN2YlhTZTEzZl9YWDNU0gHGAUFVX3lxTFBNZnpGUWh3blU2dUNlakg2TE4wOXE2UGNRRjNZc1I4djNGOWRra211NURYQV94QUR5U3FLbTFMYnFvTk1TUDFqbDhFcmRqOXRydEFaSkdaSjMtcjdiZ0ViLU1hSm9UaTZ4NlhYZFRfbGt6Z2dJcEdqUHZPVWIzTjBhSlAxdF9EbjNHN1ZDeUNlVEFTLWxvV1BlMHAzVTQ2eGl5QnBPLTR0amt5Xy1xcHBjeEpObkZGNmMzSHB4MHFod3p4R2ZKdw?oc=5"
+   }
+  ]
  },
  {
   "id": "a29a8e7ed2d8ea",
@@ -7573,6 +7699,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "33532fbd97523b",
+  "title": "Siemens Energy India Annual Revenue Crosses INR 10,000 Crore Milestone",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzRyQTI2LW1ta0hqdWdBSnVfbEJ0cmxOV0lfVHp5TzRBOUhBWGE0RW1xb0R5OXRvRU1jMEhKQkN3ejRzbXA2cnFTZHJONEQzNlZnVllaVGhJNFZlMlp3S1k1Z1puQVFxTVhDUnJsUHRqRHJsdmh5dFVFR1MycEIwREQ2bVVtU1luTGRJODVB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "https://www.metroindia.net/",
+  "published": "2026-11-27T15:38:54Z",
+  "first_seen": "2026-12-10T15:58:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 10000.0,
   "category": ""
  },
  {
