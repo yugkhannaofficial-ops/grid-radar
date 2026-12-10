@@ -6,7 +6,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 1.2
   },
@@ -16,20 +16,20 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 3.8,
+   "seconds": 4.0,
    "last_error": "2026-12-09T22:25:45Z"
   },
   "ctuil-home": {
    "name": "CTUIL (bidding calendar & notices)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "fetched": 1,
+   "new": 1,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 3.1
+   "seconds": 3.2
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -37,10 +37,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T10:54:44Z",
-   "seconds": 0.8,
+   "seconds": 0.9,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z"
+   "last_ok": "2026-12-10T11:56:48Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -48,7 +48,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 0.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -57,63 +57,63 @@
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 695,
-   "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "fetched": 872,
+   "new": 3,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 31,
-   "new": 1,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "fetched": 32,
+   "new": 0,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 2.4,
+   "seconds": 2.3,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 11,
+   "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 62,
+   "fetched": 63,
    "new": 1,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 3.9,
+   "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
-   "fetched": 31,
+   "fetched": 30,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 3.1,
+   "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 16,
+   "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -122,9 +122,9 @@
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 14,
-   "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "fetched": 15,
+   "new": 1,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -135,7 +135,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -144,21 +144,21 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 484,
-   "new": 5,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "fetched": 481,
+   "new": 2,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 35.5
+   "seconds": 65.9
   },
   "mercom": {
    "name": "Mercom India",
    "tab": "news",
    "status": "ok",
    "fetched": 10,
-   "new": 1,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "new": 0,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -166,7 +166,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 1,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 0.1
   },
@@ -176,7 +176,7 @@
    "status": "ok",
    "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -188,17 +188,17 @@
    "error": null,
    "last_error": "2026-12-09T12:21:56Z",
    "seconds": 3.4,
-   "fetched": 47,
+   "fetched": 48,
    "new": 2,
-   "last_ok": "2026-12-10T09:25:08Z"
+   "last_ok": "2026-12-10T11:56:48Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
    "status": "ok",
    "fetched": 17,
-   "new": 1,
-   "last_ok": "2026-12-10T09:25:08Z",
+   "new": 0,
+   "last_ok": "2026-12-10T11:56:48Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -262,7 +262,8 @@
    "https://ctuil.in/draft_procedures": "2026-12-09T10:57:42Z",
    "https://ctuil.in/ists-schemes": "2026-12-09T10:57:42Z",
    "http://ctuil.in/renewable-energy": "2026-12-09T10:57:42Z",
-   "https://ctuil.in/install-energy": "2026-12-09T10:57:42Z"
+   "https://ctuil.in/install-energy": "2026-12-09T10:57:42Z",
+   "https://ctuil.in/boardofdirectors": "2026-12-10T11:56:48Z"
   },
   "cea-whatsnew": {
    "https://cea.nic.in/?lang=en": "2026-12-09T10:54:44Z",
@@ -1784,5 +1785,5 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=646": "2026-12-09T11:00:52Z"
   }
  },
- "last_run": "2026-12-10T09:25:08Z"
+ "last_run": "2026-12-10T11:56:48Z"
 }
