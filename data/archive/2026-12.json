@@ -2243,6 +2243,10 @@
    {
     "publisher": "Mercom India",
     "url": "https://www.mercomindia.com/powergrid-to-build-transmission-system-for-7-5-gw-renewable-projects-in-leh"
+   },
+   {
+    "publisher": "www.mvapulse.com",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNanRRdWJlLUhVVjhqTlJhcTdNMU9xNjNCSEEyT2p5dXpSU0FyQlZFeUpUeVo5TTYzTW5fWmVjU1BrTkpjTmtWRXFNX1A5djNfd2ZrN2xBV1NuNFVRRE5PUkY2czBTSzdrRTB1eElTUjJtWXlkWXRzSzE1TEpxNnpfakU1OTNST0FpRVZVLXc4N3ExQkU?oc=5"
    }
   ]
  },
@@ -2317,7 +2321,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUUFRdWNQblNwWjI5b0FUaWUxS2d4UmI2WTlJR1dxd19VWS12S0M0Ti1ndjBKSE1QNWM4Tkd2RUJqN1l5UmxnZFR6T2c2UTY3Z0phVkpVWS1UNEtZb3FlUFZXSl9HNGJRSU5YM2hxb181ak9uQVo2VlNLS3RUajZoWGVWS2lDOW5icC1rU0hQZWpfVU4xX0tZY1BGZHpSWUthRDlWVTBOdXRSU1BOb1E?oc=5"
+   }
+  ]
  },
  {
   "id": "73e26f5193a17e",
@@ -8036,6 +8046,10 @@
    {
     "publisher": "pv magazine India",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnhjdUo5STJTWXk3WndmSkY2VVpycGNEdGhHeDdfOWo1V3BXNzUxSFhEVndXc0F4SVNhTTYzczhsNWxWY2JoYmFDYkJWNElSR3RobkFTRzFicjRBTzRiZmlickgwY2V3VTdzV2JuT3lFMHRWazJudDVPUGVMemRSaEJpdUItQXBTYWJMeDRYVmw4SEY3RVhFU3FHeWRGZ3QtUjJ5ckFDN2lOU21jazVUMUdGSXRoQzRfV2VzQVJxLTd3aDhSUVREbjd1bTdIVUQwTTBhay1HZnNpd1daZmZVSk9Daw?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMi1Rd1VQTXB4UFAzTDduVnR4SDVrWnEyZzRnYVRnZ0ZRRGt2UG11dUprUG9EcnZCNDRnWm0zSnFHTTRoWlpCYnlaMjhqaTlTLUFmZW9MNjZReXozZ1JPX1FHalRVRmQ5XzdmODRfTFJuV3E3Y0o0WjU2dklqVGgxOU1QOU45bVp5ZHJpSFRFZmlWZUNvNzg0dGtIVDlzUTRvSHllbGN4ejBONmJxQnRn?oc=5"
    }
   ]
  },
