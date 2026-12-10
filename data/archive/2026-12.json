@@ -1,5 +1,26 @@
 [
  {
+  "id": "2f962dadef8c28",
+  "title": "BESCOM Declares Winners of 500 MW Distributed Solar Projects Auction",
+  "url": "https://www.mercomindia.com/bescom-declares-winners-of-500-mw-distributed-solar-projects-auction",
+  "summary": "Bengaluru Electricity Supply Company (BESCOM) has announced the winners of its auction to develop 500 MW of grid-connected distributed solar projects.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-10T13:36:02Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "84773d2d00527a",
   "title": "Maharashtra Industrial Unit Cuts Power Costs with Rooftop Solar and Storage",
   "url": "https://www.mercomindia.com/maharashtra-industrial-unit-cuts-power-costs-with-rooftop-solar-and-storage",
@@ -18,6 +39,168 @@
   "states": [
    "Maharashtra"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d9aef4a9bbd496",
+  "title": "Toshiba Transmission to invest ₹737 crore in new Telangana facilities",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/toshiba-transmission-to-invest-737-crore-in-new-telangana-facilities/136615968",
+  "summary": "The investment will focus on manufacturing ultra-high-voltage transmission equipment, including 1,200 kV equipment, and small power transformers.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-10T08:15:29Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "toshiba-ttdi"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": 737.0,
+  "category": ""
+ },
+ {
+  "id": "df448561e3a4c0",
+  "title": "Toshiba TTDI to invest Rs 737 crore in Telangana manufacturing facilities",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSXEwaTlvR09UZ0g4ekNlWmlLNWdBM1pvQUNWbHVXbGxISkpkZ01fZ2xQZjVpaGFKWmNjWkQ2ck9NV0Z0enVkWFZnUE1kOXViQ0pjTFJ5ekI4b200WWNtWkgxSUtwUDBGNWJfOWNQUWpwZnV4YlVyU0NkQ3A3WlMwZA?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-10T07:56:51Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "toshiba-ttdi"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [],
+  "value_cr": 737.0,
+  "category": ""
+ },
+ {
+  "id": "80b3e98297912a",
+  "title": "POWERGRID Secures Approval for INR 31,427 Cr ISTS Project to Evacuate 7.5 GW RE from Leh",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR3RUMUFBOEFVcTM1Z2NXWWl1c1diZzFrNTUzMUpnMmNOaDg3THB6aFdfVkowdWk2S2ZMcjlyZDhzSjQ5ZTR4d0NEX3EtLUZLTk45RmlZVkY3OXhySlBEZXpnQmlXZnlSNWFFellxRG9NWmxiNjVDdDVZcWFLb2I0dTl1WWZMbGpuZzRNSHladGkta1RSN2lfdTREYkJlOFZiNk9HUEpHdTAteXRQWnFzS3RCTVRhSG9DVGgxeUN3?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-10T07:29:50Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 31427.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Saur Energy",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVkZneG1tZVBJc0JCTjB6dTNCSFpodmNKbFpMQkZGQjItN2REMzlLRWtTTjRRRGRrUVZiYTNfbF9DWHRDTXBjT2RYcnpTMG5STGNlb2tUMHVyVjhKWVBIbEs3NUx2R3NkOXJtQ29Id01lM0cyeGllVzdPR1ZRTThtaVZrVWV0TlZ5QzVTQjhOeWFpb1RQSUNuZGxtc2hNN0RBUHU4TEVoX1JSaFozNi00cFFTWlJTWkxUQjYtTkxYRnBYS2VFdXJMWE51cE5rQlNKS2lKYWlKdnB1ck1taVd3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "8524229470f8d8",
+  "title": "Power Grid shares: Citi keeps Buy with ₹335 target after the Leh transmission award",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeC1fOTI5cElvUUtNWG8yNDlMbGUyVHVrZzVxSkZFNVBGNmJ1UERvRjN3dVlHU3BJTWVxSkllWHo1Sy1RMUVsU2VJRnBHWGE2TjB1VEF5MnVHbm5WUklVa1Rvb1A2Vm1RT2ROdm16NmhfRGtITTBnSTBCd2NiVE5YUm0zbjNGWDVzeHBXUktfZ044UFU0QmJRdmp4T0xxQjYxVDZrRm5rZW9ZalJUMWhQSVAwUHctRHlxRFlzSk1NYTVqOERR?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Business Upturn",
+  "published": "2026-12-10T07:13:25Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "23adda888796ac",
+  "title": "CERC Extends 36.3 MW Wind Project Infirm Power Injection Deadline In Maharashtra",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObFo2YkE1Yng3eDg4bzgwelRJemdUT0pIWmVnODRGZHRsdkdkMDNWckJsRTVTRnU1X1U3NERxSnRJR3hUbjFTNVl5Z2t4Tnh2ejQ3MjVmM0VTN3pETU5Tc3haWkYtTEZ4VEdKRHlPbjNVRzF3QXg4N0p3Z0hBbklNWjQzbkFTZVU3dWIwTEVIN2EtYkpyS08wN3RtdDM0Y3J0b0N0SkRORlR4QUtYNWNocHdERlUwT3dl?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-10T07:09:53Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9a4ec6eba55c98",
+  "title": "Leh transmission scheme approved for 7.5 GW renewable power",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN2lBaVUyWlVDVlctX3ZVMHlhSzJKQW9HZ1YxR1BZcFA5ckFnVEVQaExROHEtMlpRZVplZldtVHFXV0J3VVJPV0R3T05xWlU4eWEzc0xkTlh2eTJsMm1rbHExRHBYMi1aNFlOaUs3NEl2TDhIV3JMTHZRNWRFSkVUUE8wcU4?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "urbanacres.in",
+  "published": "2026-12-10T06:54:31Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -684,6 +867,10 @@
    {
     "publisher": "Simply Wall St",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU09HZms1Qm9NaWsxaTVvQWFNSTVHaWp6QXBwQm53MkhYczZ2NXJHNmtvaS0ycU44SDdSNGhPaU9iTlNZNVBIc1NkcnRTOFlNNDA5Rm5nZ1pDMTFqU2xNNWdYcTlQNE5vOFZKQmJzcTFIeWJaWl84OHMwek95elVhNnZ4MkZGRjJFVVNmeEI2bUhOVkFjUzJhYXRKUkFYM05rSzlvRjIzS0FpSzBSb0NoTGRtdWJpdnF4SlBMdXdqODFnS3JzSFBvQUtvMUVOenRKTG42dVFNS3JCWFN1dkVMeGo5R01HQkpOWVHSAe8BQVVfeXFMT0pnenFGRmMtM09KVUIwV1BCWWllcGtOcUkxNjAxQWhsNWVkcTFONFdtcHlWRFBZcGNzN0tDajdXQlRrZHo3RHRMVlVHaWtGZWN1YW5IRHFVVWRhX0VHRGp5SWp3aUZkTGRuT2Z6VWg1Tk43ZWNRZzVTTkJULWRHTzJoano1MExKTy1Ma0k3S1R4ZTBwaXlYazFTVVpBS0ctYmFKaE1YOGNlRE4xQWs3MU54Y2Z4TWNzZVVEZ1FFaGo3b1pLS0djdWVNVVBPOHdNZ3pMR3JOZ29mRUZlczdDZTF3WDJHb0hKZUpIczZGRnc?oc=5"
+   },
+   {
+    "publisher": "Transformer Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZsb05iUFJER290bkZSaGJ0Sm90MmtiY1FnQVNzeklVQ2pvRmV0Nl90SThlRGtRS19EbXJlVUd1SXRuNFAtVXBhY3hWUWJiOHg1LVFFVldOWEZMRlZVM3h2czhYdk1UdXFPTTNkbTdPYXVoVWs5S1FSRndGNHFMUkRPVmFLc3FLS1E?oc=5"
    }
   ]
  },
@@ -1172,6 +1359,14 @@
    {
     "publisher": "Indian Infrastructure Magazine",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNzVOVElhbFlaYmFYc2lWa0pVbnlra2ZRd3cxY0NxeFE0dXBOLUtuUTN2TGtMSkpyc2ctTGRkb1MzcVJXMGVGN25TN01WUXpNQ3dhLVNEdlZLeUFNa1dGUjNmLWdOUEd3V0RfNjJVSmVYWkdGcnVJc3NJWjhYa1JpalBvLTQ0LTRtWjNuOVlnd202elNYU1JwdnF0WTl5WVJsZ2JidmlYWHl0UDU1N25wVmZ4QmllRzVZcG9iQTk2UEF4Uk1HTXZ0UUxVRC0?oc=5"
+   },
+   {
+    "publisher": "Saur Energy",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVkZneG1tZVBJc0JCTjB6dTNCSFpodmNKbFpMQkZGQjItN2REMzlLRWtTTjRRRGRrUVZiYTNfbF9DWHRDTXBjT2RYcnpTMG5STGNlb2tUMHVyVjhKWVBIbEs3NUx2R3NkOXJtQ29Id01lM0cyeGllVzdPR1ZRTThtaVZrVWV0TlZ5QzVTQjhOeWFpb1RQSUNuZGxtc2hNN0RBUHU4TEVoX1JSaFozNi00cFFTWlJTWkxUQjYtTkxYRnBYS2VFdXJMWE51cE5rQlNKS2lKYWlKdnB1ck1taVd3?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa0h5c2kzTHRpSDNIUG03a1hGNGFNZDFWYUFzSUUyV1FsMU1mVHJVb1ZhbE1XV0hwZmg0NG1OVlJIdHhwbWYwTS1PSGRwUzlhXzk2RWJIUktUbkExSTE2dGVhUFZ2elFIVThneXAzcXZmem9EOU1SVnd6ZTZLemVRUnZTOXF5bW5yVk5pdXpOT2ZEWFFlbHg1LWZZV1ctc0NjYU5BUUVhSFdFOHVrdGhlU2ZUNVcwVExIbGk0UGFuLWNiUQ?oc=5"
    }
   ]
  },
@@ -1239,6 +1434,14 @@
    {
     "publisher": "SolarQuarter",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0pqOGZEcVZrMm9aM1pEaE1ZOG4zY18xcnA5MGtZMzNFZzVMYklRa3BxS2JYbUhXZTZNQXhjUVk4dWszR2ZSYWpBaE8taTNITFQ5YktiMWNDRmZMMnJ1UkZKdGkxdC1yTnl0MUJlelNsTDFZd2t4VmdXaE9FT0pMSzg5S1ZuOVhWODRPalEzVmxWWF9JajFqU2tfc184Ni1iaW5KVjVMcTdtcVc4TlpYRWxNOVZEUXZPUkNyd1pUek85Mk1aNW55dTVsbWR0VEtoVXlla19sdlg2UlF1V25F?oc=5"
+   },
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMm13alB5WW43c1VMLU9rS2dZcDJGeTRsVDVWWXlhcjZMN3A3UjJKVWVvYWNSRGNPUmhPc0RMNmg2UUtiOXpkVVljV0Z4eC1rX1NMbTRtdjYybEpzN1ljR1RqZ1VqcFZrR1dCQkhURmtyU01yZURQNWVHbHlJc0Z2eUJVT280Yl9tRjZsY3R1VExONURFUkZvbjBQUWRjUU5tTlJDMHZB?oc=5"
+   },
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/powergrid-to-build-transmission-system-for-7-5-gw-renewable-projects-in-leh"
    }
   ]
  },
@@ -2125,6 +2328,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d8b0071b2d1648",
+  "title": "Manish Chandra Gupta Named Head Of Talent Acquisition At Siemens Energy India",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNczg5MEY1T0hnR0xob2VtRW1Ud05Fd05NNllDM1FSMDA2SkdqYXAwR1ota0ZZbTNTXzh0Q1FmZENUQnN2eWtwTE5rUU9nLWVyTjBaWWQ2S0o0WG1IZnJMQ3FUM3FXbXZWTU5NQWNTRWs5Q1htZTJId25sRnVCWThxODNWX0Y0SWJfZlN6c1REeWpndVpqOElFQXNkYWNLZ044Sy13QVRGVzMzd2xTaDJhSWFONkVScm9tSHYzbWVsVmZid3ZwZlY3dmY5ell4U0k?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-08T14:01:24Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -4660,6 +4888,37 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGhjRnYzYnlhcHRLQXpRWEd0RFdsSzhwYUlRTWlGOUpNVVk0SkRqRnZ6c3hSUVdWZTByZERYRHYwSENvSEFzd1R3UURiUFNrbmV4dFVnSUYzdEw4MG45SUcwa0hvSnlOMmdQTXRkVDhUMEZNOHU3T3czalFhVnRXLVd2NUduTGpHUWxOUHFEdnd4eF96a3VwckRERmp2OWhXT2VZd01udm81Y003UUZUSw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "d16509e2ec31f6",
+  "title": "Kirloskar Electric KECL Preferential Issue Trading Approval",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaTRkdjNNS2Vnb3Y5czVOZVo5b0U3a2YwQVI5amVleGRPTmhTLVVHQ2tHSUtVWjlndUlfMVdFMjVUT191OTlfYmx3YW1vaXNOREEtQVJGQVdTcFJnQVhUNlkxc3pxeGlBRVVtWW1sOTE3ZlZPcHBaZjVYaEFyM3NsMlZZR19Jdk5TWXFTVF9WSDd2REctV1ptZTR2ekxMd0RxQ2s4ZlB3dzJyeTNiZmxUVXJzbzBBQVFLZkM3MDhVVFA4TzFDR0RWVHJMWk9KQU44eEoxaHRkQ2hCaTc4?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-03T06:56:00Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -5718,6 +5977,56 @@
   ]
  },
  {
+  "id": "719ba5b5887524",
+  "title": "Siemens Energy India - Positive breakout as these 4 stocks close above their 200-DMA",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNY0JvSFg0dVhCMzliSWtxLUo4c3Mwb19vSUxhT2d2MmJRTEJvZXlEYU5DVzN4TWRWNmk5QzJtR0FFVHVoR3FHLVY5bmF5R2Mtb2Q2NTluLXhCQVZnc3Jsc1V0YTRIMllJakFGamRxNDdBLU5TWUFfYzZKSGVWRG5vQjlDaG9sN1VYZC1wSXNhWVpDaXhrcTdyODNRWkZtYms3d2JuYllyb25jV0ExLU5qSzFJLTR5N3c1M2MxbDFXcTN2LTJfcFdjX1lnMEVPR0VMWjEwSlhMQ2FuYXJKZEtjYnZMUDNDWGdoOGc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-01T08:00:00Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d61338b3de7573",
+  "title": "Polycab India - Reliance, Adani Power among 10 stocks with sharpest fall in promoter holdings in Q2. Own any?",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaEpKakRpcXJrOGdiWUp0Z3V6bV9pU2gxUjd6MU9EdHhSYjI3R3g4ZmpVTlB3Q1JBVngtZXRvWkFWc0NLTzBNczlzaXNTS25yZ08zdlQ4VXdzNmFWbEdVdW9IeWN1cWctbG55Nk9kY1UzZm8tZzRVaHBsLUFzN0NXTmZkZEZxVGpEMkJrTXJEVkVGUGVJMWphdlVpZXpCckhVTlJDYmNPZnJLSWJ2WjNwMlVXeDNqRFJGTm16QkMxNVpKdUFOLTRaRjRKQS0tU21uN09kcE9zandHTlRGQ3lwLVJJUGllekVFM3l0ZC1Sbmd6MUR5OEpSdmZPOGp2MDl6VkZMeTVmSQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-01T08:00:00Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "1476cf17f404cd",
   "title": "Transformer Stock With ₹10,000 Cr Opportunity Pipeline Announces Capex Plan to Expand Capacity to 50,000 MVA by FY29",
   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSVYtem5MR29CcjZ4ZF8zUDlCdVR2OTlEVVlJUUwxYW1NQnNaR3NrampTcFE0NUJRLW1LTUM5TVNkRzFhbWppTkhWZTQ3bXprRUpwei1vRjlVN2o0VkdRNXRqMlZzQTR3ajlyVFVKUzlqSFRfaG94elJ4S2l5SkFuTzIzVXN3czFzbU1nUVBWWmtRV3NWSUhqcjQtYm0xYUtSVnJ2NmloM0pycGs2NER0NGJfNjRUVGJXTDZUSVJ2Q09DaFdWZmthOGVOdTk0c3R1cG80Y1RNLVNoazNvSkRRcXJYVHZ5Z0FaQ1NWeXBraXE5QQ?oc=5",
@@ -6003,6 +6312,31 @@
   "tab": "news",
   "companies": [
    "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d617eaf738ee13",
+  "title": "Hyosung names four presidents in record executive reshuffle",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRW9pa1VKTUNQX3JnZVZ4MjFFOU4zRTU2ZkJjTS1yc1V3TGtNVjg5ckVGbGh4RXNCTnJtRTBhMnNjMWhoTXZxU2V6bV9wVWZEYzVoaUhaTkJONnFpM0dKQ2tWMWxpYkJXdWpPR3gwakJiVVJnMjRzNVdGTTZzMjhhQzEtenh3Mk9LbXY2c1NDTUxrN0hpbWFES3J0emhwbllzaEgzLW1jTFJFMnZrdnFWNE9R?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Korea JoongAng Daily",
+  "published": "2026-11-30T08:51:10Z",
+  "first_seen": "2026-12-10T09:25:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
   ],
   "segments": [
    "transformer"
