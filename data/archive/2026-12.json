@@ -1,5 +1,53 @@
 [
  {
+  "id": "d91d6b7548cb19",
+  "title": "POWERGRID secures $3.5 B transmission approval",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYldUQ25GR3VTdVhTUDVXMVh4SzdkNzl3SnRDcmdNT09oY095dW03Ty04UzVrc2pfY1hfNEcxdU5xQk80b1JEaXZSSmNBZjBJeGpxaUN1N2k0SnVoTGpDUkVwNVhXLXVRTkxoNUxlWEs2aUcyVmZna0R6YnZVZk5hSVF4clNZTDRuOWdHa3RB?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "https://megaproject.com/",
+  "published": "2026-12-10T21:10:53Z",
+  "first_seen": "2026-12-10T21:33:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "372a20bd16c1ae",
+  "title": "Toshiba Signs ₹737 Crore MoU with Telangana for T&D Manufacturing Facilities",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeURMaGdUWGNwS2lwZmU3dkNoM2xlanJPNjlURHZOT1kxdUZRSVhrS3hJbUFrNnJDNzlYa3dsYUZPa1RONl9LSlBzempPVm5RT3BJdHJaY2ZrbjhQN3QzNU1PODJ6NVRvbTJPNU1oenQyZE40TWVXcjBaTUlTTFl4NEFrMG0zYlVZMXdWNjlvYWxjOFVsRl9Pb2JXSzBmYmxSX3N0NnpVTWl3V2xGN0JSUzNCUlRYVWtk?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "https://megaproject.com/",
+  "published": "2026-12-10T20:15:40Z",
+  "first_seen": "2026-12-10T21:33:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [],
+  "value_cr": 737.0,
+  "category": ""
+ },
+ {
   "id": "25bf0053ee88b3",
   "title": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNG0xdkRJa2NsVEtMcU9ZcmhvTURwUU9Cd2NGaF9DUW1pRGhYWHZlOEVjWDhyUjRJOTVGZkpvQ0FfVzdjdE8tR1dCWG04T1ZBQkljM3hvUTZiQ2Y2TWl0R0ZxZjFvVHdoeE1xdGRoNUxTZzRTQmtoTHhjMlFWTnBLX2lvOERuTXQtcHVhSjZ0Z0ZMUDJTXzBrUklCMXZyeFlVWWRCZWNSU1k5M0ZURkpwU1VuMC1xNjRVdlAwVGdQbGU?oc=5",
@@ -54,6 +102,37 @@
   "topics": [
    "Transformer"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "https://megaproject.com/",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFZWd1RTOF9XNHNDRF9Sc3NaVG5jcDJ1ZVR0WFgyTzdjZTZLeDFXUllxamlpcU5iTXBhUlRjd3dfQ1hmdF9CVU9VVm85TkpCZm1NTTFkT2k4Y3FFR0piV0dIdW5fSUhQYjJZazJYN3Z3QnNqOW93dVVYZHlwajR3RWg5U241UmNLNG1TVXY2Q2htVm5zb2c?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dbe34cfa155b99",
+  "title": "Power Grid Corporation India-Nepal JV Transmission Company Incorporated",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOTBNem51WnhJN3k4RUl5TjcxdEN5S09YUDMweWlubWdxSXRhS20zRmhVMDkzVFdEOG5pVmpxNzUydldiMVd3OGF2STIyYzlIZUVObkdyQUNiYy1JaENUS2M1bUFCRzdIV082NlNoaUx4eUM2bTNyR0JaUXpaZUpNVXVBS2ZUVllrSHduZ0ZrTFZ3YjAtekFPcGJ5Y2lMUi1jVGx3QmZpM1BEQnM2MUo5OUh0a1JqVFhYaEFpUlBFdHVEb1N6c2c?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Kalkine India",
+  "published": "2026-12-10T18:07:00Z",
+  "first_seen": "2026-12-10T21:33:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
@@ -999,6 +1078,29 @@
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNanhFZnA2bWVITDNMZ051RFJueFFhVFJfODdsVU1fUEdNWWxfV1pGVnN2M25reklxTW53N09JWVRLZDM0Q0ZFMDJxV01Xa25CYWtaTHVTZUtxSFVwNzlIOE1IYmZyX3NZNk1BeWZWSXBrSjJiR19BZXhhTUZQck9BLTBCeVh2UWhXcmlUaGx4MThTemlpS3dma3NMOVNEZ3RiUldCbjJpY3F0eFBROFU2YmlfNTNfYnk5dG5EbWkyTFhFT1NGZG1BUkZDT0R4U1BranlpQmJ1cnFRX21MRDNNaktwSGxMS2FoUGIySnJCdU9nUzNTaEZBZGxaUmh0bVNuWHFsdFZyd3nSAZACQVVfeXFMT1BKdGoxRXEwRUE4ZnlYM1FmQTA2dE1xWTVXY193eEJJNVdiU1czTmFHZGZPQzBvNzBRcnpIdFljLU5xMnJDN2lMSkk0Ry04em9OdHRoZTNFQ2s4alZVV1RHTDd1aW9NWTRCR0Z2UGEzTlAzN29kU0VGWU5nd3Rvd1FNZFpEUHI0VkRNLVJSYmVRRWlGU1lQX1hmb28tRkpUUXNRNm9XcWl0aFN5ajhFNnNMSGh1d3Q3WHVFbXFNYVBEU0VzX3BiNkVLdWlyNHhoUUxDWEhUc0YtZ1JaRzU4anZSRV9ZUTZJdkh0cUpURmxFRERSVzZ1dlgzckx1aVVYcVFjSkJJQV9vc0QxVFNoZXo?oc=5"
    }
   ]
+ },
+ {
+  "id": "81a7aaa4f341ca",
+  "title": "Om Power Transmission Receives Rs. 73.18 Crore Bhuj Transmission Line Award",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb1RsWElUWXFicVhyd0NXYTFfMHpMSGtuR2psT1JOa2pzeTF5SHVkWTViS0RlMlhyWVNhSHhJdGEyc2FjeF9hUUMyS3pQNUxXRzRHUVBQa3ZrZTE2OFJfMURHeTFZS2JvZzVzSmZlcGdaU1FnUVVUQW9qdFRIcEp6UC1aRDVvRTdpMlA2U1JXNXIxeHRZdE1NSXVaNUhqMWswZGt2SVRoMW5DWlduV3dvM1EzYjVLQU51akdMMnlBSUNScmdT?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "TipRanks",
+  "published": "2026-12-10T01:35:16Z",
+  "first_seen": "2026-12-10T21:33:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 73.18,
+  "category": ""
  },
  {
   "id": "a5dea7ba5d273e",
@@ -6023,6 +6125,10 @@
    {
     "publisher": "megaproject.com",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVMxLTNMRzZwc0pURGpMVEcteEs0UUJTVE0zSFVlbnVobHhmTktPT21Lc3NEOU4yb0tPZUJCU0djZlNCYVJlQkp1QnF5VEZXQ3kweWFraXRzTW0zdE9jeXJYSUJTZFZWaERaZHhtMDUtY1E4b2ZqTnVudUNrdW5aYm9TTEt5d3A4MTBmV2FUYVNCaWNSZWl3QTdDaVBTZzRfSVhUcw?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbHJDc0RzQ3FaMzVnMFBDWEZJbzY0VW1wN3lxekphdkp0X0liSFlUS3JKVE56ejZfdC1sUmFpRXZwUl84azBPalFxLWxFdnFfWDNCYndKTXduelVTc3dfSmtKd1NiVnRoQUxVdi1iazJYaHFLQlVTdkl3U2lrWVNuLTB1bmM2dXpwMWF3UkRaamNzVTNwZFdqSnIxakNOdEhhbUpRbktXZDZ6Qmg4d0EzNm1zWk9QZlZiaTFnNmVyQTdTNmcyQURpVXpod1M4ZUJsMnhUdzFoTlFFeXZDR1FrTtIB5wFBVV95cUxNaVAwdk55eFNXNjNMZjkyQmtid1UwUEE5ZEE0NzFxa2YtdENKLTdDeF9IUTBsNnlpTkhzZENabG4yeWVQNFpBUzduamR3T3VONS1NMVBDOWtsT0VMMVZHWms3V2RLZGxXRFBxZ3U5YXRqVktyZGNocEotc2RUMmw1STZSaVFyVXFLNWp2eU1pdUtuR243bDVzTDltV240SWdyMnlndm1WVTNYdHFHUGhNU0xseWpwVmlOSlNaRUR0NEVNNnJxN21zU1ZZR2Z6SmFaS2s5VUdUUlF2Mjh6aFU4Z3VZZVh3WVU?oc=5"
    }
   ]
  },
