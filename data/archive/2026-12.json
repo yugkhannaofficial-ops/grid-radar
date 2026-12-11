@@ -1,5 +1,30 @@
 [
  {
+  "id": "3703cca2cd8cd4",
+  "title": "Polycab stock: Jefferies gives Buy call, sets Rs 11,040 target",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFpfYXplVWtrUTdLaUN6Mmw3VXRZNkxjVUJQd2N0Q19ENnR3eE52bzI1WGloaHhTems0ZzJFTVRQNzRNdEFvMm1aLTBVU29mVEF5YWlzdGpTdGNhYTJBYkZVY2lOTy1iWUtKcVVWbG56QkNKRW05UnVtRVBORXpzRXhmd3R6MUhYaE1vNElVN2V2SndrRDRwZjZPbHBXTGVzbHRNZjhWdFpUQ0pDR3BUMW5aemtSd1F6a2FJ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "ad-hoc-news.de",
+  "published": "2026-12-11T01:14:06Z",
+  "first_seen": "2026-12-11T01:56:32Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d91d6b7548cb19",
   "title": "POWERGRID secures $3.5 B transmission approval",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYldUQ25GR3VTdVhTUDVXMVh4SzdkNzl3SnRDcmdNT09oY095dW03Ty04UzVrc2pfY1hfNEcxdU5xQk80b1JEaXZSSmNBZjBJeGpxaUN1N2k0SnVoTGpDUkVwNVhXLXVRTkxoNUxlWEs2aUcyVmZna0R6YnZVZk5hSVF4clNZTDRuOWdHa3RB?oc=5",
@@ -22,7 +47,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "www.mvapulse.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGxCWllzYkN0VXBkbC1kMDAyd0dWZlU2d09xRVlPcHcxWWloRjdueGhZT284Vm1fU3RIX3FjUGZKUXlOUG1RS1JMamdYS1dBd1FmMDdxdmZTelp3VkNNMks2TGhPRkdIbjZBSmxWOFVfY1o1SnNuOEd2bHIyR29VSkJtME85V2c4NDF1SzEwOGdEdw?oc=5"
+   }
+  ]
  },
  {
   "id": "372a20bd16c1ae",
@@ -820,6 +851,10 @@
    {
     "publisher": "Energetica India Magazine",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd25pQWk4X3ZmWWR4R1IyeGhWcDFfQloyblByeGlzOEVUS1diWFlncVhhMTJka2tsTUNmWmM2NzItLWhMWEFOQkZqX09yTUhQdmhYTjMtVlJWUlZ6SE1reG5ST0FHLUhCZHpQSk9SdTZPXzVtNjVRZzMwbUc1T1dtdHZKZF9KRXpoZ3dqSWhCSlduQjJqUW5yNWZCc2hyaU1DSGVCdTdpZ1F3ZlVmV0VKc1pqNXJVSUgwUHdaM0RWaFpkYU0?oc=5"
+   },
+   {
+    "publisher": "www.mvapulse.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGxCWllzYkN0VXBkbC1kMDAyd0dWZlU2d09xRVlPcHcxWWloRjdueGhZT284Vm1fU3RIX3FjUGZKUXlOUG1RS1JMamdYS1dBd1FmMDdxdmZTelp3VkNNMks2TGhPRkdIbjZBSmxWOFVfY1o1SnNuOEd2bHIyR29VSkJtME85V2c4NDF1SzEwOGdEdw?oc=5"
    }
   ]
  },
@@ -5173,6 +5208,29 @@
   "category": ""
  },
  {
+  "id": "21431586f48675",
+  "title": "TMC Transformers disclosure does not establish sole approval",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVHBLR1Nja2pJTmV2RzB4cFVqNWNnSy1WZWVCQnJLYVhPdVZNVzlLaVEzZ2Y3MlJGb3FzaUZOLVV0eXlJdEhEY0FCZXhFX2RyaGJ1V3BqN0NrVmJoWGpmckdnZURnOVQ4VDMyNk9LQlFaU29ZWXNXR3hGNEJDSDZzaWQyUlc2eXNDQXdGVXBFS2RJWFBYMVV6QWdES1NxQjRWaGFMWGFHLU1MRmZ4SE9wVEVSTDlkdHhyRE5CX29vY24?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-04T05:56:37Z",
+  "first_seen": "2026-12-11T01:56:32Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "389ec7890c1a71",
   "title": "Hyosung TNC Wins $1 Billion Export Tower: Hyosung Heavy Industries Executive Kim Gets Merit Order",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOaV9yNWl5ZWtaWkx1bnFqQl8wQ0xtbk1oM3RNV200SkhQa0hlWHpHWXBLM3JMTFNESVU2RTBGSlNUSzAyeWdSWVY3STFSZHB0WXIw?oc=5",
@@ -6708,6 +6766,10 @@
    {
     "publisher": "The Impressive Times",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd01hb3VQckpGMnptT0t1Vk9zbFdPMk9BcnYtUGRpVktuRTFncjlOZ0drTW5oQ2Z0UVh0QlhMNTZFTHBYQ0xya1MzWVFYQm9zOG1IUU9TcFkxVjRGNDVJUnZfNERmT01ybVJwTVpBTlFoZkVmWXdoSzhlc09QMWV1WVVHY1FsdHNycVlIZndhRjh5S1BHdUZ3R2Nn?oc=5"
+   },
+   {
+    "publisher": "NewsIP",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ed1BqU1Bac0kyVEdDeFhhaTJGNy1HWHpydVQ0SnMtWmowSVNNR0Rad1JOdVR5TjNVeVp6Zlh0aV9sVGlfNWU2YlIwbWR0Z2gwVmVPT3R3?oc=5"
    }
   ]
  },
@@ -9126,6 +9188,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ea9c932684dd2c",
+  "title": "Bajel Projects Secures Rs. 17 bn in Transmission and EPC Orders",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUzBfeS1NZmJ3dlB2bGwxV0dDVXNwaTNmSXdYRlM4aE0ySGFCdHVQTmdPQ29pbmpNMGtMTkVzZVlPUFhra0lJcE0zdzE4VzllOEl6dGFyV3Z1aHlxYmhNdGRFNXItellSUEQ1bkdGNmxucFU4NVBzRjFaeFdaY2Q1dXQ3NmgySDNPeGdNa1BSVlFWOUJjNkJRdHZUcmg3azgzOHVYZ19WRG9seDRIS1BqcjllU3lHQjYxRS1lc1NkVnRUMmVoeHJMM2Q4Mm1fQVM5Mnp4SnFnOVIxemtFYnJRS2pKNUNDaVE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Construction World",
+  "published": "2026-11-09T08:00:00Z",
+  "first_seen": "2026-12-11T01:56:32Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1700.0,
   "category": ""
  },
  {
