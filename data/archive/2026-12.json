@@ -62,6 +62,211 @@
   ]
  },
  {
+  "id": "937d24aa4d4957",
+  "title": "JSW Energy Limited – Schedule of meet",
+  "url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_11122026190630_LettertoBSENSEInstitutionalInvestorsMeeting11122026sd.pdf",
+  "summary": "Schedule of meet",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-11T13:36:44Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7e7e28e96bd3f0",
+  "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=POWERGRID",
+  "summary": "Relationship of acquirer with the listed entity: Listed Entity (self); Name of the target entity: India-Nepal Cross Border Transmission Company Limited; Turnover of target entity: 0; Profit after tax of target entity: 0; Net worth of target entity: 0; Industry to which the entity being acquired belongs: Power Transmission; Objects and impact of acquisition including but not limited to disclosure o",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-11T13:21:09Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2660_WebXMLFile_20261211_185109078.xml",
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the target entity",
+    "India-Nepal Cross Border Transmission Company Limited"
+   ],
+   [
+    "Turnover of target entity",
+    "0"
+   ],
+   [
+    "Profit after tax of target entity",
+    "0"
+   ],
+   [
+    "Net worth of target entity",
+    "0"
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Power Transmission"
+   ],
+   [
+    "Objects and impact of acquisition including but not limited to disclosure of reasons for acquisition of target entity if its business is outside the main line of business of the listed entity",
+    "The object of formation of the Company is implementation of Indian Portion of 400 kV D/C Inaruwa (Nepal) – New Purnea (India) and 400 kV D/C Lamki (Dododhara) (Nepal) - Bareilly (India) Transmission interconnections between India and Nepal."
+   ],
+   [
+    "Nature of consideration for acquisition event",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "id": "6de245419f098a",
+  "title": "Kalpataru Limited – Update on acquisition of shares of Agile Real Estate Private Limited and Agile Real Estate Dev Private Limited, step down Subsidiaries of the Company, by Kalpataru Properties Limited, a Wholly Owned S",
+  "url": "https://nsearchives.nseindia.in/corporate/ravi_sah_11122026182757_Reg_30_disclosure_-_Purchase_of_shares_of_AREPL_and_AREDPL_by_KPL.pdf",
+  "summary": "Update on acquisition of shares of Agile Real Estate Private Limited and Agile Real Estate Dev Private Limited, step down Subsidiaries of the Company, by Kalpataru Properties Limited, a Wholly Owned Subsidiary of the Company",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-11T12:58:58Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kalpataru"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e43cc6921b32ed",
+  "title": "Core4 Engineers Receives ₹34.41 Crore KPTCL Transformer Orders",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTl4OU1LYWRvRFFPMUtsYTJpWlBXX1BNV0hBNUpoSEtJaUMzRzIzUGlFdmZCQUZSVkFuRV9jYmw5c0tWSFB4ZVh0LWxKU0RiZjdJSXlIU2hNcGx3VkNLZExDZEU2NUd2dUFnVWpuUUpFT2pFTUFYYm9CRmFUVkxYRGc0QThYdDNEczdZVk8zUXd1emZkemVSSVloQ2ktOUJYWFZwOHln?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-11T12:54:15Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 34.41,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEF1VlJfVUh6Vm1sRWlrN3ZoSzMxTW1LOHFzR1lRMnVsUEFMOENXQWhjc2VlT1d1TkdUMlZtc1ltLVBXU3RWTWk2WkJRUERyUVNFNXlpcTRHTk11c1Z1WXR4MWZjYWluRjNhLTRjU0o2T1NvRUxjenNMRTZ6elNxZ1VVanBzMzdWdXNhMzBwWWJxMGpBZ1VXbzdMcUNGaGdRX0UtR2NyRmxZcmc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2efae09264ac1f",
+  "title": "BHEL Signs ₹2,000–2,500 Crore Dangote Deal, Nine Turbines For Nigeria & Ethiopia Fertiliser Projects",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0dHY1c5RDk4X2I4Q1lrbTBFV0dBWFFEbzJYbmtaVnVHMU9QVzZpOTRULXhrWGtBXzJwZk1uNXhDLXV6cC1SZm0xX24wb1dlZUJWWFVuMDVwa2djZUxLZzFHZFluZFkzTW5SQ1pudXFIcVJfZ3VFaGMza0xkelJfcWp3clRfaGh6Y1YtU1VDN1pMdmN2elV2enAzVlhDclFaWWtSYko4d2RnUl9jekFacUxEUWJPVWhnVktMUlVFdUhaZUZhQzhid0FnN09jZnPSAdQBQVVfeXFMT2FyWTAzUndPX3VfT3d3U0JSNkNIRVVVRlJZTGxlM2loTVNKeXctRHFFOTVPWGEyNHRwQ0lTcWstUm4zU2JJb3BpZUx0N2Y0OFRsMjc5bmFBYXlZeDhyd3k1TU5raVhTWlQ4RkpPYUpfTzI5U25XVno4RFJfUHA2RWo0cm43UkFyaFktNjdQZ0pXN1A1SjV0UGxHN3ZmbGN3RElvdDB2TjhXSjdzZVJDSHQ3T3JFdnZkazJ3NTVPdjIwYlJ1N1V3aUp0S2g5aHhFQWNhVkQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Free Press Journal",
+  "published": "2026-12-11T12:41:51Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2500.0,
+  "category": ""
+ },
+ {
+  "id": "0ff215b6bb3574",
+  "title": "We are building Odisha’s transmission backbone with over ₹18,000 cr investment: Bhaskar Sarma, CMD, OPTCL",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/we-are-building-odishas-transmission-backbone-with-over-18000-cr-investment-bhaskar-sarma-cmd-optcl/136654441",
+  "summary": "Sarma says the utility plans to develop three 765 kV substations and strengthen regional transmission networks over the next three to four years, while focusing on climate-resilient infrastructure, grid security and storage integration.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-11T12:01:12Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "optcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 18000.0,
+  "category": ""
+ },
+ {
   "id": "2cae65c3a92bad",
   "title": "BHEL Turbine Contract Worth Up to Rs 2,500 Crore",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX041QVBfUk5HaGRLcUZIOVdoQXNELVhyYjM5NG5QODVDZlNQV1BzQ1BjdkJuLVdJWDZJMjFGdEZDUWpqZGYyeVdKRlFRWlRrZzBYUVlNQVlQUWJaVW53QkFVX1lEbFJYQkNEbmdMTVdBMWtQUm9MUk1WSXNuenVVRGZCcV8?oc=5",
@@ -84,7 +289,37 @@
   "states": [],
   "kv": [],
   "value_cr": 2500.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2o2SkxpVHByR2F3cW1WR2NZaWRQNGFoSHNpdDJIU1RuM3NlNk1WM1NoM044Ni1Md3JHQloxblVTY1RXeEFzU2R0Zi1UR2Y0THZ3ZUs5UWRCenZUcHBOLWdQaTQwYkJMcXdLM1hpbjJyYUM1VVJRU01WNDRBMTZHZFp1RU02QnFtUTZXaVZlTmFkWlN0X0NxMW50dkNDMUlQU1JtWGtSSko2R3lpMVZMTDN4WW5PLWdmbzBlaHM4THJBUnZSbWfSAcsBQVVfeXFMTnBjb3FROTBzS3p1ZXBIeU04VmpaSGhjZGUycVMzSmluTHVjZWxicXJqMEZJTElfUTluMTd1TEVHcFhycDZRc19ZRVI3aHVuT2p1ZGxZbUN2V0VrSnJIN3Y0TDlkcHhXaVFOb0luREtrQW1keXZtWlJDZ3FabU9Lc1RQaUhTaVFVQ3VZbjNkTVZPQU1qaGFpaDBaTEhjX1ZER00tT0NrU1JNMGJLNEF1bHd1N1Z2aE9CQ3p3VlNVZmsyNEJ0SHpQalpUQkk?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTjJJTUw4U2I2Y3V5LTBIb19GeGZGVzdQRS1iSHcxcmV0MXJuY2dGYlI5X0dTSHhaNmZLcVh3WWVMOWcwQXNlOE9Vc3hDQmlFSThDNnFDNmQ2V2FHX25rZU9YX2N4ME5sazlYVk1zdGwwV2N5VW1OQWZDaFAwak9PMUFsUDduQWNRMF92dEZuNnVJQWlTUmFXMFVTbzNFLVNIbDVHRHZDVE1qSUNKY2Zpa2N3QXB6R2hVdklyNWt5ekpyeHNpN0RtS0Y0MDdWUzZ2MVZhYUR0VnRONHJ5VF9zU3BqUXZwWVZ4TXczTEZsMA?oc=5"
+   },
+   {
+    "publisher": "LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGtoc3dkSHFURVEzY3E3WHdnVFQwWjBkRWRuZHNOSXlsV0pHOHc4UlBJVi1ndVNYUjhyZUtTWWM3OEZjS0czQTd5ZGNPLXdYRFF2cmJOY1RUZjRhSmFrS1lfQW1wa1JkVWNWV1dLdmFuOUtLYjlBVVgya093RGpJdDBzM1phR3c4QzdaQnRDY2FPaDJwYnhsTjdsd1RtRV96UVYwRmltZzRKQTFoSEx0V0s0VEJHdw?oc=5"
+   },
+   {
+    "publisher": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnJBNU4ycHE1cEkwcVI3eFFEOWxvZWtBUWtneml0TlhSR2lseFJtUl81WjhSSEN6WDZjM1VIZGJtYUJNWWpFYzEwLWJUalYzLXFQQWU3SDZrX1hndnRCa0xZVWtjaFZFeDYyRmFDSS15WWZac0t5eXZBd29DcDVwVDRkMUhyOTc1MXdmdEtncXB5V09LMzF5cUdlb08xMlZBMllkSmpJc3VDZFN6Ulkw0gG0AUFVX3lxTE9HckZhTnNnaDQycTZmWTVSTkNoZlZRT2Z3MUhpa0xFUWJQN3pSd3dVdWlUc3pZbEVzM2hFY3A5Z21yWHVhRmhMakpqMlRyTjBBRzVXTkQ1V2pabF9PZ1RJUURNVVcwa3lSLTM2M2pzbDFESUREbEk2YWhPclpTQVd0OFZmM0x4Q0Itdm1WNTV5UTFzeHVoTkpYZkcxamRWRmVUZTFvTm13WDdybElQLTZNaHdHSw?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2NDdG1ISVlMbWI3NzVicmQ4SWZFc3Rqa2lYRWIxMWt6TG1pMGlwVXJNOVhXNXBDeHVkSDRBOFpGVkpHNFNyZGt3SkZMclBvLUcxU2draDhrOVRja0lVeDg1UjBKdDBVVlVNejBQcDFkX3BzTkNnNjA0dllNajE4RnhfcmpxdFZDaGRDZUR1UExCUngyRjhZNVNDS1UyVEgteFVVa1F5M2tJVl9GbDVjdlFWeHJTOERmdmRPX0pZbw?oc=5"
+   },
+   {
+    "publisher": "Asianet Newsable",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjBZV3p6RFZSanhVN0tJMWlrUUdyTHM3T2dOb0pvVXJQNVlDcUFhVEgwZjZnUlB0ME8xSWJaRjhpTkE3QmQ4WEZnaFpYaWNkbHFoQzhReXJLaHJocXdnUVV3anNNNzkwQnNWQ3pUVER4eXEyRmY1VzF5VlBPcGctbVBTRlY2cDRVZEpkODUxMUJQY2s4amhQUjZoOXRueHplQTZGNkRjbWdIaV9KY212bXdLWG9SZ1ZReXoycnFvcExoQ2JKLUNR0gHMAUFVX3lxTE9vTW44LUU4YVEtWUdYbjBGY0RHTTU3RWw1elVHMmtqSzYzU1VVUXU2Z05KOFQwbGxGU1RhU3J1WkxiVGhHeUVrRVhSbC1OcXVEczZWYmV2YjROS3VBQkhseWpSdWhNWDBSVU12UzgtcDBZZUEyWHJUWWhUeFB4UWxCZF9rNXg3MWpDTlZQZlBvNFZ5Mm1HVDFZNlJZMHEySUFhVmNBUElTUThpUHNXemtUTWR5U25HdkVtSU93amhwVHVzTkt0UjN5WUxSaQ?oc=5"
+   },
+   {
+    "publisher": "The Tribune",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckYxYWgzQW9lT3pISWU5czN4N09kdDdJVW1JRjRaM0hBbFBGcmVqRnVsU2dkaTI5Y05qSGgtWWthNnQxWmVMZ0tWV3BtZTIyeXNRYWpnR29rc1cyVWNCZ0F3TEtlTWFVYjRmY3gtQlNVR2lVMFNqVFpQaW9UMk9mUncxMm5tLUdNcno2NFBfX3pZRFlIM1B6ZGttYkZhRWYwNnpnYmhNZzYwS1d3cUlHdXhkQWpGc0w0bld5dHlrUUozU0hxTVHSAcYBQVVfeXFMTnJGMWFoM0FvZU96SEllOXMzeDdPZHQ3SVVtSUY0WjNIQWxQRnJlakZ1bFNnZGkyOWNOakhoLVlrYTZ0MVplTGdLVldwbWUyMnlzUWFqZ0dva3NXMlVjQmdBd0xLZU1hVWI0ZmN4LUJTVUdpVTBTalRaUGlvVDJPZlJ3MTJubS1HTXJ6NjRQX196WURZSDNQemRrbWJGYUVmMDZ6Z2JoTWc2MEtXd3FJR3V4ZEFqRnNMNG5XeXR5a1FKM1NIcU1R?oc=5"
+   }
+  ]
  },
  {
   "id": "d48c32d2c17490",
@@ -110,6 +345,41 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "49ac8499871540",
+  "title": "BHEL signs contract with Dangote Projects Free Zone Enterprise | EquityBulls",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9JSWxQd3c3d01XVzRqSXFxMElFM2FPTm9iSWtLeTJsSFk0M3hhb0FPMVhyN1pldXZHQzNB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Howl.Link",
+  "published": "2026-12-11T10:56:00Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXhmWFBUOXFOUy1yTERQOHhua080MzdnTnJtSFluLVl3N1hfcHByVGoxSW1rc0hGdUpWdUFqeUpXcExYaUVKQnFrQVNTd3JKVWkzdW4tWUtteFdjSXR6TGhCQ3hJNlVhaklsTC02MUphWHBZTnVBcVFZVENGVWIzMUtZbmdUMEJCVGtGNF9iSjloQVJ1X3VmeXR6SjJhMEtlb3AwdW4yQkhuM3Zydk8teEx0RkE3V0VoYm1vV05yVG8zOFRESndIYURoSnI3QTZRd3V1RmdnR0Ftbk1hVFprdFd3?oc=5"
+   },
+   {
+    "publisher": "PSU Connect News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm9uemFOeFFLVURGWGtmZVBTdzJ1R1FNbXBwYzZndUoxWk1qMU0xLV9IRjhSQVdUWGdlVTBXbGlDQ3ZuZkVOQ0N3VVZNQm95VnA2R2dGN28wYnRwalBWTHl5WEdfWjlPanlYTHJIbjhpSWFYbmxaMVBGdmFVNkdNamgwYjVHM0NfckdPVFViOVdLY0t6ZVZSLTVUbFdjdw?oc=5"
+   }
+  ]
  },
  {
   "id": "64d58699eafbde",
@@ -269,6 +539,14 @@
    {
     "publisher": "PSU Connect News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamhGaGZIRmJXTmRXcHZsdVVGWDk4czlYMHVFdkFzRXFuT01fY1FZTWhFVmRIWTNTcjRHNVBJcWJWZ2tPQ1ljTENKeThGRGhCNUlPVmpiamo2Qkt6bTRKYm5qaGRHdUFuaC1QaExOT1RfN3ZMTDJLUUFTaVZydHZHSzNuSVhJSnVPSk8tYmRYMlIzaExsQXNyMTJB?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE51ZFdtZTE5NktBRTYwUHpXLTd1ZmRJaWlSU1VuN0J0V2QwWmtBTDg5LUtFZ05ZS1R1ZDZ3?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzlwSmZEclQ4NGR5YTVsYUJtTkswSFk0YWFJQ3pFLVdNazh5R01Zd0E3cWtTYk5KRVFlZG5mYmZnU0dNb2JqbDIyUG50WUdCQnFERWE5eFJaUnpFQlZqX2lDX19jSWtIMVNEY0IycUw5aW0ydmNFckJDTUE4bWZJZEZ0VHV6OHpkdGI4MDdaZERienFTRGxIaUtzXzNGR01WYWQ0YzBUekF3Ym9WZDBwbW5MNEcwS3dxNXVn?oc=5"
    }
   ]
  },
@@ -341,6 +619,10 @@
    {
     "publisher": "PSU Connect News",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUt1RmFQVEZESlBSTEJEamREVlVRNHl1V3Z4eFlzOGxaYnNNT2lRcklfdmU1ejg3RHRSNl94LVJiRnBGalY3UjlNNncyanpCZ2t3aVdqZXN2NEpTZnJETU4wMWd6YkNJWl9jTjZUTExsUmszWHJjVXhhc1J6YzFuNWphWmxZU3lXYXRNb2pwNWwwSjl4Zmc?oc=5"
+   },
+   {
+    "publisher": "Indian PSU",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zLW1lZWRXaXRWWlNBNHpFaE5TbnhXTjlPWWJMeTRQRXpfbGNVbzBjWWJGYlpIeXRyZUhtWGJlb3BMX3dIZ05Pem5OVzlXZEpXRHF1X3daOS0zSzNPc3lnN3JmaENWbFVnUF9uODBlT09ISmhnM0JjOE5qaElxVXc?oc=5"
    }
   ]
  },
@@ -1765,6 +2047,14 @@
    {
     "publisher": "Mercom India",
     "url": "https://www.mercomindia.com/cerc-grants-relief-to-36-3-mw-wind-project-delayed-by-theft-vandalism"
+   },
+   {
+    "publisher": "Saur Energy",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjM3YnlwUnd6Qm9GdDNXUGdydFFMbnkwTk5vZUZxdVQ2S0V1bUhCTUFnYkQ5THhaa05VcWp5V01TSHd3MzFXNzZWRVVBSFAycm5DZWtocnJ4aUxrcWhlcnpneXFXT0dzSG5CQ3g4WGoyeDBidl9KRk9CZkhSdW1CZ2pKYnZEajQ0elN2Y0x3V0pFZWFfY1pmaHM1bU8xZ3RmcmtTcXBOWjN2SVhBSFBuOVo1RzNZMXoxQ2hrZUVUak9hZFpVVmpoYnJoMnJ3SkE0T0pnRg?oc=5"
+   },
+   {
+    "publisher": "https://www.mvapulse.com/",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkVxTU1Yem0zSGZTRkk2Z25ROFZQcW01aUZzRGVtbWlnSzlmLV9qejFjeTl0QnlQWkJjeVdmczJqTDBmUFQzZmtCd1NWdWkzdlNmZUlZSU9MRng1RnZTLWFLWjZYRkg1alh1MXJWT3ZNSkNNTld4bW04Um5FbXZ1WHdkcXMwQ2p5R0Mw?oc=5"
    }
   ]
  },
@@ -4438,6 +4728,10 @@
    {
     "publisher": "RECPDCL (TBCB bids)",
     "url": "https://www.recpdcl.in/assets/data/pdf/QualifiedBiddersBikanerComplex_09122026.pdf"
+   },
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_BikanerVPartD.pdf"
    }
   ]
  },
@@ -5198,7 +5492,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Stocktwits",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yYTZ0akdETmJfUWFmQVoydVl5d3Zvc09wREtxTXJRSzVSR2lSOXhCdWt2Ty0zV1A3ZE5GS3gyNGpLYXd4ZVZGeTFacXVXMkE?oc=5"
+   }
+  ]
  },
  {
   "id": "aa7112b980186a",
@@ -8382,6 +8682,31 @@
   "tab": "news",
   "companies": [
    "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "018ad67bb7de4d",
+  "title": "Hyosung Targets AI Data Centers, Eco-Friendly Textiles",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOXzVHZ3lCZmg4aXgtT2t2cnhyM1VscGc1R3l5TnFRRWJvOHUzaFpsalRZWUtYellOWWctYVoyQ0tELV9wQmZaNlhVaFY2akNaaUEtUzE5NXktNy1oWVhDM0lrM1NjcmNfOXg5akhYeUF5ZkpBa0FTNXIxVWl2MjhidWJtM01ZRkls?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "조선일보",
+  "published": "2026-11-30T08:00:00Z",
+  "first_seen": "2026-12-11T13:55:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
   ],
   "segments": [
    "transformer"
