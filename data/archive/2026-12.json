@@ -23,6 +23,31 @@
   "category": ""
  },
  {
+  "id": "7a9334e07d694b",
+  "title": "LIC raises stake in Tata Power to over 7% from 5%",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1F4SnA3Q0FjS2hlMXk3d2paY0FZZFlldXc2VEo4UmVDdV9WSmxqM1hCVXNBQXZTeEZEY3ZHWUF1TlBqNG1nSFNaYVdlQWpzSVNoalpnUFJBLTJQTTNEV1c2NjY2YUcyNVBxRDVIRUxPcFFVdGRrVnVnRnJsNGF1STh1TTczajlGbkZjaXZUeDVfaWNCX1I0UG9XdXhfSHJLckpWQ3hJbkpZencyNnRWT21n0gG3AUFVX3lxTE04X2NkWkR2a3U2OHFYNElzZEhQVWhIWFVMS0hEeUFUdEszYUxHMlgxb0RRcVZsc2U5aGhtODl0RTNKQ1pBVkJBZV9MUlhLSk12S0RMTHVDbEpnb3VhTEFudExGaFJEZ1MwZ25qMTdWaWNYX3l6OXFSZ0hCZldZVDkyd0R3aUsxZEl1TjZxQm1lOExrVFVtM01nOFNyazI0ODZjeUhLVkpuN0ZyRjhlZjlTbTFsWkVDRQ?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-11T15:11:32Z",
+  "first_seen": "2026-12-11T17:46:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "687387ed2f6710",
   "title": "RECPDCL Tenders Transmission System for Renewable Energy in Andhra Pradesh",
   "url": "https://www.mercomindia.com/recpdcl-tenders-transmission-system-for-renewable-energy-in-andhra-pradesh",
@@ -493,6 +518,27 @@
   "pdf_found": true
  },
  {
+  "id": "fd27bccb968e27",
+  "title": "India’s grid plan envisages ₹9.15 lakh crore through FY32",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTBQaDRzZUFnU2xjLVFFNDdWZndDWXlBLVRfUDl1RE5RTkxOd0dITVdNVUR2QnlkbUJ1Y3lWUXBHM0xuRHJpNF9ldUlkSGRCMXFrcDBiTmxvM3FuRmhGQW5ZSHQxdXVyRUlGWTZhcmZWWnRiUnRFaUsxRExVdGJIbWRsTm5TdTBuNHFGVkwwMzZobDVOVG1QU2tRbjVHbldoajl6MDczTjZpU2FpVEFRcC1B?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-11T10:13:51Z",
+  "first_seen": "2026-12-11T17:46:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.09,
+  "category": ""
+ },
+ {
   "id": "b9db0cce92eaba",
   "title": "Bharat Heavy Electricals Limited – Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
   "url": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf",
@@ -561,6 +607,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaDlJS1ZYOU1kbWNJbnVTLTFldFJDbWdGRUF4WHpsQTEyejl0ZmVaWW83NnNnVXp1SHlVRWt3bjRzU1d1UXE0bzF6ZHVIVnNvVkU4UXYyZ3NWeHBYdjljZzdRaG1TSXBQNlZuSkZoYVdrbC05dlExZGRtc0lkT284VXFjMXROX2RXZDdFVmxGVVBwVTI2YXZDN0lsbHRiM1ZtS09YWWZJbGtoYmgwTUw3YzhaX09nSVQ5TlM4OUh5TmJ2c2Q2UFlVRmNZYWhwbERZaFgw0gHYAUFVX3lxTE1CbG1JZnlFYzhzUzdwWjVraDI3MVI5Z2ZQTjRFSUNXSnFyOW9tNG1USExfcV9FcHc3S2lmdGlmSXFUaERKUlNPdjBGRnRYNlpQTjNPblJSWGZ4M0hPNmV2V1J3ZUdKNVRjQUZVYmJ6elU2NlJzMHBqLWw0MUFVLVd1UGVGd3ltVzljQlc1c0YtNHFEQjBudExnR2h6Zkd4N2pwT052dFhVYzlJQmN1S1pQMjA2aVVDWEZ1cU02YzUxM2E5MXg3anFVc3FPZ0lDbUpSNXRIcUlGYQ?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEZEQ21ZYlhfQmx5Y3ppMG0wYTJCSmp6U3lLYnYzU1E5akYxb1lkR3FKallhWlRWbmliaGh2UGxDN0VhXzNnTmk2dmNQOEZGZklFQ1hLaGhtS21TR0JoSVphVGltRnUzdkoxU1JwODU1anhVVG1tV09waXN2VmRwNmZaNkZsYUxNRk1scUZyVEtLemdfYXpHQm8wanFicTI4aFRfNzlvcjBTazg5R0VQYjlabWN4VE3SAbwBQVVfeXFMUE1XTUdSX1hmY29DTmtjRzNpZDNhb0lkbjRuMGdHU09waHVHOWI5VW8yRTdtS1Z5dVlPZEtUQzFMTjlfN0R2M01wemJCTTBFYjFLQkhUQ3ZaRjVNbDRtSk14SENMd3lNOWlscEd3TGh3UGU2S1ZOOG1FSUkxR1V6MGFlOXh3S0ljcjZLLVlqaWNFaWJjM0NvME5lY2NMSmdzbVA0c2FBU1BQY1lDWHMwWlJVN09jMVpHYnFBcEU?oc=5"
    }
   ]
  },
@@ -637,6 +687,10 @@
    {
     "publisher": "Indian PSU",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zLW1lZWRXaXRWWlNBNHpFaE5TbnhXTjlPWWJMeTRQRXpfbGNVbzBjWWJGYlpIeXRyZUhtWGJlb3BMX3dIZ05Pem5OVzlXZEpXRHF1X3daOS0zSzNPc3lnN3JmaENWbFVnUF9uODBlT09ISmhnM0JjOE5qaElxVXc?oc=5"
+   },
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM09NQ3F4WVpYQXVqVmhfcUJZTzZUdldPUy1PR0p1a3ppNEUxbjRVdWwybHBOOWp0SnM1bGtmdEhrQmtTSFVwT1BaTW1HYVUzQTZSYW9oN1UwTm9xQ0dYem45MS01U0czS2llaTkwaXkwc2Fzdl9BdGFFOXRQdFR3VFh4aHpKdDl5WjQ0NUJOVXhMeTFuTkh5dGtnS1NpUW5JUGVTUFVWZm_SAbYBQVVfeXFMTmphZ3pEUWtYU1hONXZOUUpfY0xYdHhZam42ZEVDMzFUbzBNTnl1SEF5UThVMl9xZzE0dTQ1NEhRc3E1S0VEWExhNVk0ZUc0ZWp2dTE0R2phNk50S3VPWkpJcGhfd0FvT05LMWlKNnI1bzRIbHRmLVBGWVV0SkdFY2c0Y2RLLTg0eFpxcjZJRWtkSlVhaFUtNkJqeFllT0dzQVhzU0dhQU1wNnJITzE2RTRaQVVMS3c?oc=5"
    }
   ]
  },
@@ -789,6 +843,10 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2p6aFUxcmR4U3J6MUdTSmp2TmVmUmo5akhaV2JPRlFuQ3ZSTGFiSjlqV0xleFVkM0tnSXktNzBQVHZvSWNVY1JZYkRfbkUyU2FCOTZfR21aYnJCcnVVZWhIM1g5blNwNHM1dEhZT29wYjBkTXVaTG50T1IyQjhrdEpGb3Jld0R6THNVNHhNbExna1ctWUp3WGNLR05QbFE?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb21FM19icmp2aXRWQ01UcnBnQVZuMXVocjBUbV9IRy1aUDVHMnBJTDNmV2picl9iS18yN3VMcEwyZkpZaFlicS1zNEdGZ0hJdktBanBuX1RlYVV4MGlmazlBdmNTWW5xZWJRTzlaa2F5X29DX3hIZkhZdlpOLTZ4X0dDRFJjekpSRmt3UHFxeW50TzdnSHZHeGNsaFlScVh5bVdHT0Z6eEc4SUxOYm9tM1NrTGV6MDljVzU5Q0hUOUZGUlU?oc=5"
    }
   ]
  },
