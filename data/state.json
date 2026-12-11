@@ -6,7 +6,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 1.2
   },
@@ -16,9 +16,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 4.2,
+   "seconds": 4.5,
    "last_error": "2026-12-10T21:33:19Z"
   },
   "ctuil-home": {
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.3
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -40,7 +40,7 @@
    "seconds": 0.9,
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z"
+   "last_ok": "2026-12-11T03:53:58Z"
   },
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
@@ -48,41 +48,41 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 184,
+   "fetched": 200,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.7
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 31,
+   "fetched": 32,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 2.6,
+   "seconds": 2.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "new": 1,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-orders": {
@@ -91,7 +91,7 @@
    "status": "ok",
    "fetched": 67,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -102,7 +102,7 @@
    "status": "ok",
    "fetched": 34,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -111,9 +111,9 @@
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 17,
+   "fetched": 18,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -124,7 +124,7 @@
    "status": "ok",
    "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -135,7 +135,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -144,9 +144,9 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 471,
+   "fetched": 474,
    "new": 2,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 35.4
   },
@@ -156,7 +156,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 0.1
   },
@@ -166,7 +166,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
    "seconds": 0.2
   },
@@ -176,9 +176,9 @@
    "status": "ok",
    "fetched": 9,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-mop": {
@@ -187,10 +187,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-09T12:21:56Z",
-   "seconds": 3.2,
+   "seconds": 3.4,
    "fetched": 50,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z"
+   "last_ok": "2026-12-11T03:53:58Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -198,9 +198,9 @@
    "status": "ok",
    "fetched": 16,
    "new": 0,
-   "last_ok": "2026-12-11T01:56:32Z",
+   "last_ok": "2026-12-11T03:53:58Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.3,
    "last_error": "2026-12-09T12:21:56Z"
   }
  },
@@ -1790,5 +1790,5 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=646": "2026-12-09T11:00:52Z"
   }
  },
- "last_run": "2026-12-11T01:56:32Z"
+ "last_run": "2026-12-11T03:53:58Z"
 }

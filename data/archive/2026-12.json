@@ -1,5 +1,55 @@
 [
  {
+  "id": "5a0a41592597fe",
+  "title": "Polycab vs Finolex vs KEI: Which Cable Stock Is the Better Buy Now?",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUW03c2RpbEstc2hYc0dTSUVJQ01ZZ0RmNGk4cUFXR2FzN3MxM04xXzJXbUlGTVlSR0xlSy0xRlNWTkYzOGp0eEVQWElTcFNnT3lLWEJETmMwazd1OTJVRHFhcHpnUFBQeVo1c2tIR2oxQlRQal9kSk52cXZzeEY1NlNCZFc2aEFTelVjcE1pUmtSd1VSNFNRakNHWjI2bl9kVkxyOU9DRF9KMXh5dnRCM1BB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Trade Brains",
+  "published": "2026-12-11T03:38:43Z",
+  "first_seen": "2026-12-11T03:53:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "eafaee0c85dcb3",
+  "title": "IMIP develops 220 kV transmission infrastructure",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeE82RlctQWdFUEd1UVBkNnlQdzE2Tm9LZkQzM0xUUHNmekpmbEdET0Z3TEpabUc5M1ZucEZNT0E0bUFKYlFxbVBUNm5lbWVCZktrTEZGSmdUMWhjaUZyWGI1Z2hOT2JSaENFZTRDeFVXTEhnbzQwU3RWNmhPRTBSNVNrMV9BTWdlU1cyWUlIbU5uZw?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "megaproject.com",
+  "published": "2026-12-11T02:43:13Z",
+  "first_seen": "2026-12-11T03:53:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3703cca2cd8cd4",
   "title": "Polycab stock: Jefferies gives Buy call, sets Rs 11,040 target",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaFpfYXplVWtrUTdLaUN6Mmw3VXRZNkxjVUJQd2N0Q19ENnR3eE52bzI1WGloaHhTems0ZzJFTVRQNzRNdEFvMm1aLTBVU29mVEF5YWlzdGpTdGNhYTJBYkZVY2lOTy1iWUtKcVVWbG56QkNKRW05UnVtRVBORXpzRXhmd3R6MUhYaE1vNElVN2V2SndrRDRwZjZPbHBXTGVzbHRNZjhWdFpUQ0pDR3BUMW5aemtSd1F6a2FJ?oc=5",
@@ -739,6 +789,31 @@
   "tab": "news",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "59803d41d653a6",
+  "title": "Data Patterns, BHEL and Other Nifty 500 Defence Stocks Trading Above Their 200-Day EMA",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObERFSFprMlBPZTRVSnlhbmJmclAydmZWbkRlVDNHSmxPRENNTlFiMmhmckJnWkVyRzB3WTdxaHpmUjZzaTBSQ25iSXNJQ1ZSMnpZZUcyckFvaEFMYkp3OW1saU5GSjNsdG5LU29MbTl0MVZub3hfVUhvYy1UUHhtZUdpUmJfbDRmeHduU1BXQ0ZncGlVS3lhTnNJOF9FY01CY3lJbURtajROUF9XSXktcHE3QlJvVjNuLU56Z3ZlckdIbmstbVNIaDJuZms?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Trade Brains",
+  "published": "2026-12-10T09:00:37Z",
+  "first_seen": "2026-12-11T03:53:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
@@ -8432,6 +8507,10 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRTNUbkxJcmd6VHFWTjVVNURyS2R4TG5pNXFzMl9rT1pYakNvMFg4REl4ekNsaXpjdnA2LW4xSV8zTDQ3dFVCcGs5TXBTckcycHlTMlNoYUhvUWxrRUFYLUdOZlpQZkNYbTNGYk1VNzZCbWdJME8zc2NZSWdJRDlUeVhnQVktWkpCMGl4Nm9kdkVfaHk2ZjV6UTZMd2xnTjFfdnItZ2JTVjZ1UnpBb2JDZzlUdTFTLXo1VVduVE05SXRib2RvMU90OTFaQ19ORDg?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRml2MUNwSEdZUG5SdnF2RU8yendVb2hHSV9NbTRBR2Rqd00taUJFUEgxOTQ1bmZUc19yOU9Cbjl0U1N6aExRTTdOeVNUVjlIV0JmRXhiSGhmTUhxOHEzTXdQeWtjcjBmaE1FNkJQcjU3MGd0alV0cU43d3loRVZ2ajVFbzVZWWJiaHVhWVRZbGdGWXMxVUUyTjNSWjhOQ2F4ZktPdlRMWDhhY0w2VEhNR1lVczU1Z1FKSUx1aEl3?oc=5"
    }
   ]
  },
