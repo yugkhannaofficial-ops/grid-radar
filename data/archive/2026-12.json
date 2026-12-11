@@ -1,5 +1,38 @@
 [
  {
+  "id": "687387ed2f6710",
+  "title": "RECPDCL Tenders Transmission System for Renewable Energy in Andhra Pradesh",
+  "url": "https://www.mercomindia.com/recpdcl-tenders-transmission-system-for-renewable-energy-in-andhra-pradesh",
+  "summary": "REC Power Development and Consultancy (RECPDCL) has invited bids to establish an additional interstate transmission system (ISTS) to facilitate renewable energy connectivity at the Krishnagiri pooling station in Andhra Pradesh under the Phase I transmission program.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-11T14:10:20Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "recpdcl"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Andhra Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "64d58699eafbde",
   "title": "India’s Solar Open Access Growth Remains Dominated by a Few States",
   "url": "https://www.mercomindia.com/indias-solar-open-access-growth-remains-dominated-by-a-few-states",
@@ -19,6 +52,175 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "49dbb8d6cb23b1",
+  "title": "BHEL wins Rs 2250 crore work order from Dangote for Gas Turbine Generators",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS29mRGg1M1k1X1RTZWVpUm9aUFJjNlRVVW1MQ19sVENmNFB3ZjlPRjdJWmFPaEZ0dE1vR1k3SmFlOExqcnRJZUtrZF84czBNUldOTzdZNjFEWWUyQWlxbWktZ3hWaVozSlJTR1JGcVVaS3diZ1hTR0hNd1duWUJGVDFUV3FXdEtITjhjXzMyVllqT2V0Y24wb0xmLXFHOVc5emFGcXpUOS1Yd2dfUUx5VEtlMGFpVUdmVjZsNVduaw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-11T10:00:42Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2250.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Connect News",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm9uemFOeFFLVURGWGtmZVBTdzJ1R1FNbXBwYzZndUoxWk1qMU0xLV9IRjhSQVdUWGdlVTBXbGlDQ3ZuZkVOQ0N3VVZNQm95VnA2R2dGN28wYnRwalBWTHl5WEdfWjlPanlYTHJIbjhpSWFYbmxaMVBGdmFVNkdNamgwYjVHM0NfckdPVFViOVdLY0t6ZVZSLTVUbFdjdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "a6770735789f18",
+  "title": "Bharat Heavy Electricals Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/BHEL_11122026152149_order-io-nigeria11122026.pdf",
+  "summary": "Name of the entity awarding the orders or contracts: Dangote Projects Free Zone Enterprise (DPFZE), Nigeria; Leior cinor registration number of the counterparty: RC No: NEPZA FORM RCI/0858; Name of the country in which counterparty is exists: Nigeria; Amount of the orders or contracts: 0; Significant terms and conditions of orders or contracts is awarded: Contract Agreement signed on 11th December",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-11T09:54:13Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2500.0,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_1252_WebXMLFile_20261211_152412906.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Dangote Projects Free Zone Enterprise (DPFZE), Nigeria"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "RC No: NEPZA FORM RCI/0858"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "Nigeria"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "0"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "Contract Agreement signed on 11th December 2026 for Design, Manufacture, Supply and Supervision of Erection & Commissioning of 9 Nos. Gas Turbine Generator Package for Dangote Projects Free Zone Enterprise (DPFZE), Nigeria for their Fertilizer Plants in Nigeria & Ethiopia."
+   ],
+   [
+    "Nature of orders or contracts",
+    "Design, Manufacture, Supply up to Mumbai Port, Supervision of Erection & Commissioning and Performance Guarantee test of 9 Nos. Gas Turbine Generator Package excluding civil works."
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "INR 2000 - 2500 Crores"
+   ]
+  ]
+ },
+ {
+  "id": "02de6c48075f04",
+  "title": "Bharat Heavy Electricals Limited – Bagging/Receiving of orders/contracts",
+  "url": "https://nsearchives.nseindia.in/corporate/BHEL_11122026152149_order-io-nigeria11122026.pdf",
+  "summary": "Bagging/Receiving of orders/contracts",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-11T09:52:03Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a7147c4309f4e9",
+  "title": "Bharat Heavy Electricals Wins Nine-Turbine Nigeria Contract",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUxJOXJOaElPY0x2WHZNQVdabFpCb2VBWFB5S2t3SEpyUUtBdF85S3diWjFmQmtVVlZNMWFpdm53el9ZcGw0RmxiLVNqNFBFMldkLTRsdzNNeDNJOXlYRUZnMTVQZkNIWnZDYzRSZjVnTG1YNzhHSzhNOGJ2dEVjSVdvTVVUSTY1cVhGN1BVb2VvT3Z3ODd4WGg3eTc0MzBQSHRRQw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-11T09:49:58Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "46aedd073a0221",
+  "title": "Powergrid to build transmission scheme for 7.5 GW Leh renewables",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0s4TzRUcGk4andpNlE0ekxqV3RvZEZTZlRjVDZ1Y3FfSDZHbU4xVlFMeVZpNzdFZ2J2MUFFNlowRWRzc2tyZXd4bDAxSVA5azlvTy1lQXBlSjdma3RBQjY1Nm0xOW1OanFOdURNR2JUM3FPNTBHR2JnUFp2M3lLVU5GT2NBUmh6dk5UZnB6bUhpMHd5aUZ3MjZIejI1eTBOWHVpUFRIZ2xzUlBSNXU1aE5rc1oxYWc?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "PropNewsTime",
+  "published": "2026-12-11T09:45:02Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemxCR01YYk1zd3Z4Nmtnam4yMVdKazRNdzVkTWc4Ym9xNFZscmJUWVZLY1N6bmwyczdVMUtIcjF5cjZ3WXdGRmJOVVgwQlhtTUNJV3ZiMC1ERnBVVm44ZmFnNXlTZUdEbWdMMkJWLTVvSHFMb2dreVdqelV1N0tGTDF5MWhrMkJNOGFUbExIcEsybnp0cG1rNDV6V2RkOXNFRXNmLWdfWDBWSmJBcm1xM1VaNNIBuAFBVV95cUxQeTg0ZlZKZUJkNFpidEhHMnVIUXRhYlJqQ2VLaDM4TV8taXhwQmlsTFFWOVJacUlyVFcwcXlGTGx6NXUyRzE5bGgzYm5DbE8ySXV0enRRMTdfZXhiX0dnNmo0LVRCTDV1R0dlU2xOSXE4UmdRbDV4WHVvaktTRTFYSWhIVzdhNlh0Z3M2SVgwVGU0SWVRLUJyTEtuVzBvMTQ5cWZKdFBVcjloQ3ByWEhUbUI3TUg0UlZl?oc=5"
+   }
+  ]
  },
  {
   "id": "8f9eb015b4dc06",
@@ -45,7 +247,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "83aade1c0ab69f",
@@ -342,6 +545,10 @@
    {
     "publisher": "www.mvapulse.com",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGxCWllzYkN0VXBkbC1kMDAyd0dWZlU2d09xRVlPcHcxWWloRjdueGhZT284Vm1fU3RIX3FjUGZKUXlOUG1RS1JMamdYS1dBd1FmMDdxdmZTelp3VkNNMks2TGhPRkdIbjZBSmxWOFVfY1o1SnNuOEd2bHIyR29VSkJtME85V2c4NDF1SzEwOGdEdw?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zRTlWT3hjRFVBRXhFcGVjaHYwLS0tMmdrd0VYenhFRWYwWXBaYUUzd2F2SS1SSkJyQWFiQ0RBZEhCbFNDMEgyWmdmalE1V3ppZW5PV1Nka0ZDelJFNVp2VHVlUFdEMXFEOHZhTDVHd3laN2pkVnpTQ013?oc=5"
    }
   ]
  },
@@ -994,6 +1201,31 @@
   "category": ""
  },
  {
+  "id": "c74eb51d6f3d34",
+  "title": "Siemens Energy shares: Breakout signals upside; analysts set strong upside; price targets",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMTNleWdxMDV5MlRuWUZjYm1uakE4Nm5BSFJkOWE5OXJicEpWSVBaZ1YtUGpab2VMMGU5NFVoVHFFejEzaTljdXp0WTN1TWQySkpxOHJOZ2tKTXNLV0V6bmdBd1pBcUZuNWtCSlR1aFdNM0lTcnBXY2pTZ0lhdXNaOXhFTWdFaEZYLXBDWDdFQzl3V1dxTzlNWm5pZ2lnZ2xvOV9TMHV0MkZpQ01wSUxYRTZPR0I2SnFNNExMTE1UdExvaGp6MUpOUGRPc2U3dmhlaER2WFFzNmVPVXdyWElRTGpubXNlWWxPZEw0Nk9qeklqSEhTT1VpanJoal8teWl2Zktz0gGIAkFVX3lxTE0yYXd5YjBmV0UtUFE1NHlvTnVCSmJuQmVRV3NzREdpa1VVaXFZcmV0RmtsaUVMYU9QSkwxWS15bWxubDhmTVZJZXpRaGUwN09Sd3BXaXRDUUlGNnNST2ZvTF9ienVTWkpHR3BHMXNIZUJxN1d0XzZHNkRmMUppdzZhZEFRaDFSOGlfUnk1dnB0T2ZtQ3dvZTBaclF5NjB0TWRSSWN0al9nY1lUaGltOWUzbWVaQ1U0SXJzbTk5ZGJPS3BncXFDZ2dsRkRjYkd1SXByalBaM2Rwc25lTnhOTy04NVBfX0k3RXN6cWZ3bjhPNzRUYzBpSmwtcEl6SWFoUGIwOUNaSVRGMg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Today",
+  "published": "2026-12-10T10:06:45Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "964e864d2048cb",
   "title": "Power Grid Allotted Rs 31,427.54 Crore Leh ISTS Scheme",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONmp0UGlfc2lEX0tzOU40M3gwZUhEWTFRQ21mR1U5ZkNVUWt4YTJVM3FYTXpCTzdPYzBfRnZIWDIzYXBoSUphcHpVRk1XNXBSNDZYQlhuV0RpRWYzWGR1VjJVQk1tRTAwaFJPRFc4dVNSakJTZUJaR2R4TWNZOE1lT0RxdnZ3d1VRVEFQRjdGUHhKRlBudHNDbHZaV2pDYXBPM2xXN2RfX0dLa0lLUzE0ZUtoUWhVNW8ta0JiRzhKVW5yX2NFQ3EtZnQwVTRMOGw3NVdWOWlGOFpKeUZKLXh0RUNKRQ?oc=5",
@@ -1170,6 +1402,10 @@
    {
     "publisher": "www.mvapulse.com",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGxCWllzYkN0VXBkbC1kMDAyd0dWZlU2d09xRVlPcHcxWWloRjdueGhZT284Vm1fU3RIX3FjUGZKUXlOUG1RS1JMamdYS1dBd1FmMDdxdmZTelp3VkNNMks2TGhPRkdIbjZBSmxWOFVfY1o1SnNuOEd2bHIyR29VSkJtME85V2c4NDF1SzEwOGdEdw?oc=5"
+   },
+   {
+    "publisher": "Renewable Watch",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVnh2QWV2YWtPbk0tTktONGxxWDhpLWpOU2xUeEw4V29UZzNwREdVTlRYNWxTZ3RZTk1tb2EzSE9ZbjlQTmxGZWtKdVdLdjJfQkhsV2p0ejVZSkg3N0NYVkxzQXFIdlhxdXotYjlaZElsNlBOTVpHSEU1Q1VPLXBJQ2RxdVRyMHNtSlJ0MmVvRUpqYUx4WVRqWjRJYmVsVXdBSGtGVkRsb3RtVnBpVkE?oc=5"
    }
   ]
  },
@@ -1291,6 +1527,29 @@
   "scope": [
    "ISTS"
   ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d0241fcd8cf5fb",
+  "title": "Converter Transformer Market Projected to Reach US$11.22",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMU14VTQyNUd1em1ET2JsV3Jrejd2UWlDTXhhdVIwY0tKVk14MzRNUmNXankxUzZ3QzZCTG44SWtZVDMyWGdCamt5bnhXX0thZlV4M3E2OVAyb0pYOTJiWlkzRUlSVFhuOFNDNnJOWHRMcVRLSlh1bUpocVZ1dDd2WHBiNlY4OXY0YWRMVWtaRlhJR1pwUlNr?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "openPR.com",
+  "published": "2026-12-10T05:57:46Z",
+  "first_seen": "2026-12-11T10:00:28Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
   "states": [],
   "kv": [],
   "value_cr": null,
@@ -2609,6 +2868,10 @@
    {
     "publisher": "Indian PSU",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTazRUN3JFdExwVDdXM29reFN1TWJxY1RwZ2s3em9vVzYwR3duNkw0WmxXOU5ZN0o5Z3o4UGs1dEhrVjRSWjBySjIxcDlSY1F4VnZNT3Y5TUxKa0V2NHJ3Q25zaklLVm9EWHNsUGpWTWV1Rno0UzJVMA?oc=5"
+   },
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN0s4TzRUcGk4andpNlE0ekxqV3RvZEZTZlRjVDZ1Y3FfSDZHbU4xVlFMeVZpNzdFZ2J2MUFFNlowRWRzc2tyZXd4bDAxSVA5azlvTy1lQXBlSjdma3RBQjY1Nm0xOW1OanFOdURNR2JUM3FPNTBHR2JnUFp2M3lLVU5GT2NBUmh6dk5UZnB6bUhpMHd5aUZ3MjZIejI1eTBOWHVpUFRIZ2xzUlBSNXU1aE5rc1oxYWc?oc=5"
    }
   ]
  },
@@ -4161,7 +4424,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS09nYWpxSzN1SnlDbmtZZ0x6UmpWWW1fYVNpS2czeVkzejVfQmJZZGUzQmpvSkNnNDI3RjNwaFVNVjk2a2VxTjgtY0NXRXI0MEI3TDczV2dNSkU1cFJOeVdnMXMxa2pQU21yVEdITW1nRGtCaDltTXZLMXlXU0lUVlN2eXJGMjh0bGI5WlJLY3g0cFlnWkdFYXIzd2wzbmhXZVdrZA?oc=5"
+   }
+  ]
  },
  {
   "id": "84306b8ccb1d8a",
@@ -6933,6 +7202,10 @@
    {
     "publisher": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzg1UkJCdkhlRWg3M1lsbWR4X3N6ZDV1Q0dXM2hUclJQcUg5MjBOR0h6M24zeGJXOWVQaklIN2w5b3p1cGQwaG5WYlBJWjl5UG02TVc5QVZrekkzR09zYlNiUUlhVV95ZDg3NElsdnVUOURwaVFaR1dvT0NMeGd3X1c5MHYzUWtGZldTSEg5YVg1UU1EMExNdU9GVmsyNDBRbUd2WU1CR0RncUNONzlxV20taU1PRlN2eW5ualJmQlZMclhCN0g3TnBfQ05fc1RaNWlDX3drNC1wQmRtNENTcVNGbHYxZHd6VDdTM0JsQXBaUmstQ3ZhaA?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQemN4SEJnWGFVWkJxN3UzR0xlOUFBSkFSblZEbGxWeldvcWhKenBsaGZiNjE1TUl5QTF2TkZvSmtkNnNMRi1TeWhpUE9HeXA0QmxocnNBbjl3d1dUbmt0ajEtR2JnX2JJbFJDLV90WjVOQnpqRzgxUzRJekpPbjBXWDlVUmowWVUwVXd2UW5YUTFRdWN4bGlzUURzZlB4RHBYdXJ6LVFBVzFUblNWeFZjcjRWTGF6bE1TbDZjLWpmdnAyaHVRbll3dzJuUURockttV2N1OG5Rd0o0SXkyUVY3eWNucDJTOUZDODF2NTJQWHMxSW96TWkyaDdLbmVodTNxQ0xyZHZTZ0dwRWw5WFdjOF9rUnBUWUVhS1dheA?oc=5"
    }
   ]
  },
