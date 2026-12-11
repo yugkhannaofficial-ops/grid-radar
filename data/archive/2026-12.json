@@ -1,5 +1,76 @@
 [
  {
+  "id": "c37a82501840d0",
+  "title": "Nigeria restores Osogbo–Ikeja West transmission line, adding up to 350 MW capacity for Lagos",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbEZtTDY3ZnFDNHJCOTUwZ1ktVWsyY3NIcHZ0dC1FM0t2RTZCeXFjSHRSeVJLNFYyVGREU2o1T3VkdjRlTlZZQy0xTVdSMV8xU2h3U2MxU1Bsa2Y4Znk5VjFZWE50NENRWWhJV3kzSGltYmFGVG9IbkZvdl96dTFTdVdQeDVqNmdBNksxZTQxYzBJMnBrSUVqRkdQdFFBUFE3VHpxMFNDbnVSZ0FSa3hvRXI1ajNEeURwcm1MbkM0Z2VSLVljNFE4VQ?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-11T05:48:23Z",
+  "first_seen": "2026-12-11T05:55:02Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f918e3773efecf",
+  "title": "Ladakh's 7.5 GW Solar Plan Gets Revised Rs. 314.28 bn Grid Scheme",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZlFWQllLN2VSN0x6T0hzYURnY1NDZjgxS1pPQlpncVhuN1FGSWtyZS03YzdkNDNMUlBsRWk5SDE3STRxYVZKdVJLZFREaE5nUmdjNXlzX0FxRk0wRTBXYzRONnFDaUJuOEJjbEFkbHdfS0lJcjJIUkl0bEstek9sdGdfazhSd2hGMWdnTURUODliVzhHajVQelN3VG5jXzVtbkdkeVFnQk5xd05TSmlIeFVCOUpqenZYRHhxbHFkcXJ4UWk3MDI5cE5FeWI4dTlXaG9SUTE0cWxFTXAwM3pVYVRYVlR4Zmdj?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Construction World India",
+  "published": "2026-12-11T05:48:14Z",
+  "first_seen": "2026-12-11T05:55:02Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Ladakh"
+  ],
+  "kv": [],
+  "value_cr": 31428.0,
+  "category": ""
+ },
+ {
+  "id": "e2d832cc7a418b",
+  "title": "Hitachi Energy India Shares Fall Over 4%: Why Is Stock Under Pressure?",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdTQ4c05FbGViWE9Lb25MN0ZTQzh1TVY2YnVub1BiQU56aFlXeWgwOEtrVEgtSDR6N0stWWdRQkdfRmZwckt6V0tMNktXaUlwZmgtb1FuZ0FiQ2JLVm5GQVlIU1E2N2YydmF5Yk82R0lwVi05MERxRUtoLUlla2xWWWRQeUxVRnlzVnROZF9qa1BpT3Z1UVNNcVkyOEwtQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Equitypandit",
+  "published": "2026-12-11T05:28:18Z",
+  "first_seen": "2026-12-11T05:55:02Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "5a0a41592597fe",
   "title": "Polycab vs Finolex vs KEI: Which Cable Stock Is the Better Buy Now?",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUW03c2RpbEstc2hYc0dTSUVJQ01ZZ0RmNGk4cUFXR2FzN3MxM04xXzJXbUlGTVlSR0xlSy0xRlNWTkYzOGp0eEVQWElTcFNnT3lLWEJETmMwazd1OTJVRHFhcHpnUFBQeVo1c2tIR2oxQlRQal9kSk52cXZzeEY1NlNCZFc2aEFTelVjcE1pUmtSd1VSNFNRakNHWjI2bl9kVkxyOU9DRF9KMXh5dnRCM1BB?oc=5",
@@ -2219,6 +2290,10 @@
    {
     "publisher": "T&D India",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQemxCR01YYk1zd3Z4Nmtnam4yMVdKazRNdzVkTWc4Ym9xNFZscmJUWVZLY1N6bmwyczdVMUtIcjF5cjZ3WXdGRmJOVVgwQlhtTUNJV3ZiMC1ERnBVVm44ZmFnNXlTZUdEbWdMMkJWLTVvSHFMb2dreVdqelV1N0tGTDF5MWhrMkJNOGFUbExIcEsybnp0cG1rNDV6V2RkOXNFRXNmLWdfWDBWSmJBcm1xM1VaNNIBuAFBVV95cUxQeTg0ZlZKZUJkNFpidEhHMnVIUXRhYlJqQ2VLaDM4TV8taXhwQmlsTFFWOVJacUlyVFcwcXlGTGx6NXUyRzE5bGgzYm5DbE8ySXV0enRRMTdfZXhiX0dnNmo0LVRCTDV1R0dlU2xOSXE4UmdRbDV4WHVvaktTRTFYSWhIVzdhNlh0Z3M2SVgwVGU0SWVRLUJyTEtuVzBvMTQ5cWZKdFBVcjloQ3ByWEhUbUI3TUg0UlZl?oc=5"
+   },
+   {
+    "publisher": "Indian PSU",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTazRUN3JFdExwVDdXM29reFN1TWJxY1RwZ2s3em9vVzYwR3duNkw0WmxXOU5ZN0o5Z3o4UGs1dEhrVjRSWjBySjIxcDlSY1F4VnZNT3Y5TUxKa0V2NHJ3Q25zaklLVm9EWHNsUGpWTWV1Rno0UzJVMA?oc=5"
    }
   ]
  },
@@ -2357,6 +2432,10 @@
    {
     "publisher": "www.mvapulse.com",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNanRRdWJlLUhVVjhqTlJhcTdNMU9xNjNCSEEyT2p5dXpSU0FyQlZFeUpUeVo5TTYzTW5fWmVjU1BrTkpjTmtWRXFNX1A5djNfd2ZrN2xBV1NuNFVRRE5PUkY2czBTSzdrRTB1eElTUjJtWXlkWXRzSzE1TEpxNnpfakU1OTNST0FpRVZVLXc4N3ExQkU?oc=5"
+   },
+   {
+    "publisher": "Indian PSU",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTazRUN3JFdExwVDdXM29reFN1TWJxY1RwZ2s3em9vVzYwR3duNkw0WmxXOU5ZN0o5Z3o4UGs1dEhrVjRSWjBySjIxcDlSY1F4VnZNT3Y5TUxKa0V2NHJ3Q25zaklLVm9EWHNsUGpWTWV1Rno0UzJVMA?oc=5"
    }
   ]
  },
