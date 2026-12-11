@@ -264,7 +264,13 @@
    "765 kV+"
   ],
   "value_cr": 18000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmluMVNSMWc4TGVJSHZ3amM2bVZFMVA3U29iVm5iSW5yMFFpc0tpN09mS0dhdzJ6U0RORk9jU0JzTTk5MTc2UFVTY3NHM29UaG5TcEJQX1BOd0xBcWFleUM2dzlkNHIzX0V0QlNfOE1YcUoyUS03a1pURTVVMkNydExYd2E2U2JGbV92TW1rQmpvbW9WWUNRcEhDNzVMZGpFU1hEaDI2OW9HSWNOSnNwZ0lqN05KNjJmenVEUnA2elkxRURtS056eWxYejdfUFBnSWlyNXp5b01DTlNWZWFsUnZwSnl3dGRfT1VoT3RMWWRUTDZmemNB0gH8AUFVX3lxTE5zczR6SkdQdmhQVGFWbEgwZ2s0U0Y2SlZjX0l3T2Vvc253cldzOVpzaFZremRwZVhaWG9uNHNaTlpDNUh0T215MUtMZm1hNDdFRW1uaUFyWjFFd2JqMU5Yd1RjTjZXSlMwbFFSTXFLM0VxMkVqVWF6TmNQSEthVGpfQVA5TkQtSU02RktsMEJNS2Y2NHY2UldFd0RocXdKMHNCNjItb3hoSGRMN0NCS1VfUjUyckdVMHdMSnU0TTBaX0VJWFkzM2VhZC16N2wxNEhEY3MyY3VubTBxb1NpUlQ4Um1JZWFuVFlvUFJYQ1NhUFVCR2QzY2Ntc0o1YQ?oc=5"
+   }
+  ]
  },
  {
   "id": "2cae65c3a92bad",
@@ -318,6 +324,10 @@
    {
     "publisher": "The Tribune",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOckYxYWgzQW9lT3pISWU5czN4N09kdDdJVW1JRjRaM0hBbFBGcmVqRnVsU2dkaTI5Y05qSGgtWWthNnQxWmVMZ0tWV3BtZTIyeXNRYWpnR29rc1cyVWNCZ0F3TEtlTWFVYjRmY3gtQlNVR2lVMFNqVFpQaW9UMk9mUncxMm5tLUdNcno2NFBfX3pZRFlIM1B6ZGttYkZhRWYwNnpnYmhNZzYwS1d3cUlHdXhkQWpGc0w0bld5dHlrUUozU0hxTVHSAcYBQVVfeXFMTnJGMWFoM0FvZU96SEllOXMzeDdPZHQ3SVVtSUY0WjNIQWxQRnJlakZ1bFNnZGkyOWNOakhoLVlrYTZ0MVplTGdLVldwbWUyMnlzUWFqZ0dva3NXMlVjQmdBd0xLZU1hVWI0ZmN4LUJTVUdpVTBTalRaUGlvVDJPZlJ3MTJubS1HTXJ6NjRQX196WURZSDNQemRrbWJGYUVmMDZ6Z2JoTWc2MEtXd3FJR3V4ZEFqRnNMNG5XeXR5a1FKM1NIcU1R?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFA2VFdzX0tPanFSaHB2Nl9pOWdPQVc1bGlvQmdxcjJjSTNqRHNVNzdQeDd5Q0tYMm9ua0o5eUYyU1ZKeEZVeHM1RWtVVlI2SXl0amk5Y3JlTGtmNzQ0VmhGVm1TWGFfdFNXSHhXaTVfRG56dDBXSVdQSEcyYjc1c0lwTjdCLWNKLVY2Q1VoS1pDaHlab1QxQWJ6SGFhNHdRZk5ldFE0SW9zd294YkFxYlZyWVhTQV9tbFFFYXZmVlJ3YjU2VlZrTEszc3ZpRmRGX0IxOHQ5NzhxYUR6VENLVW9fc9IB6AFBVV95cUxNa3gyVGxXdWVjQlQtU1BwSHF1YmtEV05nYm8takdfWEMySVc3ckU4dGJFd3pqTFhORUpiR2xPdHFIWUZVaVdsaTZYN2F1Yml0ajBxclRULWZzaXBXYzg5VXVCc2c4RS1fZWRGUGhDaUpMOXNZSHBIWFd4NlcwVjllNmR2V1BFWVZBSWxvc3pwSVBjX1NiNldZTnAzc0VUdC1OODdseWR1SVItck1wTURtMHRFNUdacHBwWjI1T1RKalZmWGZ2aDRzZHhzdnV0RW9ick82QVEwQXBHZVl1Y2Nwb1pDRHpLbUls?oc=5"
    }
   ]
  },
@@ -547,6 +557,10 @@
    {
     "publisher": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzlwSmZEclQ4NGR5YTVsYUJtTkswSFk0YWFJQ3pFLVdNazh5R01Zd0E3cWtTYk5KRVFlZG5mYmZnU0dNb2JqbDIyUG50WUdCQnFERWE5eFJaUnpFQlZqX2lDX19jSWtIMVNEY0IycUw5aW0ydmNFckJDTUE4bWZJZEZ0VHV6OHpkdGI4MDdaZERienFTRGxIaUtzXzNGR01WYWQ0YzBUekF3Ym9WZDBwbW5MNEcwS3dxNXVn?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaDlJS1ZYOU1kbWNJbnVTLTFldFJDbWdGRUF4WHpsQTEyejl0ZmVaWW83NnNnVXp1SHlVRWt3bjRzU1d1UXE0bzF6ZHVIVnNvVkU4UXYyZ3NWeHBYdjljZzdRaG1TSXBQNlZuSkZoYVdrbC05dlExZGRtc0lkT284VXFjMXROX2RXZDdFVmxGVVBwVTI2YXZDN0lsbHRiM1ZtS09YWWZJbGtoYmgwTUw3YzhaX09nSVQ5TlM4OUh5TmJ2c2Q2UFlVRmNZYWhwbERZaFgw0gHYAUFVX3lxTE1CbG1JZnlFYzhzUzdwWjVraDI3MVI5Z2ZQTjRFSUNXSnFyOW9tNG1USExfcV9FcHc3S2lmdGlmSXFUaERKUlNPdjBGRnRYNlpQTjNPblJSWGZ4M0hPNmV2V1J3ZUdKNVRjQUZVYmJ6elU2NlJzMHBqLWw0MUFVLVd1UGVGd3ltVzljQlc1c0YtNHFEQjBudExnR2h6Zkd4N2pwT052dFhVYzlJQmN1S1pQMjA2aVVDWEZ1cU02YzUxM2E5MXg3anFVc3FPZ0lDbUpSNXRIcUlGYQ?oc=5"
    }
   ]
  },
@@ -775,6 +789,37 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2p6aFUxcmR4U3J6MUdTSmp2TmVmUmo5akhaV2JPRlFuQ3ZSTGFiSjlqV0xleFVkM0tnSXktNzBQVHZvSWNVY1JZYkRfbkUyU2FCOTZfR21aYnJCcnVVZWhIM1g5blNwNHM1dEhZT29wYjBkTXVaTG50T1IyQjhrdEpGb3Jld0R6THNVNHhNbExna1ctWUp3WGNLR05QbFE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "5fde461e26719b",
+  "title": "GE Vernova T&D India Ltd Sees Sharp Open Interest Surge Amid Bearish Price Action",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzBRY01Pd1pFeFdpS2ZDb1p2R05RX0VHZUdGc2JiZkw0bk94NHFtQkkwMzV5Mk15ajNUa2Fub1JWMk9JdWdvYUVmb29DbENwaXNlNl96c3hjbl9ka3ZzVmlfdFRIbzNpLUxSRHBaZmVFX2MzOGx0WENuZ2xQRnI1bFRsZVdrVWpnVDFNZ0lsUkM3WldCOEw2ZWdaczBFa1d5WERldmExZlk3V2hhaGpsdFA5YkdObVU1cS1LUnRkeVo5QlNSdXFsdnNCbF94ck9fMDNpTQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-11T09:44:18Z",
+  "first_seen": "2026-12-11T15:49:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSDRXRHo3TzcyWFUzSExiQ180R0VwWWF1aEJBd0lqZFJQT2RHcmVJampPQnF0XzdyM1o0dzc2OU5KN3dKcWgzNkpsbGsycFZLSHBDbVJzaWR4R0RFMlRlcUJNMEtHYm5hWjcyb3JRdXA2OXR5NXJYb3JfMDd1bVA0NW9ZdExmajZzcFFiUXdMXzB4cnpEVWJ2VHhVai04LUVEM3g2RllrRTRRelREY3RRTFBPRW5uY183RUlBN3Y1STVlVmtRQVljQzc2cnE?oc=5"
    }
   ]
  },
@@ -9125,6 +9170,27 @@
   "category": ""
  },
  {
+  "id": "cf3ee2fccb0524",
+  "title": "REC Limited Incorporates Two New Subsidiaries for Power Transmission Projects",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHhhcHBSVG5wUENRM3hCdHFxZnBPTWFPcjNxZmZ1TWNsTy12UGRWZTRiRDJNeUNKS0NkQ0NvOWdzd1ZaOVRHbEtDWGlEcWpIQkkwWkppYm1HY05panJsZk5ZSi16M0w1aDB6TGcwamxzLU5adlZNSjZLekw4X2luLXZia2RZOE5XVmtjbTAtVnU3aDVOd3Ryby1xV1VrZmc4NXc5S2cxODc3QnhQaXhKeFRnTW1LNFZDU1E?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "PSU Connect",
+  "published": "2026-11-28T10:10:00Z",
+  "first_seen": "2026-12-11T15:49:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3f5cf3b7740d57",
   "title": "BHEL fined ₹14.47 lakh by BSE and NSE for director vacancies",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQazdNNTBGNVlpenlJWnZqYlNkSl9kTEhJLW1ldlRzaWxDM2ZqdWZscktSc1R2MEJZaTZXenBlMWt4RHA3U2tkX0xOTmFSaEU1S2lPTzVFOXpKQ2FNZzh1alhkSVJHQUhPWTRNeXoxc1RRdjlRS1ZHbGRrRUtzZDVvWFhOTTh4dUYxamdVXzBJWUFUSmlDU3JiNjNYUlRtclphcHF4VFR1eVc?oc=5",
@@ -11557,6 +11623,33 @@
    "400 kV"
   ],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a1714770069bd8",
+  "title": "Transformers and Rectifiers Q2 FY27 result: Net profit skyrockets 135% YoY; order book inflow stands at ₹3,283 crore",
+  "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOb04zLU8yejZkaG93cjNNUWJCemUzam9USTNxdDVtRXcxUENmSWsyR01CX1pWN1hSX3VSUzFGdGw1enVoQldDcFFaVFRpLUxfQXBHVGdxaDR0dnAwMlh3dWh0VzVrdDF1OHBUX2NqOVctUU9ETUdWYnk0eElsX2pWVXVfWmxvb1J1RXZGZW9UZGtiZE01WTI5RTA4Ry1ma09lSHVkSF9DYkMyMS1ZY0g3elhQQnZfQl84cnQ0ZjBCYTZJZkZUS2lzWkxFa0ZBeE0wY0ZrTXV3Z3NEZXhSOFFtbnBEVXVUWWU3emdKVTRBZXFac3hpRllma09VUVRuSVZ0ejlvR0UwQWhEZkZ3cHc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Upstox",
+  "published": "2026-10-13T07:00:00Z",
+  "first_seen": "2026-12-11T15:49:54Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "taril"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 3283.0,
   "category": ""
  },
  {
