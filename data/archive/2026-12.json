@@ -1,5 +1,51 @@
 [
  {
+  "id": "ed21c6939f373d",
+  "title": "US opens tariff probes into imported batteries, storage systems",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/us-opens-tariff-probes-into-imported-batteries-storage-systems/136670804",
+  "summary": "The probe will review batteries and components used in the electric grid, electric vehicles, defense systems, battery energy storage systems, inverters and other power conversion systems.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-12T02:11:45Z",
+  "first_seen": "2026-12-12T03:41:53Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dc1d2911863c30",
+  "title": "Salasar Techno Engineering IPO Date, Price Band, Issue Size",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kNjlaLTRRNUd6MUFFNWZfeFNub293WTRxUDNtY0NrRVd3Yk9TRGs4RjhHSldyZHF0eW9wdnBTN1dzd0p3TE1CTlZaVzJzaWpiNjBETzFrOE5td2pubGcyRU1OdFhBenZLZVFF?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "IPO Watch",
+  "published": "2026-12-12T01:28:10Z",
+  "first_seen": "2026-12-12T03:41:53Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "salasar"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "fac101cf36e311",
   "title": "BHEL gas turbine order expands Dangote Africa projects",
   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtTTFIU2s5MW1QX2FZTE9LMm9XLUVTWVFNWmppVllIMnJiM251M3dCc1BJS1FQMUFTYXVJQlYySHhkZ3NnMGdvdDJCc2RuUzBqZmNObG9LNGNGb2haS1BXeEtSZFhXczI0OWtSWHRHOEpxQm5IV2ZONg?oc=5",
@@ -41,6 +87,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "12a0b0a1eb617d",
+  "title": "Supreme Court Upholds Appellant's Claim for Transmission Tariff in Electricity Dispute — Key Findings on LILOs and Tariff Regulations.",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYlBqVEFwN0wwandwVGc3YlJaeFA1UEhHd2R2bVNQM0J1Vm5GOXF4S25yZWpXblMwREF1TGdXQWtuS0VkUjhNV1VJdWEtSU0wMG9EM2hn?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Lawtext",
+  "published": "2026-12-11T17:25:44Z",
+  "first_seen": "2026-12-12T03:41:53Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
@@ -2906,7 +2973,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Republic World",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWGFOV2RiaDhsODY3Wi15eXZ5VDVuYlZHVlFuZWxNdG1rbTlNWmZMTzdtSDNtaVBKcGdrVGhmd050bnVvLThFaFd6REM1LUVLamluSDVUNEVGbnB3YkFrTnRJTlUxb3c2aExKRzRmbU1DQzlIeXhvV1NMN1I4NDIyVExmNHZwU0RCR2thQVlnakJwZnZhSk5xYkstRVUxeFd0TjBILWV0QjJ5WlNMN1hySVJsWjZ6SkItWUI5eUpzRWxwM1BQRHBVdFh2Ym9TUkxaWlVQMWpoUHo2a2lLajVBeW5VNXNHQWxEazJCVU9LbWRXR09MNTR0Szd1eGVPeDjSAf8BQVVfeXFMT1hhTldkYmg4bDg2N1oteXl2eVQ1bmJWR1ZRbmVsTXRta205TVpmTE83bUgzbWlQSnBna1RoZndOdG51by04RWhXekRDNS1FS2ppbkg1VDRFRm5wd2JBa050SU5VMW93NmhMSkc0Zm1NQ0M5SHl4b1dTTDdSODQyMlRMZjR2cFNEQkdrYUFZZ2pCcGZ2YUpOcWJLLUVVMXhXdE4wSC1ldEIyeVpTTDdYcklSbFo2ekpCLVlCOXlKc0VscDNQUERwVXRYdmJvU1JMWlpVUDFqaFB6NmtpS2o1QXluVTVzR0FsRGsyQlVPS21kV0dPTDU0dEs3dXhlT3g4?oc=5"
+   }
+  ]
  },
  {
   "id": "da8417a1e48438",
