@@ -22,7 +22,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRlRaRnBsU1JwbGRSOHpkdjZzR2c1VXlHbTNYSzhrcXo0OXp5MVo1bXhBWFBIT1ZLS290b1ZkdzVtblNvTVFhb19HVXhqd21IQ0VySk5FdHBQdHhXRWFoSkR0MWpSYS1tZlZOR1NyUXk2c3VoWTdhTG5IWXVBc3g1a2ZFcWlHRnNSWld0M3RXVG8tSHpyc0htWU1mTEpVaGxVR21PZTFaOFVZUS1PbnlfR1RERXl5QnVuQnpIX0VrM19vQjVlMFRHNTRYNmhPVkVaYmN4bdIB1AFBVV95cUxNRlRaRnBsU1JwbGRSOHpkdjZzR2c1VXlHbTNYSzhrcXo0OXp5MVo1bXhBWFBIT1ZLS290b1ZkdzVtblNvTVFhb19HVXhqd21IQ0VySk5FdHBQdHhXRWFoSkR0MWpSYS1tZlZOR1NyUXk2c3VoWTdhTG5IWXVBc3g1a2ZFcWlHRnNSWld0M3RXVG8tSHpyc0htWU1mTEpVaGxVR21PZTFaOFVZUS1PbnlfR1RERXl5QnVuQnpIX0VrM19vQjVlMFRHNTRYNmhPVkVaYmN4bQ?oc=5"
+   }
+  ]
  },
  {
   "id": "4622090114dd84",
@@ -49,6 +55,31 @@
   ],
   "kv": [],
   "value_cr": 10049.0,
+  "category": ""
+ },
+ {
+  "id": "9e0c893540a30c",
+  "title": "BHEL Share Price Today - Bharat Heavy Electricals on NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wT0xDN1VyUUtzSWhBNkhXb1hMSUdibnR5SnV0QWsyS3pYem4wMGdzNkV3OFdraXRkUGxHQmRMSnVSS0JHcDkydS1oZ1hiamFidGJmbDVaWXR5b1hQb2pDRmFfYm9xUWhUM3ZIdnZn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-12T12:29:53Z",
+  "first_seen": "2026-12-12T15:18:53Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -79,6 +110,14 @@
    {
     "publisher": "Hindusthan Samachar English",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTM2SmJZTEk3SGNNWmwxcHUxM1k5emE0N2I3OVdPYzItb2RLNlY0YVRyeHprZ2VZYmdrQWhlUmhnUVB1TUlQSWRBa0wyMjYyQ2ZQWG1zMGVIU29nbDRDUThBZXQ4ZklOX1MwcVVKa3dWaXdYeG42bzBDaGdCMV9PVkFZblNRRHhjOXpGcQ?oc=5"
+   },
+   {
+    "publisher": "The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYzlzV3VBTGltVzh1ZVJPWGFGRVR5eDdTOW90NGlqWG1WT3JfVmlmZTNyQ0tOZGtjZ3BodlJ0MG1TbVVFZTVOQWJFSHZ4aVkxSndZMjAyMUg5cWFXRUlNanUyRlIyUGhLRDIzQjlFWFZxYVR1ZTlfS3ctc3FYcDhuZTNqa0dUdnRvMEFYZzBWVEd1YjBGdTZEcTFJSi1Id3Q5bkEyeVlnbGVFeTEyUm1QQ1NQdWNsTEVCOHJQTDlGWVpIOWI5QzFDUlJESHZLUdIB2wFBVV95cUxOMTRZUmlkZHJFZHhhb3RsenJpbWh2VmE2ZHJyMlNBTzZldkpiVWpYV0pHWjlueTRPMkF3clBBS0FqZGlzNS1aQzRRQkw0emFHd0ptQ2xydVk2YkYyY0ZzNzN2Wl9qZWZUaGlyc2h4YUdQeHhNV2dtVnZzVl9ETEhxQ09ndXZjOGp1ZFVCWDZORmNZekk0T09KUUwtN052dDE1dmMzbjhkWEN0R01sTERnNklialo2RFhrNzlWcFg0OHpQTGhwV3RlM0tTZGRMdEExRk5uT3ZpQ1hiUzA?oc=5"
+   },
+   {
+    "publisher": "The Statesman",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSVV0NExGX09HUU05S1lOU1RrUlBrREJ3akZ2c25VbGNWaXo1NFltTDNoZkNNZ050akJKZ0VwQ3ItcWVrc0lYLXhva2NOR0tvTDJoZW1nYUZkSTluTHYzaFl3Z2Y5VE9EeFVrLWtkX1VxTUx5eWN4RzNkOHc1NmpudUFaU3ZROVVlWVJPd1c1T1J4ekdtNWUyczZPNXBLaVpoeFRSeGlmNmFOam92S3QwbUNnVU0zUVI4S3ZnampZSkR6ZFkteG13TW53dTl1bEHSAdQBQVVfeXFMUFpoR3NRYUljRnY1enJFMDJGNEJsdUJWT1ppV05XYXA3dlNZRDBESHRpNDgxNUFlLXB2Yy03MkpNbUozdzUwQ18ydXVhU2ppOVREVTc3bWVQR01VdG1fT1BZa2xzTGdHeE1sQnQ3aEN0V09PNHpFT0VUWGd6dG5pUkFQMzB2dmVzMFlNSERtVGZ2T24zZERrVDlEb2RrV1o0ejJickV2WEhLZE5LUXptZmpGY3JnWjNyQVlUMGRPN0g3QU9DMGxHeVl4WE9BdFkyTjNUaDM?oc=5"
    }
   ]
  },
@@ -2364,6 +2403,31 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBUOGF5emw5eG5PWW8taUJpNnhydXJvOS0zWGtSYmdkei1JcTZaUmc3cVpNaXFSTjRDUTMtc0tVYW5iNm1iekNKY1l2dloyQUNNMFdQWEhpanh6cWpCOWxDS3FxWXBXMFVYS0JGOTd4Um50ZzhNb2JoeDZhMUw1VXJScVdJXzBxU0pWTWRfZWlZeTgzUThsblFScS0wVExVZUd5UGJ4QXJ4blpCaHRNT3FzZw?oc=5"
    }
   ]
+ },
+ {
+  "id": "91c0e9b0befcd0",
+  "title": "Siemens Energy India (NSEI:ENRIN) Stock Forecast & Analyst Predictions",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2F6VU1kTUdCcTZabTFLVmRNTURwNmFLZ3BwX191THJneVF3YzNaU1JPS0lCWjFQR05icFY2U3NGcFBRUmFOVkR3bWM4Rm81blZhdWl0ZV9uWlB3V21wZ0k4Q21qMFJsVWg5RUJqaER0SC1jSHdYQWlqaDNlRmZabnNpM3ZKR2cxQm1JLTU1N2FyMUVQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-10T08:00:00Z",
+  "first_seen": "2026-12-12T15:18:53Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "df448561e3a4c0",
@@ -10573,6 +10637,10 @@
    {
     "publisher": "Trade Brains",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRlpQdWExR0g3WFJmbFFHc2FZZ0dOd05YNExUb1VCNjllQ3ZQNE9pNG54cHdYdGJhaS1ULXFOQWhteF9GQ0k2NFBXZzZIM2hLXzNUUU90blhBbmNKT2F0R2hhMVhEUWQtNjltUkNWR2cyM3NTc2pLdHlRNkI0ZzR6UFY0b3hKVzlIV3dETUFub2JXS0lLQmJOT3UwTjNPQzdOTEVvVVZiOUpJZ05pUnlHanBkS2Z4czN3Z1J4R2lybUtQSldKLUVIT0JKU2drRFRsYmhFb09Zbw?oc=5"
+   },
+   {
+    "publisher": "Zee Business",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWkJfT01OckxqczlKYWNwallQTjhQcHhkeXFMTkozN1FxZlB3NG1SMlEwNmtKSWpGWjlUYXh5TDd2MVdEWlZvaS1CWUpmVDZRTDgtRzNHRXM0c0NKVGlpLU1IN2xRM3pnSXdkZFJhM0hyN3NtbjlpSzdoUzc0czBqSHJNN2pJTkEyUFFSMXpPZmtrdnBrWE9TaXdleFVOZUZvTVd4OFdZX21XWmpGZDc2RmZoMHRQdw?oc=5"
    }
   ]
  },
