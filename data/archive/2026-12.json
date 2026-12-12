@@ -1,5 +1,57 @@
 [
  {
+  "id": "c635d6c79768fe",
+  "title": "Grid modernisation, reforms key to affordable power: CERC chief",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iem5ITWtjeDROcTUxRWMwNHlzeGtkVGxwSGpkOXJ1bkRGajliTlU0ZUlLd1l4dU1tbEpJTXJXTDZVOU9GYlpVS21IU0FKQTFQcTM0?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "شبكة تواصل الإخبارية",
+  "published": "2026-12-12T13:28:43Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4622090114dd84",
+  "title": "Odisha Cabinet Clears ₹10,049 Crore BHEL Deal and Infocity-II Power Upgrade",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXFjT0w1dVZxSFZkdWJpMUhVS0ZMYlhRZkV5N2lRU2RqZUJLODNVZW0ySWtydmdyNUY4VE5sX0NBaFotb29hZmprRVcyZUt0dExmX0lSY0FxakdBLTl1LWV6ZGp2RjQzZXg3eVRKRjBQRnlnR2htamdnSENQaTU3ZTRCU08wZERreG9Jc20tMXNyb0hCckdtTGZCdXJTLVM5Z0tRUHNQY1VIV2JHRS1UbVZRN1Q?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Industry Odisha",
+  "published": "2026-12-12T13:00:05Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": 10049.0,
+  "category": ""
+ },
+ {
   "id": "61b229a842590f",
   "title": "BHEL Bags Rs 10,049 Cr Contract for Ib Thermal Power Expansion",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaV9pbzlKdGRQdWdoNEVjcEJ1bkJZMmxwRzh3Y055Zzh2UkJCQVBIbDRaaGJ5eEp1cHNFWUQ3bkkyN0lxUFo0NGN6cFZpTkZFcUNSM21aczFRQk53Qm5KN3VSRmlRcWg3cXFMdTlyOXAxd0ZtcU44Rjhqckh0TXlyVndjbnZMbzZ2bXJPOXcyQQ?oc=5",
@@ -22,6 +74,41 @@
   "states": [],
   "kv": [],
   "value_cr": 10049.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Hindusthan Samachar English",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTM2SmJZTEk3SGNNWmwxcHUxM1k5emE0N2I3OVdPYzItb2RLNlY0YVRyeHprZ2VZYmdrQWhlUmhnUVB1TUlQSWRBa0wyMjYyQ2ZQWG1zMGVIU29nbDRDUThBZXQ4ZklOX1MwcVVKa3dWaXdYeG42bzBDaGdCMV9PVkFZblNRRHhjOXpGcQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "ecb4f2b46050fa",
+  "title": "V-Marc India Emerges as L1 Bidder for KSEB’s ₹37.42-Crore Underground Cable Tender",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelVGYXhvZVlGQzVub2Z1WTZ1OE8xMlBleFNRMTBPMUt6bVRtakpPTDRUQ29EZVNXUFhBZFVPTWVSTnhVSkd2SER6WDljOEpzdFcxQTBfUTROdWg1Qy1qd3FEWE1KSEp0VE5TQjhZMW1aWWJVRHdESGN2TkpHSUxSdEpSRkVvVXdFUFhpM2traWRqVkM1U3l3d3NTREtRYkl1Q196S19VSFVaYkQyQ29qYy1HQlAyQdIBuwFBVV95cUxQMkZjaFVQNlRSbUpFUm5SVGFJcnY1djNJajVZT2VwMXlaSEx1UTNYSkE5eDRyOHg5TUVkTWVhQ1dqcS0tajUzcmFJTXBOcjk5Wm1rN0lqNXpHank1YmpncWNOLVBEZm5EUHVBS1VkS1BvTVVKZ2tsVTVnd1RvM2NMUFdBYVNNT0E4WXo3YUFIa2p6dWJzS2g4NzRLdDd1SXQwMkxSMkpFQmFfQnh6bWpxY3J4SFpOME95X2Uw?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "T&D India",
+  "published": "2026-12-12T11:15:00Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kseb"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 37.42,
   "category": ""
  },
  {
@@ -1119,6 +1206,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/powergrid-forms-india-nepal-jv-to-develop-cross-border-transmission-links/136649853"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWFxTDNuTzFPQUVTc1ZJamFVOURON1VaR0RERUtGWUpqQzlfeUs2LV80Uk1Pb3pNLVp4cUVqMTB6R0VYVFRzR2NWRnVSakdveFhWbXBxci1aa3ZKcmdrYjc2TWxiZmFxTFJKM0xpNXVrOHZuNHpIZURDV0w2eXhnRjZRcjRHOW44aWhLdUFDUVhuTjBWWWxOd3VuZ3dFckpTaUJwcUZlb0FhU1NsLUc4bVhwS0pwSzZtU2ZJb3pDMUZEbFHSAcgBQVVfeXFMTWxkMGtLV2hfd09sNDZPR0N5M2xac3l5ZzNxRnNURXVUXzhMcXhYczg1czBuZkdrQWc1QWc4R3lnRTExbFNrZ1ZzRTRfMlZPeXpEaVEzeFVQYzluUjRZUkw3cUh3THhIVHJGTjdZbkRJV3dFa3BOT1ZpcFhiU1VmQkJGS3BYdXJFeFZFVkYyTnRTelA1dHlaR3ZqaUdVTm1YdWoyWXlxaXd3S1Zadk94dklKUUs0aWpYamZ6ekVKWDVuZEFXemxqNUg?oc=5"
    }
   ]
  },
@@ -7581,6 +7672,29 @@
   ]
  },
  {
+  "id": "686b15a51a0fc2",
+  "title": "Crisil Ratings : For transformer makers, revenue to grow 23-25% as grid expands",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU0JQU2x5c3QxUElOd2xFUkZlNDBGaTZMOVNzbHo2Qk9wekhZOHVhX0xGMWNhcm54UlA5RnBMRGFMQzRfMHNKNTRYZzVDYTRlX1E4MndYYnlIaVprRWJmSEtpN0E0aTg2OUh0OFVlS3BOdVNERzh4WEhWNTdDYmlEVWdNbXlOS0xZT0RDbUh3RDVrUVpydDJ3?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "EquityBulls",
+  "published": "2026-12-03T06:28:12Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "a82edd67152c83",
   "title": "CERC Allows SECI to Encash INR 162.40 Crore Bank Guarantee In 700 MW JSW Solar Project Dispute",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXJHakxGRlcyTnluVGlQdUk5d3hYZXBFTnRxMlhUQVF0R0JPeWI3NkRNZ3UyVmpYSkdLMWVZRjFPRE9UeHZyeGFuazBvRnVlSm0xY2FDZ3Y1OVVCY0kyX0o4Q2ZVazllWk4yRGw4azBJVkVmcUxHTXdnSWtkNlFacmpxeEotdzBpekI3cTZ6dlhNdDllRmw4Y3JMMHlJSUFFaDd4M2M3YUk3cHRtRmM4N0l6NUo1cXctUElyRzVzbGJzM2lUWloxN3BjRQ?oc=5",
@@ -11205,6 +11319,31 @@
   "category": ""
  },
  {
+  "id": "dce3d8d43b41da",
+  "title": "Bajel Projects takes 26% Anant Grid stake, invests Rs 6.76 crore",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWUhvdm1XdEVhb1ExdWNwMS1wdVhEMWpkeEFKcUUxb1hZbXVYZUMyMU1Md0c5a0NOM0JPdUlCby1FWXpKV1N5bEhwT3JYbmFTRXl6clVFQk80ZkUyTWZ5c2tJVEQ4VmhHUllJY002SzZ1SU1IbG90MmM3d3RjelBBQ0NxWV9ibnBILUlzYk9WWGx4WjY4bDYzS1JNaUNUcmxwZHU0ZDJBc1ZKLWVUOGpva0hyUDNSanRTN25GU2pxZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-11-06T08:00:00Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 6.76,
+  "category": ""
+ },
+ {
   "id": "82149480a8e12a",
   "title": "Establishment of 765/400/220 kV AIS Alkud-II/Jath (Dist: Sangli) (Intra-state TBCB) · Amendment-IV",
   "url": "https://www.recpdcl.in/assets/data/pdf/Alkud-II_Amendment-IV_05112026.pdf",
@@ -12962,6 +13101,35 @@
   ],
   "route": [],
   "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1db2b95be2700a",
+  "title": "Bajel Projects associate AnantGrid receives LoI for Lakadia-A interstate-TBCB scheme",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHpPZGZLbk9LdzVYekJ5R1hHUnhJemxOdGU3UkYtTlZyRFhpcnV2Ujd6QzN0bjJ4SjBHU2ZZd3NicnpKY2F5U21DRnFVTFBYSElBWldUYjRLM0p6YjR1am1yUmlMNkloUGxYSFE1d2p5NDVJZTBodlROYUdZWk54MUdmd1J6QjBPTVJTQzF6TGdTeUdPTkE5ZVJBRTNCUExFcWR2aXdFd1I2Wl93bi1j0gG0AUFVX3lxTFBnMGV4N0x2bFRpcUN5UG5HM2FHbkM4bzg5b29FLVdPWVNOSEwtOFBaN0ZJMTdjMURxZjN2REZUNHU1X3BuQ2V6d3hGTDZmOG5QZ3ktc0lfZW5pOGZOdlRFUUFxQkFGLTJEdjNrU3VfVWFVX196anp3WHZERkdieTE0TDIzeTJfNWxmZlpQT1pYek53T2JEM0hzTVdFbGpsUGFBMWs4a1d6SzN6eTN5aFhycmEtZg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "T&D India",
+  "published": "2026-08-21T07:00:00Z",
+  "first_seen": "2026-12-12T13:34:13Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
   "states": [],
   "kv": [],
   "value_cr": null,
