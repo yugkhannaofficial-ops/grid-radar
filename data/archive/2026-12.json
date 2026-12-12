@@ -6507,6 +6507,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2VUdUdZNWppUEtmOGE5TjFRLWZfNTR6NGlwajFLR2JWQW5nUTljanBWcHBtS19qRzBUN1Qyd0VLUlRiRjJxX0xnNEZlWVJNRmtMTGF1blJIV2RYVVpYYkxHckRTYXJuOFkzYUZ5ZVRIaU9ISTJKWWU3c0VyOG9TS0FRN1I?oc=5"
+   },
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVhtSVJUQTRRODJWSXVUd1d5VGNmWEpHUVdrZjB0OWZrOE9XTmhLb2kzYUI0SWlCODdlcm52dVU2VEhPLXhOZl9zQU0wRDhPbUUtU1J3Qi1UR2ViUGZWZ3d3NTJ4YVhoVWVjanR1amgzZ2lKb0dPMmF5OXZILVB2NGtNbUZ0V2NyQmhQQXItYmFLTmE1S0gzSmRrQWVVNUlEbUVOald0Smt2REtTcjFnMHNCalVyTk5sMEZPY1NMZFFrZWVNVGpLeDkycw?oc=5"
    }
   ]
  },
@@ -9594,6 +9598,37 @@
   "first_seen": "2026-12-09T10:54:44Z",
   "dated_by": "source",
   "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "TopNews",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmxGNGVqRC1fMTNOcG9TVlczZzZyTmdoMHZEWUlnM2FpS3ZhSWdpWS1FSnBhbmpxYXBMWEd4aXc0eWdjVjNPZ09SWWUxU0dPdm44OFBWd05yMlVUX2p1THVPMkg1V3ZncXFSdF9obzVWak5tTXI0RjZGSmlrNHZQUHBJLXBTNzFfYzRZUWo4R20yVlhGNUE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "fb32b25cc318cb",
+  "title": "Siemens Energy India Q4FY26 Revenue Rises 30% YoY with 92% Order Intake Growth",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFBTcEpqdzkwVUNoNmx2ZmlkVzhvX3dMdXdSTS1FNm9tNkE4dktNR3pkWnFBelc0U3Vnbldrc1NrSjB2SzQ0dUZ4WE5CRTVXeW5OTFFlSGRaWks0OWFYLVFSOENwQkRCSEZoN0RnNVQwSEE2T0VnX3k0WS00NzhXeWhUUFZFaXhNb1ZfSE1kcmJkcjM4dW1sdklYSnhrVXFNV3F5eg?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Sahi",
+  "published": "2026-11-30T04:02:31Z",
+  "first_seen": "2026-12-12T19:28:30Z",
+  "dated_by": "source",
+  "tab": "awards",
   "companies": [
    "siemens-energy"
   ],
@@ -13497,7 +13532,13 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "HDFC Sky",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlNtTGFHVnRWWEZxS04yNGZBZUtjM1VGd2hNbDBjTGJXbkpFNVdOY0hnTUx3OHhILXhMNnNjRHNDbFR1TkFUQkRwbFZ2Z2pHNGZaaEJGWUotQVliVS1FWkRma3J2SmlBMkd3OU5vRVBWNVZwMGtISWowTWJmUGNiY0tkcU5kQ081RFZDOHBabTIxUC1raDI0WEJ2dzlZcnBvNkNB?oc=5"
+   }
+  ]
  },
  {
   "id": "0a0ffe14393b56",
