@@ -1,5 +1,55 @@
 [
  {
+  "id": "fac101cf36e311",
+  "title": "BHEL gas turbine order expands Dangote Africa projects",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtTTFIU2s5MW1QX2FZTE9LMm9XLUVTWVFNWmppVllIMnJiM251M3dCc1BJS1FQMUFTYXVJQlYySHhkZ3NnMGdvdDJCc2RuUzBqZmNObG9LNGNGb2haS1BXeEtSZFhXczI0OWtSWHRHOEpxQm5IV2ZONg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Urban Acres",
+  "published": "2026-12-12T00:43:27Z",
+  "first_seen": "2026-12-12T01:54:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "eae6bc4310d7c4",
+  "title": "Nigerian billionaire Aliko Dangote signs $269 million turbine deal with India's BHEL",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa2MzcnZXbmJneS1rOE5DZnRiUnlRZldMVjFvbWFOa3FvM0lxZ2QycU1uOW00a2hiU1FEeUtYWDZSYzNjaE40S3ViSG5sVUliM3N2TWMyT1lYVng3VDRhZXNlbjBSWl9saUNEeTBCRFNkb21rbXNUbXlCZnBwVVJxZ1dzSGhwTnRzY0dYd3NWVEM2bm91U2ZfTnhNMEc2V21kV19jX0Fra0dad1JqYWhvMzlKOWE0UzR5dnJTT2p6bnE1bVEw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Billionaires.Africa",
+  "published": "2026-12-12T00:33:45Z",
+  "first_seen": "2026-12-12T01:54:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "ca88a68a4c923b",
   "title": "Maharashtra’s Solapur Zilla Parishad Tenders Solar Projects",
   "url": "https://www.mercomindia.com/maharashtras-solapur-zilla-parishad-tenders-solar-projects",
@@ -87,6 +137,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZm4xNmZBd290eDNaODltNHg2Y3duQ21FQUpWeDktcXhlekxuakdKUm9fN25HR0pyYXJSSXVOMjFHRVhSNnhicEJWeksyT2NSOHlUYjVrbjFOT0dDQWxkVTNpdjNSckZodFRkNEZlRldyVE1Qb0NFaXkzcDU1Z3NscGNMeHJFQUZhN1BjdU45M3VmVVBuRjZhY2RXSjVXcW8?oc=5"
+   },
+   {
+    "publisher": "https://www.mvapulse.com/",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2Z4aGdZZWFXTURfbV9rUDFWNFFObE52Y25lVWZjYmZjY1pKQmVpNkRTY3JzZGxnNTZLT0lJY0g0RVFEd203UG5VRUk0UDJTVFBoWXFiRmZ0MkVjc3MwdmFFbTBYbXJsR3NJcHNDb2YxeG5xSHU2Wk5TLXhvNjhRN3BEdGZlUVJUS3FZV2xR?oc=5"
    }
   ]
  },
@@ -200,6 +254,33 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dc86eeb365c9ff",
+  "title": "Core4 Engineers accepts Rs 34.41 crore KPTCL LoIs for Hassan",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUzFKZUZIZGdPYmYxRFBfdzBIaDg0OXFWTVVsQ241ZjFaSGkxRkJ0NW54NF9nTThPUGpHZENOSE9XLWhyVFpxSkRha05hLWFtSTNvN2ZvRGdYYmJPbG8xMGlZTU9lbHhzbnNxNkxMSWtMMThmNHZCcjNoQWJKcnhkV3cxVHFyQVF2MFJpUmxlamFnSUc3cXp4WmlYNkZuVXVBQnFOb1o2NFM1ZzFRNkZ6cUZGT0NMQmw2MFVhSw?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-11T12:54:40Z",
+  "first_seen": "2026-12-12T01:54:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 34.41,
   "category": ""
  },
  {
