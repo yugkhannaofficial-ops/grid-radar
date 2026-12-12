@@ -7659,7 +7659,13 @@
   "states": [],
   "kv": [],
   "value_cr": 11000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFAzWDVYV2hSR0RWRU5VYzgtdWtuRHZud3c2ajcyZFM1YnFob0luSU1qZkZ3a1RxM0Z4UDl2eEZ1eklnSDdVWndZY2JqLTBnSkRTVU0xVXc2QkhHUFNuS2dhMFhndUU5R2xMTDFZT2h6OWFyTXlQVC1SYzV2cUxLTWl4UlJHUzVrVXZXUk9fdkNtUG1HYmFNWg?oc=5"
+   }
+  ]
  },
  {
   "id": "b0be3a339c0baf",
