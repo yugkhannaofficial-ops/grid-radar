@@ -1,5 +1,30 @@
 [
  {
+  "id": "ef4e7d602ccf3f",
+  "title": "GQG Partners pares 1% stake in JSW Energy for ₹713 crore",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFJENUtFS2F4ZEdaMXlLRzFmQ2FjYk5fa2lkYXhFMVdYUGlPbkxsc2xYeGRWVEl2Y1RzNVhsc0RjRFZNUERtTkhIcktrcFVmeVh5Mk1NaWVtMXVlcUxxSTVMbTA3QTVhMi1VSFhmWVk3alV3cTdEWkJneXNoZWN0Wk1CcDNZb3d6dHlTQ213Wnc1SmF0OHVNVEtYR2pSY0RNMm9aeWJwdi0wcTJ2bm8xNzBKZXZ4NHNETTRN0gHAAUFVX3lxTE9WS2t6b2xtdEgxRzJjQWl3Z050WjJqY1ExMHM3UXJTcV9jWUtOdDZFQkRNUk93VlBabzFCUURJQkNMY29HUWV0RXlUUEV2a0pIOUdsbnNQZ29GeFd5MWZ0OWxocUItQUVKZVpnQTloVzJsZk9iUUQ3LS1KbWROc3EzNmJ0Q3pCdXZMNzdOQ1lqTkdqeHJGdHdrOFBjQ2ZiSFlrbUo5aWZUS2ZXZUhETUdUd0w1cWFCWU5PMDk0MHMzSw?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-12T07:39:24Z",
+  "first_seen": "2026-12-12T07:51:12Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 713.0,
+  "category": ""
+ },
+ {
   "id": "ed21c6939f373d",
   "title": "US opens tariff probes into imported batteries, storage systems",
   "url": "https://energy.economictimes.indiatimes.com/news/power/us-opens-tariff-probes-into-imported-batteries-storage-systems/136670804",
@@ -1315,7 +1340,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUnl0ODF6OVowZHFTcUVBZ1VTalc5UmNVUkVmUHVWTjFSeUk2N21BQUg3cE9TWlFRaGJZMWRsYUV6cXd2Si1HajZQMFhGa1Q2OU1ua0hidzZzb0ZVZkhnMG8zaC1Pek9lUXl2OU1rX01tVk01ajNiRDU4eVZrUWZkd2JKSXJBVHFReDJ5ZHlMc3BzQ2xwN013Q1IwaUtVOWJTVlhHVQ?oc=5"
+   }
+  ]
  },
  {
   "id": "5a0a41592597fe",
