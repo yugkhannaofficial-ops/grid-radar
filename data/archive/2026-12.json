@@ -4162,7 +4162,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX0JrR0g2VjFxSXdLR2JmdzVPS2RDaVEya21ER0k5RUY1Nzd4UlR4RXVGbG4yX1lMdjFJT0ZZVTZNMWFpaUVNaDRjNmh1bDNIODZSZWJrRUNMV1E1cENYRTNMSFg3d0FUQ1h1R3NlaVJxOFE3Zm5pNVYtSVVEUngwZlZqZFEzR3l1T2FvRWszZkYxeDFtZnd1UV9IN0tweHhrSzNfVEpQSTBtVTZodEc1aWVB?oc=5"
+   }
+  ]
  },
  {
   "id": "5d1c7fbdf99c49",
@@ -7047,6 +7053,29 @@
   "first_seen": "2026-12-11T01:56:32Z",
   "dated_by": "source",
   "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "3cf69ffd5752d0",
+  "title": "TMC plans 78,000-MVA Halol plant for 500-MVA transformers",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1k1X244VWl2S0xnTnl1OFBFSS1yclNaMlNPUWJLZUtPNFN6VkZJd010SHRISjhHdHkycW8zbXBKdDRoTlhnN3gzMTRTcHNQbTJnTjhZRzFNQlhVaHFrdWZYM0lqNmNPRUdfSExoM3FIcTdhb2IxQjN0eGU2Y1AwN2tuUXViRi1yaEwtYTlyaG9Yc1FvdGlTRE9CSlVNUU5rSnc?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-04T05:55:26Z",
+  "first_seen": "2026-12-13T10:40:22Z",
+  "dated_by": "source",
+  "tab": "news",
   "companies": [],
   "segments": [],
   "topics": [
