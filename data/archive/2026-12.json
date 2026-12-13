@@ -1,5 +1,32 @@
 [
  {
+  "id": "3d6b676e1fc3c4",
+  "title": "Stalling Entire Project Uncalled For: Telangana High Court Asks Power Grid Corporation To Ensure...",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ09Nb1Q5STJZWnBKeHA4dUlhNGIyazZBbXE0RlZrVTllRFpHdkRJRUxvMGFRcDl6WS1yWlEwbEZtS29sbFp2c2Zuek92UExZcHFSdFVWNFZ6QlQ3d2h2blR1aTZ5NE5DMmdYLTBKM1FLTmhPcW5yNTBZM2trWklmbTk4cldmeC05ajUwVGp4VTlHaUN1R3E4cWdOTUZsVXJ2c044UGZHTGRwa19Fd1BIT2dQY3hiRzRoTmpCN1FRd0N6U1RjRUgwN0pKMldXaGl1NlhuUnJkZVV4RDJIZm5MWmRwUExMQdIB6wFBVV95cUxNV0hVTm1XX2VNb1Rfc3dUVVJ6UExCdzFCVFl6cDlnNlNtTjhPUVhMUzZHZnBpbDdjeXVxMUpJb0JCWkEwZFVtZmxHNm5UV2oyUHJmUWpndDZqQVRISHY3ZVdvLTJTRmlGUDdKQzhZQ0x2UXZQaFcxVm1uTFdGeUZFdUVLdU1QemdrRTJFaUtUTTRmc1ZOYUllUVI2b3NRV3JfaVRVSmV5VnNVZ0VfRWlOUGVpdjQtUFc0MFpCZUxKcE9YYWhwNGtrcm9lajBNWlY0M1dOTndGcUxPWEhpMnRpLW0tc1ZBYlgzWC1R?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Verdictum",
+  "published": "2026-12-13T12:00:00Z",
+  "first_seen": "2026-12-13T13:45:45Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "c635d6c79768fe",
   "title": "Grid modernisation, reforms key to affordable power: CERC chief",
   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iem5ITWtjeDROcTUxRWMwNHlzeGtkVGxwSGpkOXJ1bkRGajliTlU0ZUlLd1l4dU1tbEpJTXJXTDZVOU9GYlpVS21IU0FKQTFQcTM0?oc=5",
@@ -13669,6 +13696,35 @@
   "states": [],
   "kv": [],
   "value_cr": 459.0,
+  "category": ""
+ },
+ {
+  "id": "b29aab05700c35",
+  "title": "Sterlite Electric Bags First 220kV Power Cable Export Order from Sri Lanka",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZWE3S01Jd2c0OXA3QjNfYWdGX04xWE5HMnJkOVJsd1BRcWhsaU11VVFqbC01Y3RMS1Y3WEEzcC1XRjNwY1ROYTEzTk5OMm9yeEFwUDlR?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-06-23T07:00:00Z",
+  "first_seen": "2026-12-13T13:45:45Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
   "category": ""
  },
  {
