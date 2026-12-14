@@ -1,25 +1,14 @@
-import requests, re, collections
-from bs4 import BeautifulSoup
-UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-s = requests.Session(); s.headers.update(UA)
-B = "https://apps.powergrid.in/pgciltenders/u/"
-soup = BeautifulSoup(s.get(B + "view-published-aoc.aspx", timeout=90).text, "lxml")
-rows = soup.find_all("tr")[1:]
-cats = collections.Counter(); cc = []
-for tr in rows:
-    t = tr.get_text(" | ", strip=True); m = re.search(r"Ref No: (\S+)", t)
-    if not m: continue
-    ref = m.group(1); p = ref.split("/")
-    cats[(p[0][:2], p[1] if len(p) > 1 else "", p[2] if len(p) > 2 else "")] += 1
-    if ref.startswith("CC/"): cc.append(tr)
-print("## cats", cats.most_common(60))
-for tr in cc[:25]: print("   CC:", tr.get_text(" | ", strip=True)[:200])
-tr = cc[0]; links = {a.get_text(strip=True): a["href"] for a in tr.find_all("a", href=True)}
-for k, h in links.items():
-    r = s.get(B + h, timeout=60); sp = BeautifulSoup(r.text, "lxml")
-    main = sp.find("div", id=re.compile("content|main", re.I)) or sp
-    print("##", k, h); 
-    for row in sp.find_all("tr"): print("     ", row.get_text(" | ", strip=True)[:250])
-r = s.get(B + "view-published-tender-details.aspx?tid=f7890aea-0369-4572-b231-68e5b72b361b", timeout=60)
-print("## tender details")
-for row in BeautifulSoup(r.text, "lxml").find_all("tr"): print("     ", row.get_text(" | ", strip=True)[:250])
+import sys, json; sys.path.insert(0, "scripts")
+import radar, rules
+cfg = json.load(open("config/sources.json")); comp = json.load(open("config/companies.json"))["companies"]
+by_id = {c["id"]: c for c in comp}; cc = rules.compile_companies(comp)
+src = {x["id"]: x for x in cfg["sources"]}
+t = radar.fetch_powergrid_tenders(src["pg-tenders"])
+print("## tenders", len(t))
+for r in t: 
+    it = radar.tag(r, src["pg-tenders"], cc, by_id); print("  ", it and it["tab"], it and it.get("value_cr"), r["published"], "|", r["title"][:110], "|", r["summary"][:120])
+st = {}
+a = radar.fetch_powergrid_awards(dict(src["pg-awards"], per_run=12), st)
+print("## awards", len(a), "seen", len(st["pg_aoc_seen"]))
+for r in a:
+    it = radar.tag(r, src["pg-awards"], cc, by_id); print("  ", it and it["tab"], it and it.get("value_cr"), it and it["companies"], r["published"], "|", r["title"][:120]); print("      ", r["summary"][:300])
