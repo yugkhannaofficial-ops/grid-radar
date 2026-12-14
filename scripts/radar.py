@@ -467,11 +467,13 @@ def fetch_powergrid_tenders(src):
         a = tr.find("a", href=re.compile("tender-details"))
         if len(tds) < 6 or not a:
             continue
-        loc, ref, title = tds[1], tds[2], tds[3] if tds[3] not in ("/", "") else tds[2]
-        cells = [t for t in tds if PG_DT.search(t)]
-        # columns: ref | title | due / opening | published
+        loc = tds[1]
+        ref, _, title = tds[2].partition(" / ")
+        ref, title = ref.strip(), (title.strip() or tds[3].strip(" /"))
+        cells = [t for t in tds[3:] if PG_DT.search(t)]  # due / opening, then published
         due, published = (pg_date(cells[0]) if cells else None), (pg_date(cells[-1]) if cells else None)
-        title = next((t for t in tds[3:] if len(t) > 12 and not PG_DT.search(t) and t != "/"), title)
+        if re.fullmatch(r"[A-Z]{2}-BESS-\d+", title):
+            title = "Battery energy storage (BESS) package " + title
         if not pg_major(ref, title):
             continue
         summary = "POWERGRID tender %s. Location: %s." % (ref, loc) + (" Bids due %s." % due.strftime("%d %b %Y") if due else "")
