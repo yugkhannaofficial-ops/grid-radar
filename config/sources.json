@@ -75,6 +75,13 @@
    "url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"
   },
   {
+   "id": "nse-api",
+   "name": "NSE announcements per tracked company",
+   "type": "nse_api",
+   "tab": "filings",
+   "days": 7
+  },
+  {
    "id": "gn-tbcb",
    "name": "Google News: TBCB / ISTS",
    "type": "gnews",

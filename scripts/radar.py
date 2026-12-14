@@ -380,6 +380,53 @@ def fetch_nse_rss(src):
     return out
 
 
+def fetch_nse_api(src, companies):
+    """Every announcement of each tracked NSE-listed company (the exchange-wide RSS only carries a slice of them)."""
+    out, fails = [], 0
+    cutoff = NOW - dt.timedelta(days=src.get("days", 7))
+    for c in companies:
+        sym = c.get("nse")
+        if not sym or fails >= 4:
+            continue
+        try:
+            r = S.get("https://www.nseindia.com/api/corporate-announcements?index=equities&symbol=" + quote(sym), timeout=30,
+                      headers={"Referer": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"})
+            r.raise_for_status()
+            rows = r.json()
+            fails = 0
+        except Exception as ex:
+            fails += 1
+            log("   nse api failed:", sym, str(ex)[:120])
+            time.sleep(2)
+            continue
+        for row in rows[:40]:
+            try:
+                pub = dt.datetime.strptime(row.get("an_dt", ""), "%d-%b-%Y %H:%M:%S").replace(tzinfo=IST)
+            except ValueError:
+                continue
+            if pub < cutoff:
+                continue
+            name, desc = clean(row.get("sm_name") or c["name"]), clean(row.get("desc"))
+            text = clean(row.get("attchmntText"))
+            text = re.sub(r"^.*?has informed the Exchange (about|regarding|that)\s*", "", text, flags=re.I)
+            url = row.get("attchmntFile") or ("https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol="
+                                              + quote(sym))
+            out.append({"title": name + " – " + (desc or "Announcement") +
+                        (" – " + text[:160] if text and desc and len(text) < 220 and text.lower() not in desc.lower() else ""),
+                        "url": url, "published": pub, "summary": text[:400], "publisher": "NSE",
+                        "company_text": name, "category": desc})
+        time.sleep(1.0)
+    return out
+
+
+def nse_key(it_or_raw):
+    """Same filing seen via RSS and via the per-company API: same company and same minute."""
+    pub = it_or_raw.get("published")
+    pub = pub.isoformat() if isinstance(pub, dt.datetime) else (pub or "")
+    name = it_or_raw.get("company_text") or it_or_raw.get("title", "").split(" – ")[0]
+    return re.sub(r"[^a-z]", "", name.lower())[:30] + "|" + pub[:16]
+
+
 # ---------------------------------------------------------------- NSE XBRL filings
 XBRL_KEEP = re.compile(r"order|contract|consideration|size|value|amount|awarding|awarded|counter ?party|nature|description|"
                        r"period|execution|domestic|international|project|scope|customer|entity", re.I)
@@ -477,7 +524,7 @@ def enrich_xbrl(it, by_id):
 # ---------------------------------------------------------------- tagging
 def tag(raw, src, ccomp, by_id):
     text = " ".join(x for x in (raw["title"], raw.get("summary", ""), raw.get("category", "")) if x)
-    is_filing = src["type"] in ("bse", "nse_rss")
+    is_filing = src["type"] in ("bse", "nse_rss", "nse_api")
     if is_filing:
         comps = rules.match_companies(raw.get("company_text", ""), ccomp)
         if not comps:
@@ -526,7 +573,7 @@ def tag(raw, src, ccomp, by_id):
             tab = "policy"
 
     pub0 = raw.get("published")
-    if not RETAGGING and pub0 and pub0 < NOW - dt.timedelta(days=30) and src["type"] not in ("page", "nse_rss", "bse") \
+    if not RETAGGING and pub0 and pub0 < NOW - dt.timedelta(days=30) and src["type"] not in ("page", "nse_rss", "nse_api", "bse") \
             and tab not in ("awards", "tenders"):
         return None  # an old news/policy article resurfacing in a search feed (old orders are kept as history)
 
@@ -610,8 +657,7 @@ def near_duplicate(item, recent):
         return None
     when_ = parse_iso(item.get("published")) or parse_iso(item["first_seen"])
     for other in reversed(recent):
-        if other is item or "bse" in (other["source"], item["source"]) \
-                or "nse" in (other["source"], item["source"]):
+        if other is item or {"bse", "nse", "nse-api"} & {other["source"], item["source"]}:
             continue
         cross = other["tab"] != item["tab"]
         ow = parse_iso(other.get("published")) or parse_iso(other["first_seen"])
@@ -689,7 +735,7 @@ def retag_all(items, cfg, ccomp, by_id):
         NOW = parse_iso(it["first_seen"])  # judge 'old article' against when we first saw it
         raw = {"title": it["title"], "url": it["url"], "published": parse_iso(it.get("published")),
                "summary": it.get("summary", ""), "publisher": it.get("publisher"), "category": it.get("category", ""),
-               "company_text": it["title"].split(" – ")[0] if src["type"] in ("bse", "nse_rss") else "",
+               "company_text": it["title"].split(" – ")[0] if src["type"] in ("bse", "nse_rss", "nse_api") else "",
                "require_company": src["type"] == "gnews_companies", "dated_by": it.get("dated_by")}
         n = tag(raw, src, ccomp, by_id)
         if n is None:
@@ -777,6 +823,7 @@ def run(offline=False):
                 pdf = find_nse_pdf(it, sym) if sym else None
                 if pdf:
                     it["url"], it["pdf_found"] = pdf, True
+        nse_seen = {nse_key(it) for it in items.values() if it["source"] in ("nse", "nse-api")}
         for src in cfg["sources"]:
             h = health.setdefault(src["id"], {})
             h["name"] = src["name"]
@@ -796,12 +843,19 @@ def run(offline=False):
                     raws = fetch_bse(src, state)
                 elif typ == "nse_rss":
                     raws = fetch_nse_rss(src)
+                elif typ == "nse_api":
+                    raws = fetch_nse_api(src, [c for c in companies if c.get("nse") and c.get("listed", True)])
                 else:
                     raise ValueError("unknown source type " + typ)
                 new = 0
                 for raw in raws:
                     if not raw.get("title") or not raw.get("url"):
                         continue
+                    if typ in ("nse_rss", "nse_api"):
+                        k = nse_key(raw)
+                        if k in nse_seen:
+                            continue
+                        nse_seen.add(k)
                     it = tag(raw, src, ccomp, by_id)
                     if it is None or it["id"] in items:
                         continue

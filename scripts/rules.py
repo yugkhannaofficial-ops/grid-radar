@@ -32,7 +32,7 @@ NOISE_RE = rx(r"trading window|newspaper (publication|advertisement)|loss of sha
               r"change in (directorate|director)|resignation of|appointment of (company secretary|secretarial auditor)|"
               r"postal ballot|scrutinizer|e-voting|transcript of|audio recording|intimation of (analyst|investor) meet|"
               r"schedule of analyst|copy of newspaper|statement of deviation|related party transactions disclosure|"
-              r"cessation|KMP|allotment of (securities|shares|equity)|ESG rating|confirmation of redemption|payment of interest|record date|loss of share|analysts?/institutional investor meet|change in registered office|issue of duplicate|SEBI \(LODR\) .*Regulation 7\(3\)|annual secretarial compliance")
+              r"cessation|KMP|allotment of (securities|shares|equity)|ESG rating|confirmation of redemption|payment of interest|record date|loss of share|analysts?/institutional investor meet|change in registered office|issue of duplicate|SEBI \(LODR\) .*Regulation 7\(3\)|annual secretarial compliance|schedule of meet|allotment of [0-9,]+ (equity )?shares|unpublished price sensitive|closure of trading|loss of certificate|reg\.? 39\s*\(3\)|regulation 39\s*\(3\)")
 
 RESULTS_RE = rx(r"financial results|quarterly results|results for the quarter|outcome of board meeting|investor presentation|"
                 r"earnings call|conference call|credit rating|rating action|annual report")
