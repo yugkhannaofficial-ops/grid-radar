@@ -31,6 +31,9 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Install free OCR for scanned notices (scheduled/manual runs only)
+        if: github.event_name != 'push'
+        run: (sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr poppler-utils >/dev/null) || echo "OCR not installed; scanned PDFs skipped"
       - name: Fetch sources and rebuild data
         # code pushes only rebuild the site from the archive; the hourly schedule does the fetching
         run: |

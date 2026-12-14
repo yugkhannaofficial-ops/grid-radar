@@ -78,6 +78,35 @@ def clean(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+OCR_BUDGET = [8]  # scanned PDFs read per run (each takes a few seconds)
+
+
+def ocr_pdf(data, pages=3):
+    """Free OCR for scanned PDFs: poppler's pdftoppm + tesseract, when installed (the scheduled workflow installs them)."""
+    import shutil
+    import subprocess
+    import tempfile
+    if OCR_BUDGET[0] <= 0 or not shutil.which("tesseract") or not shutil.which("pdftoppm"):
+        return ""
+    OCR_BUDGET[0] -= 1
+    with tempfile.TemporaryDirectory() as d:
+        pdf = os.path.join(d, "doc.pdf")
+        with open(pdf, "wb") as f:
+            f.write(data)
+        try:
+            subprocess.run(["pdftoppm", "-r", "200", "-gray", "-png", "-l", str(pages), pdf, os.path.join(d, "p")],
+                           check=True, timeout=120, capture_output=True)
+            out = []
+            for img in sorted(x for x in os.listdir(d) if x.endswith(".png")):
+                r = subprocess.run(["tesseract", os.path.join(d, img), "-", "-l", "eng", "--psm", "4"],
+                                   timeout=120, capture_output=True, text=True)
+                out.append(r.stdout)
+            return "\n".join(out)
+        except Exception as ex:
+            log("   ocr failed:", type(ex).__name__, str(ex)[:100])
+            return ""
+
+
 def item_id(url, title):
     return hashlib.sha1((url or title).encode("utf-8")).hexdigest()[:14]
 
@@ -609,7 +638,7 @@ def fetch_ctuil_nct(src, state):
     implementing agency or bid process coordinator, and estimated cost."""
     base = "https://www.ctuil.in/ists-schemes"
     soup = BeautifulSoup(S.get(base, timeout=60).text, "lxml")
-    seen = set(state.get("nct_seen", []))
+    seen = set(state.get("nct_seen2", []))
     out, done = [], 0
     for tr in soup.find_all("tr"):
         tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
@@ -624,13 +653,18 @@ def fetch_ctuil_nct(src, state):
         try:
             from pypdf import PdfReader
             import io
-            pdf = PdfReader(io.BytesIO(S.get(url, timeout=90).content))
+            data = S.get(url, timeout=90).content
+            pdf = PdfReader(io.BytesIO(data))
             text = "\n".join((pg.extract_text() or "") for pg in pdf.pages[:10])
+            if len(text.strip()) < 200:
+                text = ocr_pdf(data, pages=4) or text  # scanned letter
         except Exception as ex:
             log("   nct pdf failed:", url[-60:], str(ex)[:80])
             continue
-        seen.add(url)
         rows = nct_rows(text)
+        import shutil
+        if rows or shutil.which("tesseract") or len(text.strip()) > 200:
+            seen.add(url)  # a scanned letter is retried on a run that has OCR
         meeting = re.search(r"(\d{1,2})(?:st|nd|rd|th)\s*(?:meeting of\s*)?NCT|NCT\s*(?:in its\s*)?(\d{1,2})(?:st|nd|rd|th)", tds[2] + " " + text[:3000])
         mt = (meeting.group(1) or meeting.group(2)) if meeting else None
         for r in rows:
@@ -644,7 +678,7 @@ def fetch_ctuil_nct(src, state):
                         "category": "NCT approval", "nct": r})
         if not rows:
             log("   nct: no scheme table read from", tds[2][:70], "(may be a scanned letter)")
-    state["nct_seen"] = sorted(seen)[-400:]
+    state["nct_seen2"] = sorted(seen)[-400:]
     return out
 
 

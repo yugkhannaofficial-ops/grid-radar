@@ -61,7 +61,8 @@ def parse_date(text):
 def pdf_text(url, cache, max_pages=4):
     """Text of the first pages of a PDF, cached forever by URL."""
     c = cache["pdf"]
-    if url in c:
+    tried = cache.setdefault("ocr_tried", [])
+    if url in c and (c[url] or url in tried or not url.lower().endswith(".pdf") or radar.OCR_BUDGET[0] <= 0):
         return c[url]
     try:
         from pypdf import PdfReader
@@ -70,6 +71,12 @@ def pdf_text(url, cache, max_pages=4):
         data = r.raw.read(8_000_000, decode_content=True)
         reader = PdfReader(io.BytesIO(data))
         text = " ".join((reader.pages[i].extract_text() or "") for i in range(min(max_pages, len(reader.pages))))
+        if len(text.strip()) < 100 and url not in tried:  # a scanned notice: read it with OCR
+            tried.append(url)
+            ocr = radar.ocr_pdf(data, pages=2)
+            if ocr.strip():
+                log("   ocr read:", url[-70:], len(ocr), "chars")
+                text = ocr
         text = re.sub(r"\s+", " ", text)[:20000]
     except Exception as ex:
         log("   pdf read failed:", url[-80:], type(ex).__name__, str(ex)[:80])
