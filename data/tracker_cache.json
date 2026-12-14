@@ -352,7 +352,8 @@
   "https://www.pfcclindia.com/download/successful-bidder-gidawara-alwar-10-08-2026.pdf": "PFC CONSULTING LIMITED (A Wholly Owned Subsidiary of PFC Limited) 13/07/2026 This is with reference to the RFP Issued on 04.06.2026 for Appointment of Technical Consultant for Survey & Preparation of Report for “765 kV GSS Rundh Gidawara (Alwar) along with associated transmission system” using Modern Survey Techniques. The following consulting organization(s) have been declared as Successful bidder: M/s GIS Data Solutions ",
   "https://www.recpdcl.in/assets/data/pdf/NIT_Notification_English_Dharamjaigarh_09122026.pdf": "",
   "https://www.recpdcl.in/assets/data/pdf/NITNotification(English)Krishnagiri_10122026.pdf": "",
-  "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission-14-12-2026.pdf": " PFC CONSULTING LIMITED (A wholly owned subsidiary of PFC Ltd.) December 14, 2026 Subject: Notice for extension of RFP bid submission for the Independent Transmission Project (ITP) “Creation of 400/220 kV, 2x315 MVA S/S at Siot, Jammu & Kashmir”. The due date for submission of online RFP bids (Technical & Financial) through the electronic bidding platform for the subject project has been extended from December 14, 2026 till 15:00 hrs (IST) to December 18, 2026 till 11:00 hrs (IST). The RFP (Technical) Bids will be opened on same day i.e., December 18, 2026 at 11:30 hrs (IST). PFC Consulting Limited "
+  "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission-14-12-2026.pdf": " PFC CONSULTING LIMITED (A wholly owned subsidiary of PFC Ltd.) December 14, 2026 Subject: Notice for extension of RFP bid submission for the Independent Transmission Project (ITP) “Creation of 400/220 kV, 2x315 MVA S/S at Siot, Jammu & Kashmir”. The due date for submission of online RFP bids (Technical & Financial) through the electronic bidding platform for the subject project has been extended from December 14, 2026 till 15:00 hrs (IST) to December 18, 2026 till 11:00 hrs (IST). The RFP (Technical) Bids will be opened on same day i.e., December 18, 2026 at 11:30 hrs (IST). PFC Consulting Limited ",
+  "https://www.pfcclindia.com/download/aualification-status-of-rfp-rajouri-ii-14-12-2026.pdf": "PFC Consulting Limited (A wholly owned subsidiary of PFC Ltd.) December 14, 2026 Sub: Qualification Status of RFP (Technical) Bids and Opening of Initial Offer for establishment of Intra-State Transmission Scheme “Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K\". With reference to issuance of RFP documents by PFC Consulting Limited (the Bid Process Coordinator), on August 13, 2026 for selection of Bidder as Transmission Service Provider (TSP) to establish “Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K\" and opening of RFP Bids on December 08, 2026, the following Bidders have been declared as Qualified Bidders for opening of Initial Offer: i) H.G. Infra Engineering Limited ii) Megha Engineering and Infrastructure Limited iii) Power Grid Corporation of India Limited PFC Consulting Limited "
  },
  "pages": {
   "https://www.pfcclindia.com/newsDetails.php?ID=2425": {
@@ -3158,6 +3159,78 @@
      "label": "TSA ITP 52",
      "url": "https://www.pfcclindia.com/download/tsa-itp-52-01-03-2022.pdf",
      "date": "2022-03-01T06:30:00Z"
+    }
+   ],
+   "final": false
+  },
+  "https://www.pfcclindia.com/newsDetails.php?ID=2428": {
+   "fetched": "2026-12-14T11:09:48Z",
+   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K\" Qualification Status of",
+   "docs": [
+    {
+     "label": "Qualification Status of RFP (Technical) Bids and opening of Initial Offer",
+     "url": "https://www.pfcclindia.com/download/aualification-status-of-rfp-rajouri-ii-14-12-2026.pdf",
+     "date": "2026-12-14T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/package-notice_for-extension-of-rfp-bid-submission-23-11-2026.pdf",
+     "date": "2026-11-23T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 4",
+     "url": "https://www.pfcclindia.com/download/amendment-no-04-18-11-2026.pdf",
+     "date": "2026-11-18T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 3",
+     "url": "https://www.pfcclindia.com/download/amendment_no-03-10-11-2026.pdf",
+     "date": "2026-11-10T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 2",
+     "url": "https://www.pfcclindia.com/download/amendment-02-30-10-2026.pdf",
+     "date": "2026-10-30T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission-10-11-2026.pdf",
+     "date": "2026-11-10T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice_for_extension_of_rfp_bid_submission-15-10-2026.pdf",
+     "date": "2026-10-15T06:30:00Z"
+    },
+    {
+     "label": "Amendment No 01 to RFP Document",
+     "url": "https://www.pfcclindia.com/download/amendment-no-01-10-9-2026.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL RfP _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-rfp-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL TSA _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-tsa-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL SPA _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-spa-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "Notice Inviting Tender (NIT)-Hindi",
+     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-hindi.pdf",
+     "date": null
+    },
+    {
+     "label": "Notice Inviting Tender (NIT)-Eng",
+     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-eng.pdf",
+     "date": null
     }
    ],
    "final": false
@@ -10099,6 +10172,78 @@
   },
   {
    "agency": "PFCCL",
+   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K\" Qualification Status of",
+   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2428",
+   "docs": [
+    {
+     "label": "Qualification Status of RFP (Technical) Bids and opening of Initial Offer",
+     "url": "https://www.pfcclindia.com/download/aualification-status-of-rfp-rajouri-ii-14-12-2026.pdf",
+     "date": "2026-12-14T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/package-notice_for-extension-of-rfp-bid-submission-23-11-2026.pdf",
+     "date": "2026-11-23T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 4",
+     "url": "https://www.pfcclindia.com/download/amendment-no-04-18-11-2026.pdf",
+     "date": "2026-11-18T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 3",
+     "url": "https://www.pfcclindia.com/download/amendment_no-03-10-11-2026.pdf",
+     "date": "2026-11-10T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 2",
+     "url": "https://www.pfcclindia.com/download/amendment-02-30-10-2026.pdf",
+     "date": "2026-10-30T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission-10-11-2026.pdf",
+     "date": "2026-11-10T06:30:00Z"
+    },
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice_for_extension_of_rfp_bid_submission-15-10-2026.pdf",
+     "date": "2026-10-15T06:30:00Z"
+    },
+    {
+     "label": "Amendment No 01 to RFP Document",
+     "url": "https://www.pfcclindia.com/download/amendment-no-01-10-9-2026.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL RfP _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-rfp-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL TSA _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-tsa-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "JKPTCL SPA _Package I",
+     "url": "https://www.pfcclindia.com/download/jkptcl-spa-package-I.pdf",
+     "date": null
+    },
+    {
+     "label": "Notice Inviting Tender (NIT)-Hindi",
+     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-hindi.pdf",
+     "date": null
+    },
+    {
+     "label": "Notice Inviting Tender (NIT)-Eng",
+     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-eng.pdf",
+     "date": null
+    }
+   ]
+  },
+  {
+   "agency": "PFCCL",
    "heading": "Request for Proposal Document for selection of Bidders as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for \" Creation of 400/220 kV, 2x315 MVA S/S at Siot (earlier Akhnoor/Rajouri) as ISTS”",
    "page": "https://www.pfcclindia.com/newsDetails.php?ID=2427",
    "docs": [
@@ -11065,73 +11210,6 @@
      "label": "NIT Hindi and English ITP 102",
      "url": "https://www.pfcclindia.com/download/nit-hindi-and-english-itp-102-24-03-2025.pdf",
      "date": "2025-03-24T06:30:00Z"
-    }
-   ]
-  },
-  {
-   "agency": "PFCCL",
-   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K\"",
-   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2398",
-   "docs": [
-    {
-     "label": "Notice for extension of RFP bid submission",
-     "url": "https://www.pfcclindia.com/download/package-notice_for-extension-of-rfp-bid-submission-23-11-2026.pdf",
-     "date": "2026-11-23T06:30:00Z"
-    },
-    {
-     "label": "Amendment No. 4",
-     "url": "https://www.pfcclindia.com/download/amendment-no-04-18-11-2026.pdf",
-     "date": "2026-11-18T06:30:00Z"
-    },
-    {
-     "label": "Amendment No. 3",
-     "url": "https://www.pfcclindia.com/download/amendment_no-03-10-11-2026.pdf",
-     "date": "2026-11-10T06:30:00Z"
-    },
-    {
-     "label": "Amendment No. 2",
-     "url": "https://www.pfcclindia.com/download/amendment-02-30-10-2026.pdf",
-     "date": "2026-10-30T06:30:00Z"
-    },
-    {
-     "label": "Notice for extension of RFP bid submission",
-     "url": "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission-10-11-2026.pdf",
-     "date": "2026-11-10T06:30:00Z"
-    },
-    {
-     "label": "Notice for extension of RFP bid submission",
-     "url": "https://www.pfcclindia.com/download/notice_for_extension_of_rfp_bid_submission-15-10-2026.pdf",
-     "date": "2026-10-15T06:30:00Z"
-    },
-    {
-     "label": "Amendment No 01 to RFP Document",
-     "url": "https://www.pfcclindia.com/download/amendment-no-01-10-9-2026.pdf",
-     "date": null
-    },
-    {
-     "label": "JKPTCL RfP _Package I",
-     "url": "https://www.pfcclindia.com/download/jkptcl-rfp-package-I.pdf",
-     "date": null
-    },
-    {
-     "label": "JKPTCL TSA _Package I",
-     "url": "https://www.pfcclindia.com/download/jkptcl-tsa-package-I.pdf",
-     "date": null
-    },
-    {
-     "label": "JKPTCL SPA _Package I",
-     "url": "https://www.pfcclindia.com/download/jkptcl-spa-package-I.pdf",
-     "date": null
-    },
-    {
-     "label": "Notice Inviting Tender (NIT)-Hindi",
-     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-hindi.pdf",
-     "date": null
-    },
-    {
-     "label": "Notice Inviting Tender (NIT)-Eng",
-     "url": "https://www.pfcclindia.com/download/notice-nnviting-tender-NIT-eng.pdf",
-     "date": null
     }
    ]
   },
