@@ -1,5 +1,241 @@
 [
  {
+  "id": "f523b9b590a541",
+  "title": "WBSETCL tender: Sinking of 250mm X 150 mm dia. tube well with submersible pump motor set for supply of  fresh water to Sub-Station campus of Kharagpur 400KV S/Stn.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/02112026131641_11.02.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. WBSETCL/KGP400KVAO/E-Tender/CIVIL/2025-26/03 Details: Sinking of 250mm X 150 mm dia. tube well with submersible ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "d4169fdf1678d9",
+  "title": "WBSETCL tender: Construction of B-cum-C type residential building and allied works at Egra 220KV GIS Sub-Station under Kharagpur Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/02022026120110_02.02.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  CE/(O&M)–II/EGRA/CIVIL/ 2025-26/31 Details: Construction of B-cum-C type residential building and allied works ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Extension Notice Sitarampur_06_03_25.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Extension Notice Sitarampur_03_03_25.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/cancellation notice T-12 (2024-25)_30_10_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "6a952c49e92e78",
+  "title": "WBSETCL tender: Construction of 2nd circuit lilo line of 132 Kv Ramnagar -Egra D/C transmission line using 132 Kv XLPE Cable (rl~0.6 km) at Contai 132 Kv substation and allied work on turn-key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Cancellation of e-tender for NIT No CE(OM)-II-04 dated 27.06.2024_05_11_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/CONTAI LILO/2024-25/04 Details: Construction of 2nd circuit lilo line of 132 Kv Ramnagar -Egra D/C t",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Cancellation%20of%20e-tender%20at%20Bamunara132KV%20SS_11_06_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f04fc49dfa20d6",
+  "title": "WBSETCL tender: Construction of underground water storage tank to facilitate the municipality water supply for drinking purpose of residents of colony area at Katwa 132 KV substation.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/first%20extension%20notice%20(tender)_23_10_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. BDNAO/Tender/Civil/2024-25/01 Details: Construction of underground water storage tank to facilitate the municipa",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "26067967f13c13",
+  "title": "WBSETCL tender: Supply & delivery including Fabrication, galvanizing, testing of sub-station steel structure in respect of Shifting of 3 Nos 33KV Feeder bays( Kamarpukur-1, Gaurhat: & Arambag Town) To incorporate bus transfer facility for LV Bays of 5OMVA Tr-I,II,III at Arambag 400 KV Sub-Station Under Arambag Area Office , W8SETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/20240923_151942_23_09_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. AM/AAO/TENDER/\n\tCIVIL/2024-25/01 Details: Supply & delivery including Fabrication, galvanizing, testing of sub-s",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "8f5801f451b9fb",
+  "title": "WBSETCL tender: 4rd Extension Construction of 400 KV and 220 KV gis substations along with line bay extension works and construction of transmission lines at various locations.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/4th_Extension_of_Bid_submission_29_05_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE(P)/WBSETCL/\n\t\t\t\t\t\t\tCompositePkg–C7/23-24/32 Details: 4rd Extension Construction of 400 KV and 220 KV gis subs",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": null,
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/2nd_Extension_of_Bid_submission_18_04_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Extension_of_Bid_submission_28_03_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/3rd_Extension_of_Bid_submission_20_12_23.pdf"
+   }
+  ]
+ },
+ {
   "id": "ef8c1fa41998d8",
   "title": "Transrail Lighting Limited – change in Management",
   "url": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_14122026090111_IntimationtoSEforApptSMPCessationofDirectors.pdf",
@@ -1323,6 +1559,37 @@
   ]
  },
  {
+  "id": "79b5a4e197bbaf",
+  "title": "POLYCAB INDIA LIMITED Option Chain - Live POLYCAB INDIA LIMITED Option Chain Data, OI & Price",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVzY1V2Z3SzduYU9XS0dLSWt4UjlxRWdwNWcwal9wbW5LQm5KTTdRaDZpZG5lNjk5dklXYzhIa0hSLV9nOWZPXzdTS0NLUWhXUHY2Wmpxb3lhdmFLQ2tzeHRGM2I?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Upstox",
+  "published": "2026-12-11T08:00:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52cEE4QTQ5TkVnUktSSkxjRGpLb25Ed3dhNVE3NVNrNjhfX1ZGRzZXeHplZzFuZkozTEZwemduOHpEQ09YY2RXZDVGRnRJdlpaT3NDRlVNUEJyQ1ZSM3pzRXN0WmdxTHNqQjVjZjZvSE5QNG1XU0FHaVJ4Y1hYVlk?oc=5"
+   }
+  ]
+ },
+ {
   "id": "a6f58f172b3424",
   "title": "Apar Industries Limited – Rumour Verification - Regulation 30(11)",
   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_11122026124108_SE_Disclosure_Rumour.pdf",
@@ -1346,6 +1613,91 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "9eb6ee333e493f",
+  "title": "WBSETCL tender: Erection, installation including supply & commissioning of 132 KV Line (CESC#4) Bay & modification of 132 KV Bus Coupler Bay at Howrah 220 KV Sub-station under Howrah Area Office, WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_ACE_KTZ_ERECTION_HWH_2026-27_17_2026-12-09.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.: - ACE/KTZ/ERECTION/HWH/2026-27/17",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-12-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Time_Extension_16.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Time_Extension_15.pdf"
+   }
+  ]
+ },
+ {
+  "id": "4bdeed16e1a9db",
+  "title": "WBSETCL tender: Construction of Cable Trench ( 6 nos Bay ) & Cover Slab ( 12 nos Bays) , Supply, Laying and Spreading of Crushed Stone over a Layer of Cement, Sand & Jhama mix related to 132 KV Main Bus portion and adjacent portion and other allied works at Barasat 220 KV S/Stn., WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_KLTZ__e-_tender__T-04_Civil_26-27_03_2026-12-01.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.: - KLTZ/ e- tender /T-04/Civil/26-27/03",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-12-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT_KLTZ__e-_tender__T-04_Civil_26-27_02_2026-12-01.pdf"
+   }
+  ]
  },
  {
   "id": "cac20f02dc2af6",
@@ -2278,6 +2630,37 @@
   "category": ""
  },
  {
+  "id": "c693eb91ca0fae",
+  "title": "POWERGRID tender: 765kV Reactor Package 7RT-37-BULK for 09 x 80 MVAR, 765kV 1-Ph Reactors under Bulk procurement of 765kV & 400kV class Transformers and Reactors of various capacities (Lot-8).",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=f7890aea-0369-4572-b231-68e5b72b361b",
+  "summary": "POWERGRID tender CC/NT/W-RT/DOM/A02/26/16539. Location: India. Bids due 11 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-10T08:49:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "91c0e9b0befcd0",
   "title": "Siemens Energy India (NSEI:ENRIN) Stock Forecast & Analyst Predictions",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV2F6VU1kTUdCcTZabTFLVmRNTURwNmFLZ3BwX191THJneVF3YzNaU1JPS0lCWjFQR05icFY2U3NGcFBRUmFOVkR3bWM4Rm81blZhdWl0ZV9uWlB3V21wZ0k4Q21qMFJsVWg5RUJqaER0SC1jSHdYQWlqaDNlRmZabnNpM3ZKR2cxQm1JLTU1N2FyMUVQ?oc=5",
@@ -2877,6 +3260,45 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "996411e336d392",
+  "title": "POWERGRID tender: Battery energy storage (BESS) package AP-BESS-04",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=5eb09af2-3f3a-4dd2-863c-152cf020ee44",
+  "summary": "POWERGRID tender CC/T/W-BESS/DOM/A10/26/16519. Location: All over India. Bids due 14 Dec 2026.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-09T15:35:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=019621c1-ab6e-4b51-bc0b-0dab9f547d94"
+   },
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=88e10c11-b8a1-4ab3-a8fd-6f85c14c848b"
+   },
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=51fec6f3-a09b-4b3f-8563-88dafef68262"
+   }
+  ]
  },
  {
   "id": "5bb3649129f28d",
@@ -4865,6 +5287,68 @@
   ]
  },
  {
+  "id": "b4610486333edb",
+  "title": "WBSETCL tender: Construction & erection of 400 KV, 220 KV & 132 KV Bays, 315 MVA, 400/220/33 KV Transformer, 400 KV Reactor, 160 MVA, 220/132/33 KV Transformer at Kharagpur & Gokarna 400 KV Sub Station and allied works on Turn-Key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_CE__(O&M)_–_II_WBSETCL_Kharagpur_&_Gokarna_Tr._Bay_26-27_2nd_Call_22_2026-12-02.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.: - CE/ (O&M) – II/WBSETCL/Kharagpur & Gokarna Tr. Bay/26-27/2nd Call/22",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-12-08T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/TIME EXNT NIT -06_29.09.2026.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) - II022025-26NIT-40 698_22.07.2026.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – IIAB Zone-B Zone2025-2628_22.07.2026.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT-4008042026103555_08.04.2026.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Adobe Scan 31 Dec 2025.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Time_Extension_19.pdf"
+   }
+  ]
+ },
+ {
   "id": "e72f501e62f6e6",
   "title": "Adani Green expands Khavda battery storage capacity to 10.14 GWh",
   "url": "https://energy.economictimes.indiatimes.com/news/power/adani-green-expands-khavda-battery-storage-capacity-to-10-14-gwh/136549568",
@@ -4884,6 +5368,44 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "7517596b6068f9",
+  "title": "POWERGRID tender: Bay upgradation works for Reconductoring of Gooty-Tumkur (Pavagada) 400 kV D/c line with HTLS conductor and Construction of 2 nos 220 kV line bays at Tumkur Pavagada PS for termination of Tumkur (Pavagada)-PavagadaKPTCL 220 kV DC line of KPTCL at Pavagada",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=8185b617-f452-4833-8404-c095f6648b05",
+  "summary": "POWERGRID tender SR2/NT/W-AIS/DOM/C00/26/13791. Location: 400/220KV Pavagada Substation  Kyatagancherlu-Vill,   Venkatamanahalli-Post,Pavagada-Taluk, Tumkur Dist, Karnataka. Bids due 21 Dec 2026.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-08T05:20:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid",
+   "kptcl"
+  ],
+  "segments": [
+   "owner",
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "c7e0738b6dd6ba",
@@ -4923,6 +5445,35 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVm15bWNsQ0pzM0k4dG1USVFPV0tVQWRxajd5b1JvN3hzLUZHWFc1aGs5WlpmdFg4a3VOWUNzUGI5NnZ3WFNKYzkzem5BSnF1Njh1c2RhQjhaRE5ETVFwS1B3WFhOMUNvVVgtRzhDMGZPNnloU1AwTVF1OWdpc0huVDFzNmVUaTBiTU5vVmRDb21oNUF1ZUo4TUlmZW5sSGF1QllvblUzdlRFbjhTSmFFVUFqMA?oc=5"
    }
   ]
+ },
+ {
+  "id": "6be48b844c884d",
+  "title": "POWERGRID tender: Implementation of Dynamic Line Rating (DLR) System in 400kV Jhatikara Mundka D/C Line and 400kV Jhatikara Bamnoli Line of NR-1",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=a7172de3-5fdf-4c76-b08e-a693e4024bd0",
+  "summary": "POWERGRID tender NR1/NT/W-MISC/DOM/I00/26/16013. Location: Jhatikra SS Powergrid. Bids due 06 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-08T04:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "85d0fd9a96b1dd",
@@ -8055,6 +8606,31 @@
   "category": ""
  },
  {
+  "id": "0a2bd27824f000",
+  "title": "Power Grid Corporation of India commissions project with fibre optic communication system",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDhMbkZBWjlHLTByMU1NMHNySkRYdTFTclhzNnB4Tkd4Q1gxdWVFdGJwdVU3VW9iS0tnY1dFeW15QXl1UjhHOElDMnhGbmZBX1lpb0RGdWNsM0FqUHdVeUZiWDZFN1N4R3JBT1dCM3M5VkY2TEo1Vm8temJsMjAxYzBOdS1TT3k0V25sbF9JTDQwdTVMNnQtVy11TUp1Y2VBaS1TOFVWU3dzZXc0Rmp2YU0wVVBsbXNTT1JWOU10UWF5anBX?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-02T08:00:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "92131eee12ccf4",
   "title": "Pankaj Pandey Takes Charge As POWERGRID Director (Operations)",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdjdGOHAxVjNBMHBySDBzRlRpM3V6SlVBRUF6LWtHQTl0SFF2cEdpT0Nhbng1UjBROHJIdmtIVmZnRFVhaHcyT1hKbVRtMllEQ3lRaUhYUERjV0k4N0EtOXl4YVR4UjlVNjFjbUFiZTdlWFZ3T2k4VVdJa1k0VUhqSkt3QmVxcmZlcXpDYXNvYw?oc=5",
@@ -8652,6 +9228,29 @@
   "category": ""
  },
  {
+  "id": "2e232db6959d20",
+  "title": "TMC larger transformers lift gross margin to 43.01% in FY26",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVZtT0dOM1FMMU5iU0ZFNmVpY19hNzRUa1BtS3F1WHgzUVVnbzhGSWxvRVBoVTRzUWVZdzYzQ3d4NXo5NUpEYk5BNzBWZTgyXzNSTWtIdklaZUZGcFlTOV9PLVJXRERPa2dVeVNOeTcwczFDN3NEMUdNQkZpaFJGMW8xRjFDek9ld3lnTmRDcHBMNHZINHZ6TlI2cGJGY05WV29vMnNFNUxmRDhyODJMcG5neE54NG9k?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-11-30T12:06:57Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3978708791d4ad",
   "title": "REC incorporates Dharamjaigarh Power Transmission subsidiary",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdEM3dlo2QWVHallvTXJySy1uUkpnQU5qTjUxVmlWMWgxOWQ2RWQwVVotWm5QRFVjQm5jbXlYU3V4RHl3ZjJoV1E2UDV0Ul9mZXVzeFRsQmdVSmJFbmxyeHlpUy1jMEpZQzVvWHVjeXNPMmRLZ0dLS3NNRFJqOTJVRThnb2RtTE04eHJQOW1CNlUweTVoTWNrYmlyLVJCQ3NMaU5UclRvY1UwRDQzMDdMeV9Jdw?oc=5",
@@ -8958,6 +9557,39 @@
   ],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "86cad31ce81454",
+  "title": "WBSETCL tender: Construction of Earth Mat and New Earth Pits at 132 KV & 33 KV Switchyard of Birpara 132/33 KV Sub-Station under Jalpaiguri Area Office WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_ACE(STZ)_JAO_Civil_Tender__2026-2027_02_2026-11-26.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.: - ACE(STZ)/JAO/Civil/Tender /2026-2027/02",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-11-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "4ca2752c4ee18d",
@@ -10732,6 +11364,75 @@
   "category": ""
  },
  {
+  "id": "a1b092ca07b562",
+  "title": "WBSETCL tender: Construction of one no. 132kv Line (CESC#4) Bay and modification of 132kv Bus Coupler Bay at Howrah 220KV Sub-station under Howrah Area Office, WBSETCL Under ACE KTZ.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/ACEKTZCIVILHOWRAH2026-2711_05.11.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  ACE/KTZ/CIVIL/HOWRAH/2026-27/11  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-11-06T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "a64988c136b417",
+  "title": "WBSETCL tender: Erection of superstructure (QD & D/C Tower) and associated works for S/C LILO of New Town AAIII-Subhasgram 220KV Line at KLC Bantala 220 KV Sub-station under Kasba Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/ACEKTZERECTION SUPERSTRUCTUREKLC2026-2710_02.11.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  ACE/KTZ/ERECTION SUPERSTRUCTURE/KLC/2026-27/10  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-11-06T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Tower"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "82149480a8e12a",
   "title": "Establishment of 765/400/220 kV AIS Alkud-II/Jath (Dist: Sangli) (Intra-state TBCB) · Amendment-IV",
   "url": "https://www.recpdcl.in/assets/data/pdf/Alkud-II_Amendment-IV_05112026.pdf",
@@ -10967,6 +11668,63 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "54076ae46c30b6",
+  "title": "POWERGRID awards Reconductoring Package OH01 for Reconductoring of existing Lara I-Raigarh (Kotra) 400kV D/c line with twin HTLS conductor with minimum capacity of 2100MVA per ckt at nominal voltage associated with Schemes to resolve high loading on Lara-l -Raigarh (Kotra) 400kV D/c line. to VBB INFRA PVT LTD",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=aa2f03e0-9a31-485d-a30c-04e56654021d",
+  "summary": "Reconductoring Package OH01 for Reconductoring of existing Lara I-Raigarh (Kotra) 400kV D/c line with twin HTLS conductor with minimum capacity of 2100MVA per ckt at nominal voltage associated with Schemes to resolve high loading on Lara-l -Raigarh (Kotra) 400kV D/c line. Bids: 4. Qualified: VBB INFRA PVT LTD Lumino Industries Limited Laser Power & Infra Private Limited Transrail Lighting Limited. Ref CC/NT/W-COND/DOM/A04/26/04688.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-10-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
+  "id": "8c4fe1f366c2a5",
+  "title": "POWERGRID awards Package FOTE-08 Communication Equipment(SDH) Supply and Installation Package for Communication Scheme approved in 38th NCT in ER and NER Region to Micromap Electronic Systems Pvt. Ltd",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=3f660403-5afe-4ce4-afae-b28a5a0e3ac8",
+  "summary": "Package FOTE 08 Communication Equipment(SDH) Supply and Installation Package for Communication Scheme approved in 38rd NCT in ER and NER Region Contract value ₹44.05 crore. Bids: 2. Qualified: M/s. Deejay System Consultants Pvt. Ltd. M/s. Micromap Electronic Systems Pvt. Ltd.. Completion due Oct 2028. Ref CC/NT/W-COMM/DOM/A01/26/06340.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-10-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 44.05,
+  "category": "Award of contract"
  },
  {
   "id": "04511007523a87",
@@ -11662,6 +12420,39 @@
   "category": ""
  },
  {
+  "id": "ec5eb848aca48f",
+  "title": "WBSETCL tender: Supply, Delivery and Erection of different 220 KV Sub-Station Structures along with other associated work at New Town IIC 220 KV GIS, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT (5)_06.10.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  SE/SLT-AO/51/2026-27/01  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-10-12T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "01fb7d17d75b0e",
   "title": "Bajel Projects bags ₹200–300 crore order from Tata Power for Mumbai substations",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTjc1ZXNwM0pHd1VISWdPUUs0aDlJb1l3Q1Y2VUIwektUdnl1ejhuNXhDbDZHMEttLXlVcHlEZTk4WWh2cmNBaDZNZlNwZ3pOdlRBeXl4ZDZ5UHR6clZCbTZCWGNSRHVJLTA2M25VZExPVUFIY2pvOHdfM0daTjF5VktnRlNLZ29tOW9xS1RWdFVyOWVfNzNlLUxWUHVXeXMwckhzTmtGb3ZJNmJYR2J4eWhqN2ZBcklEWVFaSEFmTmZfbXJIN3FmalRBS3RKTUl2MXFuaWZZcmhQMTVZRVHSAeMBQVVfeXFMUFNvRkVVNGFqNWwzNlVEODBVS1YtZ2ZRcGFzRl9TcFg4SFQxcEV0MkhuTG15WWtRcVZwTTlDMTNER2dGODVLdUYyaUpVdDE0VHkxUjBQZk45WVJDdmdwdFQwNFdFVks2SG03TnVvNUdFRzBNcUdRc25tNVdyRUpucDJUUVdwZmFkdDRONFFUTWZacFFZNXI5RkFUM19FNmZabjlDRzJUNEctTFRBRUNSUFJCNFE4NWJUWHZ0T0xfUDNJaUFLcXJaOVlSR3d3NlJabXhoV01aUGtueHd4YUM0T3ByUVk?oc=5",
@@ -11709,6 +12500,81 @@
    {
     "publisher": "BW Businessworld",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RXRk5xbW9BRFhkOVBwNm5xeG1LVTZBLV90M3RJakp5Mm5rWWJSR1E3X0tGTkJNTDdUcGxzeHY1Z3B0S20weE5TNHd3MDFjakdHTzRRaU91d3RQUWVnT2hBbVpwTVhiQVRxNmFUQnUtbnVBdWJzNGN2QUJFZUVaLWtIUlhYS3REdFkxM3hLcTRJVDIyUkRFaTVPNFZrSGQwbWpSWktNblY1b0pWMnBETFZSZXRPY0I1?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "b8fcfb4b96425d",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply & Delivery of different types of Clamps, Connectors & Hardware Fittings with all accessories at Birpara 132 KV Sub-Station under Jalpaiguri Area Office, WBSETCL in Jalpaiguri District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/SE & AMJAL-AOELECTRICALTENDER2025-26T-2807_05.10.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  SE & AM/JAL-AO/ELECTRICAL/TENDER/2025-26/T-28/07  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-10-09T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "02ecbb7aa1981f",
+  "title": "WBSETCL tender: Construction & erection of 400 KV, 220 KV & 132 KV Bays, 315 MVA, 400/220/33 KV Transformer, 400 KV Reactor, 160 MVA, 220/132/33 KV Transformer at Kharagpur & Gokarna 400 KV Sub Station and allied works on Turn-Key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Main Bid_NIT 16_07.10.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) – II/WBSETCL/Kharagpur & Gokarna Tr. Bay/26-27/16  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-10-08T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – ISILICON VALLEY 33 KV BAYS2026-2713_01.10.2026.pdf"
    }
   ]
  },
@@ -11987,6 +12853,151 @@
   ]
  },
  {
+  "id": "4da16d55555493",
+  "title": "POWERGRID awards Re-conductoring Package OH01 (Ratle) to Sterlite Electric Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=902197c8-77f9-4a84-9e8d-a5592f0d0e6f",
+  "summary": "Re-conductoring Package OH01 associated with Transmission Scheme for evacuation of power from Ratle HEP (850 MW) and Kiru HEP (624 MW): Part-B. Contract value ₹219.03 crore. Bids: 3. Qualified: JV of M/s. K Ramachandra Rao & Pramount. Not qualified: M/s. Laser Power & Infra Limited. Completion due Jun 2028. Ref CC/NT/W-COND/DOM/A06/26/07771.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-09-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 219.03,
+  "category": "Award of contract",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=8d2f109e-ae90-4b15-b8a2-644bbfca8840"
+   }
+  ]
+ },
+ {
+  "id": "98d16078585f12",
+  "title": "POWERGRID awards 765kV Transformer Package 7TR-17-BULK to CG Power and Industrial Solutions Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=eff06665-a035-4db0-9568-9544caa3567e",
+  "summary": "765kV Transformer Package 7TR-17-BULK for 19x500 MVA, 765/400/33 kV, 1-Ph Transformers under Bulk Procurement of 765kV and 400kV class Transformers and Reactors of various Capacities (Lot-7) Contract value ₹444.08 crore. Bids: 5. Qualified: M/s CG Power and Industrial Solutions Limited M/s Bharat Heavy Electricals Limited M/s Siemens Energy India Limited M/s GE Vernova T&D India Limited. Not qualified: M/s Transformers & Rectifiers (India) Ltd.. Completion due Jan 2029. Ref CC/NT/W-TR/DOM/A04/26/03972.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-09-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "cg-power"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": 444.08,
+  "category": "Award of contract"
+ },
+ {
+  "id": "3ff3ba889ec530",
+  "title": "POWERGRID awards Reconductoring Package OH03 associated with Eastern Region Expansion Scheme-44 (ERES-44) to Transrail Lighting Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=53f9d4ca-e260-4f0b-9105-7588b95d3003",
+  "summary": "Reconductoring Package OH03 associated with Eastern Region Expansion Scheme-44 (ERES 44) Contract value ₹136.86 crore. Bids: 3. Qualified: M/s. Laser Power & Infra Limited M/s. Paramount Communications Ltd. M/s. Transrail Lighting Limited. Completion due Nov 2027. Ref CC/NT/W-COND/DOM/A01/26/07454.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-09-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "transrail"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 136.86,
+  "category": "Award of contract",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=1ed423fa-7587-4329-9f54-e4a0dda6c993"
+   },
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=14c94575-a674-4146-8da8-b855b1ecf1a4"
+   },
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=f4cb02fd-40d5-4ef4-9b7a-5e617173f2f9"
+   },
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=d9a6d672-69b7-4354-ad71-c4e2b7a1ee83"
+   }
+  ]
+ },
+ {
+  "id": "c7e4aea79ed943",
+  "title": "POWERGRID awards 400kV Transformer Package 4TR-18 BULK AM for 11 x 500 MVA 400/220/33kV 3-Ph Transformers under Bulk Procurement of 765kV and  400kV class Transformers and  Reactors of various Capacities Lot-7 to Kanohar Electricals Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=d1460043-71fc-4297-b084-a47d8ef54fc7",
+  "summary": "400kV Transformer Package 4TR-18 BULK AM for 11 x 500 MVA 400/220/33kV 3-Ph Transformers under Bulk Procurement of 765kV and  400kV class Transformers and  Reactors of various Capacities Lot-7 Contract value ₹357.59 crore. Bids: 3. Qualified: KANOHAR  ELECTRICALS  LIMITED Bharat Heavy  Electricals  Limited. Not qualified: TRANSFORME RS &  RECTIFIERS  (INDIA ) LTD.. Ref CC/NT/W-TR/DOM/A00/26/02890.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-09-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": 357.59,
+  "category": "Award of contract"
+ },
+ {
   "id": "51ddecc3988587",
   "title": "Quality Power Shares at 88x PE: Is Its ₹1,945 Cr Order Book and 20% Growth Enough to Justify the Valuation?",
   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQlpBYmUtb1VPNXJIUE52aEJMbUNRdy1xRkExa2JiODVrbFJjSXpxQXAxSDhmTGNVWVkxYnBZNjVJMkRjUTJVSkxWZGY5UlFIVkR5ZFJwRmZreno3R0VyM3NCXzJ6TUlMbkFzVmgyYWQwWkdvNmptaEk4ZHVJWXU5UHR4LUhVSW1CeUFOMU9WNjhIeXpKNFhTd1hGMlNVdzFwMDNSWTc4cV9JTzBJdDZsM1RuVUtaUHNWUEZidHotenJ2aThuM2k2aGZsZUZYUTNPdmUtdXh4bUNVbHBodFhLZ1ZqRQ?oc=5",
@@ -12224,6 +13235,35 @@
   "category": ""
  },
  {
+  "id": "4ccd48a7ea4d9a",
+  "title": "POWERGRID awards Rate Contract for Control and Protection Panels Package: CRP-02 to GE VERNOVA T&D India Ltd (GE VERNOVA)",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=8f89191f-8550-43ea-a6c7-51aba473654a",
+  "summary": "Rate Contract for Control and Protection Panels Package CRP 02 consisting of CRP SAS  PMU associated with Rate Contract for Substation Equipments for implementation of Bay Extension works Contract value ₹44.36 crore. Bids: 2. Qualified: M/s. GE VERNOVA T&D India Ltd (GE VERNOVA) M/s. Siemens Limited (SIEMENS LIMITED). Ref CC/NT/W-MISC/DOM/A00/26/03365.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-09-20T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 44.36,
+  "category": "Award of contract"
+ },
+ {
   "id": "43b778ee021a33",
   "title": "Transmission scheme for evacuation of power as part of Rajasthan REZ Ph-IV (Part-6: 6 GW) (Bikaner Complex) (Bikaner V: 6 GW)- Part A (Inter-state TBCB) · Notice for Pre-bid Meeting",
   "url": "https://www.recpdcl.in/assets/data/pdf/Notice_for_Pre-bid_Meeting_Bikaner_Part_A_18092026.pdf",
@@ -12419,6 +13459,82 @@
   "category": ""
  },
  {
+  "id": "698f680f1f4f9d",
+  "title": "WBSETCL tender: Construction of one cycle stand at Asansol 220 KV substation under Durgapur 400 KV Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/DGP-400KV AOCivil 2026-27 02_10.09.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  DGP-400KV AO/Civil/ 2026-27/ 02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-09-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "01bec228c0cd5f",
+  "title": "WBSETCL tender: CONSTRUCTION OF SINGLE CIRCUIT TRANSMISSION LINE FROM DURGAPUR AB ZONE 220 KV SUBSTATION TO B ZONE 132 KV SUBSTATION USING 132 KV XLPE CABLE (RL~2.1 KM) & ALLIED WORK ON TURN KEY BASIS..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – IIAB Zone-B Zone2026-2710_31.08.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) – II/AB Zone-B Zone/2026-27/10  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-09-03T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – INT-IIC 33 KV BAYS2026-27 06_24.08.2026.pdf"
+   }
+  ]
+ },
+ {
   "id": "7ce9404078dc79",
   "title": "Transformers and Rectifiers (India) rises after securing large order from MEIL",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdUc2a3paT2Y5WUxqTUpNQWl4bFY3d0pmQ1NFUTZRN0Ftb3VOeUNHUExfV3NYRDdrSzRlb2prYl9BZDRPNEl2dS1TTEtxNDdmMzdXaldVYVluUzVqUGZ1a1VIWlRXTWZQZjBuM0dXeHpNSFFVVnN2SkI5aUIwTFQzQzJGYi1tSkJqeHNqZW5CVWpGcW1ubmpPTEFmS2wtdlBlakZuSm5hZUFZMGl4MWxkLVNDdkxaRC16a1hyZ2hFd0JOOXJqMmprQ0wtZzFDWTNjT1BOSkI1Z1pDRW9uV3RNOWJXYl9UTGlpZDczNjkwONIB9AFBVV95cUxOeGRGdTNheEVlcjV6OW9VTUlrbkVtajBfeFNYWklVVVJnem10VWVrZU5QSGxBQVhtU2NGbHdvV3Vwa1FIY0paS3c1R0V3VkNqakRhSTIwOHdEOHhiM2pwd1lSWlltMHRfUUsyOHRybU5OdFdCWVo3Nk9HSlk2UHY4TlRacnJrSi05Wlhmakp6R1JOSGRxTV82VnNYNkRRSkYyTllIclR4SHFfaGo4UWZKa2ZfdzY1WEp5azRZX1BGOUUyTnc2SVJIWmdqaGJrNnliQW9HX2xSd0xkRzRDM1BUNFNvYVh5UVRGNXNWdDZlUkZsOUpr?oc=5",
@@ -12446,6 +13562,142 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "957e29102abc95",
+  "title": "WBSETCL tender: DESIGN, SUPPLY, INSTALLATION, TESTING & COMMISSIONING OF 132 KV SWITCHYARD EQUIPMENT AND 33 KV INDOOR & SWITCHYARD EQUIPMENT AND ALLIED WORKS ON TURNKEY BASIS, RELATED TO THE CONSTRUCTION OF 132/33 KV GAS INSULATED SUB-STATION WITHIN THE PREMISES OF EXISTING SALT LAKE 132 KV AIS SUB-STATION UNDER SALT LAKE AREA OFFICE.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Main Bid_1_24.08.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE(O&M)-I/SALTLAKE/2026-27/04  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-08-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "3304fce1a4cf98",
+  "title": "POWERGRID awards 765kV Reactor Package 7RT-28-BULK to CG Power and Industrial Solutions Limited (CG POWER)",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=79ea4a33-f5ed-4e6f-8b23-7621a44224ee",
+  "summary": "765kV Reactor Package 7RT 28 BULK for 15X110 MVAR 765KV 1 Ph Reactors under Bulk Procurement of 765kV and 400kV class Transformers and Reactors of various Capacities Lot 7 Contract value ₹166.74 crore. Bids: 5. Qualified: M/s Bharat Heavy Electricals Limited (BHEL) M/s CG Power and Industrial Solutions Limited (CG M/s GE Vernova T&D India Limited (GE VERNOVA) M/s Siemens Energy India Limited (SIEMENS ENERGY). Not qualified: M/s Transformers and Rectifiers India Limited (T&. Completion due Oct 2028. Ref CC/NT/W-RT/DOM/A01/26/05903.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-08-24T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "cg-power"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": 166.74,
+  "category": "Award of contract",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=7ceffff3-4dfb-4e03-89e4-b1b82f13edb9"
+   }
+  ]
+ },
+ {
+  "id": "f276171a41cd62",
+  "title": "POWERGRID awards 400kV Transformer Package 4TR-17-BULK to Kanohar Electricals Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=2b13512f-dde3-424a-91c4-f108234aa528",
+  "summary": "400kV Transformer Package 4TR-17-BULK for procurement of 10X500MVA 400/220/33kV,3-Ph Transformers under Bulk procurement for Procurement of 765kV and 400kV class Transformers and Reactors of various capacities Lot-7. Bids: 3. Qualified: M/s Bharat Heavy Electricals Limited M/s. Kanohar Electricals Limited. Not qualified: M/s. Transformers & Rectifiers (India) Ltd.. Ref CC/NT/W-TR/DOM/A10/26/02801.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-08-23T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
+  "id": "987335006fda6a",
+  "title": "POWERGRID awards 400kV GIS Extn Substation Package SS-156 to Amara Raja Infra Private Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=abb694f3-23ec-43c9-a373-881463c79b6c",
+  "summary": "400kV GIS Extn Substation Package SS-156 for (i) Extn. of 400/230kV Tuticorin-II GIS SS associated with Augmentation of 1x500 MVA, 400/230 kV ICT (7th) at Tuticorin-II GIS Sub Station and (ii) 1 no. 230kV line bay at Tuticorin-II GIS for providing Connectivity to M/s Indianoil NTPC Green Energy Pvt. Ltd. Contract value ₹57.13 crore. Bids: 5. Ref CC/NT/W-GIS/DOM/A01/26/04616.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-08-23T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation",
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": 57.13,
+  "category": "Award of contract"
  },
  {
   "id": "1db2b95be2700a",
@@ -12688,6 +13940,146 @@
   "category": ""
  },
  {
+  "id": "e5387e4728f9c1",
+  "title": "WBSETCL tender: Supply, Installation, Testing & Commissioning of Air-Conditioners at Bighati 132 KV Sub-Station under Chandannagar Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT website hosting softcopy_17.07.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  SE&AM/CAO/e-NIT/ELEC/26-27/001  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-07-31T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/ACEKTZELECTRICALKLC2026-2705_22.07.2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "82c870af6d3d14",
+  "title": "WBSETCL tender: Laying of 32 mm dia. Earth Rod for Earth Grid Extension, construction of Auxiliary Earth Mats, completion of below-ground Earth Rod Risers and above-ground GI Flat Risers (by using 50 mm × 10 mm GI Flat) and allied works for earthing of various equipment, structures including supply of required MS Rod and GI Flat at Bongaon 132 kV Sub-Station as per schedule & technical specifications of WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_02_Bongaon_Earth Mat_23.07.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  BARASAT AO/2026-27/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-07-29T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "f6ebef0bdc0587",
+  "title": "POWERGRID awards 765kV Reactor Package 7RT 27 to CG Power and Industrial Solutions  Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=58182441-a20e-4b2e-8d92-b814ce59367d",
+  "summary": "765kV Reactor Package 7RT 27 BULK for 14 110 MVAR  765KV 1 Ph Reactors under Bulk Procurement of 765kV and 400kV class Transformers and  Reactors of various Capacities Lot 7 Contract value ₹155.52 crore. Bids: 5. Qualified: Bharat Heavy Electricals Limited CG Power and Industrial Solutions Limited GE Vernova T&D India Limited Siemens Energy India Limited. Not qualified: Transformers and Rectifiers India Limited. Ref CC/NT/W-RT/DOM/A00/26/02878.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-07-26T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "cg-power"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": 155.52,
+  "category": "Award of contract",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=e6292fd3-19fc-4ad1-81a8-ce320394c358"
+   }
+  ]
+ },
+ {
+  "id": "bb78fc34bdd37e",
+  "title": "POWERGRID awards 400kV GIS Substation Package SS-147 to VIKRAN Engineering Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=480c0708-23b2-47d5-8138-fdd9a16e9882",
+  "summary": "400kV GIS Substation Package SS-147 Bids: 2. Qualified: M/s. VIKRAN Engineering Limited M/s. Hartek Power Private limited. Ref CC/NT/W-GIS/DOM/A06/25/02628.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-07-26T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
   "id": "868c196069e4ca",
   "title": "Quality Power wins Rs 48.3 crore work order from US data centre client for high voltage reactors",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU1V5SkF2b0l1Rk00X2JXZGRzVHZQeEY3WDJoYk41UU9Id2ExQi1IV29yUkVGVHZubjk5UDl1MjFadkVGa2hrQVhDZjk2a2FKVlR1MzF0MHh5VUxMSTZucGNxUGhrMlktdk9mNklqQTdGX3VIRzVRV25zTzZqc3RqV2NScHVqV1dRMHp0MnBuazBiazR4ZUFqUXU2NG9uZTUwci1iWmxaMW1tNFY1RGtRZGxhTTczVmFnUGJEeThXMWFaUjh0TE1lcHNXLUZkcHFIRjkyQXhuaHk3cnd1c25Jck5yWUN0U1dU?oc=5",
@@ -12779,6 +14171,37 @@
   ]
  },
  {
+  "id": "b1195c78febd8c",
+  "title": "WBSETCL tender: Fabrication, galvanizing, testing, supply & delivery at site of 33 KV structure for 8 no’s 33 KV Bay at Newtown 132KV S/s Under Salt Lake Area Office, Under ACE KTZ WBSETCL. under A.C.E, KTZ.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/ACEKTZCIVILSS-Str.2026-2703_13.07.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  ACE/KTZ/CIVIL/SS-Str./2026-27/03  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-07-15T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "0a0ffe14393b56",
   "title": "Quality Power Electrical Equipments unit wins Japan order worth ₹40.9 Cr",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ3dWQUtwbzYzdTdUSU9VV2lSOVBGNGgyMWVQbVdmUFJKYWNGUVZPS3dMOFkzNFJIR3lxX2NkUU1Oc3ZzTDRBMVRZbXprRWNtNHF0TDZoVExQMUFNR21UMGh6bnNsTERmbmtfSHA5TEJNbjNEWEE4UVVaOTE1TDJmbzQ0RjJnMzJBeHBJN0I4ZlVrTzliTndIMkN5Tl9yQURsTTJsdUNvYWNITFJYM1E3cUIyT290bFc5bWVGUFFfOVAzaTJTaUdGcQ?oc=5",
@@ -12856,6 +14279,143 @@
   "category": ""
  },
  {
+  "id": "13bfddb5b4d048",
+  "title": "POWERGRID awards 400kV AIS Extension Substation Package SS-153 to Hartek Power Private Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=972c7910-1931-4de0-ae86-d947386ef848",
+  "summary": "400kV AIS Extension Substation Package SS-153 (including GIS Extension) for 500 MVA ICT (4th) at Kalivanthapattu;500MVA ICT (3rd) at Narendra (existing);1x500MVA ICT (3rd) at Bidadi (GIS);1x500MVA ICT (3rd) at Yelahanka (GIS) Bids: 6. Qualified: Absolute Projects India Limited Bajel Projects Limited Hartek Power Private Limited Siemens Energy India Limited STS Infracon Private Limited Vikran Engineering Limited. Ref CC/NT/W-AIS/DOM/A10/25/14364.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-06-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
+  "id": "22b1f88d2ac6b4",
+  "title": "POWERGRID awards 765kV Reactor Package 7RT 29 BULK to CG Power and Industrial Solutions Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=4c8db19c-ecba-4ff1-bc1a-481f313934ce",
+  "summary": "765kV Reactor Package 7RT 29 BULK for procurement of 14 80 MVAR 765kV 1 Ph Reactors under Bulk procurement of 765kV and 400kV class Transformers and Reactors of various capacities Lot 7 Bids: 6. Qualified: M/s CG Power and Industrial Solutions Limited M/s Bharat Heavy Electricals Limited (BHEL) M/s GE Vernova T&D India Limited (GE VERNOVA) M/s Hitachi Energy India Limited (HITACHI ENERGY) M/s Siemens Energy India Limited (SIEMENS ENERGY) M/s Transformers & Rectifiers (India) Limited (T&. Ref CC/NT/W-RT/DOM/A02/26/02845.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-06-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "cg-power"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "Award of contract",
+  "also": [
+   {
+    "publisher": "POWERGRID",
+    "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=de09d82b-7bfb-4dc8-89bc-022368b7c733"
+   }
+  ]
+ },
+ {
+  "id": "04a3415ef1d16e",
+  "title": "POWERGRID awards 400kV Transformer Package 4TR-15-BULK (AM) to Transformers and Rectifiers (India) Ltd",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=098a268a-c649-4f8b-b4da-31f8c148278d",
+  "summary": "400kV Transformer Package 4TR-15-BULK AM for 12 x 500 MVA 400/220/33kV 3-Ph Transformers, 6x 315MVA 400/220/33kV 3-Ph Transformer and 1x315MVA 400/132/33kV 3-Ph Transformers under Bulk Procurement of 765kV and 400kV class Transformers and Reactors of various Capacities Lot-6 Contract value ₹482.62 crore. Bids: 3. Qualified: M/s. Transformers and Rectifiers (India) Ltd M/s. Kanohar Electricals Limited M/s Bharat Heavy Electricals Limited. Completion due Dec 2028. Ref CC/NT/W-TR/DOM/A00/25/11539.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-06-28T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "taril"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "765 kV+",
+   "≤132 kV"
+  ],
+  "value_cr": 482.62,
+  "category": "Award of contract"
+ },
+ {
+  "id": "4af67ee7298e50",
+  "title": "WBSETCL tender: CONSTRUCTION OF 10 NOS. 33 KV INDOOR GIS FEEDER BAYS AT SILICON VALLEY 132 KV SUBSTATION UNDER SALT-LAKE AREA OFFICE AND ALLIED WORKS ON TURN KEY BASIS.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – ISILICON VALLEY 33 KV_19.06.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) – I/SILICON VALLEY 33 KV BAYS/2026-27/01  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-06-25T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "b29aab05700c35",
   "title": "Sterlite Electric Bags First 220kV Power Cable Export Order from Sri Lanka",
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3ZWE3S01Jd2c0OXA3QjNfYWdGX04xWE5HMnJkOVJsd1BRcWhsaU11VVFqbC01Y3RMS1Y3WEEzcC1XRjNwY1ROYTEzTk5OMm9yeEFwUDlR?oc=5",
@@ -12883,6 +14443,105 @@
   ],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "c45f5a1691fee1",
+  "title": "WBSETCL tender: Manufacture, Design, Testing, Supply and Delivery of 01 no. 415/230 V ACDB at Kasba 220KV Sub-station, as per attached technical specification\" under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Request for publication of notice inviting e-tender for the work of Manufacture, design, testing, supply & delivery of 01 no 415230 V ACDB at kasba 2_11.06.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  KAO/ELECT/ACDB/2026-27/05  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-06-17T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "af392020970b4d",
+  "title": "WBSETCL tender: Supply & Delivery of 50(fifty) nos. of 250 Watt LED Flood Light at Berhampore 132 KV Substation under Berhampore Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/BAOELECT26-2702_09.06.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  BAO/ELECT/26-27/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-06-12T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "a045a1648afbe7",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply and Delivery of different 220KV Voltage Level Hardware fittings and clamp connectors for Subhasgram 220KV sub-station under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Request for publication of notice inviting e-tender for the work of manufacture, testing, supply and delivery of different 220KV voltage level hardware fittings and clamp connectors for Subhasgram 220KV SS, under_09.06.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  KAO/ELECT/HARDWARE & CLAMP-CONNECTOR/2026-27/03  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-06-09T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "7896ab198a8c8d",
@@ -12991,6 +14650,38 @@
   "category": ""
  },
  {
+  "id": "fee86814b23d98",
+  "title": "POWERGRID awards 400kV GIS Substation Package SS-135 (Re-tender) to Hyosung T&D India Private Limited",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=628f81fa-53fa-468e-a9a1-25c61091db41",
+  "summary": "400kV GIS substation package SS-135 (Re-tender) for (a) Extension of 400kV Pandiabili GIS Substation under ERBS-I. (b) Extension of Rangpo 132kV GIS Substation under ERBS-II (c) Bay Extension of Misa GIS S/s under NERES XXVIII Contract value ₹95.99 crore. Bids: 2. Qualified: Hyosung T&D India Private Limited VIKRAN Engineering Limited (Formerly Known as VIK. Ref CC/NT/W-GIS/DOM/A04/25/12409.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-04-29T18:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "hyosung"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": 95.99,
+  "category": "Award of contract"
+ },
+ {
   "id": "65d69e03da0c6b",
   "title": "Quality Power Electrical Equipments Secures ₹48.3 Crore International Order for High Voltage Reactors",
   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcG1fM0s4MTJQYlNHNEFoVUNLZlhpd2ViWDRRQXAwZEduY0VEWTRlLVV1cWM0MWtSZXFWT1hZbFNnQ3pGTnJ0eFVlcTFveWpKT002WXFtbms1QW4zSDRuSzk2Z3U0dWNpdTFpUXlqMjBOUWNBc0p4ZWFickpfRjNtMzU4aVMybXlRRzVmLWlweEhEYTJua1dwSlpuTWNkb0E5RUZkUW5BSldiM3hJOHlVY0JMMmRWc01hRnpqSExOOVh0Q2YxRVp1a2hlLU0zNGVMdVJycWtvREYyV1FOZGd5c0V1a05VRXNzT1AwSVZn?oc=5",
@@ -13043,6 +14734,79 @@
   "category": ""
  },
  {
+  "id": "e219fb9497b2b6",
+  "title": "WBSETCL tender: CONSTRUCTION OF 01 NOS. 132/33KV, 50 MVA TRANSFORMER BAY AND INSTALLATION OF 33 KV INDOOR SWITCHGEARS INCLUDING EXTENSION OF CONTROL ROOM AT KESHIARY 132 KV SUB-STATION AND ALLIED WORK ON TURN KEY BASIS.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT 40-06.03.26_02.03.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) – II/TR/132KV BAY- KESHIARY /2025-26/40  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-03-06T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "583ab93a966936",
+  "title": "WBSETCL tender: Supply & Delivery of 32mm (M.S.Round rod) for laying of earth mat at KLC- Bantala 220/132 KV Substation under Kasba Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/nit 18_02.03.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  KAO/EARTH-ROD/2025-26/18  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-03-02T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/nit 19_02.03.2026.pdf"
+   }
+  ]
+ },
+ {
   "id": "b357d8055ceddd",
   "title": "Quality Power Electrical bags Rs 146-cr domestic order for HVDC reactors",
   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQS2V2d3ZLM24zNzRJMDFhejBIbVhJdVhBNjU1YlliNUROMGtwWUI5ZExaamV6V0N6V1lDWlFzN0pSV3VCZzBZdHlCU3dXMDAzWTRKQVNiSmJEMjZjcU5FQVVURm9XV1lKRW1SS3prbVlVWF9FTkdMejFUREZlX0ZaOGF1RXBNakppT3VURE9NSjBTdV9yU0pSUVNvU1hISTlVc1lxMk9TWFQ1X1ZaY0VsTjNOQ0duN2NYcXZxcnFPSUxJcWN1YmRpQlFaQ2tEUmpnVUlTUGZuckM5RU51QVU4NGVCZDV4ZUkxVmfSAe8BQVVfeXFMTTViQTlQeFRtQXRRdC1Fa0w0N1J1dWJ6ODM1dVNJSWR3WEtKUWtnRjBjOTdBa2o0d2x1TU1IWXFraFVGNEdma2lUNkFiM0xkYnlYOFhIV0IxMGZIV3lDU2pGQzVXYllNc2VKLVdUSk8xLXVVaWZFY05rcFFyaHhtQjJONGJub0VGQmFsanRmb2ZCbjVKejc2OFItcWtzMnJDMUdDT0laMTFzS1ZlLWs5MWo3QXRCQjV1X0NmSDM1V21nVFVTU0hMNFlZTmNmb2Q4akp5MGxxc2RuYXltR0pIdUlsYnVUVm5Ta3h5cnM0YUE?oc=5",
@@ -13073,6 +14837,39 @@
   "category": ""
  },
  {
+  "id": "6c2cd9f9b8aa79",
+  "title": "WBSETCL tender: DESIGN, SUPPLY, INSTALLATION, TESTING & COMMISSIONING OF 132 KV SWITCHYARD EQUIPMENT AND 33 KV INDOOR & SWITCHYARD EQUIPMENT AND ALLIED WORKS ON TURNKEY BASIS, RELATED TO THE CONSTRUCTION OF 132/33 KV GAS INSULATED SUB-STATION WITHIN THE PREMISES OF EXISTING SALT LAKE 132 KV AIS SUB-STATION UNDER SALT LAKE AREA OFFICE.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/11A. DETAILED NIT_27.02.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE(O&M)-I/SALTLAKE/2025-26/23  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-02-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "9730acb50ce7ab",
   "title": "Schneider Electric Infrastructure Gets Revised Stay Order on INR 17.12 Crore Tax Demand",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZk5KNTJzNkdmYWM3V0txRzhsUzg3RzYyVVF3TjA5VWNBMUJnWkVwaGF0QkxybGYwV0RpenJKdjAyX3hTWEtNMXU2YXpaOERZellBUkhISjE2RHdmcDUyVW01NW96eUFyTTkxQXFfdlBWMzlmRDE0QnBQUG1fb3RwQm41MmZUNy1EV1Z3cVN5bDFodEc4NmRwMzZjXzlBUkdaV1hYaEJwLUdwWDA3Vm9kRWJ6aTloTlNVWGZWWTRUY1B0aXVBNFFmVi01WF84YjJJaHFn?oc=5",
@@ -13098,6 +14895,41 @@
   "category": ""
  },
  {
+  "id": "4d4852ddcfb4d4",
+  "title": "WBSETCL tender: Construction of fire protection buffer wall in between 1.5MVA station service Transformer I & II and installation of shed against 250kva generator set at Arambag 400kv/220KV/132kv/33kv sub station under Arambag Area Office .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/IMG_20260206_0001-2-10_10.02.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  AM/AAO/E-Tender/Civil/2025-26/01  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-02-12T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "261a4b23b0045b",
   "title": "Quality Power Equipments Ltd: Capex plans running on schedule",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUG9adklrWTQxdzRUalV3dmtjd1QzVldCLXZrbTZqY2FTVjdxLTVRSzRaVnhmYy1WaHAwbTFDR2R2eWo4V01DeXhjbmk2dnRKVnNIcFpsQnZOcHlSY0Z1RFB6ZmpPV1J0RzVmVldZVG5aZUVZQW5CWmRPMEpFWmdwY2FyYVRGX2lnVTNMejdoUdIBlAFBVV95cUxNdG9rdVM5aWhMcFpmQlZnOGkxcHVPRWNLMlRLRkNvQjYtWVRZUHpOQjNYdW93bUNtRm9uRVlpTGY4R19PN2ZUWGw2cTVyYTVRZHFaSHIwYmNxY1JuaVpuRXdpVGlmTHo2S0dhalNNQUpkVEYyeGYtZWRmWGM4azdnQU5WUGtmV3l3TGFqTDZJdm11WDNF?oc=5",
@@ -13121,6 +14953,46 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "42974e4ce5cb35",
+  "title": "WBSETCL tender: CONSTRUCTION OF NEW 33 KV INDOOR SWITCHGEAR ROOM WITH 33 KV INTEGRATED PANEL AT NEW TOWN-IIC 220 KV GAS INSULATED SUBSTATION UNDER SALTLAKE AREA OFFICE AND ALLIED WORKS ON TURN KEY BASIS.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CE_O&M-I 20_27.01.2026.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) - I/NT-IIC 33 KV BAYS/2025-26/ 20  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-01-29T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Switchgear"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – INT-IIC 33 KV BAYS2025-26 20_27.01.2026.pdf"
+   }
+  ]
  },
  {
   "id": "8e51a09f66f2da",
@@ -13200,6 +15072,180 @@
   "category": ""
  },
  {
+  "id": "60de644d6714c3",
+  "title": "WBSETCL tender: Supply & Delivery of Tit-Bit Items at Kasba 220 KV Sub-Station required for different Sub-Stations under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Request for Publication_05.01.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  KAO/ELECTRICAL/TIT-BIT MATERIALS/2025-26/16  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-01-09T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/KAOEARTH-ROD I 2c25-26 I 15_24.12.2025.pdf"
+   }
+  ]
+ },
+ {
+  "id": "db19dcce5fde02",
+  "title": "WBSETCL tender: Construction of B-cum-C type residential building and allied works at Egra 220KV GIS Sub-Station under Kharagpur Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT FOR EGRA B CUM C TYPE QTR_24.12.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/(O&M)–II/EGRA/CIVIL/ 2025-26/31  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-12-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "4b75acd5bfdd49",
+  "title": "WBSETCL tender: Sinking of 250mm X 150 mm dia. tube well with submersible pump motor set for supply of  fresh water to Sub-Station campus of Kharagpur 400KV S/Stn..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/WBSETCLKGP400KVAOE-TenderCIVIL2025-2603_24.12.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  WBSETCL/KGP400KVAO/E-Tender/CIVIL/2025-26/03  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-12-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "48f1619394963b",
+  "title": "WBSETCL tender: CONSTRUCTION OF SINGLE CIRCUIT TRANSMISSION LINE FROM DURGAPUR AB ZONE 220 KV SUBSTATION TO B ZONE 132 KV SUBSTATION USING 132 KV XLPE CABLE (RL~2.1 KM) AND 1 NO. 132 KV LINE BAY AT DURGAPUR AB ZONE 220 KV SUBSTATION & ALLIED WORK ON TURN KEY BASIS.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID-AB-B Zone-NIT 28_08.12.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE/ (O&M) – II/AB Zone-B Zone/2025-26/28  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-12-08T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "9829bbcd3c4de1",
+  "title": "WBSETCL tender: Construction of new 3 (three) storied Administrative Building at Raiganj 132KV Sub-station premises, under Raiganj Area Office, W.B.S.E.T.C.L (Civil Part).",
+  "url": "https://www.wbsetcl.in/uploads/tenders/11A. UPLOADING DOC_NIT-04(25-26)_04.12.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.  CE (O&M)-III/Raiganj/2025-26/04  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-12-05T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "e469a6c1992b79",
   "title": "Mehru Secures INR 26 Cr Power Grid Order, Strengthening Quality Power’s Market Position",
   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ1E4b1h5UF9tZkZvUzVhVFo0VEd0YjVTRzR4c0l3S0lKdThBWHZ3MFFETTJsYUJlZkVkc01EWk9EQnBFSkEyNnhLaUxlWmRtc1V5cWpYcnVCTW04ajlXNGlmeGVlZ1dCOXZFT2k0VG5iYm1QaDhPSEE3Z01Mb2xJTjNISTBSODBMbi1MSkpuTEIxaVpjb1lqNG8tMVlSQTFXdFNQMkxYYW9qeXRDT1pFcDhIbTI5RFdIVjBVZE9uLVc?oc=5",
@@ -13223,6 +15269,39 @@
   "kv": [],
   "value_cr": 26.0,
   "category": ""
+ },
+ {
+  "id": "1fe952b0c68511",
+  "title": "WBSETCL tender: Supply and delivery of LED Flood light and LED Street Light complete Set at Midnapore 220 KV Sub-Station under Midnapore Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAO2025-2609_11.11.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No. MAO/2025-26/09  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-11-17T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "a417bd0bb33013",
@@ -13250,6 +15329,224 @@
   "kv": [],
   "value_cr": 25.0,
   "category": ""
+ },
+ {
+  "id": "2e36041891dd1c",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply & Delivery of different types of Clamps, Connectors & Hardware Fittings with all accessories at Birpara 132 KV Sub-Station under Jalpaiguri Area Office, WBSETCL in Alipurduar District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Brief Tender Details_Clamp Connector_Birpara SS_Jalpaiguri AO_16.10.25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.SE & AM/JAL-AO/ELECTRICAL/TENDER/2025-26/T-28/03  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-10-29T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Brief Tender Details_Clamp Connector_Chalsa SS_Jalpaiguri AO_16.10.25.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/SE & AMJAL-AOELECTRICALTENDER2025-26T-2804_16.10.25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "6377fe424b3cc3",
+  "title": "WBSETCL tender: CONSTRUCTION OF NEW 33 KV INDOOR SWITCHGEAR ROOM WITH 33 KV INTEGRATED PANEL AT NEW TOWN-IIC 220 KV GAS INSULATED SUBSTATION UNDER SALTLAKE AREA  FFICE AND ALLIED WORKS ON TURN KEY BASIS .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CE (O&M) – INT-IIC 33 KV BAYS2025-26 15_16.10.25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No. CE/ (O&M) – I/NT-IIC 33 KV BAYS/2025-26/ 15  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-10-17T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Switchgear"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "17a8f29470f3f2",
+  "title": "WBSETCL tender: CONSTRUCTION OF SINGLE CIRCUIT TRANSMISSION LINE FROM DURGAPUR AB ZONE 220 KV SUBSTATION TO B ZONE 132 KV SUBSTATION USING 132 KV XLPE CABLE (RL~2.1 KM) AND ALLIED WORK ON TURN KEY BASIS.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/AB-B Zone NIT-21_16.09.2025.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No.CE/ (O&M) – II/AB Zone-B Zone/2025-26/21  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-09-18T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "85bde7d226e59e",
+  "title": "WBSETCL tender: Construction of Administrative Building cum Transit Camp at Krishnanagar 220KV Sub-station, W.B.S.E.T.C.L (Civil Part) – 2nd Call.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/12A. DETAILED NOTICE_NIT-14(25-26).pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No. CE (O&M)-I/Krishnanagar/2025-26/14  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-09-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "ef444243c51407",
+  "title": "WBSETCL tender: Manufacture, Design, Testing, Supply and Delivery of BMK & various AC Distribution Box at Sonarpur 132KV Sub-station, as per attached technical specification\" under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/nit10.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT No. KAO/ELECT/BMK-JB/2025-26/10  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-09-04T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CAO_E-NIT_ELEC_25-26_001.pdf"
+   }
+  ]
+ },
+ {
+  "id": "cfecd21887e8e8",
+  "title": "WBSETCL tender: Manufacture, Design, Testing, Supply and Delivery of 01 no. 415/230 V ACDB at Sonarpur 132KV Sub-station, as per attached technical specification” under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/kasba elec 7.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIe-T No. KAO/ELECT/ACDB/2025-26/07  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-08-25T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "72377c420218a5",
@@ -13341,6 +15638,150 @@
   ]
  },
  {
+  "id": "1d33d9481583fa",
+  "title": "WBSETCL tender: Construction of 01(one) Nos. Multi-Storied B type quarter at Premises of Ranaghat 132 KV SUB-STATION, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/2025-26-02 B TYPE QUARTER_11_07_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  WBSETCL/KAO/CIVIL /E-Tender/2025-26/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-07-21T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID-KESHIARY_14_07_25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "a41e2d86abb07d",
+  "title": "WBSETCL tender: Construction of 132KV/33KV Gas Insulated Sub-Station within the premises of existing Salt Lake 132/33KV AIS on Turn Key basis..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/13A. REVISED DETAILED NOTICE_NIT-07(25-26)_10_07_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  CE(O&M)-I/ SALTLAKE GIS CONST/2025-26/07  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-07-10T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "029d1494a981ae",
+  "title": "WBSETCL tender: Manufacture, Design, Testing, Supply & Delivery of 01 no. 415/230 V ACDB at Basirhat 132 KV Sub-Station, WBSETCL, as per attached Technical Specifications under Barasat Area Office, WBSETCL, at North 24 PGS District – 2nd Call .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT-15_19_06_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  SE&AM/BAO/E-NIT/ELEC/BASIRHAT/15  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-06-16T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "bad5c96d7d38a0",
+  "title": "WBSETCL tender: Construction of two storied Transit/Disaster Camp at Kakdwip 132KV Sub-station, W.B.S.E.T.C.L (Civil Part).",
+  "url": "https://www.wbsetcl.in/uploads/tenders/12A. DETAILED NOTICE NIT-06(25-26)_10_06_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  CE(O&M)-I/Kakdwip/2025-26/06  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-06-10T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/12A. DETAILED NOTICE NIT-05(25-26)_10_06_25.pdf"
+   }
+  ]
+ },
+ {
   "id": "a6f6b9b476ccb9",
   "title": "Quality Power Electrical Equipments ends FY25 with record order backlog",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMlR1MEFHRUNpRGJuOHdfanUzTkRnS2paMmVNUXhuSGoxMTJuN2ZjTkFORV8wck8zcXRLVHBEVnZXcTlWdmsyWllDUVo5MHpVSGdRTVptdnJXNkxINTJJNWRiOVU5NU5RTFdjSXI2bzRqQnZKVGlVWmc5UFV2U2ladS1ObF9hVG9UaE9qRGhKeE01N2x4NkN3b0kzMDlTZ9IBowFBVV95cUxPWlkxWUk2MEdGcnBNNWUxMG1rOVE4QW10TUtQZzJ6bThKMTY4RjdPRUNEa3ZyYnJrZ01zWnpVRDB3NHZ6N0dKYjU4OUpoMFhPbV9TZ1pqSDNiXzNpWWxUbC0tRTdiRGNaWmFVVkNTZGk2MWk4cW1EVjFLUWQ4cFZIRWRrcEhrWnE5Vi1tV0pabXk0U1ZDUmhEcjI1dVNfSGtvQW5v?oc=5",
@@ -13364,6 +15805,111 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "f4841661a93e25",
+  "title": "WBSETCL tender: Construction of one no store stack yard with partly open and partly shed & one scrap yard at Lakshmikantapur 220 KV Substation under Behala Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Abridge NIT_14.05.25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.  BLA-AO/CIVIL/TENDER/2025-26/02   ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-05-16T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "2b6dfee9ff0ec1",
+  "title": "WBSETCL tender: Construction of 01(One) no. 3-Storied B-type Quarter at the premises of Alipurduar 220KV Sub-station, W.B.S.E.T.C.L (Civil Part).",
+  "url": "https://www.wbsetcl.in/uploads/tenders/12A1. DETAILED NOTICE_NIT-01(25-26). Revise_02_05_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE (O&M)-I/Alipurduar/2025-26/01 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-04-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/12A1. DETAILED NOTICE_NIT-03(25-26). Re Revise_02_05_25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ffad307b9c1b62",
+  "title": "WBSETCL tender: Manufacture, Design, Testing, Supply & Delivery of 01 no. 415/230 V ACDB at Basirhat 132 KV Sub-Station, WBSETCL, as per attached Technical Specifications under Barasat Area Office, WBSETCL, at North 24 PGS District..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_04_04_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. &AM/BAO/E-NIT/ELEC/BASIRHAT/013 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-04-21T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "2a576e1b671000",
@@ -13391,6 +15937,72 @@
   "category": ""
  },
  {
+  "id": "710fc424c27ae2",
+  "title": "WBSETCL tender: Supply & delivery of complete set of different luminaries and some spare parts of luminaries at the store of Mahachanda 132KV Sub-Station under Burdwan Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT Copy for Publication in Paper or Website_PDF_17_03_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. AM/BDNAO/e-Tender/Electrical/2024-25/02 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-03-28T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "5b74d2dbbf2a07",
+  "title": "WBSETCL tender: Construction of New Store Stack Yard partly open and partly shed at Rejinagar 220 KV substation, WBSETCL .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/2024-25-04 e-tender for Stack Yard at Rejinagar_13_03_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. WBSETCL/KAO/CIVIL/E-Tender/2024-25/04 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-03-24T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "bfcfc0a5a9a8ff",
   "title": "Villagers stage sit-in in power substation seeking quality power in Nirmal",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSU52NnB0Y1lMZDZBQUxQTkxkVXZ2djk5S3I2eVF4cnVwYUJtM0lzcXFTLWs2NV9LN1dkekpVeTJ1dEhBeGxrSktOZVp6SlVwVl9Kd2lRdTlvNWNhY1JzcTgwb3JWM3dhVkdsdFQwVGRLbzRtc1hlbGNnT2lRVUtaelRDOXN1WW11eVZEWUxRblhWelFiZHFZbjl6U3V4ZmlsY01J?oc=5",
@@ -13416,6 +16028,139 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "eca83279f0c3c7",
+  "title": "WBSETCL tender: 2nd CALL Supply & Delivery of 100 Nos400WLED Flood Lights in complete with all accessories (as per spec.) at Durgapur220KV Sub-Station under Durgapur 400KV Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Editable 7 pages FL DGP220KV_10_03_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. 400KV AO/ELECT/2024-25/06 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-03-13T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "bb7c1906e6ab84",
+  "title": "WBSETCL tender: Supply & delivery of different LED luminaries required for different Sub-Station at Gokarna 400/220 KV Sub-Station under Gokarna 400KV Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_03_03_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. GAO/Elect/E-Tender/2024-25/05  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-03-04T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "18422b8bf47848",
+  "title": "WBSETCL tender: Construction of salt lake 132/33 kv gas insulated substation at salt lake 132 kv ais premises and allied works under saltlake area office on turn key basis(2ND CALL).",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID_20_02_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–I/SALTLAKE GIS CONST/SALTLAKE AO/2024-25/NIT-10  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-02-21T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "ecc206a2d75c6f",
+  "title": "WBSETCL tender: SINKING OF 150MM DEEP TUBE WELL WITH SUBMERSIBLE PUMP FOR SUPPLY OF FRESH WATER AT BAJKUL 132 KV GIS S/S COLONY COMPLEX UNDER TAMLUL AREA OFFICE WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/20250218_160818_19_12_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. WBSETCL/TAO/E-Tender/Civil/03 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-02-20T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "1a71227424b9d4",
@@ -13451,6 +16196,377 @@
   ]
  },
  {
+  "id": "617ade72299629",
+  "title": "WBSETCL tender: Supply & delivery of different types of Clamps,Connectors & Hardware Fittings with all accessories at Birpara 132 KV Sub-Station under Jalpaiguri Area Office, WBSETCL in Alipurduar District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Brief Tender Doc_Clamp,Connectors & Hardware Fittings for Birpara 132 KV SS_Jalpaiguri AO_27_01_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SE&AM/JAL-AO/ELECTRICAL/TENDER/2024-25/T-28/03  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-01-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "bb6f31424a62ae",
+  "title": "WBSETCL tender: construction of 02 nos 31.5 mva,132/33 kv  transformer bays at new haldia 220 kv sub-station and haldia 132 kv sub-station under haldia  area   office and allied work on turn key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID - Haldia -New Haldia_27_01_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/132/33 KV TR. BAY-HALDIA-NEW HALDIA/2024-25/27  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-01-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Diversion_of_220_KV_STPS-Asansol-Durgapur_Transmission_line_27_01_25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b8ac745444377e",
+  "title": "WBSETCL tender: Complete Electrical wiring work including supply of materials as per schedule at the under construction three storied \"B Type Qtr building and single storied C type Qtr building at the premises of Contai 132 KV Sub-station under Tamluk Area Office, WBSETCL in the district of Purba Medinipur, West Bengal.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Tao_elec_03_10_01_25.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. TAO/ELEC/2024-25/03 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-01-17T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT for CLAMPS & CONNECTORS. MHPT_03_01_25.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT for CLAMPS & CONNECTORS_03_01_25. ASKngr..pdf"
+   }
+  ]
+ },
+ {
+  "id": "c210701fb8da48",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply and Delivery of different type various clamp-connectors and hardware fittings for works related to Construction of 2nd 132KV Main Bus and 132KV Bus Coupler Bay and allied works” at Subhasgram 220KV Sub-Station under Kasba Area Office WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Request for publication of notice inviting e-tender for the work of Manufacture, testing, supply and delivery of different type various clamp-connectors and hardware fittings for works related to constru.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. KAO/ELECT/CLAMPS-CONNECTORS/2024-25/24 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2025-01-06T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "7e4d4b891a199c",
+  "title": "WBSETCL tender: Construction of salt lake 132/33 kv gas insulated substation  at salt lake 132 kv ais premises and allied works under  saltlake area office on turn key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID_10_12_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.CE/(O&M)–I/SALTLAKE GIS CONST/SALTLAKE AO/2024-25/NIT-05 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-12-12T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "a46e16269f7dea",
+  "title": "WBSETCL tender: Fabrication, galvanizing, testing, supply & delivery at site of different structures including fasteners of 2nd 132 KV Main Bus at Titagarh 132 KV Sub-Station under Saltlake Area Office , WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT FOR Titagarh_13_12_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO.ACE/KTZ /CIVIL/Titagarh/2024-25/28  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-12-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT 13_06_12_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "f9a3e640d51363",
+  "title": "WBSETCL tender: Construction of partly open and partly shaded stack yard, scrapyard & other allied work at purulia 132 kv sub-station under purulia area office, wbsetcl.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT-02_03_12_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. PAO/CIVIL/2024-25/02 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-12-04T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT website_hosting_softcopy_18_11_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "658b28cc13e98a",
+  "title": "WBSETCL tender: Modification of 132 KV Control & Relay Panels (1. 132KV Howrah-Liluah Ckt - 4, 2. 132KV Panel of 160MVA TR-1, 3. 132KV Panel of 200MVA TR-2, 4. 132KV Panel of 200MVA TR-3, 5. 132KV CESC Ckt - III, 6. 132KV Panel of 20MVA Traction TR-1, 7. 132KV Panel of 20MVA Traction TR-2, ) at Howrah 220 KV Sub-Station under Howrah Area Office, WBSETCL, at Howrah District..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/14-11-2024-1731573433-NIT (4)_14_11_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SEAM/HAO/e-NIT/Elec/Howrah/24-25/004 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-11-22T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "21504a332f3d24",
+  "title": "WBSETCL tender: Supply & Delivery of Different types of clamps and connectors and Hardware Fittings with Accessories at Gokarna 220 KV Substation under Gokarna 400KV Area Office, WBSETCL at Murshidabad District..",
+  "url": "https://www.wbsetcl.in/uploads/tenders/14-11-2024-1731575534-NIT_GOK_220KV_Clamps & Connector_14_11_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. GAO/Elect/E-Tender/2024-25/03 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-11-21T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Editable 7 pages FL DGP220KV_12_11_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "c2fef271783cd8",
+  "title": "WBSETCL tender: Construction of 2nd circuit lilo line of 132 kv ramnagar -egra d/c transmission line using 132 kv xlpe cable (rl~0.6 km) at contai 132 kv sub-station and allied work on turn-key basis. .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/14-11-2024-1731572897-Main Bid (1)_14_11_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/ (O&M) – II/CONTAI LILO/2024-25/19 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-11-20T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "4cf9581e8c12e9",
   "title": "Schneider Electric Infrastructure Ltd: Order backlog up 14.3 per cent",
   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGtJUFY4cmdOZVNzTlJreVFQVElFQVFfZ1EyYnB5MklwbnpEVVc0aG5MRDFFSGVVRTZNcWlDZTBjS0NqTHB6NS1CT1U4UGRMXzRpM0Q0d05EQXliODVyc2hWTHM0NDRGRmtZV3pMalVZN1Z1TDVmWXFtVEhjMENlNDRva1dHWFhLWDFvLUh1U0ZfYnUzTjN4dGtB0gGfAUFVX3lxTE5Gcm0yLUF4Y3dmLVRueTFibmpHcjU5QlBORlpMb0xTR3N2R1RLcGNJQXRHY1QxRnlncjdkeHBwejZfZkZvSTJSbl9kOGU3RFRxeDhNYnVGUkNlSi1QNDB4M01Hc2c5X1ZHM1FpeTdNTm1BLWpteFU1bC1ZLVF5eTlLVlR0MUFmUFpMaXoyNlhaYWNNcDIxellLUThLcDFmbw?oc=5",
@@ -13474,6 +16590,91 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "2fa232789a0455",
+  "title": "WBSETCL tender: Supply and Delivery of   AL TUBE 2.5” IPS required at Gokarna 220 KV   Sub-Station under Gokarna 400KVArea Office, WBSETCL, in Murshidabad District .",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT for AL BUS PIPE Gok 220KV Final_08_11_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. GAO/Elect/E-Tender/2024-25/02 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-11-14T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Abridged notice FL Sainthia_28_10_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT FOR Barasat_05_11_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT for CLAMPS & CONNECTORS._28_10_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/scan0224_28.10.24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "b3c5043780516f",
+  "title": "WBSETCL tender: 2 nd call for Supply & Delivery ofDifferent types of clamps and connectors and Hardware Fittings with Accessories at Berhampore 132 KV Substation under Berhampore Area Office, WBSETCL at Murshidabad District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_22_10_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. BAO-Elec/2024-25/04 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-10-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "29629819626112",
@@ -13505,6 +16706,803 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamQ1emNHVGVKMDZRNTgyRDh3Tml6UEsxMW9qMmNWT3dydDh2Q2duWEF3aUU1VEVMU2dqTUlKMHNad2ZnOUV6MmpUVGtVM01BSmpCN3V4RnJ6Wi1feVBvLXF6SnROblhLeVV2RnM2cURoOUg1OEpqZEZOV1p6ZVBQWVV0ME16RmRkQUJoVi1KY9IBjwFBVV95cUxNamQ1emNHVGVKMDZRNTgyRDh3Tml6UEsxMW9qMmNWT3dydDh2Q2duWEF3aUU1VEVMU2dqTUlKMHNad2ZnOUV6MmpUVGtVM01BSmpCN3V4RnJ6Wi1feVBvLXF6SnROblhLeVV2RnM2cURoOUg1OEpqZEZOV1p6ZVBQWVV0ME16RmRkQUJoVi1KYw?oc=5"
    }
   ]
+ },
+ {
+  "id": "2f7a219145c865",
+  "title": "WBSETCL tender: Fabrication, galvanizing, testing, supply & delivery including fasteners at site for the work of 21 No of 132 KV CT structure for Ashokenagar 132 KV Sub-station, under Barasat Area Office and 220 KV equipment, gantry, truss structures for Jeerat 400 KV Sub-station under Jeerat Area Office, WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Ashokenagar-Jeerat_03_10_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. ACE/KTZ/CIVIL/\n\tAshokenagar-Jeerat/2024-25/20 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-10-04T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Subhasgram-Newtown_03_10_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Ashokenagar_27_09_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Basirhat_27_09_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fd4db0773ca298",
+  "title": "WBSETCL tender: Construction of underground water storage tank to facilitate the municipality water supply for drinking purpose of residents of colony area at Katwa 132 KV substation.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/1000187476_05_09_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. BDNAO/Tender/Civil/2024-25/01 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-09-23T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "6be7876122c27c",
+  "title": "WBSETCL tender: Complete Electrical wiring work including supply of materials as per schedule at the under construction “B” type quarter building at Hizli 132kV Sub-Station colony complex under Kharagpur Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Hizli_132kv_05_09_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. AO/KGP/EE/\n\t\t106/2024-25/02 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-09-19T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "cd07faf7798b59",
+  "title": "WBSETCL tender: Supply & Delivery of various LED Flood Lights and SON-T Luminaries along with luminaries accessories at Kasba 220 KV Sub-Station required for different Sub-Stations under Kasba Area Office WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/nit_29_08_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. KAO/ELECT/LUMINARIES & ACCESSORIES/2023-24/04 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-09-10T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "a5c9be515834fb",
+  "title": "WBSETCL tender: Fabrication, galvanizing, testing, supply & delivery including fasteners at site for the work of 132 KV 2nd Main Bus at Subhasgram 220/132 KV Sub-station under Kasba Area Office, WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Subhasgram_02_09_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. ACE/KTZ/CIVIL/\n\t\tSubhasgram/2024-25/14 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-09-03T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20FOR%20Falta02_09_24_.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/CPD_012_29_08_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Tender 16_23_08_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/Tender 15_23_08_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dbcf745672a59f",
+  "title": "WBSETCL tender: Design, Manufacture, Testing, supply and delivery of 220 KV, 132 KV & 52 KV RIP/RIS Bushing of 220/132/33 KV , 160 MVA power Transformer with all associated accessories as per Technical Specification & approved drawings with retrofit arrangement with the transformer both for turret and lead if required on turn-key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID - Uploaded_14_08_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/Procurement/RIP/RIS Bushing/2024-25/13 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-08-20T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "277fe62b7bb117",
+  "title": "WBSETCL tender: (A) Upgradartion of single storey C type quarter to double storey at NJP 220  KV Sub-Station, WBSETCL and (B) Construction of low height compound wall surrounding the periphery of C type quarter at NJP 220 KV Substation.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/FINAL PAGES_03_01_08_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SE&AM/SAO/Civil/Tender/2024-25/03 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-08-13T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "1d1b69330e9884",
+  "title": "WBSETCL tender: Modification of 132 KV Control & Relay Panels (1. 132KV BTPS-Liluah Ckt - I, 2. 132KV BTPS-Liluah Ckt - II, 3. 132KV CESC Ckt - 1, 4. 132KV CESC Ckt -II, 5. 132KV CESC Ckt - III, 6. 132KV TBC, 7. 132/33KV 50MVA Tr.- 3, 8. 132/33KV 50MVA Tr.- 4) at Liluah 132 KV Sub-Station under Howrah Area Office, WBSETCL, at Howrah District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_23_07_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SEAM/HAO/e-NIT/Elec/Liluah/24-25/001 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-07-31T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "e2748ca6ae9591",
+  "title": "WBSETCL tender: Fabrication, galvanizing, testing, supply & delivery including fasteners at site for the work of 21 No of 132 KV CT structure for Ashokenagar 132 KV Sub-station, under Barasat Area Office and 220 KV equipment, gantry, truss structures for Jeerat 400 KV Sub-station under Jeerat Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT FOR Newtown AA-I & AA-III_26_07_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. ACE/KTZ/CIVIL/Ashokenagar-Jeerat/2024-25/11 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-07-30T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT_4_23_07_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/20240716_111117_16_07_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "84bf57a7a77ead",
+  "title": "WBSETCL tender: Construction of Transit / Disaster camp at Kakdwip 132 KV Sub-station under Behala Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT For Tender 10_15_07_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. ACE/KTZ/CIVIL/Kakdwip/2024-25/10 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-07-16T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "a6eed2c6fc88c6",
+  "title": "WBSETCL tender: Supply & Delivery of 40 Nos 400W LED Flood Lights in complete with all accessories (as per spec) at Sainthia 132KV Sub-Station under Birbhum Area Office, WBSETCL, at Birbhum District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/Head IT LED_05_07_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. BHM-AO/Electrical/2024-25/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-07-15T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "e018f8649f3e11",
+  "title": "WBSETCL tender: Construction of 02 nos 132/33 kv,50 mva transformer bay and 02 nos 33 kv bays at Barjora 132 kv sub-station and 01 no 132 kv line bay at Bamunara 132 kv sub-station and allied work on turn key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN%20BID_04_07_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/TR/33/132KV BAY-BARJORA-BAMUNARA/2024-25/06  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-07-05T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation",
+   "Line"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "9826e28355299b",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply & Delivery of Clamps, Connectors and Hardware Fittings with accessories at Adisaptagram 132 KV Sub-Station under Chandannagar Area Office, WBSETCL.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/E_tender_Abridge Tender notice_CAO_13_06_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SE&AM/CAO/e-NIT/\n\t\t\t\t\tELEC/24-25/001  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-06-28T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "125130e92198ac",
+  "title": "WBSETCL tender: Construction of 2nd circuit lilo line of 132 Kv Ramnagar -Egra D/C transmission line using 132 Kv XLPE Cable (rl~0.6 km) at Contai 132 Kv substation and allied work on turn-key basis.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT4_24_06_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/CONTAI\n\t\t\t\t\tLILO/2024-25/04  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-06-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Line",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "26304d7c71013b",
+  "title": "WBSETCL tender: Construction of Store Room (27M x 9M) and its approach (approx. Length 60M) at New Chanditala 400KV Sub-Station under New Chanditala 400 KV Area Office WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_01_19_06_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. NCH/400KVAO/e-NIT/\n\t\t\t\t\tCIVIL/24-25/T-15/01  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-06-26T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "4757d8ae7eecc3",
+  "title": "WBSETCL tender: Construction of 01(one) nos. cover Store shed & scrap yard at adjacent land beside Kalyani 132 KV SUB-STATION, WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20%20Tender%202%20New_13_06_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. ACE/KTZ/Kalyani/\n\t\t\t\t\t\t\tCIVIL/2024-25/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-06-14T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20For%20Tender%201%20New_13_06_24.pdf"
+   },
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/MAIN%20BID_18_06_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "99fcd5153441c9",
+  "title": "WBSETCL tender: Supply & Delivery of Different types of clamps and connectors at Berhampore 132 KV Sub-Station under Berhampore Area Office, WBSETCL at Murshidabad District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT%20berhampore%20132%20KV%20clamp%20connector_05_06_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. BAO-Elec/2024-25/01 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-06-10T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "5124ac66dfd248",
+  "title": "WBSETCL tender: Supply and Delivery of Different Tit-Bit Materials at Howrah 220 KV Sub-Station under Howrah Area Office, WBSETCL, at Howrah District",
+  "url": "https://www.wbsetcl.in/uploads/tenders/20240311_163607.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SEAM/HAO/e-NIT/\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tElec/Howrah/037  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-03-22T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "2b14a7513ed46d",
+  "title": "WBSETCL tender: Procurement of Hordwore fittings ond Clamp Connectors for erection of 33KV Bays at Alipurduar 22OKV Sub-Stotion,Kamakhyaguri 132KV Sub-station and Hasimara 66KV Sub-Station, Under Alipurduar Area Office of The WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CETR_55_1_15_03_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. AM/APD/SUPPLY/CLAMP\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tCONDUCTOR/2023-24/02  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-03-20T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "01799450bfcbae",
+  "title": "WBSETCL tender: Construction of Store room, (30M X 10M) and allied works at Kharagpur 400KV sub-station, WBSETCL, Dist. Paschim Medinipore",
+  "url": "https://www.wbsetcl.in/uploads/tenders/scan0069_03_29_02_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. WBSETCL/Kgp400KV AO/E-Tender/Civil/03 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-02-29T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "332ce01c3d51d7",
+  "title": "WBSETCL tender: Manufacture, Testing, Supply & Delivery of HARDWARE FITTINGS WITH ACCESSORIES at Howrah 220 KV Sub-Station under Howrah Area Office, WBSETCL, at Howrah District.",
+  "url": "https://www.wbsetcl.in/uploads/tenders/NIT_31__16_02_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. SEAM/HAO/e-NIT/\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tElec/Howrah/031 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-02-27T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender",
+  "also": [
+   {
+    "publisher": "WBSETCL",
+    "url": "https://www.wbsetcl.in/uploads/tenders/NIT_32_16_02_24.pdf"
+   }
+  ]
+ },
+ {
+  "id": "64cd573009e92c",
+  "title": "WBSETCL tender: Design, Manufacture, Testing, supply and delivery of 400 KV,220 KV,132 KV & 52 KV RIP/RIS Bushing of 400/220/33 KV,315 MVA and 220/132/33 KV ,160MVA Power Transformer with all associated  accessories as per Technical Specification & approved drawings with retrofit arrangement with the transformer both for turret and lead if required on Turn-Key basis",
+  "url": "https://www.wbsetcl.in/uploads/tenders/MAIN BID_17_11_01_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. NIT NO. CE/(O&M)–II/Procurement/RIP/RIS Bushing/2023-24/17 ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2024-01-11T06:30:00Z",
+  "first_seen": "2026-12-14T04:03:47Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "220 kV",
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "0ccc60ea0a4dd9",
