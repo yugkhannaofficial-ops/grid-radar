@@ -427,6 +427,140 @@ def nse_key(it_or_raw):
     return re.sub(r"[^a-z]", "", name.lower())[:30] + "|" + pub[:16]
 
 
+
+# ---------------------------------------------------------------- POWERGRID tender portal
+PG = "https://apps.powergrid.in/pgciltenders/u/"
+PG_MAJOR = re.compile(r"\b(765|400|220|500|800|1150)\s?kV\b|HVDC|transformer|reactor|STATCOM|BESS|battery energy|\bGIS\b|"
+                      r"sub-?station package|line package|TL package|\bpackage\b|conductor|re-?conductoring|tower package|"
+                      r"turnkey|transmission scheme|transmission system", re.I)
+PG_MINOR = re.compile(r"repair|painting|repainting|maintenance|\bAMC\b|hiring|vehicle|housekeeping|horticulture|drone|computer|"
+                      r"nuts|bolts|washers|civil work|survey|security|canteen|stationery|printing|furniture|air ?condition|"
+                      r"insurance|manpower|cleaning|testing kit|test kit|relay test|consultancy|training|replacement|rewinding|"
+                      r"foundation|road|boundary wall|pathway|renovation|levell?ing|gravel|control room building|quarters", re.I)
+PG_DT = re.compile(r"\d{1,2}-[A-Za-z]{3}-\d{4}(?: \d{1,2}:\d{2} [AP]M)?")
+
+
+def pg_date(text):
+    m = PG_DT.search(text or "")
+    if not m:
+        return None
+    for f in ("%d-%b-%Y %I:%M %p", "%d-%b-%Y"):
+        try:
+            return dt.datetime.strptime(m.group(0), f).replace(tzinfo=IST)
+        except ValueError:
+            pass
+    return None
+
+
+def pg_major(ref, title):
+    cat = (ref.split("/") + ["", "", ""])[2]
+    if PG_MINOR.search(title) or cat.startswith(("S-", "G-MISC", "G-IT", "G-HF", "W-CIVIL")):
+        return False
+    return ref.startswith("CC/") or bool(PG_MAJOR.search(title))
+
+
+def fetch_powergrid_tenders(src):
+    """New tenders from POWERGRID's own tender site (last 7 days), keeping the big transmission packages."""
+    soup = BeautifulSoup(S.get(PG + "view-published-tender.aspx?dt=sevendays", timeout=60).text, "lxml")
+    out = []
+    for tr in soup.find_all("tr")[1:]:
+        tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        a = tr.find("a", href=re.compile("tender-details"))
+        if len(tds) < 6 or not a:
+            continue
+        loc = tds[1]
+        ref, _, title = tds[2].partition(" / ")
+        ref, title = ref.strip(), (title.strip() or tds[3].strip(" /"))
+        cells = [t for t in tds[3:] if PG_DT.search(t)]  # due / opening, then published
+        due, published = (pg_date(cells[0]) if cells else None), (pg_date(cells[-1]) if cells else None)
+        if re.fullmatch(r"[A-Z]{2}-BESS-\d+", title):
+            title = "Battery energy storage (BESS) package " + title
+        if not pg_major(ref, title):
+            continue
+        summary = "POWERGRID tender %s. Location: %s." % (ref, loc) + (" Bids due %s." % due.strftime("%d %b %Y") if due else "")
+        out.append({"title": "POWERGRID tender: " + title, "url": PG + a["href"], "published": published,
+                    "summary": summary, "publisher": "POWERGRID", "category": "Tender", "deadline": iso(due) if due else None})
+    return out
+
+
+def fetch_wbsetcl(src):
+    """West Bengal transmission utility's tender page (one of the few state utility sites that answers GitHub's servers).
+    Only big jobs: new lines, substations, transformers at 132 kV and above."""
+    base = "https://www.wbsetcl.in/"
+    soup = BeautifulSoup(S.get(base + "tender.php", timeout=60).text, "lxml")
+    big = re.compile(r"(construction|erection|establishment|supply|design).{0,120}(sub-?station|transmission line|\bline\b|"
+                     r"transformer|reactor|bay|GIS)|transformer.{0,40}(supply|procurement)|\b\d{2,3}\s?MVA\b", re.I)
+    out = []
+    for tr in soup.find_all("tr"):
+        text = tr.get_text(" ", strip=True)
+        m = re.search(r"Details:\s*(.+?)(?:\s*Click here|\s*Starting Date|$)", text)
+        pdf = next((a["href"] for a in tr.find_all("a", href=True) if a["href"].lower().endswith(".pdf")), None)
+        if not m or not pdf:
+            continue
+        title = m.group(1).strip()
+        if not big.search(title) or PG_MINOR.search(title) or not re.search(r"\b(132|220|400|765)\s?kV", title, re.I):
+            continue
+        nit = text.split("Dated")[0].strip(" :-")[:120]
+        when_ = date_in(text)
+        out.append({"title": "WBSETCL tender: " + title, "url": requests.compat.urljoin(base, pdf), "published": when_,
+                    "summary": "West Bengal State Electricity Transmission Co. " + nit, "publisher": "WBSETCL",
+                    "category": "Tender", "dated_by": "notice"})
+    return out
+
+
+def fetch_powergrid_awards(src, state):
+    """POWERGRID's 'Award of Contract' list: who won each big package, for how much, and who else qualified."""
+    seen = set(state.get("pg_aoc_seen", []))
+    soup = BeautifulSoup(S.get(PG + "view-published-aoc.aspx", timeout=90).text, "lxml")
+    todo = []
+    for tr in soup.find_all("tr")[1:400]:
+        tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        a = tr.find("a", href=re.compile("aoc-details"))
+        m = re.search(r"Ref No:\s*(\S+)", " ".join(tds))
+        if not a or not m or len(tds) < 3 or tds[1] in seen:
+            continue
+        ref = m.group(1)
+        if ref.startswith("CC/") and not (ref.split("/") + ["", "", ""])[2].startswith(("S-", "G-MISC", "G-IT")):
+            todo.append((tds[1], ref, a["href"]))
+    out = []
+    for aoc, ref, href in todo[:src.get("per_run", 25)]:
+        try:
+            d = {}
+            for row in BeautifulSoup(S.get(PG + href, timeout=60).text, "lxml").find_all("tr"):
+                cells = [td.get_text(" ", strip=True) for td in row.find_all(["td", "th"])]
+                for k, v in zip(cells[0::2], cells[1::2]):
+                    d[k.strip()] = v.strip()
+        except Exception as ex:
+            log("   powergrid aoc failed:", aoc, str(ex)[:100])
+            continue
+        seen.add(aoc)
+        title, l1 = d.get("Tender Title") or ref, d.get("L1 Bidder Name", "").replace("M/s.", "").replace("M/s", "").strip(" .")
+        if not l1 or PG_MINOR.search(title):
+            continue
+        try:
+            value = float(d.get("Contract Value") or 0) / 1e7
+        except ValueError:
+            value = 0
+        bits = [d.get("Tender Description") or title]
+        if value:
+            bits.append("Contract value ₹%s crore." % ("{:,.2f}".format(value)))
+        if d.get("No Of Bids"):
+            bits.append("Bids: %s." % d["No Of Bids"])
+        for k in ("Parties Qualified", "Parties Not Qualified"):
+            if d.get(k):
+                bits.append("%s: %s." % (k.replace("Parties ", "").capitalize(), d[k]))
+        if d.get("Completion Date"):
+            c = pg_date(d["Completion Date"])
+            bits.append("Completion due %s." % (c.strftime("%b %Y") if c else d["Completion Date"]))
+        bits.append("Ref %s." % ref)
+        out.append({"title": "POWERGRID awards %s to %s" % (title, l1), "url": PG + href,
+                    "published": pg_date(d.get("Contract Date", "")), "summary": " ".join(bits)[:600],
+                    "publisher": "POWERGRID", "category": "Award of contract", "company_text": l1})
+        time.sleep(0.7)
+    state["pg_aoc_seen"] = sorted(seen, key=lambda x: -int(x) if x.isdigit() else 0)[:5000]
+    return out
+
+
 # ---------------------------------------------------------------- NSE XBRL filings
 XBRL_KEEP = re.compile(r"order|contract|consideration|size|value|amount|awarding|awarded|counter ?party|nature|description|"
                        r"period|execution|domestic|international|project|scope|customer|entity", re.I)
@@ -532,6 +666,8 @@ def tag(raw, src, ccomp, by_id):
         if rules.NOISE_RE.search(text):
             return None
         comps = list(dict.fromkeys(comps + rules.match_companies(text, ccomp)))
+    elif src["type"] == "powergrid_awards":
+        comps = rules.match_companies(raw["title"], ccomp)  # owner + winner only (other bidders are in the summary)
     else:
         comps = rules.match_companies(text, ccomp)
         if raw.get("require_company") and not comps:
@@ -782,7 +918,7 @@ def run(offline=False):
     items = load_archive()
     log("archive items:", len(items))
     learn_words(items.values(), companies)
-    PAGE_SRCS.update(x["id"] for x in cfg["sources"] if x["type"] == "page")
+    PAGE_SRCS.update(x["id"] for x in cfg["sources"] if x["type"] in ("page", "powergrid_tenders", "powergrid_awards", "wbsetcl"))
     # when the tagging rules change, bump RULES_VERSION: the next run re-applies them to the whole archive
     rules_changed = state.get("rules_version") != RULES_VERSION
     if "--retag" in sys.argv or rules_changed:
@@ -843,6 +979,12 @@ def run(offline=False):
                     raws = fetch_bse(src, state)
                 elif typ == "nse_rss":
                     raws = fetch_nse_rss(src)
+                elif typ == "powergrid_tenders":
+                    raws = fetch_powergrid_tenders(src)
+                elif typ == "wbsetcl":
+                    raws = fetch_wbsetcl(src)
+                elif typ == "powergrid_awards":
+                    raws = fetch_powergrid_awards(src, state)
                 elif typ == "nse_api":
                     raws = fetch_nse_api(src, [c for c in companies if c.get("nse") and c.get("listed", True)])
                 else:

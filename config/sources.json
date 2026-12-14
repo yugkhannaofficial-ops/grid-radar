@@ -32,12 +32,23 @@
    "link_filter": "bidding|calendar|tbcb|rtm|tender|nct|\\.pdf"
   },
   {
-   "id": "powergrid-tenders",
-   "name": "POWERGRID tenders",
-   "type": "page",
-   "tab": "tenders",
-   "url": "https://apps.powergrid.in/pgciltenders/u/default.aspx",
-   "link_filter": "kv|substation|transformer|reactor|line|tender|ifb|nit"
+   "id": "pg-tenders",
+   "name": "POWERGRID tender site: new tenders (big packages)",
+   "type": "powergrid_tenders",
+   "tab": "tenders"
+  },
+  {
+   "id": "pg-awards",
+   "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
+   "type": "powergrid_awards",
+   "tab": "awards",
+   "per_run": 25
+  },
+  {
+   "id": "wbsetcl",
+   "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
+   "type": "wbsetcl",
+   "tab": "tenders"
   },
   {
    "id": "pib-power",
