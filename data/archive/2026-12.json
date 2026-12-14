@@ -1,5 +1,42 @@
 [
  {
+  "id": "1ea0c4b71265a8",
+  "title": "Larsen & Toubro Limited – Arrangements (Sub-para 2-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+  "summary": "Scope of business operation of agreement or joint venture: LTN Compute is engaged in the business of design, development, establishment, ownership, operation, management and scaling of Artificial Intelligence (“AI”) infrastructure in India, with a focus on building India-centric secure AI compute, cloud and data infrastructure across one or more data centers.; Size of entity in arrangement: Furthe",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T15:09:58Z",
+  "first_seen": "2026-12-14T16:52:54Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_2203_WebXMLFile_20261214_203957412.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Scope of business operation of agreement or joint venture",
+    "LTN Compute is engaged in the business of design, development, establishment, ownership, operation, management and scaling of Artificial Intelligence (“AI”) infrastructure in India, with a focus on building India-centric secure AI compute, cloud and data infrastructure across one or more data centers."
+   ],
+   [
+    "Size of entity in arrangement",
+    "Further to the above allotments, the paid-up capital of LTN Compute is ₹15,57,100."
+   ]
+  ]
+ },
+ {
   "id": "32abdfb5478b78",
   "title": "Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUkxVndGbUFFaGtqeDdTQmVBYlZlWEFRTkh5WGtleFU0dG9qcnV2UTFCV3FnT2hPSEZ5VGRuaXBCb2ZzR3ZBUEFIWllZa0E0RnBGSWRRVFVuN0kteC1HUHlXWFU0QW5PdDhSOUN1dkRLdEUyUTA0cmU0eVVKTzRycDQzcUJSRnl1UlJBc0ZGXzNObkR4TlQtd2dhREFXeS1fN3lQRW8zYUNlVmg2dDdaTjZOeDVjUW0xWV9z?oc=5",
@@ -22,7 +59,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMFhmc3JiSk9ic0ZuQUJ4ZGlKamdVdS1xUFpPUjJROTJLSzhLMU1fN3Y2eVdDUGJOQVpYVHY1MlI5a3BWSEtuQTY3WmpUdjhrbGZQcWlqd3ZvZ29tVDFjXzJNbTVlNTV3al9McnFtWFd3c1loRndMVVZWRFNaLXAxbThaZDNaRE15bm1KNnQ2THJjb0QzMnlCQThVdUlkREFia3NFendRVGxmbFRGVEVLQTEtZHJ0SHR5c0hFYUQ1anE3WEJvWXpfOVFKWENrZw?oc=5"
+   }
+  ]
  },
  {
   "id": "d581a343678e79",
@@ -1959,6 +2002,10 @@
    {
     "publisher": "Simply Wall St",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDJWclo1V1VQeUhjMWwyNnpPdV9Ud1k5Tk9TNzFRT1ZzdktTREJsalI1UVpNTi13Ykh5emFpOHg2dVhBR0xEZV9mVkFub18yQWJGSU1YbnNnekg1cjlRN1MxcDdMa1BwTmp3VmpQWjR4cW9OdnlnZ2twS1pXcUxHT2psMW80WkV5WkRJTk14M2lUcXM?oc=5"
+   },
+   {
+    "publisher": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmVmVWNkUVBxaVFVckVTQ3BZc2hBWkg4SENRaVIzRWV1YTRieHJPQjIyVlpucV9CN1lCdF9vbHoydHFyazZYdmRCUnBCUDYwX29HVC1vT05aRzBQODJ0UkhKcGpLT0lRaHI1dTNKdXRMeGJKQkg3NHg4RWZ4TVBMZElR?oc=5"
    }
   ]
  },
