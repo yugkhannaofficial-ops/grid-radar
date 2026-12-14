@@ -1,5 +1,53 @@
 [
  {
+  "id": "f6c9f50bbc7bc3",
+  "title": "Stocks in news: Wipro, Glenmark Pharma, Vedanta Oil, BHEL, Sky Gold and TVS Motor",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUjF0WU9tZ29NaDN4cDZXQmNQTTBWRjJMS1MwdWJSbTVpTGZNc3lBUE90dm1zTm5UeU16SVFGTEdMckJKcTYyZm1FS3dXUV9oZ1pvOXRCRVVQWjdFWGdIcXAybERyVU1OY3QtbEJuQ2xNZGQ5bUlXcGhOck9kajlmcmJBdl9QZ3BJRC1GcjZ6d25Qek9fclBhcDY0SVByWFRITlFTaFZYbE9GcVBwdDYxVGx1SDlFYlRqZ3ZsR21mOUNlTjJBaHVTcmpfWXdsNGxmUGk2MkowMjhfd2FuV2s2STdoNFrSAeoBQVVfeXFMTTB5em1iNG1fMWpuUHp5clNYbVBKQmllZ2RWaEV5ZndYOVFFYW9kRVpCYmd3NGtsemxoUGcwMENBWmR3alNHb1piSGVzWDFYZGhEZmJfT0VyaFlrRWlOQVVpaktHTnJtR1kzT2NDWm0zZFJfQUVhVlBJNzB1Q2FJeG9RTmF0T1ByX09FemlJSjVzRW4zT2NDTDZJbUxSalBscTlxOGxNcExWTmljN2laVVdPd3AxWWQxa1ZnY3c0cXFsOWJSanJkZ0FjLUxFcnVPREE2SE9nbzF2eE9zV0tJUFpjWXVtcFVvMHN3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-14T00:30:00Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8f67e88b502fc7",
+  "title": "FG Begins Construction of 120MVA Transmission Substation in Katsina, Targets March 2027 Completion",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSHpqdmp6Z2ZyVmFJRkVZeWRNQ2sxb3lzdTdmUXoweUpNbFFnc01WRlY2eXJSckxablZKNjZSZ1RlQUE3R01RTlVmV0tHeWZRZmdZNEE2S0FMckVIUmhoSlpXRkRqQmVEczNKWEQteTFGUWpWeHczQ0h4eTZreFIwVXFxRDVQdWFpTmRCS09abEd3WlU0UGkxOHB4eTJJMGlDMkZ5VGU3bHlSalRKU1hrMGs3UWdwT1hQaV9Ncw?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "The Trumpet Newspaper",
+  "published": "2026-12-13T22:46:54Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3d6b676e1fc3c4",
   "title": "Stalling Entire Project Uncalled For: Telangana High Court Asks Power Grid Corporation To Ensure...",
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ09Nb1Q5STJZWnBKeHA4dUlhNGIyazZBbXE0RlZrVTllRFpHdkRJRUxvMGFRcDl6WS1yWlEwbEZtS29sbFp2c2Zuek92UExZcHFSdFVWNFZ6QlQ3d2h2blR1aTZ5NE5DMmdYLTBKM1FLTmhPcW5yNTBZM2trWklmbTk4cldmeC05ajUwVGp4VTlHaUN1R3E4cWdOTUZsVXJ2c044UGZHTGRwa19Fd1BIT2dQY3hiRzRoTmpCN1FRd0N6U1RjRUgwN0pKMldXaGl1NlhuUnJkZVV4RDJIZm5MWmRwUExMQdIB6wFBVV95cUxNV0hVTm1XX2VNb1Rfc3dUVVJ6UExCdzFCVFl6cDlnNlNtTjhPUVhMUzZHZnBpbDdjeXVxMUpJb0JCWkEwZFVtZmxHNm5UV2oyUHJmUWpndDZqQVRISHY3ZVdvLTJTRmlGUDdKQzhZQ0x2UXZQaFcxVm1uTFdGeUZFdUVLdU1QemdrRTJFaUtUTTRmc1ZOYUllUVI2b3NRV3JfaVRVSmV5VnNVZ0VfRWlOUGVpdjQtUFc0MFpCZUxKcE9YYWhwNGtrcm9lajBNWlY0M1dOTndGcUxPWEhpMnRpLW0tc1ZBYlgzWC1R?oc=5",
@@ -22,6 +70,114 @@
   "states": [
    "Telangana"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Verdictum",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNV0hVTm1XX2VNb1Rfc3dUVVJ6UExCdzFCVFl6cDlnNlNtTjhPUVhMUzZHZnBpbDdjeXVxMUpJb0JCWkEwZFVtZmxHNm5UV2oyUHJmUWpndDZqQVRISHY3ZVdvLTJTRmlGUDdKQzhZQ0x2UXZQaFcxVm1uTFdGeUZFdUVLdU1QemdrRTJFaUtUTTRmc1ZOYUllUVI2b3NRV3JfaVRVSmV5VnNVZ0VfRWlOUGVpdjQtUFc0MFpCZUxKcE9YYWhwNGtrcm9lajBNWlY0M1dOTndGcUxPWEhpMnRpLW0tc1ZBYlgzWC1R0gHrAUFVX3lxTE1XSFVObVdfZU1vVF9zd1RVUnpQTEJ3MUJUWXpwOWc2U21OOE9RWExTNkdmcGlsN2N5dXExSklvQkJaQTBkVW1mbEc2blRXajJQcmZRamd0NmpBVEhIdjdlV28tMlNGaUZQN0pDOFlDTHZRdlBoVzFWbW5MV0Z5RkV1RUt1TVB6Z2tFMkVpS1RNNGZzVk5hSWVRUjZvc1FXcl9pVFVKZXlWc1VnRV9FaU5QZWl2NC1QVzQwWkJlTEpwT1hhaHA0a2tyb2VqME1aVjQzV05Od0ZxTE9YSGkydGktbS1zVkFiWDNYLVE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "09a64097a30eb0",
+  "title": "Diamond Power Infrastructure sets Sept 18 record date for AGM",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVVo1WHFBYk9rVDlWTHJJbVVmTVFmUlBhN2Qzal9uTUE4UjZtSmdXamt2QnRQS3BSYjdoWnB3OGxHbl9QUEMzRTZoUGM0NnFySy0wN0wyQXpVckRxcHBoS1B1djVqMWItWjZXM3NxdC1hNGk4Z0FHa3hIZ0hWZlNzd1MwMmtUS015NU1jbWJmN01hU3B6aFc0TnBWQWtMTTJXSEEzZ1pwRlA0QlBzMjhrR0VMMEFVSFF2V2RNQlVwZmdrZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-13T11:20:37Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d805e83a379e97",
+  "title": "Diamond Power sets July 22 meeting for ₹2,000 Cr QIP nod",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZWtPODFMem9rM3U5LTlPbWtqM01VNUJJd0hfNFp4TUVBdlptTkJIN1BhdWloWkpCa0pSMXl5RFVvdjk0SWozLWVacU1Tazc5VGdjMUJ2SlBVeDhJVGtNMEtXaHNGcVhrQnRjYV9nNS03Q0xfa0JJRnpmR0lsU3V3OUJQWEx4ODBrM1d1U0RaaEsxMXlnclJwTjFNcjRPZEs0YndjSXJOSlBHWVZLTllqbGExX2tQU2s?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-13T11:20:37Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2000.0,
+  "category": ""
+ },
+ {
+  "id": "70bcaa8ca1e8d3",
+  "title": "Diamond Power Infrastructure schedules Q1FY27 earnings call",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSVB0VTg0NTd1Y3hnRnV5UXJCTXByWS1aVjdNdXI3Rm94UkxSbmtfWndhZ2YzbWlTaDB0VFh6ZjFzTHhYZ0cwMHh1RDZ3RHF5MDlxbFlnZU5ETVJFR2NxRVljY3hCRFlObG1LOENDVUJiWG41bDNuQ3JydWQxdUNldkFJUGhpcWxqQjJXa1Y0X1dJOTFsOGcwQm9LZU9tdkNjYW9nWG9xQlBIQ29KTHNjZS1OWEdqOGs?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-13T11:11:27Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bcd2cc3f7ff40c",
+  "title": "Shilchar Technologies cites shipping costs for Q1FY27 revenue dip",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanFGSURmU045Q3BWT0VHdmJQR2RnRDByZjlwYUE0SDBJUHNOVmpFVlFKNDJsZXRKSU9lQWtVcUxHU3A0X2VqdlhDYlBsWFg1aW1aUE5ZaHlaY0ZJVFpwNHhXcVZLcEVmaFAwVEJpaVctYnZFUVA3RWloR2g0bEtMNjhqQ0hNY2hya3hnaEt4VkdKTTc3VVJ6SGdHalhUWDJLRDFjbzNwd2FrUkdibE1CS2R0SVdOM20td0pLYkdZc0pXZVVCTGpn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-13T10:58:34Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "shilchar"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -1743,6 +1899,14 @@
    {
     "publisher": "Upstox",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wZVFQeHdHVEdiNlg2NkdQeml2Y1ZqdGhFWWpmdnp5d2o2OGNhSXJzMXhCM2pFa3pZNFFoWDNKcWpyVmdwdG5Sc3hMS1lCSENoeURFamdzcTJ5UG82R0lEZWdnWDR2bGtCNkRVYi1IYw?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52cEE4QTQ5TkVnUktSSkxjRGpLb25Ed3dhNVE3NVNrNjhfX1ZGRzZXeHplZzFuZkozTEZwemduOHpEQ09YY2RXZDVGRnRJdlpaT3NDRlVNUEJyQ1ZSM3pzRXN0WmdxTHNqQjVjZjZvSE5QNG1XU0FHaVJ4Y1hYVlk?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpaVY1SXdFclAyMlhSbm1uWE1sdWhydDRYVE5Bb3k2WHpHcHY1Z1MwcTRncUJGaG83LWNvWVBzcUVkMTRETGY1cWhVdHBROVgxX1hlMHhWMjcydkhqUnk1Wjk2eDBjOG94MDM3bFlZdXFubTl5WXc?oc=5"
    }
   ]
  },
@@ -14544,6 +14708,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "20f64ccc9e3988",
+  "title": "T&D News Archives - Your Gateway to Power Transmission & Distribution",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xM1JSaGZsTmhUYmNkVVlQYVp0VFJaNHhENGxIeEU1bWdEbS1fS3Y1S1k0QU5tc05mOWlOZk1jdFVPeXRsQ1Y1UERNZEZPRTlKSXhkckpBM25PRjA?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "T&D India",
+  "published": "2018-12-20T05:30:16Z",
+  "first_seen": "2026-12-14T01:58:01Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
