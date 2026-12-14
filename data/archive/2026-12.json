@@ -1,5 +1,80 @@
 [
  {
+  "id": "32abdfb5478b78",
+  "title": "Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdUkxVndGbUFFaGtqeDdTQmVBYlZlWEFRTkh5WGtleFU0dG9qcnV2UTFCV3FnT2hPSEZ5VGRuaXBCb2ZzR3ZBUEFIWllZa0E0RnBGSWRRVFVuN0kteC1HUHlXWFU0QW5PdDhSOUN1dkRLdEUyUTA0cmU0eVVKTzRycDQzcUJSRnl1UlJBc0ZGXzNObkR4TlQtd2dhREFXeS1fN3lQRW8zYUNlVmg2dDdaTjZOeDVjUW0xWV9z?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-14T14:41:40Z",
+  "first_seen": "2026-12-14T15:08:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d581a343678e79",
+  "title": "Siemens Energy India Limited – \"Communication in respect of TDS on dividend for FY 2025-26\"",
+  "url": "https://nsearchives.nseindia.in/corporate/ENRIN3_14122026200430_SEDisclosureTDSCommunication14122026.pdf",
+  "summary": "\"Communication in respect of TDS on dividend for FY 2025-26\"",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T14:38:21Z",
+  "first_seen": "2026-12-14T15:08:34Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "aec663ee407694",
+  "title": "Dynacons Systems Secures BHEL Contract For Multi-Year IT Equipment Supply And Support",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkoybXZBNFJ5RndsX25WTl9vYUpIeHl1T2k5eE9LV1ZDR0x2Q1VRRTBrb0g4OWthSHFaQVF3VjRSTjROdW1QTXNzM1RUSXlVRWwzdnNLcFVqeEdIZzNOME1PRE1vTFZmUWZhQTZuMWNWbUNJVXo1WDFtcU56clo3alVsLXkxNzcwUHNxVWJQUHBLVFNSX2hXRmNzR01aNDhyaV9vQmdSeTFjSUJiYy1jaw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Sahi",
+  "published": "2026-12-14T13:24:23Z",
+  "first_seen": "2026-12-14T15:08:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "968af81f37ad97",
   "title": "Chhattisgarh Mandates Energy Storage for Renewable Projects Above 5 MW",
   "url": "https://www.mercomindia.com/chhattisgarh-mandates-energy-storage-renewable-projects-above-5-mw",
@@ -1018,7 +1093,17 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOYW52eXZiX2xCWDJ1ZnB0aGY1c3BXb3ZIVFZwdTlDWmJwTnZmYzdkZ0hOU0FlbjhZTGJ0WGxnRmJjbDJuZnQ2U2t0amFIT0VGMTB0Ql9aemNjUnR3UDlzTEFtZzNwVE9abU5QTVhZaFVQa2lrUjd4cll2eWJFWlJNUGpqQnQ2SEM2YTk1UGNPNHZJZ3NXbzNMNkR3UGJLLWVZbkNjVF92LVBzeW9NNHhwNHdLQWptcmJnN2VsYWpVU0VJMGRIVzJCWDlJOXgwMkFvSGJOdFFscTJHTU5LcnNIaGQ2YWxqWTg0dnNBaUlOLVZhQmlyTnhyY2pMRHJvaXM5enhrcGc2b1dnX2YzMHlZ?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNam91YXlOSmthYmZDM0hsdVhURVRTaVhWNVdmSXZxZGExX0dCWWZtRy1RYWNHV0tJcTVfdmd1VFZ4Zzh6NzhVWEJNWWQ5UERxRDRIT3JTcXVpNUxrZkN3ZmZrcU9RQUt3QWpDZVRBUVBQNTZXR2NRSHYyaXFVQWhVdWhsUWNnLXRLNVAxM1M3OTdrWlBiVTNwanhBQTRuS2t1UnVTaWNHeGhUTTZXUEdGTjc2VjdlODdJSHlLbHFmd3gwRDdoU2ZMbDluSU1JSlF5aWVTTFVNbXozS3FmMTZZaXlLZUVPd0UzLUtVdHNtbGViTGdHQ01Jb1J1by1xZXhJdjdhcQ?oc=5"
+   }
+  ]
  },
  {
   "id": "96c4ab3d520fa8",
@@ -4430,6 +4515,32 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUk4dmpkWFF2akFramM5WkZQV3Q5aU5aVnV6dkVtX0JZU0VZZ0JaVUtLUEwxN2RqNkpJaFl2VDBHbXk2MmlJMU9FVHFoUkZEd0J2em51QkZOVVZ4bURYZm5YdmlHN3p1Y1ptcTA5OFpkSlE0ejJnd2VtSnB4RDlzTU9lRGxzUjI4dGpWdkJKLXk2LW9zZzJ0MDZNSFR4TXJKUVprZ2tXNDI0cU1q?oc=5"
    }
   ]
+ },
+ {
+  "id": "32c798c5311edd",
+  "title": "How GE Vernova’s Trench Deal Could Open a Door for India’s Quality Power?",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUk4dmpkWFF2akFramM5WkZQV3Q5aU5aVnV6dkVtX0JZU0VZZ0JaVUtLUEwxN2RqNkpJaFl2VDBHbXk2MmlJMU9FVHFoUkZEd0J2em51QkZOVVZ4bURYZm5YdmlHN3p1Y1ptcTA5OFpkSlE0ejJnd2VtSnB4RDlzTU9lRGxzUjI4dGpWdkJKLXk2LW9zZzJ0MDZNSFR4TXJKUVprZ2tXNDI0cU1q?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Smartkarma",
+  "published": "2026-12-09T12:40:22Z",
+  "first_seen": "2026-12-14T15:08:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td",
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "6fe1656b9c75f2",
