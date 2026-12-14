@@ -1,18 +1,17 @@
-import requests, re, io
+import requests, re
 from bs4 import BeautifulSoup
-from pypdf import PdfReader
+import feedparser
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-s = requests.Session(); s.headers.update(UA)
-r = s.get("https://www.ctuil.in/ists-schemes", timeout=60); soup = BeautifulSoup(r.text, "lxml")
-rows = []
-for tr in soup.find_all("tr"):
-    tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]; a = tr.find("a", href=True)
-    if len(tds) >= 3 and a and "NCT" in tds[2] or (len(tds) >= 3 and a and "MoP" in tds[2]): rows.append((tds[1], tds[2], requests.compat.urljoin(r.url, a["href"])))
-print("## rows", len(rows))
-for d, t, u in rows[:7]:
-    b = s.get(u, timeout=90).content
-    txt = "\n".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(b)).pages[:8])
-    flat = re.sub(r"\s+", " ", txt)
-    print("##", d, t[:80], "chars", len(flat))
-    i = flat.find("Estimated")
-    print("   >>", flat[max(0, i-400): i+2200])
+for u in ["https://powerline.net.in/news", "https://powerline.net.in/feed/", "https://powerline.net.in/news/feed/", "https://powerline.net.in/category/news/feed/"]:
+    try:
+        r = requests.get(u, headers=UA, timeout=40); print("##", u, r.status_code, len(r.text), r.headers.get("content-type"))
+        if "xml" in (r.headers.get("content-type") or "") or r.text.lstrip().startswith("<?xml"):
+            f = feedparser.parse(r.content); print("   entries", len(f.entries))
+            for e in f.entries[:5]: print("   ", e.get("published"), "|", e.get("title"), "|", e.get("link"), "|", (e.get("summary") or "")[:120])
+        else:
+            soup = BeautifulSoup(r.text, "lxml")
+            print("   feeds:", [l.get("href") for l in soup.find_all("link", type=re.compile("rss|atom"))])
+            for a in soup.find_all("a", href=True)[:400]:
+                t = a.get_text(" ", strip=True)
+                if len(t) > 40: print("    a:", t[:100], "->", a["href"][:120])
+    except Exception as ex: print("##", u, "ERR", ex)
