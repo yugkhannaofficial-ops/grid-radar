@@ -483,13 +483,23 @@ def fetch_powergrid_tenders(src):
     return out
 
 
+WB_BIG = re.compile(r"(construction|erection|establishment|supply|design).{0,120}(sub-?station|transmission line|\bline\b|"
+                    r"transformer|reactor|GIS)|transformer.{0,40}(supply|procurement)|\b\d{2,3}\s?MVA\b", re.I)
+WB_SMALL = re.compile(r"tube ?well|residential|quarters|water|tank|trench|earth (mat|pit|rod)|earthing|cycle stand|air.?condition|"
+                      r"clamps?|connectors?|hardware|ACDB|ACDB|DCDB|\b33\s?KV\b.{0,30}(bay|feeder|structure)|structures?\b|"
+                      r"fencing|lighting|painting|repair|maintenance|shifting", re.I)
+
+
+def wb_keep(title):
+    return bool(WB_BIG.search(title)) and not WB_SMALL.search(title) and not PG_MINOR.search(title) \
+        and bool(re.search(r"\b(132|220|400|765)\s?kV", title, re.I))
+
+
 def fetch_wbsetcl(src):
     """West Bengal transmission utility's tender page (one of the few state utility sites that answers GitHub's servers).
     Only big jobs: new lines, substations, transformers at 132 kV and above."""
     base = "https://www.wbsetcl.in/"
     soup = BeautifulSoup(S.get(base + "tender.php", timeout=60).text, "lxml")
-    big = re.compile(r"(construction|erection|establishment|supply|design).{0,120}(sub-?station|transmission line|\bline\b|"
-                     r"transformer|reactor|bay|GIS)|transformer.{0,40}(supply|procurement)|\b\d{2,3}\s?MVA\b", re.I)
     out = []
     for tr in soup.find_all("tr"):
         text = tr.get_text(" ", strip=True)
@@ -498,7 +508,7 @@ def fetch_wbsetcl(src):
         if not m or not pdf:
             continue
         title = m.group(1).strip()
-        if not big.search(title) or PG_MINOR.search(title) or not re.search(r"\b(132|220|400|765)\s?kV", title, re.I):
+        if not wb_keep(title):
             continue
         nit = text.split("Dated")[0].strip(" :-")[:120]
         when_ = date_in(text)
@@ -762,7 +772,7 @@ GENERIC = set("transmission power grid project projects scheme system order orde
               "energy renewable solar wind substation line lines kv mva new plan state central ministry worth billion".split())
 
 
-RULES_VERSION = 2  # bump after changing tagging/dedupe rules
+RULES_VERSION = 3  # bump after changing tagging/dedupe rules
 RETAGGING = False
 PAGE_SRCS = set()  # official tender pages: each document stays its own item
 DF = collections.Counter()  # how many titles use each word; filled from the archive before deduping
@@ -874,7 +884,7 @@ def retag_all(items, cfg, ccomp, by_id):
                "company_text": it["title"].split(" – ")[0] if src["type"] in ("bse", "nse_rss", "nse_api") else "",
                "require_company": src["type"] == "gnews_companies", "dated_by": it.get("dated_by")}
         n = tag(raw, src, ccomp, by_id)
-        if n is None:
+        if n is None or (src["type"] == "wbsetcl" and not wb_keep(it["title"].replace("WBSETCL tender: ", ""))):
             continue
         for k in ("id", "first_seen", "url", "also", "details", "xbrl_url", "pdf_found", "detail_checked"):
             if it.get(k) is not None:
