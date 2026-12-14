@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:58:01Z",
+ "generated": "2026-12-14T03:39:18Z",
  "last_run": "2026-12-14T01:58:01Z",
  "segments": [
   {
@@ -38,7 +38,7 @@
    "segment": "owner",
    "nse": "POWERGRID",
    "listed": true,
-   "count": 23
+   "count": 21
   },
   {
    "id": "adani-energy",
@@ -46,7 +46,7 @@
    "segment": "owner",
    "nse": "ADANIENSOL",
    "listed": true,
-   "count": 4
+   "count": 3
   },
   {
    "id": "tata-power",
@@ -62,7 +62,7 @@
    "segment": "owner",
    "nse": null,
    "listed": false,
-   "count": 1
+   "count": 0
   },
   {
    "id": "indigrid",
@@ -246,7 +246,7 @@
    "segment": "epc",
    "nse": "KEC",
    "listed": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "kalpataru",
@@ -254,7 +254,7 @@
    "segment": "epc",
    "nse": "KPIL",
    "listed": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "tata-projects",
@@ -262,7 +262,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 2
+   "count": 1
   },
   {
    "id": "techno-electric",
@@ -334,7 +334,7 @@
    "segment": "transformer",
    "nse": "CGPOWER",
    "listed": true,
-   "count": 11
+   "count": 9
   },
   {
    "id": "bhel",
@@ -342,7 +342,7 @@
    "segment": "transformer",
    "nse": "BHEL",
    "listed": true,
-   "count": 35
+   "count": 29
   },
   {
    "id": "hitachi-energy",
@@ -350,7 +350,7 @@
    "segment": "transformer",
    "nse": "POWERINDIA",
    "listed": true,
-   "count": 22
+   "count": 20
   },
   {
    "id": "ge-vernova-td",
@@ -358,7 +358,7 @@
    "segment": "transformer",
    "nse": "GVT&D",
    "listed": true,
-   "count": 9
+   "count": 8
   },
   {
    "id": "siemens-energy",
@@ -366,7 +366,7 @@
    "segment": "transformer",
    "nse": "ENRIN",
    "listed": true,
-   "count": 34
+   "count": 31
   },
   {
    "id": "siemens",
@@ -382,7 +382,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "indo-tech",
@@ -398,7 +398,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "quality-power",
@@ -406,7 +406,7 @@
    "segment": "transformer",
    "nse": "QPOWER",
    "listed": true,
-   "count": 17
+   "count": 15
   },
   {
    "id": "toshiba-ttdi",
@@ -414,7 +414,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": false,
-   "count": 2
+   "count": 1
   },
   {
    "id": "schneider-infra",
@@ -430,7 +430,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": false,
-   "count": 8
+   "count": 6
   },
   {
    "id": "kirloskar-electric",
@@ -454,7 +454,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 15
+   "count": 13
   },
   {
    "id": "kei",
@@ -478,7 +478,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 3
+   "count": 2
   },
   {
    "id": "modern-insulators",
@@ -518,7 +518,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 1
+   "count": 0
   },
   {
    "id": "recpdcl",
@@ -526,7 +526,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 2
+   "count": 1
   },
   {
    "id": "ctuil",
@@ -534,7 +534,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 4
+   "count": 3
   },
   {
    "id": "cea",
@@ -550,7 +550,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 13
+   "count": 12
   }
  ],
  "health": {
@@ -758,5 +758,5 @@
    "last_error": "2026-12-09T12:21:56Z"
   }
  },
- "total_archive": 510
+ "total_archive": 446
 }
