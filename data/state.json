@@ -1833,7 +1833,7 @@
   }
  },
  "last_run": "2026-12-14T04:03:47Z",
- "rules_version": 2,
+ "rules_version": 3,
  "pg_aoc_seen": [
   "22255",
   "22213",

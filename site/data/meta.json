@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:03:47Z",
+ "generated": "2026-12-14T04:08:24Z",
  "last_run": "2026-12-14T04:03:47Z",
  "segments": [
   {
@@ -102,7 +102,7 @@
    "segment": "owner",
    "nse": "JSWENERGY",
    "listed": true,
-   "count": 5
+   "count": 4
   },
   {
    "id": "meil",
@@ -206,7 +206,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 24
+   "count": 9
   },
   {
    "id": "optcl",
@@ -334,7 +334,7 @@
    "segment": "transformer",
    "nse": "CGPOWER",
    "listed": true,
-   "count": 13
+   "count": 12
   },
   {
    "id": "bhel",
@@ -366,7 +366,7 @@
    "segment": "transformer",
    "nse": "ENRIN",
    "listed": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "siemens",
@@ -798,5 +798,5 @@
    "seconds": 2.9
   }
  },
- "total_archive": 572
+ "total_archive": 530
 }
