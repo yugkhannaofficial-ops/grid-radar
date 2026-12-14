@@ -1,5 +1,80 @@
 [
  {
+  "id": "968af81f37ad97",
+  "title": "Chhattisgarh Mandates Energy Storage for Renewable Projects Above 5 MW",
+  "url": "https://www.mercomindia.com/chhattisgarh-mandates-energy-storage-renewable-projects-above-5-mw",
+  "summary": "The Chhattisgarh State Electricity Regulatory Commission (CSERC) has adopted amendments to the Grid Interactive Distributed Renewable Energy Sources Regulations, 2019, mandating battery energy storage systems (BESS) for renewable energy projects of 5 MW and above.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-14T13:00:08Z",
+  "first_seen": "2026-12-14T08:40:20Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Chhattisgarh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0d7ffd254f4966",
+  "title": "Larsen & Toubro Limited – Credit Rating- New",
+  "url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
+  "summary": "Credit Rating- New",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T07:59:42Z",
+  "first_seen": "2026-12-14T08:40:20Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7e66e49e7698d8",
+  "title": "Patel Engineering emerges L1 for Rs 45.34 billion Dorjilung hydro project in Bhutan",
+  "url": "https://powerline.net.in/news/patel-engineering-emerges-l1-for-rs-4534-billion-dorjilung-hydro-project-in-bhutan-12906224",
+  "summary": "Patel Engineering Limited has emerged as the lowest bidder (L1) for three main civil and hydro-mechanical packages of the 1,125 MW Dorjilung Hydroelectric Power Project in Bhutan. The packages were tendered by Dorjilung Hydro Power Limited, a joint venture between Bhutan’s Druk Green Power Corporation Limited and India’s Tata Power Company Limited. The combined value of the three packages is Nu/Rs",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-14T06:16:05Z",
+  "first_seen": "2026-12-14T08:40:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4534.0,
+  "category": ""
+ },
+ {
   "id": "51cf60af6c62c6",
   "title": "WBSETCL tender: Construction of New 33 KV Indoor Switchgear Room with 33 KV Integrated Panel at New Town-IIC 220 KV Gas Insulated Substation Under Saltlake Area Office And Allied Works On Turn Key Basis.",
   "url": "https://www.wbsetcl.in/uploads/tenders/TIME EXNT NIT -06_29.09.2026.pdf",
@@ -549,7 +624,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVUI1MGRHaWlJMThmTkxBaG1heUF0bkM4SDBMZmV2ZUFrZm8yQkJiLXlVRXJBSHlPR2xZeXBvcG82UXdyNkdza3BzU25FbTdnd1NTYjM4b3hCR3RZdmgzWm1TUDlHbXd2c2Q4MUZxUldkOUVVQTRDcXJ1dlZ3VUsyd3E0QVVnYjA2bHQ4d3MxT1BSTmlJS2RUNEMxNFFReGNaRDQ5Ng?oc=5"
+   }
+  ]
  },
  {
   "id": "bcd2cc3f7ff40c",
@@ -1402,7 +1483,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDJWclo1V1VQeUhjMWwyNnpPdV9Ud1k5Tk9TNzFRT1ZzdktTREJsalI1UVpNTi13Ykh5emFpOHg2dVhBR0xEZV9mVkFub18yQWJGSU1YbnNnekg1cjlRN1MxcDdMa1BwTmp3VmpQWjR4cW9OdnlnZ2twS1pXcUxHT2psMW80WkV5WkRJTk14M2lUcXM?oc=5"
+   }
+  ]
  },
  {
   "id": "49dbb8d6cb23b1",
@@ -1686,6 +1773,14 @@
    {
     "publisher": "T&D India",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWFxTDNuTzFPQUVTc1ZJamFVOURON1VaR0RERUtGWUpqQzlfeUs2LV80Uk1Pb3pNLVp4cUVqMTB6R0VYVFRzR2NWRnVSakdveFhWbXBxci1aa3ZKcmdrYjc2TWxiZmFxTFJKM0xpNXVrOHZuNHpIZURDV0w2eXhnRjZRcjRHOW44aWhLdUFDUVhuTjBWWWxOd3VuZ3dFckpTaUJwcUZlb0FhU1NsLUc4bVhwS0pwSzZtU2ZJb3pDMUZEbFHSAcgBQVVfeXFMTWxkMGtLV2hfd09sNDZPR0N5M2xac3l5ZzNxRnNURXVUXzhMcXhYczg1czBuZkdrQWc1QWc4R3lnRTExbFNrZ1ZzRTRfMlZPeXpEaVEzeFVQYzluUjRZUkw3cUh3THhIVHJGTjdZbkRJV3dFa3BOT1ZpcFhiU1VmQkJGS3BYdXJFeFZFVkYyTnRTelA1dHlaR3ZqaUdVTm1YdWoyWXlxaXd3S1Zadk94dklKUUs0aWpYamZ6ekVKWDVuZEFXemxqNUg?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RLM1ZvSHpzYWV2QkVjS2NYcENCMnRxbGRVTjVtVFc0cFVNQ1ZqTWFpLVNLbkhZXy1Xd042YklOaS1SNEM1NDJiOUhuUDZpeDRGLV9ZSzl2cWE1aVdlVE1Cc2I5OXVMX0NyQzRkdkJHYjIwMmlMMUk1V0ZtQ1ZITEhBTEZwMEFNd0JvLWJHN3F6b2VaQTBNZlZWM3hGMEk5bmVtcVRpVFBJdzllSzZ6OUlBNndYZjM1VVZyT2JWNjJIbGtXcjdSYmkxRTVTQQ?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/powergrid-and-nea-incorporate-jv-for-india-nepal-transmission-links-12906219"
    }
   ]
  },
@@ -2106,6 +2201,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT0JLYjIyTGZqNG1OZW9LOV9MR3lHTWZadlpGSmI5ZGMwaVpQNUxYT2h2OV9PM2o5cXBTbno0TDFqTlA2VUkyR1BvOE12ZmlPSzJZY1dmUXl5SmJ0bmRnMnlyV1JKUDkyMEZIVHdLUmwzMDVQVmwyenhmXzFOQ1Q4SVhQYjB0R1AzODVpTlNrMFV6ZGJQb2J3VERsaXBDWkZEMENMdmc2ZDdGeUEzMU5VRE5mOE1nVHpJb2hKRnFncFpxTTRHVGVaellmTi1SOUlHSnRibk8wbWxDTUJTWDFyNWpwVHd5cXc5NnlsZDJn?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzh4NWx0Y3Z6eE05YlhaZTE0TjFGQzVORGlIV3FfeFdQZVNLNDVTRFRlWU9xZ2VNQ0VzVW1SZllqaEU4R2tWRlBQX1dTZFpwbXg1dGszWnh3TVpPOXN6UG9xSGN4b0hVR1VFSEJuZkM0UFNQcVV1cU1PaXhQRTdHYVRkRkdFcWlnQVJaaFdyQzVrVllRbERYeGNVbmx3SGRmZU13cXduV1RYaW5COTdQMmxuZU5pZWdkMHJ0dHlqMjZhYkdBWFNGWVdkV0dsNGU5ckN0RXNobEJHbjVaOTFzag?oc=5"
    }
   ]
  },
@@ -2828,6 +2927,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/toshiba-to-invest-rs-737-billion-in-telangana-for-td-equipment-manufacturing-12897987"
+   },
+   {
+    "publisher": "ET Manufacturing",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaGVNbmZUMU9MYkFYRGxKYkZhajBxQ3RDek5RNDhtNGlrZlY3Z3VSaklobW5VQTVZdklkcFRXc0lHdGxva1AxMjhIRDhodXRZTXlTcXpIdUlXRTFzV19MLTY2VWZ2V2xVdWRGVkQ5STUyVEQ2VGRoMlREdVBmYlFrU2NiUW8zWmpWLVZ4SVJZRGN0aTVwNHVLQnVfQkdnQktuNHNBZHNkd0cyUW9hb0kwZHRSZnpfdXh4YTV6MXpvMjh4RjhTYk1oMGRmMlhZaUVqQ1VDZ2hFSV9TMjFnRUgw0gHeAUFVX3lxTE5QWWV2SDdTMUR6Z1lWSFVVaEVZdC1BaGNtcFB1ek9wOEJIUUtPbjdreG8yY1hsNW9pa2JvSjdNalJheGIwc3U5LVFRNFoyanlFbDZ4UGFzZ0otZlZFaTl3TU1ISnlPa3JHcFVwaV9kSlhfUmsyN3hkV2FQckJrMWxtUnA0TklCOGRFZ21BdE1hem9lRm02aHB1aGNHNUI1VmhrTVBneDY2MU9yd1ZqeC1WUTZUWmJyRGRFaW81bmItOWtMd2FDQmVmVlJ2TWhwdEgwN1FWMmFOVE1XWk9XZw?oc=5"
    }
   ]
  },
@@ -3791,7 +3894,13 @@
   ],
   "value_cr": null,
   "category": "",
-  "detail_checked": true
+  "detail_checked": true,
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2427"
+   }
+  ]
  },
  {
   "id": "f5ca096b529e10",
@@ -7486,7 +7595,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGFxQVYyczRDMk5DQ2hPTHhveWFqVGE2U0l3OEttc0ptdTZ1N2NWQmV4NS04NjdEMXBZaEU1SVQyV1NDLWJKMTZyUi1vb0E1Y1FZUnlEY2JYNGM1ekpoVm1GUDJCOFFvV1NXem5WWlY4SjRVb2FUVTlYNG85WkhSZ3FhME5ubkZpSTZUWmQtLUNIOXpoc2U0REZLUWxfWEE1Wi1PRlhpcl9qSmliVHJIcFpwbl8wZ1BlNFVad2pBZjJwRzJjeWdjNjI3ay1uWW9mWXJRendqV0p2N09PVVZsVWtn?oc=5"
+   }
+  ]
  },
  {
   "id": "68edc0a58d7fac",
@@ -12281,6 +12396,81 @@
   "publisher": "CTUIL / CEA",
   "published": "2026-10-21T06:30:00Z",
   "first_seen": "2026-12-14T04:20:25Z",
+  "dated_by": "notice",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [
+   "RTM"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.55,
+  "category": "NCT approval",
+  "nct": {
+   "name": "Requirement of additional FOTE at SLDC MP & SLDC Gujrat",
+   "mode": "RTM",
+   "agency": "POWERGRID",
+   "cost_cr": 0.55
+  }
+ },
+ {
+  "id": "ec3d35aa751c79",
+  "title": "NCT approves Augmentation of Raichur New 765/400kV S/s with 1x1500 MVA, 765/400kV ICT (3rd) and 1x330 MVAr (765kV) bus reactor (RTM, by POWERGRID, est. ₹217.1 crore)",
+  "url": "https://www.ctuil.in/uploads/ists_scheme_approve/179369100501Ltr_to_CTUIL_43rd%20NCT.pdf#augmentation-of-raichur-new-765-400kv-s-s-with-1x1500-mva-76",
+  "summary": "Augmentation of Raichur New 765/400kV S/s with 1x1500 MVA, 765/400kV ICT (3rd) and 1x330 MVAr (765kV) bus reactor. Approved in the 43th NCT meeting; route: RTM, by POWERGRID. Estimated cost ₹217.1 crore. Source: NCT letter dated 21.10.2026 for ISTS Scehmes approved in 43rd NCT meeting for implementation in RTM.",
+  "source": "ctuil-nct",
+  "publisher": "CTUIL / CEA",
+  "published": "2026-10-21T06:30:00Z",
+  "first_seen": "2026-12-14T08:40:20Z",
+  "dated_by": "notice",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Reactor"
+  ],
+  "route": [
+   "RTM"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 217.1,
+  "category": "NCT approval",
+  "nct": {
+   "name": "Augmentation of Raichur New 765/400kV S/s with 1x1500 MVA, 765/400kV ICT (3rd) and 1x330 MVAr (765kV) bus reactor",
+   "mode": "RTM",
+   "agency": "POWERGRID",
+   "cost_cr": 217.1
+  }
+ },
+ {
+  "id": "afba80af0276ff",
+  "title": "NCT approves Requirement of additional FOTE at SLDC MP & SLDC Gujrat (RTM, by POWERGRID, est. ₹0.55 crore)",
+  "url": "https://www.ctuil.in/uploads/ists_scheme_approve/179369100501Ltr_to_CTUIL_43rd%20NCT.pdf#requirement-of-additional-fote-at-sldc-mp-sldc-gujrat",
+  "summary": "Requirement of additional FOTE at SLDC MP & SLDC Gujrat. Approved in the 43th NCT meeting; route: RTM, by POWERGRID. Estimated cost ₹0.55 crore. Source: NCT letter dated 21.10.2026 for ISTS Scehmes approved in 43rd NCT meeting for implementation in RTM.",
+  "source": "ctuil-nct",
+  "publisher": "CTUIL / CEA",
+  "published": "2026-10-21T06:30:00Z",
+  "first_seen": "2026-12-14T08:40:20Z",
   "dated_by": "notice",
   "tab": "policy",
   "companies": [

@@ -6,19 +6,19 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.1
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
    "status": "ok",
-   "fetched": 0,
+   "fetched": 1,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 2.2,
+   "seconds": 3.0,
    "last_error": "2026-12-13T22:25:52Z"
   },
   "ctuil-home": {
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 2.7
+   "seconds": 2.6
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -48,18 +48,18 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 277,
-   "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "fetched": 538,
+   "new": 1,
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 0.4
   },
@@ -69,7 +69,7 @@
    "status": "ok",
    "fetched": 26,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-09T12:21:56Z"
@@ -80,7 +80,7 @@
    "status": "ok",
    "fetched": 16,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -89,9 +89,9 @@
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 72,
+   "fetched": 71,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
@@ -100,9 +100,9 @@
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
-   "fetched": 34,
+   "fetched": 33,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -113,9 +113,9 @@
    "status": "ok",
    "fetched": 12,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-state": {
@@ -124,7 +124,7 @@
    "status": "ok",
    "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -135,18 +135,18 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 3.8,
+   "seconds": 3.7,
    "last_error": "2026-12-09T12:21:56Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 483,
-   "new": 1,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "fetched": 482,
+   "new": 0,
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 35.5
   },
@@ -155,8 +155,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 10,
-   "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "new": 1,
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 0.1
   },
@@ -166,7 +166,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 0.1
   },
@@ -174,9 +174,9 @@
    "name": "Google News: CTUIL / NCT schemes",
    "tab": "policy",
    "status": "ok",
-   "fetched": 9,
+   "fetched": 8,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-09T12:21:56Z"
@@ -190,15 +190,15 @@
    "seconds": 3.4,
    "fetched": 48,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z"
+   "last_ok": "2026-12-14T08:40:20Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-09T12:21:56Z"
@@ -209,9 +209,9 @@
    "status": "ok",
    "fetched": 37,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 44.5
+   "seconds": 48.8
   },
   "pg-tenders": {
    "name": "POWERGRID tender site: new tenders (big packages)",
@@ -219,9 +219,9 @@
    "status": "ok",
    "fetched": 7,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 4.4
+   "seconds": 4.0
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -229,9 +229,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 7.1
+   "seconds": 6.6
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -239,29 +239,29 @@
    "status": "ok",
    "fetched": 76,
    "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 18.2
+   "seconds": 35.8
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
    "tab": "policy",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "fetched": 2,
+   "new": 2,
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 89.4
+   "seconds": 34.0
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
    "tab": "news",
    "status": "ok",
    "fetched": 20,
-   "new": 0,
-   "last_ok": "2026-12-14T06:04:36Z",
+   "new": 1,
+   "last_ok": "2026-12-14T08:40:20Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.3
   }
  },
  "page_links": {
@@ -1849,10 +1849,11 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=664": "2026-12-09T11:00:52Z",
    "https://www.pfcclindia.com/newsDetails.php?ID=650": "2026-12-09T11:00:52Z",
    "https://www.pfcclindia.com/newsDetails.php?ID=646": "2026-12-09T11:00:52Z",
-   "https://www.pfcclindia.com/newsDetails.php?ID=2426": "2026-12-11T08:04:16Z"
+   "https://www.pfcclindia.com/newsDetails.php?ID=2426": "2026-12-11T08:04:16Z",
+   "https://www.pfcclindia.com/newsDetails.php?ID=2427": "2026-12-14T08:40:20Z"
   }
  },
- "last_run": "2026-12-14T06:04:36Z",
+ "last_run": "2026-12-14T08:40:20Z",
  "rules_version": 3,
  "pg_aoc_seen": [
   "22255",
@@ -1886,9 +1887,13 @@
  ],
  "nct_seen": [
   "https://www.ctuil.in/uploads/ists_scheme_approve/176536119690CTU%20letter%20dated%2010-12-2025%20forwarding%20recommendations%20of%2035th%20NCT%20meeting.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/17689067592534th%20NCT_NERGS-III%20Siang%20Basin.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/17689068538635th%20NCT_Tumkur-II.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/176975280527CTU%20letter%20dated%2029-01-2026%20forwarding%20recommendations%20of%2036th%20NCT%20meeting.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/177095720287CTUIL%20letter%20dated%2012.02.2026.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/177424962337CTU%20letter%20dated%2018.03.2026%20forwarding%20recommendations%20of%2038th%20NCT%20meeting.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/177562868910MoP%20Gazette_12.02.2026.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/177562876105MoP%20Gazette%20_24.03.2026.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/177795899025CTU%20letter%20dated%2004.05.2026%20forwarding%20recommendations%20of%2040th%20NCT%20meeting.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/177912143270CTU%20letter%20dated%2018.05.2026.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/177977174437CTU%20letter%20dated%2025.05.2026.pdf",
@@ -1898,8 +1903,10 @@
   "https://www.ctuil.in/uploads/ists_scheme_approve/178478998786CTU%20letter%20dated%2021.07.2026.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/178523274023CTU%20letter%20dated%2027.07.2026%20forwarding%20recommendations%20of%2041st%20NCT%20meeting_corrigendum.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/178904327163Gazette.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/17894764740842nd%20NCT%20letter.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/179264288272CTU%20letter%20dated%2021-10-2026%20forwarding%20recommendations%20of%2043rd%20NCT%20meeting.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/179359996963MoP%20Gazette.pdf",
+  "https://www.ctuil.in/uploads/ists_scheme_approve/179369100501Ltr_to_CTUIL_43rd%20NCT.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/179517356055CTU%20letter%20dated%2020-11-2026%20forwarding%20recommendations%20of%2044th%20NCT%20meeting.pdf",
   "https://www.ctuil.in/uploads/ists_scheme_approve/179674791100CTU%20forwarding%20letter%20dated%2008-12-2026.pdf"
  ]
