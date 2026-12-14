@@ -359,6 +359,8 @@ def run(items, online=True):
             continue
         seen[key] = c
         cards.append(c)
+    add_nct(cards, items)
+    link_related(cards, items)
     order = {"open": 0, "extended": 1, "coming": 2, "closed": 3, "result": 4}
     live = sorted([c for c in cards if c["stage"] in ("open", "extended", "coming")],
                   key=lambda c: (c.get("deadline") or "9999", order[c["stage"]]))
@@ -369,6 +371,107 @@ def run(items, online=True):
         radar.save_json(CACHE_PATH, cache)
     radar.save_json(OUT_PATH, {"generated": radar.iso(NOW), "cards": cards}, compact=True)
     log("tracker cards:", len(cards), {s: sum(1 for c in cards if c["stage"] == s) for s in order})
+
+
+NOT_PLACE = set(("supply installation construction balance dynamic compensation requirement region northern southern eastern "
+                 "western north south east west green hydrogen ammonia projects project proposed network removal constraints "
+                 "data centre center area district providing ultra high capacity corridor interconnection thermal plants plant "
+                 "coming through renewable energy zone solar wind bird diverters transmission system scheme power phase part "
+                 "evacuation establishment augmentation expansion substation strengthening integration new along "
+                 "synchronous condenser condensers grid line lines pooling station stations interstate intrastate state "
+                 "creation implementation upgradation reconductoring tbcb ists rtm bulk package nhpc ntpc powergrid sez "
+                 "dist district establishing gas insulated rural urban sector nagar stage additional common development "
+                 "taluk village complex park dam hep tps upgrading package qualification status result results notice "
+                 "connectivity grant under with associated various works balance bus icts ict section transformation substations "
+                 "loads load authority consortium electricity framework lead participation partner partners provider selection "
+                 "service services basis design engineering key quarters residential staff tower towers turn manufacture "
+                 "testing delivery fire protection buffer wall capacity extension agency survey consultant consultancy "
+                 "detailed route alignment report bid bidding bidder bidders tariff based competitive process limited "
+                 "company corporation private public spv letter intent award contract supply erection commissioning").split())
+
+
+def place_words(name):
+    """Capitalised words in a scheme name that are not generic or state names: usually the places it connects."""
+    states = {w.lower() for st in rules.STATES for w in st.split()}
+    return {w.lower() for w in re.findall(r"\b[A-Z][A-Za-z]{2,}", name)
+            if w.lower() not in NOT_PLACE and w.lower() not in states and w.lower() not in STOPW and not w.isupper()}
+
+
+OWN_SOURCES = {"recpdcl-tenders", "pfccl-tenders"}  # the card already lists these documents
+
+
+def link_related(cards, items):
+    """Attach news, awards and policy items about the same scheme to each card (shared place/scheme words),
+    and borrow an estimated cost from an approval/policy item when the bid documents do not give one."""
+    pool = [(set(re.findall(r"[a-z]{3,}", it["title"].lower())), it) for it in items.values() if it["source"] not in OWN_SOURCES]
+    df = {}
+    for toks, _ in pool:
+        for w in toks:
+            df[w] = df.get(w, 0) + 1
+    for c in cards:
+        want = place_words(c["name"]) & {w for w in df if df[w] <= 15}  # place names that pick out this scheme
+        if not want:
+            continue
+        need = 1  # one rare place name is enough when the item is about grid work (checked below)
+        hits = []
+        for toks, it in pool:
+            common = want & toks
+            single_ok = need == 1 and df[next(iter(common), "")] <= 3 if common else False
+            if (len(common) >= 2 or single_ok) and len(next(iter(common))) >= 4 and \
+                    re.search(r"transmission|sub-?station|\bline|scheme|evacuat|kV|GW|MW|REZ|LoI|grid", it["title"], re.I):
+                hits.append((len(common), it.get("published") or it["first_seen"], it))
+        hits.sort(key=lambda h: (h[0], h[1]), reverse=True)
+        rel = [h[2] for h in hits[:6]]
+        if rel:
+            c["related"] = [{"title": it["title"], "url": it["url"], "tab": it["tab"],
+                             "date": (it.get("published") or it["first_seen"])[:10], "value_cr": it.get("value_cr")}
+                            for it in rel]
+        if not c.get("est_cost_cr"):
+            cost = next((it for it in rel if it["tab"] in ("policy", "news", "awards") and it.get("value_cr")
+                         and re.search(r"approv|clear|cost|worth|crore", it["title"], re.I)
+                         and not re.search(r"order|wins|bags|secures", it["title"], re.I)), None)
+            if cost:
+                c["est_cost_cr"], c["est_cost_src"] = cost["value_cr"], {"title": cost["title"], "url": cost["url"]}
+
+
+def same_scheme(a, b):
+    na, nb = set(re.findall(r"\d+(?:\.\d+)?", a)), set(re.findall(r"\d+(?:\.\d+)?", b))
+    pa_, pb_ = set(re.findall(r"part[\s\-:]*([a-z0-9]{1,3})\b", a.lower())), set(re.findall(r"part[\s\-:]*([a-z0-9]{1,3})\b", b.lower()))
+    if (na and nb and na != nb) or (pa_ and pb_ and pa_ != pb_):
+        return False  # Part-5 vs Part-6, 6 GW vs 4 GW: different schemes
+    ta, tb = key_tokens(a), key_tokens(b)
+    if ta and tb and len(ta & tb) / len(ta | tb) >= 0.5:
+        return True
+    pa, pb = place_words(a), place_words(b)
+    return len(pa & pb) >= 2
+
+
+def add_nct(cards, items):
+    """Schemes approved by NCT / MoP (from CTUIL's letters): give matching cards their official estimated cost,
+    and add TBCB schemes that no bid coordinator has put out yet as 'Coming up' cards."""
+    nct = sorted((it for it in items.values() if it.get("nct")), key=lambda it: it.get("published") or "", reverse=True)
+    for it in nct:
+        r = it["nct"]
+        match = next((c for c in cards if same_scheme(c["name"], r["name"])), None)
+        src = {"title": "NCT approval: " + it["title"].replace("NCT approves ", "")[:160], "url": it["url"]}
+        if match:
+            if not match.get("est_cost_cr") or match.get("est_cost_src", {}).get("title", "").startswith("NCT") is False:
+                match["est_cost_cr"], match["est_cost_src"] = r["cost_cr"], src
+            match.setdefault("approved", (it.get("published") or "")[:10] or None)
+            continue
+        if r["mode"] != "TBCB":
+            continue
+        text = r["name"]
+        cards.append({
+            "id": hashlib.sha1(("nct" + r["name"].lower()).encode()).hexdigest()[:12],
+            "name": r["name"], "agency": r.get("agency") or "BPC to be named", "route": "TBCB", "scope": "ISTS",
+            "stage": "coming", "deadline": None, "deadline_doc": None, "rfp_date": None,
+            "updated": it.get("published"), "approved": (it.get("published") or "")[:10] or None,
+            "page": it["url"].split("#")[0], "kv": rules.voltages(text), "cap": rules.capacities(text),
+            "len": rules.length_km(text), "est_cost_cr": r["cost_cr"], "est_cost_src": src,
+            "states": [s for s, rx_ in rules.STATE_RES if rx_.search(text)],
+            "docs": [{"label": "NCT / MoP approval letter", "url": it["url"].split("#")[0], "date": it.get("published")}],
+        })
 
 
 def build_card_offline(raw, cache, awards):

@@ -486,7 +486,7 @@ def fetch_powergrid_tenders(src):
 WB_BIG = re.compile(r"(construction|erection|establishment|supply|design).{0,120}(sub-?station|transmission line|\bline\b|"
                     r"transformer|reactor|GIS)|transformer.{0,40}(supply|procurement)|\b\d{2,3}\s?MVA\b", re.I)
 WB_SMALL = re.compile(r"tube ?well|residential|quarters|water|tank|trench|earth (mat|pit|rod)|earthing|cycle stand|air.?condition|"
-                      r"clamps?|connectors?|hardware|ACDB|ACDB|DCDB|\b33\s?KV\b.{0,30}(bay|feeder|structure)|structures?\b|"
+                      r"clamps?|connectors?|hardware|ACDB|ACDB|DCDB|\b33\s?KV\b.{0,30}(bay|feeder|structure)|\bstructures?\b|"
                       r"fencing|lighting|painting|repair|maintenance|shifting", re.I)
 
 
@@ -568,6 +568,83 @@ def fetch_powergrid_awards(src, state):
                     "publisher": "POWERGRID", "category": "Award of contract", "company_text": l1})
         time.sleep(0.7)
     state["pg_aoc_seen"] = sorted(seen, key=lambda x: -int(x) if x.isdigit() else 0)[:5000]
+    return out
+
+
+# ---------------------------------------------------------------- CTUIL: schemes approved by NCT / MoP
+NCT_ROW = re.compile(r"(?:^|\s)(?:\d{1,2}|[IVX]{1,4})\.?\s+(?P<name>[A-Z(][^\n]{15,420}?)\s+"
+                     r"(?P<mode>Under\s+RTM\s+through\s+(?P<agency>.{2,60}?)|(?:Through|Under|By)\s+TBCB(?:\s+route)?"
+                     r"(?:\s+(?:through|by|with\s+BPC)\s+(?P<bpc>[A-Za-z ]{3,25}?))?)\s+(?:Rs\.?\s*)?"
+                     r"(?P<cost>\d[\d,]*(?:\.\d+)?)(?:\s*(?P<unit>crores?|cr)\b|/-)?", re.I)
+
+
+def nct_rows(text):
+    flat = re.sub(r"\s+", " ", text)
+    flat = flat[flat.find("Estimated"):] if "Estimated" in flat else flat
+    out = []
+    for m in NCT_ROW.finditer(flat):
+        name = re.sub(r"^(Name of the scheme.*?timeframe\s*)", "", m.group("name"), flags=re.I).strip(" .:-")
+        name = re.split(r"\s+Implementation\s+Mode\s+Estimated.*?timeframe\s+(?:\d{1,2}|[IVX]+)\.?\s+", name)[-1]
+        if re.search(r"\bmonths?\b|allocation|terrain", name):  # tail of the previous row: keep the text after its number
+            name = re.split(r"\s(?:\d{1,2}|[IVX]{1,4})\.?\s(?=[A-Z])", name)[-1]
+        if len(name) < 15 or re.search(r"broad scope|name of scheme|\bmonths?\b", name, re.I):
+            continue
+        cost = float(m.group("cost").replace(",", ""))
+        if m.group("unit") is None and "/-" in m.group(0):
+            cost = cost / 1e7  # stated in rupees
+        mode = "RTM" if "RTM" in m.group("mode").upper() else "TBCB"
+        agency = (m.group("agency") or m.group("bpc") or "").strip(" .")
+        out.append({"name": name[:300], "mode": mode, "agency": agency, "cost_cr": round(cost, 2)})
+    seen, uniq = set(), []
+    for r in out:
+        k = r["name"].lower()
+        if k not in seen:
+            seen.add(k)
+            uniq.append(r)
+    return uniq
+
+
+def fetch_ctuil_nct(src, state):
+    """CTUIL's page of NCT / Ministry of Power letters: each new ISTS scheme, its route (RTM or TBCB),
+    implementing agency or bid process coordinator, and estimated cost."""
+    base = "https://www.ctuil.in/ists-schemes"
+    soup = BeautifulSoup(S.get(base, timeout=60).text, "lxml")
+    seen = set(state.get("nct_seen", []))
+    out, done = [], 0
+    for tr in soup.find_all("tr"):
+        tds = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
+        a = tr.find("a", href=re.compile(r"\.pdf$", re.I))
+        if len(tds) < 3 or not a or not re.search(r"NCT|MoP|Ministry", tds[2]):
+            continue
+        url = requests.compat.urljoin(base, a["href"]).replace(" ", "%20")
+        when_ = date_in(tds[1].replace("-", "."))
+        if url in seen or (when_ and when_ < NOW - dt.timedelta(days=src.get("days", 400))) or done >= 6:
+            continue
+        done += 1
+        try:
+            from pypdf import PdfReader
+            import io
+            pdf = PdfReader(io.BytesIO(S.get(url, timeout=90).content))
+            text = "\n".join((pg.extract_text() or "") for pg in pdf.pages[:10])
+        except Exception as ex:
+            log("   nct pdf failed:", url[-60:], str(ex)[:80])
+            continue
+        seen.add(url)
+        rows = nct_rows(text)
+        meeting = re.search(r"(\d{1,2})(?:st|nd|rd|th)\s*(?:meeting of\s*)?NCT|NCT\s*(?:in its\s*)?(\d{1,2})(?:st|nd|rd|th)", tds[2] + " " + text[:3000])
+        mt = (meeting.group(1) or meeting.group(2)) if meeting else None
+        for r in rows:
+            how = ("RTM, by " + r["agency"]) if r["mode"] == "RTM" and r["agency"] else \
+                  ("TBCB" + (", bid run by " + r["agency"] if r["agency"] else ""))
+            out.append({"title": "NCT approves %s (%s, est. ₹%s crore)" % (r["name"], how, "{:,.2f}".format(r["cost_cr"]).rstrip("0").rstrip(".")),
+                        "url": url + "#" + re.sub(r"[^a-z0-9]+", "-", r["name"].lower())[:60],
+                        "published": when_, "dated_by": "notice", "publisher": "CTUIL / CEA",
+                        "summary": "%s. Approved%s; route: %s. Estimated cost ₹%s crore. Source: %s." % (
+                            r["name"], (" in the %sth NCT meeting" % mt) if mt else "", how, r["cost_cr"], tds[2]),
+                        "category": "NCT approval", "nct": r})
+        if not rows:
+            log("   nct: no scheme table read from", tds[2][:70], "(may be a scanned letter)")
+    state["nct_seen"] = sorted(seen)[-400:]
     return out
 
 
@@ -719,7 +796,7 @@ def tag(raw, src, ccomp, by_id):
             tab = "policy"
 
     pub0 = raw.get("published")
-    if not RETAGGING and pub0 and pub0 < NOW - dt.timedelta(days=30) and src["type"] not in ("page", "nse_rss", "nse_api", "bse") \
+    if not RETAGGING and pub0 and pub0 < NOW - dt.timedelta(days=30) and src["type"] not in ("page", "nse_rss", "nse_api", "bse", "ctuil_nct") \
             and tab not in ("awards", "tenders"):
         return None  # an old news/policy article resurfacing in a search feed (old orders are kept as history)
 
@@ -756,6 +833,7 @@ def tag(raw, src, ccomp, by_id):
         "kv": rules.voltages(text),
         "value_cr": rules.smart_value(text)[0],
         "category": raw.get("category", ""),
+        **({"nct": raw["nct"]} if raw.get("nct") else {}),
     }
 
 
@@ -772,7 +850,8 @@ GENERIC = set("transmission power grid project projects scheme system order orde
               "energy renewable solar wind substation line lines kv mva new plan state central ministry worth billion".split())
 
 
-RULES_VERSION = 3  # bump after changing tagging/dedupe rules
+RULES_VERSION = 3
+OFFICIAL_LISTS = {"ctuil-nct", "pg-awards", "pg-tenders", "wbsetcl"}  # bump after changing tagging/dedupe rules
 RETAGGING = False
 PAGE_SRCS = set()  # official tender pages: each document stays its own item
 DF = collections.Counter()  # how many titles use each word; filled from the archive before deduping
@@ -806,6 +885,8 @@ def near_duplicate(item, recent):
         if other is item or {"bse", "nse", "nse-api"} & {other["source"], item["source"]}:
             continue
         cross = other["tab"] != item["tab"]
+        if item["source"] == other["source"] and item["source"] in OFFICIAL_LISTS:
+            continue  # separate rows of one official list are separate schemes/awards
         ow = parse_iso(other.get("published")) or parse_iso(other["first_seen"])
         if when_ and ow and abs((when_ - ow).total_seconds()) > 6 * 86400:
             continue
@@ -886,7 +967,7 @@ def retag_all(items, cfg, ccomp, by_id):
         n = tag(raw, src, ccomp, by_id)
         if n is None or (src["type"] == "wbsetcl" and not wb_keep(it["title"].replace("WBSETCL tender: ", ""))):
             continue
-        for k in ("id", "first_seen", "url", "also", "details", "xbrl_url", "pdf_found", "detail_checked"):
+        for k in ("id", "first_seen", "url", "also", "details", "xbrl_url", "pdf_found", "detail_checked", "nct"):
             if it.get(k) is not None:
                 n[k] = it[k]
         if it.get("details"):  # XBRL filings: keep the decision made from the filing's own fields
@@ -928,7 +1009,7 @@ def run(offline=False):
     items = load_archive()
     log("archive items:", len(items))
     learn_words(items.values(), companies)
-    PAGE_SRCS.update(x["id"] for x in cfg["sources"] if x["type"] in ("page", "powergrid_tenders", "powergrid_awards", "wbsetcl"))
+    PAGE_SRCS.update(x["id"] for x in cfg["sources"] if x["type"] in ("page", "powergrid_tenders", "powergrid_awards", "wbsetcl", "ctuil_nct"))
     # when the tagging rules change, bump RULES_VERSION: the next run re-applies them to the whole archive
     rules_changed = state.get("rules_version") != RULES_VERSION
     if "--retag" in sys.argv or rules_changed:
@@ -991,6 +1072,8 @@ def run(offline=False):
                     raws = fetch_nse_rss(src)
                 elif typ == "powergrid_tenders":
                     raws = fetch_powergrid_tenders(src)
+                elif typ == "ctuil_nct":
+                    raws = fetch_ctuil_nct(src, state)
                 elif typ == "wbsetcl":
                     raws = fetch_wbsetcl(src)
                 elif typ == "powergrid_awards":

@@ -32,6 +32,13 @@
    "link_filter": "bidding|calendar|tbcb|rtm|tender|nct|\\.pdf"
   },
   {
+   "id": "ctuil-nct",
+   "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
+   "type": "ctuil_nct",
+   "tab": "policy",
+   "days": 400
+  },
+  {
    "id": "pg-tenders",
    "name": "POWERGRID tender site: new tenders (big packages)",
    "type": "powergrid_tenders",

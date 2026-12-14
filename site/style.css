@@ -205,3 +205,10 @@ body:has(.tab.t-companies.on) main { --tc: var(--c-companies); } body:has(.tab.t
 .tab kbd { display: none; }
 .tabs:hover .tab kbd, .tabs:focus-within .tab kbd { display: inline-block; }
 @media (max-width: 1100px) { .tab .ticon { display: none; } }
+
+/* tracker: related items */
+.tc-related { margin: 8px 0 4px; font-size: 13px; }
+.tc-related ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.tc-related li { margin: 3px 0; line-height: 1.35; }
+.tc-related .chip { font-size: 11px; padding: 1px 6px; }
+.tc-related .chip[class*="t-"] { color: var(--tc); border-color: var(--tc); background: transparent; }

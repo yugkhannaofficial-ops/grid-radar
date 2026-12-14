@@ -269,7 +269,11 @@
   function cardHTML(c, idx) {
     const sg = STAGE[c.stage] || STAGE.open;
     const facts = [...(c.kv || []).map(k => `<span class="chip kv">${esc(k)}</span>`), ...(c.cap || []).map(k => `<span class="chip cap">${esc(k)}</span>`),
-      c.len ? `<span class="chip cap">${esc(c.len)}</span>` : '', c.est_cost_cr ? `<span class="chip val" title="Estimated cost stated in the notice">est. ${money(c.est_cost_cr)}</span>` : ''].join('');
+      c.len ? `<span class="chip cap">${esc(c.len)}</span>` : '', c.est_cost_cr ? (c.est_cost_src ? `<a class="chip val" href="${esc(c.est_cost_src.url)}" target="_blank" rel="noopener" title="Estimated cost, from: ${esc(c.est_cost_src.title)}">est. ${money(c.est_cost_cr)}</a>`
+        : `<span class="chip val" title="Estimated cost stated in the notice">est. ${money(c.est_cost_cr)}</span>`) : ''].join('');
+    const TABNAME = { awards: 'Award', tenders: 'Tender', policy: 'Policy', news: 'News', filings: 'Filing' };
+    const rel = (c.related || []).length ? `<div class="tc-related"><span class="muted">In the news:</span><ul>${c.related.slice(0, 4).map(r =>
+        `<li><span class="chip t-${esc(r.tab)}">${esc(TABNAME[r.tab] || r.tab)}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title.slice(0, 110))}</a> <span class="muted">${fmtDate(new Date(r.date))}</span></li>`).join('')}</ul></div>` : '';
     const dl = c.deadline ? countdown(c.deadline) : null;
     const win = c.winner ? `<div class="winner">🏆 <b>${c.winner.companies.map(x => CO[x] ? `<a href="#company/${x}">${esc(CO[x].name)}</a>` : esc(x)).join(', ')}</b>
         <a href="${esc(c.winner.url)}" target="_blank" rel="noopener" class="muted">${esc(c.winner.title.slice(0, 90))}</a></div>`
@@ -282,11 +286,13 @@
       ${facts ? `<div class="tc-facts">${facts}</div>` : ''}
       ${trackerSteps(c)}
       <dl class="tc-dates">
+        ${c.approved ? `<dt>Approved</dt><dd>${fmtDate(new Date(c.approved))} <span class="muted">(NCT / MoP)</span></dd>` : ''}
         ${c.rfp_date ? `<dt>Bid out</dt><dd>${fmtDate(new Date(c.rfp_date))}</dd>` : ''}
         <dt>Bid due</dt><dd>${dl ? `<span class="due ${dl.cls}">${esc(dl.txt)}</span>${c.deadline_doc ? ` <a class="muted" href="${esc(c.deadline_doc.url)}" target="_blank" rel="noopener" title="Where this date comes from">source</a>` : ''}` : '<span class="muted">not stated on the agency page</span>'}</dd>
         ${c.updated ? `<dt>Last update</dt><dd>${fmtDate(new Date(c.updated))}</dd>` : ''}
       </dl>
       ${win}
+      ${rel}
       <button class="toggle" data-toggle="c${c.id}">${isOpen ? '▾ Hide documents' : '▸ Documents (' + (c.docs || []).length + ')'}</button>
       ${isOpen ? `<ul class="docs">${(c.docs || []).slice().reverse().map(d => `<li><a href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.label)}</a>${d.date ? ` <span class="muted">${fmtDate(new Date(d.date))}</span>` : ''}</li>`).join('')}</ul>` : ''}
     </article>`;
