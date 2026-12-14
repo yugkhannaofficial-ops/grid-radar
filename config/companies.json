@@ -1,5 +1,5 @@
 {
- "_note": "Tracked companies. 'aliases' are matched as whole words, case-insensitive. 'segment' drives the Companies tab grouping. Edit freely.",
+ "_note": "Tracked companies. 'aliases' are matched as whole words, case-insensitive. 'segment' drives the Companies tab grouping. Edit freely. 'diversified': orders from this company only count as grid orders when the item has a grid keyword. 'exclude': phrases removed before matching (e.g. a same-name company in another business).",
  "segments": [
   {
    "id": "owner",
@@ -70,7 +70,8 @@
    "exclude": [
     "Tata Power Renewable",
     "Tata Power Solar"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "resonia",
@@ -116,7 +117,8 @@
    "nse": "TORNTPOWER",
    "aliases": [
     "Torrent Power"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "apraava",
@@ -138,7 +140,8 @@
    "aliases": [
     "JSW Energy",
     "JSW Neo Energy"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "meil",
@@ -148,7 +151,8 @@
    "aliases": [
     "Megha Engineering",
     "MEIL"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "rvpn",
@@ -307,7 +311,8 @@
     "L&T Infotech",
     "L&T Realty",
     "L&T Mutual"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "kec",
@@ -331,6 +336,12 @@
     "Kalpataru Power Transmission",
     "Kalpataru",
     "KPIL"
+   ],
+   "exclude": [
+    "Kalpataru Limited",
+    "Kalpataru Ltd",
+    "Kalpataru Realty",
+    "Kalpataru Group realty"
    ]
   },
   {
@@ -340,7 +351,8 @@
    "listed": false,
    "aliases": [
     "Tata Projects"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "techno-electric",
@@ -392,7 +404,8 @@
    "aliases": [
     "Power Mech Projects",
     "Power Mech"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "taril",
@@ -435,7 +448,8 @@
    "aliases": [
     "CG Power",
     "Crompton Greaves Power"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "bhel",
@@ -446,7 +460,8 @@
    "aliases": [
     "BHEL",
     "Bharat Heavy Electricals"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "hitachi-energy",
@@ -481,7 +496,8 @@
    "aliases": [
     "Siemens Energy India",
     "Siemens Energy"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "siemens",
@@ -492,7 +508,8 @@
    "aliases": [
     "Siemens Ltd",
     "Siemens Limited"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "atlanta-electricals",
@@ -521,6 +538,11 @@
    "listed": true,
    "aliases": [
     "Danish Power"
+   ],
+   "exclude": [
+    "Danish Power Cable Maker",
+    "Danish power cable maker",
+    "Danish cable"
    ]
   },
   {
@@ -551,7 +573,8 @@
    "nse": "SCHNEIDER",
    "aliases": [
     "Schneider Electric Infrastructure"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "hyosung",
@@ -560,6 +583,10 @@
    "listed": false,
    "aliases": [
     "Hyosung"
+   ],
+   "exclude": [
+    "Hyosung TNS",
+    "Hyosung TNC"
    ]
   },
   {
@@ -569,7 +596,8 @@
    "listed": true,
    "aliases": [
     "Kirloskar Electric"
-   ]
+   ],
+   "diversified": true
   },
   {
    "id": "apar",

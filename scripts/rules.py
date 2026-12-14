@@ -14,7 +14,9 @@ AWARD_RE = rx(r"\b(order|orders|contract|contracts|LoI|LoA|letter of (award|inte
               r"successful bidder|acquires? .*SPV|SPV .*(transfer|acquisition)|order inflow|order book)\b")
 # words that look like awards but are not (court/regulator orders etc.)
 NOT_AWARD_RE = rx(r"\b(CERC order|tariff order|court|tribunal|APTEL|SEBI order|penalty|GST order|tax demand|show cause|"
-                  r"interim order|order dated|purchase order for shares)\b|\b(gold|silver|excellence|best|recognition|honou?r|CSR)\b.*\bawards?\b|\bawards? (at|for)\b|ICQCC")
+                  r"interim order|order dated|purchase order for shares|NCLT|NCLAT|appeal|hearing|orders? passed|actions? taken|"
+                  r"order ?book|order inflow|order intake|order pipeline|order backlog|outstanding orders|confident of winning|"
+                  r"merit order|loans?|ECB|QIP|bonds?|valuation|profit|results?|Q[1-4] ?FY\d\d|share price)\b|\b(gold|silver|excellence|best|recognition|honou?r|CSR)\b.*\bawards?\b|\bawards? (at|for)\b|ICQCC")
 
 TENDER_RE = rx(r"\b(tenders?|RFP|RfQ|NIT|bids? invited|invites? bids|bidding|EOI|expression of interest|"
                r"request for (proposal|qualification)|bid (submission|due date|deadline))\b")
@@ -140,7 +142,7 @@ NEWS_NOISE_RE = rx(r"share price:|stocks? to buy|target price|buy or sell|multib
                    r"technical(s)? view|stocks? in focus|stocks to watch|top gainers|top losers|penny stock")
 FOREIGN_RE = re.compile(r"\b(Finland|Saudi|UAE|Abu Dhabi|Dubai|Germany|UK|United Kingdom|Britain|US|USA|United States|Australia|"
                 r"Sweden|Norway|Denmark|Netherlands|Brazil|Canada|Mexico|Chile|Spain|Italy|France|Poland|Egypt|Oman|Qatar|"
-                r"Kuwait|Bangladesh|Nepal|Sri Lanka|Philippines|Vietnam|Indonesia|Malaysia|Africa|Europe|Middle East)\b")
+                r"Kuwait|Bangladesh|Nepal|Sri Lanka|Nigeria|Nigerian|Greece|Greek|Ireland|Korea|Korean|Japan|China|Chinese|Turkey|Taiwan|Singapore|Thailand|Montreal|Texas|California|Katsina|Lagos|Kenya|Ghana|Zambia|Tanzania|Ethiopia|Uganda|Pakistan|Bhutan|Myanmar|Kazakhstan|Uzbekistan|Mongolia|Iraq|Jordan|Morocco|Senegal|Mozambique|Peru|Colombia|Argentina|Philippines|Vietnam|Indonesia|Malaysia|Africa|Europe|Middle East)\b")
 INDIA_RE = rx(r"\bIndia|Indian\b|crore|₹|\bRs\.?\s|" + "|".join(STATES))
 
 
@@ -258,3 +260,21 @@ def smart_value(text):
     approx = bool(APPROX_RE.search(text))
     annual = bool(ANNUAL_RE.search(text)) and not re.search(r"total (contract|order|project) value", text, re.I)
     return v, approx, annual
+
+
+# ---------------------------------------------------------------- accuracy rules (2026-12-14)
+# strong grid words: an item with one of these is clearly about the transmission grid
+STRONG_GRID_RE = rx(r"\btransmission\b|\bsubstations?\b|\bsub-station|\btransformers?\b|\breactors?\b|\bHVDC\b|\b\d{2,4}\s?kV\b|"
+                    r"\bT&D\b|\bTBCB\b|\bISTS\b|\bGIS\b|\bconductors?\b|\bpooling station|\bswitchgear\b|\bSTATCOM\b|"
+                    r"\bpower grid\b|\bPOWERGRID\b|\bgrid (connectivity|strengthening|substation)|\btowers?\b.{0,30}\b(line|transmission)|"
+                    r"\bMVA\b|\bOPGW\b|\bHTLS\b|\bevacuation\b|\bBESS\b|battery energy storage|energy storage|pumped storage")
+# business that is clearly not grid (orders for these go to News, not Awards)
+NON_GRID_RE = rx(r"\bturbines?\b|\bboilers?\b|thermal power (plant|station|project)|\bTPS\b|\bSTPP\b|\bnuclear\b|\bhydro ?power\b|"
+                 r"\brailways?\b|\bmetro\b|\bdefen[cs]e\b|\bnaval\b|\bwater (supply|treatment|pipeline)|\birrigation\b|"
+                 r"\bbuildings?\b|\breal estate\b|\bresidential\b|\bhospital\b|\bairport\b|\bhighways?\b|\broads?\b|\bbridges?\b|"
+                 r"\bdata cent(er|re)s?\b|\boil (and|&) gas\b|\brefinery\b|\bpetrochem\w*|\bsteel plant\b|\bcement\b|\bmining\b|"
+                 r"\bgas turbine|\bgenerators? sets?|\btunnel|\bsemiconductor|\bEV charging\b")
+# tender-page notices that are not grid tenders
+NOT_TENDER_RE = rx(r"retainer|advanced metering|smart prepaid metering|AMI service provider|consulting agency|consultant for providing support|empanelment|recruitment|hiring|vacanc|"
+                   r"internship|advertisement for|auction of scrap|disposal of|house ?keeping|security services|canteen|"
+                   r"annual maintenance contract for (computers|printers|AC)|outcome review|third.party (evaluation|monitoring)")

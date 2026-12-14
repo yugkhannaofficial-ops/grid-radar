@@ -3,6 +3,7 @@
 Run:  python scripts/radar.py            (normal hourly run)
       python scripts/radar.py --offline  (rebuild site data from the archive only)
 """
+import collections
 import datetime as dt
 import hashlib
 import html
@@ -234,7 +235,8 @@ def page_description(url, after=None, before=None):
     return text[:600]
 
 
-NAV_RE = re.compile(r"About Us.{0,80}(Mission|Vision|Board of Directors)|^(TBCB|Tenders?|Home)( · .*)?$|Know More$", re.I)
+NAV_RE = re.compile(r"About Us.{0,80}(Mission|Vision|Board of Directors)|Board Of Directors.{0,60}(Core Business|CSR|Financials)|"
+                    r"Core Business Functions|^(TBCB|Tenders?|Home)( · .*)?$|Know More$", re.I)
 
 
 def tidy_heading(h):
@@ -464,6 +466,12 @@ def enrich_xbrl(it, by_id):
         v = rules.value_crore(txt)
         if v:
             it["value_cr"] = v
+        if re.search(r"bagging|receiving of orders", it["title"], re.I):  # decide grid vs non-grid order from the filing's own fields
+            div = any(by_id[c].get("diversified") for c in it.get("companies", []) if c in by_id)
+            if rules.STRONG_GRID_RE.search(txt):
+                it["tab"] = "awards"
+            elif rules.NON_GRID_RE.search(txt) or div:
+                it["tab"] = "filings"
 
 
 # ---------------------------------------------------------------- tagging
@@ -490,12 +498,23 @@ def tag(raw, src, ccomp, by_id):
             return None
         if src.get("require_grid") and not rules.GRID_RE.search(text):
             return None
+        if rules.FOREIGN_RE.search(text) and not rules.INDIA_RE.search(text) and not comps:
+            return None  # foreign story with no India angle and none of our companies
+        if src["type"] == "page" and (rules.NOT_TENDER_RE.search(text) or NAV_RE.search(raw["title"])):
+            return None
 
     award = bool(rules.AWARD_RE.search(text)) and not rules.NOT_AWARD_RE.search(text)
     foreign = bool(rules.FOREIGN_RE.search(text)) and not rules.INDIA_RE.search(text)
+    # a grid order needs grid words when it comes from a diversified company or names non-grid work
+    grid_strong = bool(rules.STRONG_GRID_RE.search(text))
+    if award and not grid_strong and (rules.NON_GRID_RE.search(text) or any(by_id[c].get("diversified") for c in comps)):
+        award = False
+    if award and rules.NON_GRID_RE.search(raw["title"]) and not rules.STRONG_GRID_RE.search(raw["title"]):
+        award = False
     tab = src["tab"]
     if tab == "filings":
-        if award or re.search(r"order|contract", raw.get("category", ""), re.I):
+        if award or (re.search(r"bagging|receiving of order|award of (order|contract)|contracts?\b", raw.get("category", ""), re.I) and
+                     not any(by_id[c].get("diversified") for c in comps)):
             tab = "awards"
     elif tab == "news" and not foreign:
         if award and (comps or rules.ROUTE_TAGS[0][1].search(text)) and rules.GRID_RE.search(text) or \
@@ -503,8 +522,13 @@ def tag(raw, src, ccomp, by_id):
             tab = "awards"
         elif rules.TENDER_RE.search(text) and rules.GRID_RE.search(text):
             tab = "tenders"
-        elif rules.POLICY_RE.search(text) and rules.GRID_RE.search(text):
+        elif rules.POLICY_RE.search(text) and grid_strong:
             tab = "policy"
+
+    pub0 = raw.get("published")
+    if not RETAGGING and pub0 and pub0 < NOW - dt.timedelta(days=30) and src["type"] not in ("page", "nse_rss", "bse") \
+            and tab not in ("awards", "tenders"):
+        return None  # an old news/policy article resurfacing in a search feed (old orders are kept as history)
 
     topics = [name for name, r in rules.TOPICS if r.search(text)]
     route = [name for name, r in rules.ROUTE_TAGS if r.search(text)]
@@ -537,7 +561,7 @@ def tag(raw, src, ccomp, by_id):
         "scope": scope,
         "states": states,
         "kv": rules.voltages(text),
-        "value_cr": rules.value_crore(text),
+        "value_cr": rules.smart_value(text)[0],
         "category": raw.get("category", ""),
     }
 
@@ -550,6 +574,35 @@ def tokens(title):
     return {w for w in re.findall(r"[a-z0-9]+", title.lower()) if w not in STOP and len(w) > 1}
 
 
+GENERIC = set("transmission power grid project projects scheme system order orders contract contracts crore india indian "
+              "worth wins bags secures approves approval approved government govt company corporation limited share shares "
+              "energy renewable solar wind substation line lines kv mva new plan state central ministry worth billion".split())
+
+
+RULES_VERSION = 2  # bump after changing tagging/dedupe rules
+RETAGGING = False
+PAGE_SRCS = set()  # official tender pages: each document stays its own item
+DF = collections.Counter()  # how many titles use each word; filled from the archive before deduping
+COMPANY_WORDS = set()
+
+
+def learn_words(items, companies):
+    DF.clear()
+    items = list(items)
+    DF["__n__"] = len(items)
+    for it in items:
+        DF.update(set(re.findall(r"[a-z]{3,}", it["title"].lower())))
+    for c in companies:
+        for a in [c["name"]] + c.get("aliases", []):
+            COMPANY_WORDS.update(re.findall(r"[a-z]{3,}", a.lower()))
+
+
+def distinct(title):
+    """Specific words that identify a story (place or project names like 'leh', 'khavda'): uncommon in our archive."""
+    return {w for w in re.findall(r"[a-z]{3,}", title.lower())
+            if w not in GENERIC and w not in STOP and w not in COMPANY_WORDS and 0 < DF[w] <= max(20, DF['__n__'] // 50)}
+
+
 def near_duplicate(item, recent):
     """Same story from another outlet: similar title, or same company + same value/strong overlap within 4 days."""
     t = tokens(item["title"])
@@ -557,11 +610,12 @@ def near_duplicate(item, recent):
         return None
     when_ = parse_iso(item.get("published")) or parse_iso(item["first_seen"])
     for other in reversed(recent):
-        if other is item or other["tab"] != item["tab"] or "bse" in (other["source"], item["source"]) \
+        if other is item or "bse" in (other["source"], item["source"]) \
                 or "nse" in (other["source"], item["source"]):
             continue
+        cross = other["tab"] != item["tab"]
         ow = parse_iso(other.get("published")) or parse_iso(other["first_seen"])
-        if when_ and ow and abs((when_ - ow).total_seconds()) > 4 * 86400:
+        if when_ and ow and abs((when_ - ow).total_seconds()) > 6 * 86400:
             continue
         o = other.get("_tok")
         if o is None:
@@ -572,12 +626,23 @@ def near_duplicate(item, recent):
         same_co = item["companies"] and set(item["companies"]) & set(other.get("companies") or [])
         same_val = item.get("value_cr") and other.get("value_cr") and \
             abs(item["value_cr"] - other["value_cr"]) <= 0.08 * max(item["value_cr"], other["value_cr"])
-        if j >= 0.6 or (same_co and (same_val or j >= 0.25)):
+        rare = distinct(item["title"]) & distinct(other["title"])
+        if item.get("value_cr") and other.get("value_cr") and not same_val:
+            rare = set()  # different amounts = different stories
+        # same specific place/project word plus the same value, company or wording = same story (even across tabs)
+        story = same_val and item["value_cr"] >= 100 and (rare or same_co or j >= 0.3) and \
+            item["source"] not in PAGE_SRCS and other["source"] not in PAGE_SRCS
+        if story or (not cross and (j >= 0.6 or (same_co and (same_val or j >= 0.25)))):
             return other
     return None
 
 
+TAB_RANK = {"awards": 0, "tenders": 1, "policy": 2, "filings": 3, "news": 4}
+
+
 def merge_into(dup, it):
+    if TAB_RANK.get(it["tab"], 9) < TAB_RANK.get(dup["tab"], 9):
+        dup["tab"] = it["tab"]  # the story belongs in its most specific tab
     also = dup.setdefault("also", [])
     if len(also) < 8 and it["url"] not in [a["url"] for a in also] and it["url"] != dup["url"]:
         also.append({"publisher": it["publisher"], "url": it["url"]})
@@ -592,6 +657,8 @@ def dedupe_all(items):
             continue
         kept.append(it)
         out[it["id"]] = it
+    for it in items.values():
+        it.pop("_tok", None)
     return out
 
 
@@ -606,6 +673,39 @@ def load_archive():
                 for it in month:
                     items[it["id"]] = it
     return items
+
+
+def retag_all(items, cfg, ccomp, by_id):
+    """Apply the current rules to every archived item (rules change; the archive should follow)."""
+    srcs = {x["id"]: x for x in cfg["sources"]}
+    out = {}
+    global NOW, RETAGGING
+    real_now, RETAGGING = NOW, True
+    for it in items.values():
+        src = srcs.get(it["source"])
+        if not src:
+            out[it["id"]] = it
+            continue
+        NOW = parse_iso(it["first_seen"])  # judge 'old article' against when we first saw it
+        raw = {"title": it["title"], "url": it["url"], "published": parse_iso(it.get("published")),
+               "summary": it.get("summary", ""), "publisher": it.get("publisher"), "category": it.get("category", ""),
+               "company_text": it["title"].split(" – ")[0] if src["type"] in ("bse", "nse_rss") else "",
+               "require_company": src["type"] == "gnews_companies", "dated_by": it.get("dated_by")}
+        n = tag(raw, src, ccomp, by_id)
+        if n is None:
+            continue
+        for k in ("id", "first_seen", "url", "also", "details", "xbrl_url", "pdf_found", "detail_checked"):
+            if it.get(k) is not None:
+                n[k] = it[k]
+        if it.get("details"):  # XBRL filings: keep the decision made from the filing's own fields
+            n["value_cr"] = it.get("value_cr")
+            txt = " ".join(v for _, v in it["details"])
+            div = any(by_id[c].get("diversified") for c in n["companies"] if c in by_id)
+            if re.search(r"bagging|receiving of orders", n["title"], re.I):
+                n["tab"] = "awards" if rules.STRONG_GRID_RE.search(txt) else ("filings" if (rules.NON_GRID_RE.search(txt) or div) else n["tab"])
+        out[n["id"]] = n
+    NOW, RETAGGING = real_now, False
+    return out
 
 
 def save_archive_full(items):
@@ -635,10 +735,20 @@ def run(offline=False):
     health = state.setdefault("health", {})
     items = load_archive()
     log("archive items:", len(items))
-    if "--dedupe" in sys.argv:
+    learn_words(items.values(), companies)
+    PAGE_SRCS.update(x["id"] for x in cfg["sources"] if x["type"] == "page")
+    # when the tagging rules change, bump RULES_VERSION: the next run re-applies them to the whole archive
+    rules_changed = state.get("rules_version") != RULES_VERSION
+    if "--retag" in sys.argv or rules_changed:
+        items = retag_all(items, cfg, ccomp, by_id)
+        save_archive_full(items)
+        log("after retag:", len(items))
+    if "--dedupe" in sys.argv or rules_changed:
         items = dedupe_all(items)
         save_archive_full(items)
         log("after dedupe:", len(items))
+        state["rules_version"] = RULES_VERSION
+        save_json(STATE_PATH, state)
 
     recent = sorted((it for it in items.values()
                      if parse_iso(it["first_seen"]) and parse_iso(it["first_seen"]) > NOW - dt.timedelta(days=5)),
