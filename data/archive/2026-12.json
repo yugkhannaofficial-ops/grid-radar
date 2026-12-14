@@ -1,5 +1,26 @@
 [
  {
+  "id": "211376fe871910",
+  "title": "Cabinet approves Rs.14,500 crore Viability Gap Funding Scheme for development of 92 GWh Grid-Scale Energy Storage Systems",
+  "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQTWlDUzVRX0dIeXM0dE9ZNzZEZW0tbWJGMEpqM0lZbnhkeEpTb0dMOGc0MGJubThkNHdfSjVJSkxwYk1acGVPcy1hOEJ1VW1tdktsRG5lbTFVZ0dCS0ZmcGQ5Z3RKdGt0MElpejFkN2dWazZRWHdTU1lDTFp1MnBqeGwyMUhYaG9IWEtZS2daWmw5NnRiOFZJVXU3SERZX3F0QzlVcVhoSkJ5NTFGYk50UVBZemVBcnAzek4tVEtGcmpULUIzRUJUWlZlR2hCd1p6Qy0yWDRwRjVoVHdfWXc3ekdzUGVPTXJfRVoycUpnS2gxejFNWktWekcxSi1LUHRodWhaQS1PTnRFLXU5eGVlRHVsUldBS3NodHdYTEhucXZyUVo1Wm5lTThoTko3VjZVRFk2ZWViVWdZLUUxVzMtNnFZZ0xyTUFzckNoa1NLbHlwM1ozZ3RkckZEdTNRTmYwR2dYZ3N1QW9QSXhyVkdjLUhmeDRrZzcwcG5MdTB3?oc=5",
+  "summary": "",
+  "source": "pib-power",
+  "publisher": "Press Information Bureau",
+  "published": "2026-12-14T17:32:00Z",
+  "first_seen": "2026-12-14T20:35:14Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 14500.0,
+  "category": ""
+ },
+ {
   "id": "1ea0c4b71265a8",
   "title": "Larsen & Toubro Limited – Arrangements (Sub-para 2-Para B)",
   "url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
@@ -163,7 +184,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPT0NHOEdTOGNpMV9xZmRzV3pNajNhY09vYnpEaTlnNllCalpsYlhpMzdNS3pkNVNXTDBSeTFobWd2NHB4c0Z4S1ZORG5vSzBITjAzY3YwbnF6Yi15d2R1c1hNWUJLOFdKeThQZFh1aVdFQVprZi15ZWJ3dWNMX3lXQVo4dXhzNkl4YTJlaGxOT2xIS2EwdkRFMFN0SHNaUlF4d0daWUl4b2hZM3ZYLV9WaV9PbmkwbEx6SVZ6aWNvSUZLczVheUEzeWg3OXYzWVJ4X1c4cQ?oc=5"
+   }
+  ]
  },
  {
   "id": "ba3b400815bc47",
@@ -10885,6 +10912,27 @@
   "states": [],
   "kv": [],
   "value_cr": 16000.0,
+  "category": ""
+ },
+ {
+  "id": "6751b8aa983963",
+  "title": "Power Grid appoints Pankaj Pandey as Director (Operations) effective Dec 1, 2026",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdk5nNkhjWDNtOXBqMVJ3dkFQSmRzS3FsUHlfTjREN3R3QWlEWUlBLTk4SG5BQ0c4cGpxRXUwSmR1bmVtU0ZFR2g5WUpiUkt5NGVNVWdvQ2ozTHc1NTVzNHVjcWFxbnZkWWNwTzhCTGF0cFMyVlZncHlmcHhYMndTek5MNjNOX0w4UmpJRDdobGpGS05xTVhFQlNUTXNUbmx3U3plaHU0Ukg0VF9MMmNvMi15TldjNndPdVVKUkRfWS1ONkxr?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-01T08:16:46Z",
+  "first_seen": "2026-12-14T20:35:14Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
