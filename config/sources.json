@@ -155,6 +155,13 @@
    "tab": "news"
   },
   {
+   "id": "powerline",
+   "name": "Power Line magazine (powerline.net.in) news",
+   "type": "rss",
+   "tab": "news",
+   "url": "https://powerline.net.in/rss/categories/news"
+  },
+  {
    "id": "mercom",
    "name": "Mercom India",
    "type": "rss",
