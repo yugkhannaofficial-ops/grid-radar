@@ -23,6 +23,83 @@
   "category": ""
  },
  {
+  "id": "49daa2374d13ae",
+  "title": "KEI Industries receives ESG rating upgrade from CARE ESG Ratings",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVo1LWxCQ01wbjFyZ3B0bUtKd2ZLSXhST3huMFFwREppUXpIUXk3R183c1ZxN1Z2aTk5V2JsNlYwdjJLSm9ENGJ5NTVTMzVmSkdZZElQaGRmb09CZkJodUJBb01Vb3YySXlUZU43d041c1dNLWlkcWxXSFV2ZFZJOElydEN3N3NzTkh2U2VlWlEtSFRNcGFvSk9lLVpUVkxiM0hR?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-14T12:42:49Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ba3b400815bc47",
+  "title": "KEI Industries Limited – Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "url": "https://nsearchives.nseindia.in/corporate/KEI_14122026180535_ESGRATINGLETTER.pdf",
+  "summary": "Intimation under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T12:35:54Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0e9f5f5fe4ecac",
+  "title": "Tata Power sets up first power sector GCC in Odisha",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGd4NFdUT1A3VWRwTmQ3NFVNWDRhN2tsT1h0NGhNY3JaTGdKVERTOFNzS0NxZnMwcDJGUWgwZnAybjdJbUZseG1mSWs1ZFFhV3V4bV9iMlhBUkJhc1VsRGU1dnZqSy1TZ1VtTGs2NGd5TFBZS0hvLXN6N0VXdFJGWEtxQjc1NEZmWGR6aTFOS183SWpRdVZvNEVZZlBYTVRJRmNJTFJoZ1E3UDBuT1Z6VG1sTGNfb1nSAbwBQVVfeXFMT2dFWFJiRFZva1I0dkdIY3diMGYxSWFfZVNObVN0TmNldzZhTnhjcTFNTTdHMmlYWkowVXZ6eWJic280UWgyU1lUaXp0cEVoNUpkSlFHOFktc3FpR3ZEbWcweFdOQ1pLSHVOV2dzSEhzaU9BZTlkcDE1RlZuNHBDV3ZMeUpwaG1LMWdIdkFvUmI4cWNxTTZPNTRtaG1GMjZjSHFWbEFVWjdTQlFyRnAxc0VsZnQ5QmhjWmlDc0I?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-14T11:12:35Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "8ef9efdffb0afc",
   "title": "Establishment of 220/132 kV Grid substation at Rajouri-II and Akhnoor-II in the Union Territory of J&K",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2428",
@@ -47,6 +124,32 @@
    "220 kV"
   ],
   "value_cr": null,
+  "category": "",
+  "detail_checked": true
+ },
+ {
+  "id": "b988c5ae7f0c6f",
+  "title": "Power Grid Corporation of India Limited – IDBI Trusteeship Services Limited has informed the exchange for Power Grid Corporation of India Limited regarding Security Cover Certificate of ISIN INE752E07LN7 for Q2 for the FY 2026-2027",
+  "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_14122026160730_Power_Grid_Corporation_of_India_Limited.pdf",
+  "summary": "IDBI Trusteeship Services Limited has informed the exchange for Power Grid Corporation of India Limited regarding Security Cover Certificate of ISIN INE752E07LN7 for Q2 for the FY 2026-2027",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T10:37:31Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -65,6 +168,31 @@
   ],
   "segments": [
    "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c0f1775337423b",
+  "title": "IndiGrid Infrastructure Trust – IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Security Cover Certificate of ISIN INE219X07199 for Q2 for the FY 2026-2027",
+  "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_14122026154428_INDIGRID_INVESTMENT_MANAGERS_LIMITED.pdf",
+  "summary": "IDBI Trusteeship Services Limited has informed the exchange for IndiGrid Infrastructure Trust regarding Security Cover Certificate of ISIN INE219X07199 for Q2 for the FY 2026-2027",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T10:14:28Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "indigrid"
+  ],
+  "segments": [
+   "owner"
   ],
   "topics": [],
   "route": [],
@@ -106,6 +234,81 @@
   ],
   "value_cr": null,
   "category": "Tender"
+ },
+ {
+  "id": "28e4b6c1e6c302",
+  "title": "Skipper Limited – change in Management",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_14122026152221_changeinSMP.pdf",
+  "summary": "change in Management",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T09:52:33Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dbe2b4aed6e967",
+  "title": "Torrent Power Limited – IDBI Trusteeship Services Limited has informed the exchange for Torrent Power Limited regarding Security Cover Certificate of ISIN INE813H07226 for Q2 for the FY 2026-2027",
+  "url": "https://nsearchives.nseindia.in/obj/latest/corporates/announcements/DT_DISCLOSURE/IDBITSL_14122026145845_Torrent.pdf",
+  "summary": "IDBI Trusteeship Services Limited has informed the exchange for Torrent Power Limited regarding Security Cover Certificate of ISIN INE813H07226 for Q2 for the FY 2026-2027",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T09:28:45Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "torrent-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ff0f41ab5682f3",
+  "title": "CG Power and Industrial Solutions Limited – Appointment of Mr. Balasubramaniam Aiyaswamy as Executive Vice President and Group Chief Human Resources Officer (CHRO), of the Company w.e.f. December 14, 2026.",
+  "url": "https://nsearchives.nseindia.in/corporate/CGPOWER_14122026145152_SE_Disclosure_Appt_of_SMP_14122026.pdf",
+  "summary": "Appointment of Mr. Balasubramaniam Aiyaswamy as Executive Vice President and Group Chief Human Resources Officer (CHRO), of the Company w.e.f. December 14, 2026.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-14T09:23:27Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "0d7ffd254f4966",
@@ -552,6 +755,33 @@
   "category": ""
  },
  {
+  "id": "d64d87169618ad",
+  "title": "SIEMENS ENERGY INDIA LTD (ENRIN.NS) Q2 25/26 earnings call transcript",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2VaWnBtOS1lb3hXZkZPZTJRVEpYWUVEOWhnZVdYZTZJZF83Q1RCTHRyLU5sYUxFbmhzVUdqTjF3NDNHUnRMXzMwQzhucWdfZEFrR0hCSGhSMTE4N1ZOOThVVWFTODVCekZtSURxUWl0cllva1NVX0lBRTBaaXVXVDdFNzhsLTQ2Tmt2NjQ2RmdtUEh6MVdj?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo Finance",
+  "published": "2026-12-14T01:56:37Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f6c9f50bbc7bc3",
   "title": "Stocks in news: Wipro, Glenmark Pharma, Vedanta Oil, BHEL, Sky Gold and TVS Motor",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUjF0WU9tZ29NaDN4cDZXQmNQTTBWRjJMS1MwdWJSbTVpTGZNc3lBUE90dm1zTm5UeU16SVFGTEdMckJKcTYyZm1FS3dXUV9oZ1pvOXRCRVVQWjdFWGdIcXAybERyVU1OY3QtbEJuQ2xNZGQ5bUlXcGhOck9kajlmcmJBdl9QZ3BJRC1GcjZ6d25Qek9fclBhcDY0SVByWFRITlFTaFZYbE9GcVBwdDYxVGx1SDlFYlRqZ3ZsR21mOUNlTjJBaHVTcmpfWXdsNGxmUGk2MkowMjhfd2FuV2s2STdoNFrSAeoBQVVfeXFMTTB5em1iNG1fMWpuUHp5clNYbVBKQmllZ2RWaEV5ZndYOVFFYW9kRVpCYmd3NGtsemxoUGcwMENBWmR3alNHb1piSGVzWDFYZGhEZmJfT0VyaFlrRWlOQVVpaktHTnJtR1kzT2NDWm0zZFJfQUVhVlBJNzB1Q2FJeG9RTmF0T1ByX09FemlJSjVzRW4zT2NDTDZJbUxSalBscTlxOGxNcExWTmljN2laVVdPd3AxWWQxa1ZnY3c0cXFsOWJSanJkZ0FjLUxFcnVPREE2SE9nbzF2eE9zV0tJUFpjWXVtcFVvMHN3?oc=5",
@@ -766,6 +996,31 @@
   "category": ""
  },
  {
+  "id": "4b89aee483886f",
+  "title": "GE Vernova T&D - Up to 99% CAGR in 5 years. Here are the market's 10 fastest wealth creators from 2021-2026",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdHloZzNmR051R0dFWkhCeW1oRGhYVjNzc0c4WWFsYkExREs1YnB3ZXJzTGR2N1dBR0pJTkpXUWJQeXY2RmNiTi02cWtjUnc1Z2E0ZHIyUjVFRmZrZm1kSngzcXZKbTZzejNhNWdsSXpJbGhXV2FUVXV3ZnNwbWVGejdnVTVqRFQ4Y0k0SENsMHVZSUltWWNjSk02cW9KRGNhb2dMNjE2ZEZQbGtlUlRQQVVheWItUnd2WVZQUFltODN6SDVSNFlEQmowZjdjNXZESnUzV3JTaU1ZVWE2Ni11azQ0b2laQll3VloxNjlBMy1Oc3c2YUI2ZDlWWEFBTGFhYXdV?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-13T07:03:10Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "96c4ab3d520fa8",
   "title": "Grid Infrastructure Webinars",
   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91dDFuNXMzM1VHTU43SUFoLXhXVFhadFRReW5QWndWYlcyWXN2ZGhPZkFaRFFJNjBnX3k1NFlMYkFDdUlpMVRaZVFySld6c2lta3RlSFlLTVJXdnVHRDhaNl9mVUtmYVNQZ1BYdFhaQ2xjYm5oTW1rZkNPZzk?oc=5",
@@ -809,6 +1064,27 @@
   "states": [],
   "kv": [],
   "value_cr": 2957.0,
+  "category": ""
+ },
+ {
+  "id": "fff3fa1b392c11",
+  "title": "Om Power Transmission shareholders approve ₹1000 crore asset charge",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc002bW9QRWFOdkZqVkhibURGbzBLeVU4UFJ0Z1hybGp6TWRrZE45d0RSRDhmaDhxeWs5elNrd1lhazZtbVY0NjJJM2NBcjZMUHhLUjViZTh6a0pzQ1lXZFhzVHJYZHpsZ1NPbVZ2NF9mNE1tRXF1X2htX2VGcWNQcU5xa1dkemFtNTd1dDdHZUJhaUU2dFdnX041eS1SSzAydk9UNC0wRlF6dXRlOGlTWThMZDVHYkwzYndlQlVuS3c?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-13T01:28:05Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1000.0,
   "category": ""
  },
  {
@@ -1891,6 +2167,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/powergrid-and-nea-incorporate-jv-for-india-nepal-transmission-links-12906219"
+   },
+   {
+    "publisher": "TipRanks",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkpEOVpRcC04cERLajh5djFqMDlGWWtmVVFsVTQ0SkRhQWQzZURsNmQySTZTQ1VvMHhRTi02dzdpcld4cDg5QjhWNW9ZdEZHX0FSUmhLTDduWEoyUC05d3N4YjdYYTVkWUF6dkNkd2lHWHZLanJUWlRRQzFDMVFUOG1zS3hLck9mczMwR1VXTHUtZ2hHUVlWem52YU5iWjRfbzQwbWFnQnlRVFFsbEJlRU9Mc1NIMUVhYWpZX25Rc3lWWFUy?oc=5"
    }
   ]
  },
@@ -3466,7 +3746,13 @@
    "220 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnJTa0VXd2FEblFva0R3Qnk2QmxYNUZHS3dPRk9SZjNVSXlBRDFkWUVVR1lyLTgwd1pld0h4SlN4QUlPanBSVVpZVUdBZVJ1bFVkYTZsUjVXN09YZEtsVFlueFd3YnJHSVV2TEZucm1vVzNWb096S3MzNmlIeVphWEdYMnRXY0tSRm5DQmZ3UkVnaE1pNWVfNVRncHZkNFVUOS1yb3ZkOS1qZ1VSWVJSdGFsVFRaUlY5?oc=5"
+   }
+  ]
  },
  {
   "id": "16dc35c1924efb",
@@ -4144,6 +4430,31 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUk4dmpkWFF2akFramM5WkZQV3Q5aU5aVnV6dkVtX0JZU0VZZ0JaVUtLUEwxN2RqNkpJaFl2VDBHbXk2MmlJMU9FVHFoUkZEd0J2em51QkZOVVZ4bURYZm5YdmlHN3p1Y1ptcTA5OFpkSlE0ejJnd2VtSnB4RDlzTU9lRGxzUjI4dGpWdkJKLXk2LW9zZzJ0MDZNSFR4TXJKUVprZ2tXNDI0cU1q?oc=5"
    }
   ]
+ },
+ {
+  "id": "6fe1656b9c75f2",
+  "title": "Tribunal Quashes CERC’s Rejection of Wind Project’s Change-in-Law Claim",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGtEVXR1dFo1S1VZNVZ3RnlYdzdSSENwUWl6ZFFVTnY4UDh1QnlHS3QzandZV1c5ZWJfcXItT3oxZWJmR19zcjFuXy0yQ2pLV3BZSFpJVFZmcGpVN2hpMXhROFo5NVA0UnV0OXpqd0UyU29hN2RsOTU5dFYwa25OQzhoVWc2Q2p4RTZISi1CeFdDeV9qTkpHM0RfUy1xUQ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-09T11:09:58Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "04446d76e17de9",
@@ -7918,6 +8229,31 @@
   ]
  },
  {
+  "id": "c751e0963be026",
+  "title": "Skipper Limited Secures ₹1,143 Crore Power T&D Orders",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMFAzWDVYV2hSR0RWRU5VYzgtdWtuRHZud3c2ajcyZFM1YnFob0luSU1qZkZ3a1RxM0Z4UDl2eEZ1eklnSDdVWndZY2JqLTBnSkRTVU0xVXc2QkhHUFNuS2dhMFhndUU5R2xMTDFZT2h6OWFyTXlQVC1SYzV2cUxLTWl4UlJHUzVrVXZXUk9fdkNtUG1HYmFNWg?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Machine Maker",
+  "published": "2026-12-04T11:39:35Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1143.0,
+  "category": ""
+ },
+ {
   "id": "340eb926531524",
   "title": "India’s 1,150 kV Transmission Lines Could Cut Bulk Power Transfer Costs",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOXJNQW1LZURCQ2RERnJLVlNRTDFKTTNlMWc3SjRxWmIyVm9vTk1SeEFWUmtWa0dlcVZaR3VJR2VIYzNic3VYMnE3NllHZVRkcWVKZFZXTHNzYzV1TDhTbWdTT0NVdVVrbmNkREV2YTYwVS13dDB2Y25DTHR4eWV0S3h4RW54X2FSZng1UWpLS1lsNHR1ZldtQ1ZrVDA5dw?oc=5",
@@ -8050,6 +8386,31 @@
   "kv": [
    "≤132 kV"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6e811d9ce90fdb",
+  "title": "APAR Industries (NSE:APARINDS): Why Did It Publish Postal Ballot Notice in Newspapers?",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeTUycFVYLWpJUDdKZHdFNVZ3OUl3SENJd2xCOVFnM1dydFBvcjR2eU42NjAta1czUkxsOUVDZFJvT3VNZGlqcWF5aTN0RWVjM09aZHhWaDN3dmJMWGxRVlNTOXRMZ0NIamdIMTV6M3ZvQ2JHbnI2YmZHU3d1dmhxUDc2STN0RFZmZ3ZyNDlnZjJ5eWdFcjNDdDQwTTNia01Bd2xTa2R6QV9OYTdsWlZwSGFNa1BxTS1EYld2dlM0V29MMENMZDRTYw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-04T08:58:00Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
@@ -8227,6 +8588,29 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "96bb3d5416c6ea",
+  "title": "TMC Transformers FY26 EBITDA Margin Leads Listed Peer Set",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2k5M25vb3JTMzJ2R0gzRUlvU09XRFNLeGEwRFd1aTJ1Z3JmWW9fVGpNT0JNa1p3NndHWjRFSmtSTUIwa0tWZGx1LWVTR2x4UFR1MElnYVNad2U4M0c0WTNmVGdFOTFJS2J6TFZNY2t2NFlaZWQxUnUzZDNvdXlQYV94QnhOSVFlZ2VrRHRlMDVZeF9SZ3cyb1V5YlI1MW5oamlkYlBfTWhSSjUwYV9rRV9EMU9GQQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-04T06:01:23Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
   "route": [],
   "scope": [],
   "states": [],
@@ -8929,6 +9313,27 @@
   "category": ""
  },
  {
+  "id": "910152f29af605",
+  "title": "Skipper shares jump 4.5% after Rs 1,143 crore power transmission contract win; order book crosses Rs...",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOS1ZVd1lQNTV6dFBzdFRTSDNtTUFzYTFqNzdlMzdRbmFSS092R194b3Q5RVozUEZPYXo1SGtqemtmRU5yOGlUaVFVTENTYWotcWFIVFRUYzU3NHRCdXpRTEMtY3RSNFRCSTRTUUxKSE1TZlZ6azZXZks2aUhQaHlZQTM1SU0tQkp3V0R2clZOdmxKMGNGb2UtNmtnSkdsYmE5NXpadHZyamdFZVNVSk5qS0R2amhpNFhkSkRlYW1ZTlYxVmhSYU9jRFo5UjYtcTBicm5WMHl6T0VZUmIxVHd4MHA2Q2FUdEliaW4tQy1OdGRBcjk1SXFvRkE5TlNncXZTYjdLNVdtTdIBjAJBVV95cUxNRmtsYUw5T2NaZHJCQktIWDFLMk1kektHMzFMQ0l5QmdaWDlVdGpHU0stejN6akJWel9uWnhIUjlmYnRPWUtPRXpuNnlvZ1dZY0JKM0JEeU1QU2RWMjgwWTFKX3dKOEUwQ2FSb0JkQXlWdUowdnRDcEhtZm81cHN2MVBUeGJ6ZUtMOVFEZDluSGI1b25hVk1TZzlkd2VrcGlvT3ktRGg5RDRGaEJTbnFDeFdKVklPdmwwME50VHkxNGt4eG9rVUtZTzZkX0w5RHhWb2g2LUltbWs2RGJoT3p2YzZHWFdLRmNmTkRLS3RrSFdoZWxZdXBHeDE3dnRkSFJIY3VlVTVaR1VoMzV0?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Moneycontrol.com",
+  "published": "2026-12-03T08:00:00Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1143.0,
+  "category": ""
+ },
+ {
   "id": "97a50c1cf958a9",
   "title": "Kirloskar Electric shares listed after ₹115.34 preferential allotment",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXBqZWlaYWtYR25XamZNXzJTWHhzeUFYYThVaVZQX2pzN0NIRVVPWHROUE9aYjN6UldhVEkzamtodmpQUEtUSnQyUjRJQlJiN29ZRFRKM3JVbHJhWWxTbGcyTUdZSmJCZm51TFVHOXF0REstZTA0Z2NBWWE0amtyT3ZmVk5KdlRkdENKWXJtZ3NVUkhwUFRIUUoyR3RQU1QzdU8tQURuaFNtY1J0UnlNZTd5akM4QzJjSzhlVjNqdXAyQQ?oc=5",
@@ -8982,7 +9387,13 @@
   "states": [],
   "kv": [],
   "value_cr": 1407.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVhtSVJUQTRRODJWSXVUd1d5VGNmWEpHUVdrZjB0OWZrOE9XTmhLb2kzYUI0SWlCODdlcm52dVU2VEhPLXhOZl9zQU0wRDhPbUUtU1J3Qi1UR2ViUGZWZ3d3NTJ4YVhoVWVjanR1amgzZ2lKb0dPMmF5OXZILVB2NGtNbUZ0V2NyQmhQQXItYmFLTmE1S0gzSmRrQWVVNUlEbUVOald0Smt2REtTcjFnMHNCalVyTk5sMEZPY1NMZFFrZWVNVGpLeDkycw?oc=5"
+   }
+  ]
  },
  {
   "id": "d16509e2ec31f6",
@@ -9374,6 +9785,33 @@
   ]
  },
  {
+  "id": "aca8076ef3beac",
+  "title": "ITI Limited bags Rs 284.93 crore KPTCL order for statewide OT security infrastructure",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOW5BdW5jWEt5eUx1M0NxaTZTaHItVGUzbDQxVWNwaEIwNmNVS28yRHlfVVlQTGQtS0VRUHI3RjJwVFhiZlpGa2EwRnpzX2dSZGJnM3h5NUF3MnJnUnRIX2ZFY3U5aDY2QVFxblZibndnUmpaVXY2MTRpUUZNS2FNT3RzZ0tpX3QwOU10ZXA2cVJfRlByYUtLeV9Mckk1a1IybndIdDA2bEhqSkN2YlhTZTEzZl9YWDNU0gHGAUFVX3lxTFBNZnpGUWh3blU2dUNlakg2TE4wOXE2UGNRRjNZc1I4djNGOWRra211NURYQV94QUR5U3FLbTFMYnFvTk1TUDFqbDhFcmRqOXRydEFaSkdaSjMtcjdiZ0ViLU1hSm9UaTZ4NlhYZFRfbGt6Z2dJcEdqUHZPVWIzTjBhSlAxdF9EbjNHN1ZDeUNlVEFTLWxvV1BlMHAzVTQ2eGl5QnBPLTR0amt5Xy1xcHBjeEpObkZGNmMzSHB4MHFod3p4R2ZKdw?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "PSU Watch",
+  "published": "2026-12-02T15:55:00Z",
+  "first_seen": "2026-12-14T12:57:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 284.93,
+  "category": ""
+ },
+ {
   "id": "1d4bce8f496077",
   "title": "BHEL seeks bidders to float solar project for NTPC in Kerala",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzV5bnNoTFlyWTZXWEl1RWYxdnZvWUM0czVRdEVadEk3T1hxX0hHX1ZCZHY2OVotakRiNVJUdERqdEVocDdqRHdwTkNrdE9TVldtZkJpWl9MbW9HRWNZUk5GZjhkSkRydTB5R1BSaXFwZ3JmQnk5RGc1cXhDYldfaTdpekdVUzlnb1YxeW81a2JuTGhWN1dqUEY2LV9rWUk?oc=5",
@@ -9748,7 +10186,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "NewsIP",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ed1BqU1Bac0kyVEdDeFhhaTJGNy1HWHpydVQ0SnMtWmowSVNNR0Rad1JOdVR5TjNVeVp6Zlh0aV9sVGlfNWU2YlIwbWR0Z2gwVmVPT3R3?oc=5"
+   }
+  ]
  },
  {
   "id": "c466f771215b46",
@@ -9782,6 +10226,10 @@
    {
     "publisher": "Moneycontrol.com",
     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPc1BheWZWaXU0ZXcwZ1Y3TU80Y3JUUGNjekYxOGdpZEpzc094SGZubW9XRGVMYXA1c3JiWW5BeXNRUnI0OWRJV2g2TFVPZDBic2xXVC1fRVBxN2ZxYzU3ZnpfWkdJdmN0MEZCZ0dUQzh2N3JPSVFlRW5EeGN3YmhDNmhnOVBfRmc3S0Z0eWJzYVNwNnVBV0UwRzNocjZ4S3FOWmJUVnhzbFh5bVQ5Z19weVB5VmJpUGFyWU10ckdxWXNobF9yNTQ1dGplbWlOUk1sUmYyNVNuUVMwOC1LTGg1MzRWeTdVWTBFWGJtS251Q1BINmVVRWdXbmlRY9IBgAJBVV95cUxQR0xPWjRDVnBSRkVxMTZIVnhxbUNRcnJaZmk0b2p6eVNIdnVsbXd0SFNjOHlPYWFMVHNUWVplaElZaGt3OEtNNEdWV01rUlpyZmN3aWdpZzhzckswVGZCaFJNUlVrcHRRQkE3Vl9FbDMwMVRQXzJSSFpTRmI5YWRqYlNqeHFMRm9oMS0wc2xFUTBWcFBCOVVMeTdFVkp1T1o5a3VvNzBCSFlnaVVuZVNGQVFBOWdGenN3WUJHODJ0WVpxQkVqa3RSYkFMMTJHeVNNUzE5c0ZicWVUaUJvaWlXS1Vaa3FVdTF5OGVYNEtob0t1V2xOZlFDb2RHUDU2d1Bl?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbHJDc0RzQ3FaMzVnMFBDWEZJbzY0VW1wN3lxekphdkp0X0liSFlUS3JKVE56ejZfdC1sUmFpRXZwUl84azBPalFxLWxFdnFfWDNCYndKTXduelVTc3dfSmtKd1NiVnRoQUxVdi1iazJYaHFLQlVTdkl3U2lrWVNuLTB1bmM2dXpwMWF3UkRaamNzVTNwZFdqSnIxakNOdEhhbUpRbktXZDZ6Qmg4d0EzNm1zWk9QZlZiaTFnNmVyQTdTNmcyQURpVXpod1M4ZUJsMnhUdzFoTlFFeXZDR1FrTtIB5wFBVV95cUxNaVAwdk55eFNXNjNMZjkyQmtid1UwUEE5ZEE0NzFxa2YtdENKLTdDeF9IUTBsNnlpTkhzZENabG4yeWVQNFpBUzduamR3T3VONS1NMVBDOWtsT0VMMVZHWms3V2RLZGxXRFBxZ3U5YXRqVktyZGNocEotc2RUMmw1STZSaVFyVXFLNWp2eU1pdUtuR243bDVzTDltV240SWdyMnlndm1WVTNYdHFHUGhNU0xseWpwVmlOSlNaRUR0NEVNNnJxN21zU1ZZR2Z6SmFaS2s5VUdUUlF2Mjh6aFU4Z3VZZVh3WVU?oc=5"
    }
   ]
  },
