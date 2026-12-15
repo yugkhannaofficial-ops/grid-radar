@@ -1,5 +1,28 @@
 [
  {
+  "id": "61b9946b495747",
+  "title": "IIT Guwahati Floats O&M Tender for Rooftop Solar Project",
+  "url": "https://www.mercomindia.com/iit-guwahati-floats-om-tender-for-rooftop-solar-project",
+  "summary": "The Indian Institute of Technology (IIT), Guwahati has invited bids for operation and maintenance (O&M) services for a grid-connected solar power project installed at its campus in Assam. The 2 MW rooftop solar project was installed by the ICICI Foundation.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T13:43:02Z",
+  "first_seen": "2026-12-15T09:15:32Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Assam"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "922f3f9cb512ef",
   "title": "India’s Data Center Growth Hinges on Power Delivery, Not Just Availability: Interview",
   "url": "https://www.mercomindia.com/indias-data-center-growth-hinges-on-power-delivery-not-just-availability-interview",
@@ -19,6 +42,51 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "b25303cec29bf7",
+  "title": "Kalpataru Projects International Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_15122026084626_SEIntimationPR15122026.pdf",
+  "summary": "Name of the entity awarding the orders or contracts: Please refer Remarks; Name of the country in which counterparty is exists: Please refer Remarks; Amount of the orders or contracts: 25340000000; Broad consideration for the orders or contracts: Please refer Remarks",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T07:09:05Z",
+  "first_seen": "2026-12-15T09:15:32Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kalpataru"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_500_WebXMLFile_20261215_123904773.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Please refer Remarks"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "Please refer Remarks"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "25340000000"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Please refer Remarks"
+   ]
+  ]
  },
  {
   "id": "06317424707cb9",
@@ -45,7 +113,8 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "44f471becf95af",
@@ -147,6 +216,64 @@
   "states": [],
   "kv": [],
   "value_cr": 52.43,
+  "category": "",
+  "also": [
+   {
+    "publisher": "HDFC Sky",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QLXA4ekFHWGFDMmJORUxocVBzMmpGM0phZXdtVXQ4bHlWN29ab1AxalVzV1FrZDZ0Ny1EVHU2Y1doQm1nN1huRWJIR0NCVDU2NGx1czd4OVNfbDdxTGxxMlUzWFFQWUl6d3NTdGZMZ1NWRU96ODdVYQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "8e6d003021091c",
+  "title": "MAHATRANSCO AE Recruitment 2027 Short Notice Out, 355 Vacancies for Assistant & Executive Engineer",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVl9Jai12WGJWUURVcDlHUVNXbHd0aEpOckc2Q0pMcF9XenMtT0xfYXU1ZE93dmVCWlpwS3JiU3JMRDRwZU5YUU11ZzJ5b3ZnOUQ0QjFmQ1RyLXQ3dFAzSjRKQ0tWOWxsNWtSam4tSGJYd3U4UUNOdjFtVGdVdEpvRmx0ZlRpdDlrdmc?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Adda247",
+  "published": "2026-12-15T05:34:39Z",
+  "first_seen": "2026-12-15T09:15:32Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "msetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8b054798170847",
+  "title": "Hyosung GT650R vs Royal Enfield Himalayan 750",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1pvc0NqSnlhRjQ0dGhQVmJXazI2SjRDVHkwbWNrSDlrcmhvWlotSHBhOUlKVUFyY1JJQTRIR2xCaFI2NTZPdWNlZkV1S0hJNER1a05aMVNQeGE5VmZ1MGdSSVkxaEJwY1kwNnJmSW1Ea2FkNFlyZ0g2T3lGQ3ItcjNEQ1luc0pQVjZWQ1IwSmhvM1FkUzNBcTd3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BikeWale",
+  "published": "2026-12-15T04:46:38Z",
+  "first_seen": "2026-12-15T09:15:32Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -185,6 +312,14 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-2534-crore-orders-raises-fy27-inflow-guidance-to-35000-crore/136748303"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdU1yTlFIbDZ5M1EtS1JGWlR4T2pnQlB2RUhEV2JpRlIwejIxMWMxNHdFX1ZFQndVbmRnbEhZdGYzbkdGX2p5cW1MN0J0aWRuME9OM3BQSVpOYVhIU1VoekU5UHZ3UW82cG9JWjc0MTBjY0VQU05zLXZlZnBxTWxtck4teTRMZnZPQjZyVmdYLWtTUEZSUUsyOXVpeDVfaUJ1NjhzTnJaVnl6SkwyXzlrR2VFbHNBNl9VYWRZeXd3Ym8zSHlPTTJic2o5TVBJRDVEejU4cEdyemp6UWxDNVJicHJnVnJoM1pq0gHoAUFVX3lxTE11TXJOUUhsNnkzUS1LUkZaVHhPamdCUHZFSERXYmlGUjB6MjExYzE0d0VfVkVCd1VuZGdsSFl0ZjNuR0ZfanlxbUw3QnRpZG4wT04zcFBJWk5hWEhTVWh6RTlQdndRbzZwb0laNzQxMGNjRVBTTnMtdmVmcHFNbG1yTi15NExmdk9CNnJWZ1gta1NQRlJRSzI5dWl4NV9pQnU2OHNOclpWeXpKTDJfOWtHZUVsc0E2X1VhZFl5d3dibzNIeU9NMmJzajlNUElENUR6NThwR3J6anpRbEM1UmJwcmdWcmgzWmo?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlDV2pXSjNxWFpNUHhqdGJGZlNBb3piWFVfLTUyN2R3UnUtUXFKblltcDBfOFF3T0p1LUZVZ21pb3hLZHhxc21hcWNoT1g1TVpWME5TRXVPV0t1cDhtNG9IWDJLSWQ1bVVHN1QxdVpNV1lIT2E1dWFjSm9aVTFYeldWeHhZSnVpRmE4cVpUOG5ZZW1UVGU0ZGZiS1VwYjd2RWVadzNfVlVYQzdMTV92RnhBRzlubWc5MnRBeVdFM1FHR3pxeXMycnB0MHZIMUNXbkNac3hFcXBINldBSDJjV2h6d9IB6AFBVV95cUxNdU1yTlFIbDZ5M1EtS1JGWlR4T2pnQlB2RUhEV2JpRlIwejIxMWMxNHdFX1ZFQndVbmRnbEhZdGYzbkdGX2p5cW1MN0J0aWRuME9OM3BQSVpOYVhIU1VoekU5UHZ3UW82cG9JWjc0MTBjY0VQU05zLXZlZnBxTWxtck4teTRMZnZPQjZyVmdYLWtTUEZSUUsyOXVpeDVfaUJ1NjhzTnJaVnl6SkwyXzlrR2VFbHNBNl9VYWRZeXd3Ym8zSHlPTTJic2o5TVBJRDVEejU4cEdyemp6UWxDNVJicHJnVnJoM1pq?oc=5"
    }
   ]
  },
@@ -884,7 +1019,13 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWFxTDNuTzFPQUVTc1ZJamFVOURON1VaR0RERUtGWUpqQzlfeUs2LV80Uk1Pb3pNLVp4cUVqMTB6R0VYVFRzR2NWRnVSakdveFhWbXBxci1aa3ZKcmdrYjc2TWxiZmFxTFJKM0xpNXVrOHZuNHpIZURDV0w2eXhnRjZRcjRHOW44aWhLdUFDUVhuTjBWWWxOd3VuZ3dFckpTaUJwcUZlb0FhU1NsLUc4bVhwS0pwSzZtU2ZJb3pDMUZEbFHSAcgBQVVfeXFMTWxkMGtLV2hfd09sNDZPR0N5M2xac3l5ZzNxRnNURXVUXzhMcXhYczg1czBuZkdrQWc1QWc4R3lnRTExbFNrZ1ZzRTRfMlZPeXpEaVEzeFVQYzluUjRZUkw3cUh3THhIVHJGTjdZbkRJV3dFa3BOT1ZpcFhiU1VmQkJGS3BYdXJFeFZFVkYyTnRTelA1dHlaR3ZqaUdVTm1YdWoyWXlxaXd3S1Zadk94dklKUUs0aWpYamZ6ekVKWDVuZEFXemxqNUg?oc=5"
+   }
+  ]
  },
  {
   "id": "51cf60af6c62c6",
