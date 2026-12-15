@@ -1,5 +1,58 @@
 [
  {
+  "id": "57327b98f36fa1",
+  "title": "Uttar Pradesh Invites Bids for Rooftop Solar Systems Under PM Surya Ghar",
+  "url": "https://www.mercomindia.com/uttar-pradesh-invites-bids-rooftop-solar-systems-under-pm-surya-ghar",
+  "summary": "Madhyanchal Vidyut Vitran Nigam (MVVNL) has invited bids to empanel vendors for the installation of 40,000 grid-connected residential rooftop solar systems across 19 districts in Uttar Pradesh.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T17:12:11Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Uttar Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "5addf42b16b3c4",
+  "title": "CERC Orders Restoration of Connectivity for 150 MW Solar Project in Rajasthan",
+  "url": "https://www.mercomindia.com/cerc-orders-restoration-of-connectivity-for-150-mw-solar-project-in-rajasthan",
+  "summary": "The Central Electricity Regulatory Commission (CERC) has directed the Central Transmission Utility of India (CTUIL) to restore the connectivity granted to a 150 MW solar power project in Rajasthan, subject to the payment of compensation of ₹1.75 million (~$18,978) and the submission of fresh connectivity bank guarantees. The petitioner, Saimaa Solar, had sought the quashing of CTUIL’s notice revok",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T16:49:43Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "ctuil",
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": 0.17,
+  "category": ""
+ },
+ {
   "id": "61b9946b495747",
   "title": "IIT Guwahati Floats O&M Tender for Rooftop Solar Project",
   "url": "https://www.mercomindia.com/iit-guwahati-floats-om-tender-for-rooftop-solar-project",
@@ -17,6 +70,141 @@
   "scope": [],
   "states": [
    "Assam"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ae51d968f3fa65",
+  "title": "KEI Industries Limited – General Updates",
+  "url": "https://nsearchives.nseindia.in/corporate/KEI_15122026181714_Disclosure.pdf",
+  "summary": "General Updates",
+  "source": "nse-api",
+  "publisher": "NSE",
+  "published": "2026-12-15T12:47:33Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "General Updates"
+ },
+ {
+  "id": "b7984189b5517b",
+  "title": "Skipper Limited – Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreement for acquisition o",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_15122026181435_SPAINTIMATION.pdf",
+  "summary": "Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreement for acquisition of Sansha Fastener Private Limited",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T12:44:46Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a686b71fbe964e",
+  "title": "POWERGRID tender: 400kV GIS New Substation Package SS 209T for Construction of 400/220/132 kV Grid Substation (GSS) at Barun, Aurangabad associated with Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage-II), Aurangabad through Tariff Based Competitive Bidding (TBCB) route.",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=1b692d3c-95dd-41c2-b24b-4f0893ade907",
+  "summary": "POWERGRID tender CC/T/W-GIS/DOM/A06/26/16588. Location: INDIA. Bids due 26 Dec 2026.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-15T12:15:00Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Substation",
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV",
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "382bcaad2fc65a",
+  "title": "POWERGRID tender: upgradation of 400 KV bay equipment at Subhasgram Rajarhat   Jeerat associated with ERES 48 400 KV Jeerat Rajarhat Subhasgram Reconductoring with HTLS conductor",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=b01a6134-05be-4d71-9235-9605811509dc",
+  "summary": "POWERGRID tender ER2/NT/W-MISC/DOM/E00/26/16548. Location: Jeerat, Subhasgram and Rajarhat. Bids due 14 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-15T11:53:00Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "73db09e1013d2f",
+  "title": "H.G. Infra Engineering Becomes Top Bidder For Power Transmission Project In Rajasthan",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOWxYX1FLZ1ZYRjdVZHZIUFhUc3E5cjh2NjRvVWFQMnlKU3Rib2xreV9JWGxybmROMkg0VV9MTTRKaGtHTERTT2xrSlYySzJZOE5FOWtHaUxUOU1qdUJ6NTJicW5vdTBVSUNDMVR6N281MWx2YkZqOUtWOHppNWs2bmZzMjMwbUcwY1R5RFBjcnc5ZjJ6WEwtSkVrdXVoZU14MUZ2MFc3TG1mck1kQWZr?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Sahi",
+  "published": "2026-12-15T11:49:44Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
   ],
   "kv": [],
   "value_cr": null,
@@ -304,6 +492,10 @@
    {
     "publisher": "HDFC Sky",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QLXA4ekFHWGFDMmJORUxocVBzMmpGM0phZXdtVXQ4bHlWN29ab1AxalVzV1FrZDZ0Ny1EVHU2Y1doQm1nN1huRWJIR0NCVDU2NGx1czd4OVNfbDdxTGxxMlUzWFFQWUl6d3NTdGZMZ1NWRU96ODdVYQ?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nSzFFb0NqcTZYZlJGbGFsbE41enNiSjBFMDE3VTh0VUppLTdGVXhXdWJXaFJVbERvdERB?oc=5"
    }
   ]
  },
@@ -360,6 +552,33 @@
   "category": ""
  },
  {
+  "id": "8be08aed1a87ad",
+  "title": "Diamond Power wins ₹185.16 Cr order from Adani Energy Solutions",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYm1TRWM0N0NGd1dvUlVFSTJiMlJwR1kzeEpVZHdBUFJudFZVZUt6QzdFZnBTMUxMMGVDMjJ6eXdzeHZveFpjZ1BHWUhPY21Mc0ZMampTV1h5UllfX0lGYU1lT3NtdTVUd3NYZmV1MkM1R3RLZGZlMDZhR3NINnlQaDlJMDM0MnJSSmhpN3M4WWRxQ0VpaEpGMWRDU1lhMmlXd0VMSktvMDBocE9VQWVmV3BJOWtBaTZSSGFjM1I2N1dxSkNQWjNyTU9CNVg4R2Q5NnA0d3FYUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T04:45:00Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "adani-energy",
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor",
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 185.16,
+  "category": ""
+ },
+ {
   "id": "a44ccb992edd1b",
   "title": "KPIL raises FY27 order-inflow guidance to ₹35,000 crore",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0tNQTBQazR5QjdxQll4X3JQMi1RZEFacFNXWW95ejgya0lkRkVKSmlNaFJJa2MzOTNmWGJ2aGVzRDN5N1c3elNyRUpOS2xIcUdBRFc1a20yV3EwbFFUbG4xZEx2NjNDQmxXbG1lTUZ5aVFuSHluU1ZxSnhiMDNyQk01UW1WRzBTS0VsdW05b2NRdTY3YWc?oc=5",
@@ -403,6 +622,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMDlDV2pXSjNxWFpNUHhqdGJGZlNBb3piWFVfLTUyN2R3UnUtUXFKblltcDBfOFF3T0p1LUZVZ21pb3hLZHhxc21hcWNoT1g1TVpWME5TRXVPV0t1cDhtNG9IWDJLSWQ1bVVHN1QxdVpNV1lIT2E1dWFjSm9aVTFYeldWeHhZSnVpRmE4cVpUOG5ZZW1UVGU0ZGZiS1VwYjd2RWVadzNfVlVYQzdMTV92RnhBRzlubWc5MnRBeVdFM1FHR3pxeXMycnB0MHZIMUNXbkNac3hFcXBINldBSDJjV2h6d9IB6AFBVV95cUxNdU1yTlFIbDZ5M1EtS1JGWlR4T2pnQlB2RUhEV2JpRlIwejIxMWMxNHdFX1ZFQndVbmRnbEhZdGYzbkdGX2p5cW1MN0J0aWRuME9OM3BQSVpOYVhIU1VoekU5UHZ3UW82cG9JWjc0MTBjY0VQU05zLXZlZnBxTWxtck4teTRMZnZPQjZyVmdYLWtTUEZSUUsyOXVpeDVfaUJ1NjhzTnJaVnl6SkwyXzlrR2VFbHNBNl9VYWRZeXd3Ym8zSHlPTTJic2o5TVBJRDVEejU4cEdyemp6UWxDNVJicHJnVnJoM1pq?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdjlmMXE4c01yM0RJUmMwU2Y0Z0hSRWhpSUpmWmJ0OUZodzBjNC1CdEN4dGIyVUdTaGdIa2hJYnNXLU9meEstMFhVaGVHaDJtVkVfYk15bDJRaDFiZmtVS0lOZl93T3lxblJFX3pkb19zbUQxcm90Y3dFZTRrSnB1ZnhmVDFERGhSdHkzSGotRkxQd3V3Y1BNU3BJcUwzdDhZMmQ4NlNoQ2UxQXU5dFVQbzRyTWN2amF4YzZRN3JiZ2NvaFgyS1NXRktwbUM3R0tjdVJV0gHYAUFVX3lxTE9SZ0dLWWJPTU8tWWJONWZnYkxIRF9SUVpxd05lWVZqdU5vY1lMczNnMjVTdjk4SHQyT3RBeGlOdmpFbFp3N1lnbUE5ZkY0QjRhWjhfd21TcXN5VG4yS2MwbzliWjZTUTZ6MVdTSUU0OTlTbTJ2UG1pdGZncVRFOER3bk9UQmZUYUFRSWpTbVJ1MGc1d3BfVEwxVS1fbDc1TmxyRmE3Y2pDLXRXU1N1dFBFRno5aUFfRUNZZmFMV2dPa201cFJVR2I0MEtKT0ZRTU9jbXB3b25fWg?oc=5"
    }
   ]
  },
@@ -671,6 +894,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8c265aeacd9e83",
+  "title": "Wind energy task force prioritises grid connectivity for 100 GW target",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX0o3YXA1TkVrTXJOcTNpbndRWDB6dlhOeFVPWW5qR2xoX0phUjQ5MVJyS3BieVVJSzdjdzRqX2ttUUcxdEpzNnRpaEllWWhJYjljR2xUNWw3QzdQM2R4Q0hIblc2bVZ6MXl6SkRpSE1NN0JFTWtzQXVpMTJkbEU2N3MtSG1PQzB0QURhRjZXM2RkSzZzNmJXbDFaenV3NWRXa0ZONVRmY0FaX3BpRnAzcm5DVUtldmZjSXRYT1RFYVnSAcYBQVVfeXFMTVAtNEZXekNkS21qV0daZkgtN01WQ1ZrNy12Wjkwb1NOM1Bsa3cxSEJMRUkzdlh6ZURTS2VsZjY0Ni1WbXplN3dqMG5ab2Jka1FBc2huTktmVjBRMG1NTVhkQzdWSFBvMXZOODhkQUVjVXFaT1BTV0x6VUd0SHRBVW5WTVdiekg4SmdMRjJwWFI1XzZtc3BWR2RKSjlOLUgyYkdXdkdGdEdEdndXbHl1dVdZYnVsaG1TUzlld3llemNpazFJUXR3?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "illustrated Daily News",
+  "published": "2026-12-14T13:57:04Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
@@ -4161,6 +4405,31 @@
   ]
  },
  {
+  "id": "7b24361a60d68c",
+  "title": "Siemens Energy India ENRIN Jefferies Investor Meet Dec 2026",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1paS0NXdW9ZaUl5VzRUbFVjSzU4b2lPRTVMcWlvNC1fNkhnc3ozWUNoaGQzalBGRWx3dGRRZkF1eDU4TVFKMmdsZWZFdFM1SE1kRlNlZFpmcG91VEkzRlhsYVBvSW1FUXJ0OGdiYWJsbTMxdkpBeE94QkpvSElaQ2JtOW5WdHROSnJIakMtd1JkXzF0amN2SXB3Y2p2NVhlOFVZZVpsNEpYNjF5OEJxUno0QUFHUGdRcDJKcmdUQ3F5WDdqTk5TWjNndEZIYTRTLWJwNmR6aw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-10T10:13:00Z",
+  "first_seen": "2026-12-15T12:45:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "c74eb51d6f3d34",
   "title": "Siemens Energy shares: Breakout signals upside; analysts set strong upside; price targets",
   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNMTNleWdxMDV5MlRuWUZjYm1uakE4Nm5BSFJkOWE5OXJicEpWSVBaZ1YtUGpab2VMMGU5NFVoVHFFejEzaTljdXp0WTN1TWQySkpxOHJOZ2tKTXNLV0V6bmdBd1pBcUZuNWtCSlR1aFdNM0lTcnBXY2pTZ0lhdXNaOXhFTWdFaEZYLXBDWDdFQzl3V1dxTzlNWm5pZ2lnZ2xvOV9TMHV0MkZpQ01wSUxYRTZPR0I2SnFNNExMTE1UdExvaGp6MUpOUGRPc2U3dmhlaER2WFFzNmVPVXdyWElRTGpubXNlWWxPZEw0Nk9qeklqSEhTT1VpanJoal8teWl2Zktz0gGIAkFVX3lxTE0yYXd5YjBmV0UtUFE1NHlvTnVCSmJuQmVRV3NzREdpa1VVaXFZcmV0RmtsaUVMYU9QSkwxWS15bWxubDhmTVZJZXpRaGUwN09Sd3BXaXRDUUlGNnNST2ZvTF9ienVTWkpHR3BHMXNIZUJxN1d0XzZHNkRmMUppdzZhZEFRaDFSOGlfUnk1dnB0T2ZtQ3dvZTBaclF5NjB0TWRSSWN0al9nY1lUaGltOWUzbWVaQ1U0SXJzbTk5ZGJPS3BncXFDZ2dsRkRjYkd1SXByalBaM2Rwc25lTnhOTy04NVBfX0k3RXN6cWZ3bjhPNzRUYzBpSmwtcEl6SWFoUGIwOUNaSVRGMg?oc=5",
@@ -4195,7 +4464,7 @@
   "published": "2026-12-10T09:44:38Z",
   "first_seen": "2026-12-15T10:59:12Z",
   "dated_by": "source",
-  "tab": "news",
+  "tab": "policy",
   "companies": [
    "toshiba-ttdi"
   ],
@@ -4219,6 +4488,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/toshiba-to-invest-rs-737-billion-in-telangana-for-td-equipment-manufacturing-12897987"
+   },
+   {
+    "publisher": "megaproject.com",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeURMaGdUWGNwS2lwZmU3dkNoM2xlanJPNjlURHZOT1kxdUZRSVhrS3hJbUFrNnJDNzlYa3dsYUZPa1RONl9LSlBzempPVm5RT3BJdHJaY2ZrbjhQN3QzNU1PODJ6NVRvbTJPNU1oenQyZE40TWVXcjBaTUlTTFl4NEFrMG0zYlVZMXdWNjlvYWxjOFVsRl9Pb2JXSzBmYmxSX3N0NnpVTWl3V2xGN0JSUzNCUlRYVWtk?oc=5"
    }
   ]
  },
