@@ -1,5 +1,155 @@
 [
  {
+  "id": "922f3f9cb512ef",
+  "title": "India’s Data Center Growth Hinges on Power Delivery, Not Just Availability: Interview",
+  "url": "https://www.mercomindia.com/indias-data-center-growth-hinges-on-power-delivery-not-just-availability-interview",
+  "summary": "India’s expanding data center industry and growing renewable energy capacity are increasing demand for power transmission infrastructure. However, land acquisition, right-of-way constraints, and regulatory approvals continue to hinder project execution.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T10:40:17Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "06317424707cb9",
+  "title": "Establishment of 765/400/220 kV AIS Dolvi (Dist. Raigad)",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2429",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Establishment of 765/400/220 kV AIS Dolvi (Dist. Raigad)” Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; No",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "44f471becf95af",
+  "title": "Odisha Strengthens Power Transmission with Rs. 180 bn Investment",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbVFRTEh1dUxrX0RnM3pRbmFZY3RndzNCZWlyTktUWklSTzZCYmZxOFdQQU9SaUdKdkdhcHUtQ3ktLW9VSnVMZ29wZlJJekkyYkRQYm1pQlltTHhpbGdpRE9QVExHTHp5dHFtUWhCVV9hV1AyLWZBTWg4SFhnSm1Ga3NXUERnQ0pabk9WazQyMVZrMmhNMHhfYkF6dFFfUTVpUnd3R0hqZEVxa3A0d1RVbXRaQmhQYW55OUQ2VTllLXlvZ3pIc2hKdEtsOTV6dkZLNm1ISTM4RldfS213SEh1SkQ1TFpRZHRu?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Construction World",
+  "published": "2026-12-15T06:25:05Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": 18000.0,
+  "category": ""
+ },
+ {
+  "id": "0127bd3e3988ef",
+  "title": "Om Power Transmission Wins Order Valued at ₹52 Crore",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd0lqNDU4OW5WbXA4WkU1cEd5ZmpqY2k1eDNRMEl2SVNYLTlvc3pQY1FaNGV3bHJIeHFTWW5OU0hEZ184YzlEZlVZdEtBQnowWHRNbnJMb2N2c05oUlhUcWJaZXJlX0NzLTdPMDU5X2Vud3FVV2NaWHZ4SEZtWHpCMFJCSQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Sahi",
+  "published": "2026-12-15T06:19:37Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 52.0,
+  "category": ""
+ },
+ {
+  "id": "3aface3542e127",
+  "title": "KSEB approves Rs 7.71 billion BESS project across 50 substations",
+  "url": "https://powerline.net.in/news/kseb-approves-rs-771-billion-bess-project-across-50-substations-12910337",
+  "summary": "Kerala State Electricity Board Limited (KSEB) has granted in-principle approval for a 250 MW/500 MWh battery energy storage system (BESS) project across 50 substations in the state, entailing an estimated investment of Rs 7.71 billion. The project is intended to meet peak-hour electricity demand and reduce the need for costly power purchases from outside the state. The proposed systems will store ",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-15T06:08:29Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "kseb"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Kerala"
+  ],
+  "kv": [],
+  "value_cr": 771.0,
+  "category": ""
+ },
+ {
+  "id": "f6844fea9e370e",
+  "title": "Om Power Transmission Limited Receives ₹52.43 Crore GETCO LOI",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3JsbEdQVElhVkVhUnVrQ2hwdjEzVkJTQ2JaXzJTYWFxbHNhcHh6QjZ3RUdFa3QtdXIzakw3YjZrQnhlSXZ5ZFRfbzhyeHVjYnFBeUFNdUNXU0I2eTJPQlFFc05ENG9MSHlLVWN6Tk9HU0M3YVNUSVVCYm5QRkZORVBR?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-15T05:59:09Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 52.43,
+  "category": ""
+ },
+ {
   "id": "a44ccb992edd1b",
   "title": "KPIL raises FY27 order-inflow guidance to ₹35,000 crore",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0tNQTBQazR5QjdxQll4X3JQMi1RZEFacFNXWW95ejgya0lkRkVKSmlNaFJJa2MzOTNmWGJ2aGVzRDN5N1c3elNyRUpOS2xIcUdBRFc1a20yV3EwbFFUbG4xZEx2NjNDQmxXbG1lTUZ5aVFuSHluU1ZxSnhiMDNyQk01UW1WRzBTS0VsdW05b2NRdTY3YWc?oc=5",
@@ -27,6 +177,14 @@
    {
     "publisher": "PSU Connect",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2d0eUFGejdLaEFOSHNRV1BMc0ZNOWt2WnBfWV9WN3EzcExuaDBxNEZIN3RjOWdNQ0NVc3Mwc0FrREdOWG9zSGZBVkR5WTJic3FtZFUtZ2tkMjVXM2hmaTBfRG9pRGlSMDc3RG5vUkNnRlBWZnFjRUNyR0NsOXhuSTVXZmZsUUVRR0ZyWDdvUERNWGNIU2dTMQ?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjRfc2NiUUloZC14Rl9GWWt4NlpROVlHdlBQZHBsLWt2dXBESmpyU0k0UHRSdmJVVnpEV1JXUkdMRDhsT3c4eE9XcXpydkE1RDhWa2htdnphTjFUTElYRGxoUjAyMWlRdTFJYzN6emZHZnAwZFVNNVNiclQ1aDEyRXdJUnFPX3F6aGROdURpakluUWM2SmtoTGNjZnJZRHBMWDBYOTBmVm53RmhuOVRsSnBLRjBvZ1ZYd3NzYVVIdWgwQTNQUS02cUNHTU9aM2PSAdQBQVVfeXFMTTJ6RjhtV0dvOVg1alM1NkpPVlFINE4xWHM4MVNINEc3dHJRcmxRRmw4Sk1KSkJWRFpHRE16RkZsamRKc2QzQ2c0SzhzVW5jTmp2RjZSdlhhR1kyNFRqWkRlZjRlTmJ4N3U1Y1FFUExER1pJQzhwcnBueVpoNmJXTUVnWkpUcGdpTnBOcVdPcmtJWjlTQmU5V2lpRGw5TlFMbVh4M1FSNUQ2VnllZ09WZGNhY2tiU004OU05ajZiZFFtOGtIVXp1dnM5NjlscElBQXB0RGE?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-2534-crore-orders-raises-fy27-inflow-guidance-to-35000-crore/136748303"
    }
   ]
  },
@@ -87,8 +245,57 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2dJQzJIUEc5bW9CY05lZkhsRUxZNk5YVE1KRS1keEVCeGdaaW0wRW05N2tOWE1lVmQwRFBwVHliRjRxdmJ2MVV3bVY3amg2cXpLN1dJbVBVX2ZlN2VTbl83aVY1ZWdfMUlQMlBfdWFFMHBfTENTSUNkNjFpaUUxUktENnRzcGJrRENKZXcxZnRmMGlzQUpRWFR0cGZiU2hjYWozT0daejZiTUhOZ194WWM0TmVuTGRHak9KV05MQ0xyc0RjU3B1VnFlSFd2VzlxSjNzZDVyd2ZmbG8?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWZ4NkxRUTc5OEZ6U3JnR2t4WHBPUTN0Y3VHOUdRMmJ4NElVTWtZVWFHM1JoNjUtdVZGQkVHc2NBendTNHJUSzhFblotYmg2QXFFSXg2d0dyVFJKbmhuMW5xX3ZFZ2hsZ0p6ZXpkNTZoTE5mSmQwOGJrbU1nYjRqdWM2T1YyanBEWC1ZaXctZjVSeDEzcnIxMVg2OW94OWtBSTJ1VjZkNXNTRU9kQXRIRlUzNHZ3Ukp3ZnlDeUc5R2FlRUxsVllyUG1zTXdydUhUelHSAdcBQVVfeXFMUC1HRlRHcFVnVUJpdkt1UGhRRWtXTHV4dExqcVNDMldfUmtrVk1uMEZ0b3d6NTlLT0JydTdNc2ZkNVczUmU3X0JXY1kzWU9FWUVjQjYtQmZXU0ZNLUE4U1Fja096Ti0tQnloY0VrWG1VYVFYX1pDTk9meHFyUm5VeFFqaGU4enl5RFVLTm4xcG1NdzM0akhQZkNHbEhTcUplMXN3dFppVnY4V0tuNE1BUnE2em5XLUpBc3RObUpoNy1qX2RuT05OcjRuSWJ2NEUxZnU4clN4bVk?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDBQdkVJeW51WW5BdW9TenZfLVF0blNKa2pQLS1ZSmxiOXk5WFVadDdSaTY5cnkyb25yVkVUUFgyRGo1dVFqRGlvTXFERmpjSTNOMmhmMmpJV01IVE5fT2NLWkdoMjVmU3IwNlRhQXNrQk9uZ093OHVJLWtsclRRWkFRNE5GZ0l4RFEyZjZtaw?oc=5"
+   },
+   {
+    "publisher": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGRrMFJNbzlJVUp3c3gyQzF5amItaEVQZHBBbElzNEpuZE04VDBOZ3NwTnNfbl84U1Nrbi1ZQTJfUHRzWG50WE44WHJGRHBYQTlDWEhPdXA3UG1qb2c3N0I5OGxDV3BTRFJtRkpHc0FjMy14Sm9pTVlVaUoydzhqckJoeUYyZjdVOEFOeS1hYmZQTjJCVnZjR2tFSVZSLWRVNmhzQWVGd9IBrAFBVV95cUxOMlk0MzhGd3YwT3FlRndlYXRrSzVOZDFUTzlUTDhtb01KZWt6TmtUckd4Y2xRbHZteHJzbE5yaTBZeUZmOTg3NGl5U1RVRkM0OU5YcDQ4NHBBci1sVTNscG9hM3NjOXNMbFhFWnB6dEVmLXJRZE41MkhPMVBPUklBVnZ6ejRzblJydGVsaHVXZkdhNHFKaFlvaWJtOHRZaTlLcy1PbkdYelJoQXlk?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR09JYzkyQnpGOFVIcU1ZVmZWZXpXbTFfeVVZR1QtZDdCX04tZGtsbktJOFk2Y0hZTmZRdU9POTNVc3NrR1pWUFNvTGFGaGNaLTJwZGNKRVhuWEtQSDloQ3BWb0cxeGFmM1N4Ml9vbGZ1ZTFfazkzZjRnTDZ3eU9jZEdlLVpOZlg3YTk1dFp1LVhKalhMZWVVMFAwRnFxekdSRndVN0dfcndrcU1NQlROYTNHWmVWbDluY0E?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLXV0U2swNDNoWVJVZllEcVhadEhqOUNUeHoxSDdGUHJLVkRSbDBScDB3ZlZOenlETjdwTlJ3a0thbXF4dXNMT3JMOExBMGFOLUNPdTl2X3lDS3BMNnJhRkhXaS1ZYllIeWlHMm1sckgzQU1YUlRYaTNlZDdaem9lYXVKR05hdjdqM1dfQ2ticHpKZXVtTjlNLVpzUGtzSV9Ea0s4MmNaZnhZRDlwMkp0MHFtUUt2NWxtN1BZM2FKZnVCQTNzZGY2S3VTQ01NVi1YMTc3d2hzUmdNdE1YUGVwT25MRmxvOWI4d1Y3aXJXYVdjdlY30gH6AUFVX3lxTFBvdHhHOVEzZjFCajcxczNYbmNFMHd0dGZkd3ZLSmJOeVd2UTNRVXZQVUN6OEtmbTMySzloME05VmxaWHk0N1pUTWVONVZEZWEzTHNncE10YlFkRENEUWZJT3c0b3dkaUphWW1vVnRJbl9zc2hub0kxeWQ2dm5nYmRXbFpZdEI0RXc2elp2U3c1dDZTMXNLcmx0R1ctMkhZZ0VuOWtJcFlJeFB2Q081MUtPdHdNTG5mNTB2OTRTeXZodHB5X21aeU9MWXZvZmFJRUxsWXV6VlgxSDR3RUJyZDY5RDFmeTZTNzJOTWZsU0JSWG9rbHlGUFczdHc?oc=5"
+   },
+   {
+    "publisher": "urbanacres.in",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRm1TZ2s0czhnTVVxX3YyUGNwcjRvR1dJR1BobDVBRUVfcFZJUVNKaVpwOEdHemFwQ3dMajRHUmJIUGk4NTd4NzN2YUFGQ2NscGVOUkkwcFNFRU5rczgxSDVQN211ZGhGTTZIRlIxb3JEY0tpZUxkZlhNLXRpSjE4cGJoSzE?oc=5"
    }
   ]
+ },
+ {
+  "id": "0ce0b94d4b0815",
+  "title": "Hyosung FMS breach leaks Menuit customer data — NBNTV Global",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UeDNHalY4TFRla3JMWlhZUXZNbTJxNFN3b08tUDhRQTB1YXlSNjc3aWFEWmJzY3IzLVowbHVka2tvUV9yNmNfMUM4TjNab0ZvZG55MlNKVFF4OG42SHUtaWxieUJ1TkJzaURpMjltNA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "내외경제TV",
+  "published": "2026-12-15T03:12:48Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "cff62efd9008d3",
@@ -599,6 +806,33 @@
   "category": ""
  },
  {
+  "id": "0203e34bfa9544",
+  "title": "CTUIL Advisory connection technical details on 14.12.2026",
+  "url": "https://ctuil.in/uploads/assets/179726419753Advisory_Technical_Connection_details_14_12_2026.pdf",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": "2026-12-14T06:30:00Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [
+   "ctuil"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "7e66e49e7698d8",
   "title": "Patel Engineering emerges L1 for Rs 45.34 billion Dorjilung hydro project in Bhutan",
   "url": "https://powerline.net.in/news/patel-engineering-emerges-l1-for-rs-4534-billion-dorjilung-hydro-project-in-bhutan-12906224",
@@ -621,6 +855,35 @@
   "states": [],
   "kv": [],
   "value_cr": 4534.0,
+  "category": ""
+ },
+ {
+  "id": "b806ca342c0f74",
+  "title": "POWERGRID And Nepal Electricity Authority Form JV For Two 400 kV Cross-Border Transmission Lines",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM1RLM1ZvSHpzYWV2QkVjS2NYcENCMnRxbGRVTjVtVFc0cFVNQ1ZqTWFpLVNLbkhZXy1Xd042YklOaS1SNEM1NDJiOUhuUDZpeDRGLV9ZSzl2cWE1aVdlVE1Cc2I5OXVMX0NyQzRkdkJHYjIwMmlMMUk1V0ZtQ1ZITEhBTEZwMEFNd0JvLWJHN3F6b2VaQTBNZlZWM3hGMEk5bmVtcVRpVFBJdzllSzZ6OUlBNndYZjM1VVZyT2JWNjJIbGtXcjdSYmkxRTVTQQ?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-14T06:13:14Z",
+  "first_seen": "2026-12-15T06:52:24Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -1493,6 +1756,10 @@
    {
     "publisher": "Industry Odisha",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXFjT0w1dVZxSFZkdWJpMUhVS0ZMYlhRZkV5N2lRU2RqZUJLODNVZW0ySWtydmdyNUY4VE5sX0NBaFotb29hZmprRVcyZUt0dExmX0lSY0FxakdBLTl1LWV6ZGp2RjQzZXg3eVRKRjBQRnlnR2htamdnSENQaTU3ZTRCU08wZERreG9Jc20tMXNyb0hCckdtTGZCdXJTLVM5Z0tRUHNQY1VIV2JHRS1UbVZRN1Q?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzktdkZaaU12Tkg1Zk9QaEUzS1NETkp2QWx4ZWRYYm1pa3V5azNjX1pqYnJUVUFDVWlCZmVraXhUbHRHclAxT1o2bWNxeFd5WGd6SzRSUWNzQjJHU2xWZ1pmRTBwRW04MGk3eE5TMkNVXzJITDZnZGJWQXJKQU9XelNmSmNNVTBmdkhjeFd3bXh3QU1IRkxhZjB0TnFXc0x6czJFeUtfM05uYUhwbzUzLUJEN3BwMFRSZHJWMnJxU3FKcmJXWXpFV0YyYnA4Z1NTWVE?oc=5"
    }
   ]
  },
@@ -2458,6 +2725,10 @@
    {
     "publisher": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORkpEOVpRcC04cERLajh5djFqMDlGWWtmVVFsVTQ0SkRhQWQzZURsNmQySTZTQ1VvMHhRTi02dzdpcld4cDg5QjhWNW9ZdEZHX0FSUmhLTDduWEoyUC05d3N4YjdYYTVkWUF6dkNkd2lHWHZLanJUWlRRQzFDMVFUOG1zS3hLck9mczMwR1VXTHUtZ2hHUVlWem52YU5iWjRfbzQwbWFnQnlRVFFsbEJlRU9Mc1NIMUVhYWpZX25Rc3lWWFUy?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MFlfTGY4STRSdGVlUkJSYUhQRTlXNzNVMkV6bDk4Z1hLTWxfdFFXNHZGNWJvWlV6ZmlBRlBDSHVQQVdKSWRYdTUxcngydW1DZGVveS1YRnFkcU5WS2FqOUN0dFlkV1k?oc=5"
    }
   ]
  },
@@ -5190,7 +5461,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWdRbkhrVGJ5T0ZvMkswbkVGLWowRmliTDByNmdrTndxYmVzRThaWWt4Q1lmcU16Z1BKR2lPdGpZN1BjbmdMLUNvX1pBZGZESzJjVm5UVGNqdkVZbmdtcC1HQ3JfcTlSWWo2YUtOUVRnc0tEbkRfd2RmSUJkanNPVFdtdF82UzFkTXRGakd6M0Zvd0ctLURHTXN4amVaWThIQ3dDZXZDZ0hvMVo1dU9yQVdKQnBkWFgtOUZCaw?oc=5"
+   }
+  ]
  },
  {
   "id": "39ae26b719d7ad",
