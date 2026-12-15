@@ -1,5 +1,61 @@
 [
  {
+  "id": "556c6ff5597f56",
+  "title": "Uttar Pradesh DISCOMs Issue Empanelment Tenders for Rooftop Solar",
+  "url": "https://www.mercomindia.com/uttar-pradesh-discoms-issue-empanelment-tenders-for-rooftop-solar",
+  "summary": "Purvanchal Vidyut Vitran Nigam (PuVVNL) and Paschimanchal Vidyut Vitran Nigam (PVVNL) have invited bids to empanel vendors to install grid-connected residential rooftop solar systems across 35 districts in Uttar Pradesh.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T19:23:12Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Uttar Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6981ddfbe5e968",
+  "title": "RECPDCL Picks Winner of Auction to Evacuate Renewables from Rajasthan",
+  "url": "https://www.mercomindia.com/recpdcl-picks-winner-of-auction-to-evacuate-renewables-from-rajasthan",
+  "summary": "Listen to this article REC Power Development and Consultancy (RECPDCL) has selected the winner of its auction to establish an interstate transmission system (ISTS) at",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-15T19:03:40Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "recpdcl"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "57327b98f36fa1",
   "title": "Uttar Pradesh Invites Bids for Rooftop Solar Systems Under PM Surya Ghar",
   "url": "https://www.mercomindia.com/uttar-pradesh-invites-bids-rooftop-solar-systems-under-pm-surya-ghar",
@@ -53,6 +109,85 @@
   "category": ""
  },
  {
+  "id": "6021b94720fd9e",
+  "title": "Transmission scheme for evacuation of power as part of Rajasthan REZ Ph-IV (Part-6: 6 GW) (Bikaner Complex) (Bikaner V: 6 GW)- Part C (Inter-state TBCB) · Qualified Bidders",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Part_C.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "24c69cc7e1444c",
+  "title": "Polycab India Schedules Investor Meetings With Institutional Funds On December 18 And 21",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmtxMk0wRVVLLXZ6dFBWcGV1STNFNUFtUGs3QUZtRU5NQnhySV95RFU5WFJES25aRGhZM1Iyd0VsenZOTENFODVuRzViRG5NSUtzRXhwX055eTBBWHREc0xJU3hIcTJMT1NRSnpHUGhyY05JWUtMaEtCUVZpUU9WRVkxSGgxZFp4U3FOWE9WVDZVcHhiUXBpRjlOc2lNZ0VWbl83ek9qT05FSE1SMWNNbXA0bV8?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Sahi",
+  "published": "2026-12-15T14:34:45Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "42c8c636140051",
+  "title": "Polycab India Limited – Analyst(s)/Investor(s) meet.",
+  "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf",
+  "summary": "Analyst(s)/Investor(s) meet.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T14:10:34Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "61b9946b495747",
   "title": "IIT Guwahati Floats O&M Tender for Rooftop Solar Project",
   "url": "https://www.mercomindia.com/iit-guwahati-floats-om-tender-for-rooftop-solar-project",
@@ -71,6 +206,80 @@
   "states": [
    "Assam"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9cae0a0bfad86b",
+  "title": "Skipper Limited – |SUBJECT: Agreements,Contracts,Arrangements,MOU-XBRL",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_15122026181435_SPAINTIMATION.pdf",
+  "summary": "Details of execution of agreement: The sale of 11,99,430 equity shares from the existing shareholders of SANSHA FASTENER PRIVATE LIMITED to Skipper Limited for an consideration of Rs. 15,50,00,000 (Indian Rupees Fifteen Crore Fifty Lakh) (Base Consideration) and an upward adjustment to the Base Consideration by an amount of Rs. 4,87,88,727 (Indian Rupees Four Crore Eighty Seven Lakh Eighty Eight T",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T12:52:18Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/ANN_AGREEMENT_12452_WebXMLFile_20261215_182217735.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Details of execution of agreement",
+    "The sale of 11,99,430 equity shares from the existing shareholders of SANSHA FASTENER PRIVATE LIMITED to Skipper Limited for an consideration of Rs. 15,50,00,000 (Indian Rupees Fifteen Crore Fifty Lakh) (Base Consideration) and an upward adjustment to the Base Consideration by an amount of Rs. 4,87,88,727 (Indian Rupees Four Crore Eighty Seven Lakh Eighty Eight Thousand Seven Hundred Twenty Seven), subject to the terms and conditions of the MOU/Share Purchase Agreement"
+   ],
+   [
+    "Impact of agreement on management and control of the listed entity",
+    "There is no change in management or control of the listed entity."
+   ],
+   [
+    "Nature of the parties of the agreement",
+    "Counterparties to the agreement"
+   ],
+   [
+    "Details of shareholding in the entity with whom the agreement is executed",
+    "Prior to the execution of the SPA, the Company did not hold any equity shares in target company"
+   ],
+   [
+    "Details and quantification of the restriction or liability imposed upon the listed entity",
+    "Liability to pay an consideration of Rs. 20,37,88,727 (Indian Rupees Twenty Crore Thirty Seven Lakh Eighty Eight Thousand Seven Hundred Twenty Seven)"
+   ]
+  ]
+ },
+ {
+  "id": "741b01ccef6240",
+  "title": "Skipper Limited – Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreementfor acquisition of",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_15122026181828_SPAINTIMATION.pdf",
+  "summary": "Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreementfor acquisition of Sansha Fastener Private Limited",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T12:48:37Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -248,6 +457,31 @@
   "first_seen": "2026-12-15T10:59:12Z",
   "dated_by": "source",
   "tab": "filings",
+  "companies": [
+   "schneider-infra"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ce797bb559434b",
+  "title": "Schneider Electric Infrastructure ITAT Order AY2021-22 Tax Relief",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOemJGZE0wSzExQk1rVTFXZm1kLW12a3laSl9pam04S3lOdzBBZkF5N0dvLTFFR0M2QW9aNzdEZE5JQ1RrUjE1YWhGZHJuZHFUcmJmcl9VLTdSSzl0Y0xUZmV5aFRDckhoUnlvYVM2RV9sT0FJV3FkdmxxSEVDNlZzd1JYZU55WFBMM3NZQzdwclJCX2UxelJMa3hOVDBza3V2Wm1sY29wa0FQZ19peWEtbEdReFlvYkk2M1k3RGwtY2h1dk80SXkyTUdPRmpCdzNXRlFfTFVFbFNYUDA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-15T10:48:00Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
   "companies": [
    "schneider-infra"
   ],
@@ -789,6 +1023,33 @@
   "category": ""
  },
  {
+  "id": "54445a2495d857",
+  "title": "Hyosung Heavy Industries' 'Stability' vs. LS ELECTRIC's 'Miniaturization' in Solid-State Transformer Race",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tS3V2RjUxaFQ3bmpqSnhneU5Vd2NRNThSWm12Qk1ZUEE0aVhuQ0Fkd2JVUHJPWnJMOV9IS0lsXzVDc2ZlUkdaR29YbmNuYy0wXzZxRTN3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "뉴스1",
+  "published": "2026-12-14T22:36:35Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "211376fe871910",
   "title": "Cabinet approves Rs.14,500 crore Viability Gap Funding Scheme for development of 92 GWh Grid-Scale Energy Storage Systems",
   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQTWlDUzVRX0dIeXM0dE9ZNzZEZW0tbWJGMEpqM0lZbnhkeEpTb0dMOGc0MGJubThkNHdfSjVJSkxwYk1acGVPcy1hOEJ1VW1tdktsRG5lbTFVZ0dCS0ZmcGQ5Z3RKdGt0MElpejFkN2dWazZRWHdTU1lDTFp1MnBqeGwyMUhYaG9IWEtZS2daWmw5NnRiOFZJVXU3SERZX3F0QzlVcVhoSkJ5NTFGYk50UVBZemVBcnAzek4tVEtGcmpULUIzRUJUWlZlR2hCd1p6Qy0yWDRwRjVoVHdfWXc3ekdzUGVPTXJfRVoycUpnS2gxejFNWktWekcxSi1LUHRodWhaQS1PTnRFLXU5eGVlRHVsUldBS3NodHdYTEhucXZyUVo1Wm5lTThoTko3VjZVRFk2ZWViVWdZLUUxVzMtNnFZZ0xyTUFzckNoa1NLbHlwM1ozZ3RkckZEdTNRTmYwR2dYZ3N1QW9QSXhyVkdjLUhmeDRrZzcwcG5MdTB3?oc=5",
@@ -807,6 +1068,27 @@
   "states": [],
   "kv": [],
   "value_cr": 14500.0,
+  "category": ""
+ },
+ {
+  "id": "7224c81dbc6eb2",
+  "title": "DHPL Archives - Your Gateway to Power Transmission & Distribution",
+  "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yUlJjZFl4ejFzbkIycllndWt6OHNyMkxsMm91WEI0MkJxcFlsa2gxOE5JQ2FXOHF6M0liWVVuLTV3TUw1WmQzN0hR?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "T&D India",
+  "published": "2026-12-14T17:17:36Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -2623,6 +2905,27 @@
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFA2VFdzX0tPanFSaHB2Nl9pOWdPQVc1bGlvQmdxcjJjSTNqRHNVNzdQeDd5Q0tYMm9ua0o5eUYyU1ZKeEZVeHM1RWtVVlI2SXl0amk5Y3JlTGtmNzQ0VmhGVm1TWGFfdFNXSHhXaTVfRG56dDBXSVdQSEcyYjc1c0lwTjdCLWNKLVY2Q1VoS1pDaHlab1QxQWJ6SGFhNHdRZk5ldFE0SW9zd294YkFxYlZyWVhTQV9tbFFFYXZmVlJ3YjU2VlZrTEszc3ZpRmRGX0IxOHQ5NzhxYUR6VENLVW9fc9IB6AFBVV95cUxNa3gyVGxXdWVjQlQtU1BwSHF1YmtEV05nYm8takdfWEMySVc3ckU4dGJFd3pqTFhORUpiR2xPdHFIWUZVaVdsaTZYN2F1Yml0ajBxclRULWZzaXBXYzg5VXVCc2c4RS1fZWRGUGhDaUpMOXNZSHBIWFd4NlcwVjllNmR2V1BFWVZBSWxvc3pwSVBjX1NiNldZTnAzc0VUdC1OODdseWR1SVItck1wTURtMHRFNUdacHBwWjI1T1RKalZmWGZ2aDRzZHhzdnV0RW9ick82QVEwQXBHZVl1Y2Nwb1pDRHpLbUls?oc=5"
    }
   ]
+ },
+ {
+  "id": "49b3452c4b78ae",
+  "title": "Cross border+transmission+links | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdzJyYXhHT2NpUWkxS0J0a29GcktPZUNUWDd6UFItQVBjSG9OdTZUQ0dRSGllbHFmN01IdHBZMnFYU3NLckpoSVZiYllrVnlFY0tCeGFrV3BYckNGU2VMTGNrN2NhOGpzSHhwTENzNjVGT1VienhyZWhtRHh2ZHMtT0pQc0lrQQ?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-11T11:02:37Z",
+  "first_seen": "2026-12-15T15:00:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "d48c32d2c17490",
@@ -11634,6 +11937,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbHJDc0RzQ3FaMzVnMFBDWEZJbzY0VW1wN3lxekphdkp0X0liSFlUS3JKVE56ejZfdC1sUmFpRXZwUl84azBPalFxLWxFdnFfWDNCYndKTXduelVTc3dfSmtKd1NiVnRoQUxVdi1iazJYaHFLQlVTdkl3U2lrWVNuLTB1bmM2dXpwMWF3UkRaamNzVTNwZFdqSnIxakNOdEhhbUpRbktXZDZ6Qmg4d0EzNm1zWk9QZlZiaTFnNmVyQTdTNmcyQURpVXpod1M4ZUJsMnhUdzFoTlFFeXZDR1FrTtIB5wFBVV95cUxNaVAwdk55eFNXNjNMZjkyQmtid1UwUEE5ZEE0NzFxa2YtdENKLTdDeF9IUTBsNnlpTkhzZENabG4yeWVQNFpBUzduamR3T3VONS1NMVBDOWtsT0VMMVZHWms3V2RLZGxXRFBxZ3U5YXRqVktyZGNocEotc2RUMmw1STZSaVFyVXFLNWp2eU1pdUtuR243bDVzTDltV240SWdyMnlndm1WVTNYdHFHUGhNU0xseWpwVmlOSlNaRUR0NEVNNnJxN21zU1ZZR2Z6SmFaS2s5VUdUUlF2Mjh6aFU4Z3VZZVh3WVU?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjdqSFRCNktWNkw3X1FOVkFGNVRicEJnRkpUcGx2eUZJQk5udUl6RDJ6ZFlmS0JXSFpCWmdwdjJDb3NGeEhFLVd2b1BjYVdDMlV3RUNnekVmWVVqX0c0YUhaa3N6SHVDenhWVzF1cTNzQ19MU0NVM01fQTBvSW1HRnJ1bXJWVjBSenp3RmYtYlpBeUNQQXpZdXN6YkxxM2tYa2I5elY5OXlvS0pIcGpZVE42bzdFcWNqRWRDMW1aUWN0dmwwSkgwVlVHSE85YVhHcXI0WFM5dFVCQdIB3wFBVV95cUxOOWxJZ3luWjQ4S180QzVtMGRkdlNOdEVBbXZ0Q2hEOWhocHBKTUhvOVQ3ZDhydTVmSU1DNVc5SEdvY1ZVTWNaSXdUR3c1Sl9seTN1Q1IwZVg1dkNoaVJnTXFDWnU5WUJpbUhNdHZWRmVVNWlndER4M3l2YXBsYkpOYWFaaUk1aFBNdDBnWVgyVmp1ejRTTnlJZTBxNWJVZm5MZjlQcXg4NWR5OWlnR3ZQSWFqZnUxZi0xLU9iSDd6YTRTNDhPUm45b3VyQmc5dVBaZnJtX3BjaXFxVEV0VnJJ?oc=5"
    }
   ]
  },
