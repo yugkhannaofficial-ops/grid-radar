@@ -109,6 +109,184 @@
   "category": ""
  },
  {
+  "id": "c7a364b0fbfd51",
+  "title": "Larsen & Toubro Limited – Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+  "url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf",
+  "summary": "Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T16:16:10Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "af9fa2dd98bd32",
+  "title": "Power Grid acquires Pune West Power Transmission for ₹4.18 crore",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT094LVVZQ0ppM0p0SUNhVHVtTFluX0VZZ0txMVByVzFnc3cyaFRtUHhTdWxJOTI0cmQ5LVVGUzlMT1BIampaaG9lY1ZRRjBZQ0dXeXhSMjBFdGVLckpzQlB4REhZcUpPc2poRFBKWGFOTWxlRHFJVDBjejRoUTd4UGx5OXVqajl1VHRVVHowYWtPci12ZjlHQWxpV1ZJTFk5SEVXYnFuOWJKWTl1NmJpc3Y5M0xFNXc?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T16:04:53Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4.18,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlJhRWE5WHBRSk5Fa1JDQ1BLY21rdktqYmpnQVdYTFFBNTZteXU4dWxMczV2WFpuX1hlOGQ0OHVTbHdtS3czRUVhZXhmd1lDMm54dkZQdDR3YW54SVBrSzk4RUxmQm1RZ2VWV200dkFYRC1FWHhhYlF5Y3V4aUl0QTRjTEVoNWpCQWt1R0VnVVJGMFlFYTJxVTdzVHExSEJYdFJmZERaUHNKckNpaUNYdGFtY2ZhQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "291dc820f2b79b",
+  "title": "Power Grid Corporation of India Limited – Acquisition of Pune West Power Transmission Limited by POWERGRID under TBCB route.",
+  "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_15122026212542_BSENSEReg30dt15122026.pdf",
+  "summary": "Acquisition of Pune West Power Transmission Limited by POWERGRID under TBCB route.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T15:55:49Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bf5596638baf98",
+  "title": "Power Grid Corporation Acquires Pune West SPV for Rs 4.18 Crore",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWp2MW1EWjZNSzJWdERBTENxNXZ6MTdNUGpicGIyaHo5TVNHRzRfQTZaOHk2WDF2X0QxbnV4NWVUX0M4ckVDeWQ1eGs5SzVzXzgtdHBSRFo1MkVKVHZmMWhWV2lzVkRvQkYxMHhYel9mTEwzZjdMcTYySWR0NmNMMlRHRmNMZ3JzYVE?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-15T15:54:56Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4.18,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXVzMlZDOVVKbGFtb19lQlJ2LXdFdVB0czJURWVka0VRbDQ5ZTZ4ZHBJOUxmQ0ZtdGV5MlVqTlBkR0s1YWxCM2hXZVhncW14YmNYYmNDRHh2OGR0SFhia2x4SmhHZFpoX3pIbmFFY3d0NUFBWGlNaU42a3BneG9ZVzlzeHdLeWdHRjNmenplWTVWUi1iWHFV?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bf6e50a54471ee",
+  "title": "Apar Industries to invest $31 million in first US facility in South Carolina",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa0pPNE14WFJEN2hxal9NbG1OOEMwREppcV9qendPNVlyMk1JVDZ4SHlRWkh0Z2I4aGdWYTdoMTFrWFMwU1J3b0U3OFQzU1gzTmVzLTlqck9XZjZKSHE4a2pyeWVMdFZmVFNGWEtScGFqYUtLYUF6OHQzbnpmamcweFNOZGVSV2dxZTg3TFprTmhEeXlhUk44U2x4U0NsZEp2YmlDa012bF9IWV9OSUxja0Jwc2VSU0hnNzd3Y3BhRVg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T15:50:51Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 273,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYXBNZGRDbHFnWkl4SzlQNGh5dGN5UXdFMzVuZkFsbXJDSnl1cmY0TkVuWm50WmwwbkhJZm5vMU9nNU15TWUtMWQ3UDRKb2xMV2tnRjNzd19OeWZ0dEpSVGhxMDNZQlZEZEtHMVEyRlgwVHZUQ0hUS0Vqak9BNWlZRDBJcEJIYjQ2RU12aXVn?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTDhQbXhMY0RnbEtxQkZxR1pkbzN1U1R6UlVIOG5yM0ZiMWhSMzMwVTlrUkctdzdHUWRiWDR4RTJjUTdzd0xxb1N0b1JYeTlTdHFBT0ZDc3JBVjBPaUVQalZIYWZuaTlja3BFU0x1eWUxMzNSLV9ldF8zTFBNRWJWMmRLRlBhbE40bmtwa2owanAtU1hXY1ZZ?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTRMUUtLdTNSS2RFV2ZFQ0lzOFp1Zm9sWndnWG4xeUo0SXZVTlJlcTZ2c1kxLWhRTkoyYkIwU1MtQUhwNHQxTzRUQUNxalBrdkhlSkVMU2x4cmNQeDA5dExHTGRRbjhsNnJ0c2pRWkhCR1p6eDJGek1SbVdaZXV2TzRuZ053aHVaSnRGZjl1ZGRCbWtGYjAyX04zX2g0Y0lCSjRnd2Z3?oc=5"
+   },
+   {
+    "publisher": "upstate business journal",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3ROcHJQMmV2enpYZTZiSHVDLWthUXRudHZTemo5LXk0VGdKMlZ5VWNydzVTbng0bHVhS01Iek9nM0pldEtBZU9PXzI3X0dBSEY3QzVEOE5jeWNjSUlnRFNzejFyWUtsSU1lUXB0ZGJmUjJHeUozTmpMME1pN1NOM1ZvdTc4eWx1cXZaREU0Y2pVY1M4Wk42alJZRE5fb2F6Q3NwdkFBQWVoZ2VPRkJySUFxUm9oTVI5?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "252b1d8b805dcf",
+  "title": "Apar Industries Limited – a press release dated December 15, 2026, titled \"pertaining to APAR USA LLC, our Wholly Owned Subsidiary\".",
+  "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_15122026211435_AnnouncementAPARIndustriesLimited.pdf",
+  "summary": "a press release dated December 15, 2026, titled \"pertaining to APAR USA LLC, our Wholly Owned Subsidiary\".",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-15T15:45:07Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "6021b94720fd9e",
   "title": "Transmission scheme for evacuation of power as part of Rajasthan REZ Ph-IV (Part-6: 6 GW) (Bikaner Complex) (Bikaner V: 6 GW)- Part C (Inter-state TBCB) · Qualified Bidders",
   "url": "https://www.recpdcl.in/assets/data/pdf/Qualified_Bidders_Part_C.pdf",
@@ -810,6 +988,58 @@
   "states": [],
   "kv": [],
   "value_cr": 185.16,
+  "category": ""
+ },
+ {
+  "id": "177994a36b1484",
+  "title": "Bajel Projects Wins Rs 600 Crore Order for 765kV Transmission Lines in Chhattisgarh",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQanBRMm1PYTJ1T0RkdTN3cVJJWGRwZkhDMDYyTUpnNFZJcWhfb3NLR2kwdU5pYUVRSnBjTm1YMzFoUWpodFI0SXdadW9KTjBBTVlmMGZvYm8waDUxa09jWHp6V0ZLaGZZbHZPRGtQb3hMSndjdk5CdWd4QW9qZzNxR1VJejBIUnJJeXhwXzQ1V2dudFNTWDhHaDFaVDZoUzZlUjVjQ093djJwSmpiRloyT2RMQWg2NE9PaFhYNlZ3RDZ3azVKN3lncGRpTldRdDNkWlVsdlo5a1FKM05ONjVJYg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T04:28:20Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Chhattisgarh"
+  ],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 600.0,
+  "category": ""
+ },
+ {
+  "id": "3f721bd8356f8b",
+  "title": "PFC incorporates Siot Rajouri Akhnoor SPV for J&K transmission",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLV83S1pZYkhjWC1WQ0ppbXFNU3NWcE9HeVhRbkt1Q2lpbHpwRVR3VW5xWXJiQnhycXQxOEpubjZCQUVObHJLY2ZmNTE0dUg4SUZ6VE5NLXVsYmdJZWJEWXcwS1BCOVgyTHNNZ1BPa1FHekV2N2FfbXVHUlRQNlhJeThtQ21BSWY1cmlUSGg1NkQ3Q2plZFl4aERFTFgyLU16eXIxZTU5VXVPUW1ZRVo1ZXQ0N09JV19odXhSZ1RBX2lnWWZF?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T03:29:41Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -4130,6 +4360,14 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSzh4NWx0Y3Z6eE05YlhaZTE0TjFGQzVORGlIV3FfeFdQZVNLNDVTRFRlWU9xZ2VNQ0VzVW1SZllqaEU4R2tWRlBQX1dTZFpwbXg1dGszWnh3TVpPOXN6UG9xSGN4b0hVR1VFSEJuZkM0UFNQcVV1cU1PaXhQRTdHYVRkRkdFcWlnQVJaaFdyQzVrVllRbERYeGNVbmx3SGRmZU13cXduV1RYaW5COTdQMmxuZU5pZWdkMHJ0dHlqMjZhYkdBWFNGWVdkV0dsNGU5ckN0RXNobEJHbjVaOTFzag?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ1ZTWjNGMkprMmpKVTRQZzQyZEpWYkFQX05NUWVFUEFENWNvdzZwazd2cFZ0bC1wT2xrMDQ0SGtFUHN1cTRfcUdwOUZKU0l1aDFGTVVBSVlNa1c2ODRzSUlTQ1IyRGRYYlMwYU04Q2pMa2ZvZkhMMFk4UTFXeVJ1N1d1SElSejIzWGpGQ0kwZGk1R0FBc0lNbUt6UkpueHNtd0lFb0NubXlpYWtvT0RtZU9LQTRUdw?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlJhRWE5WHBRSk5Fa1JDQ1BLY21rdktqYmpnQVdYTFFBNTZteXU4dWxMczV2WFpuX1hlOGQ0OHVTbHdtS3czRUVhZXhmd1lDMm54dkZQdDR3YW54SVBrSzk4RUxmQm1RZ2VWV200dkFYRC1FWHhhYlF5Y3V4aUl0QTRjTEVoNWpCQWt1R0VnVVJGMFlFYTJxVTdzVHExSEJYdFJmZERaUHNKckNpaUNYdGFtY2ZhQQ?oc=5"
    }
   ]
  },
@@ -4214,7 +4452,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXVzMlZDOVVKbGFtb19lQlJ2LXdFdVB0czJURWVka0VRbDQ5ZTZ4ZHBJOUxmQ0ZtdGV5MlVqTlBkR0s1YWxCM2hXZVhncW14YmNYYmNDRHh2OGR0SFhia2x4SmhHZFpoX3pIbmFFY3d0NUFBWGlNaU42a3BneG9ZVzlzeHdLeWdHRjNmenplWTVWUi1iWHFV?oc=5"
+   }
+  ]
  },
  {
   "id": "290e4e37ef401b",
@@ -4260,6 +4504,33 @@
   "first_seen": "2026-12-10T15:58:20Z",
   "dated_by": "source",
   "tab": "filings",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "480deab0c28fd6",
+  "title": "Kirloskar Electric KECL Names New COO Transformer Division",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMEZ5ZkxuTU9JQ3dMYW9Tek1mSVJWZDRPVndGUkUwQzJfSHMtTzN5TWp1dkRHZ1RsS1FXZ3U2T0FuTDl5ZkVGNUNROVBDWkdEOVcyWlUtb1FyU0RmQ09jZ1BKeTdFb0RMM0kwd01LOFpUVF84TDZTb3lJMGpQSUdhVW85UDVtLTlKYTJteXE0Y2cyQWcwRjY2Sndmak00cDR1MkpKZkpLVUZiU3FSbGRjZC1ONkMyTmRVYjhpRjBYWGRQWmM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-10T14:11:00Z",
+  "first_seen": "2026-12-15T16:51:43Z",
+  "dated_by": "source",
+  "tab": "news",
   "companies": [
    "kirloskar-electric"
   ],
