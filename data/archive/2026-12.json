@@ -1,5 +1,30 @@
 [
  {
+  "id": "462c1f1b4f277d",
+  "title": "SECI Tenders Solar-Plus-Storage Projects in Ladakh",
+  "url": "https://www.mercomindia.com/seci-tenders-solar-plus-storage-projects-in-ladakh",
+  "summary": "The Solar Energy Corporation of India (SECI) has invited bids from developers to set up solar power projects integrated with battery energy storage systems and connected to the interstate transmission system (ISTS) in Ladakh’s Leh district, under Tranche XXII. The projects will have an aggregate contracted capacity of 1.2 GW, with a minimum battery energy storage capacity of 1.2 GW/4.8 GWh.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-16T12:24:59Z",
+  "first_seen": "2026-12-16T08:09:30Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Ladakh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "2eb980c8abb5c0",
   "title": "Karnataka DISCOM Floats Tender for Distributed Solar Projects",
   "url": "https://www.mercomindia.com/karnataka-discom-floats-tender-for-distributed-solar-projects",
@@ -18,6 +43,33 @@
   "states": [
    "Karnataka"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "2295bb2a1cd12b",
+  "title": "KPTCL Recruitment 2027 Notification Out for 1,375 Junior Station Attendant & Junior Powerman Vacancies",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oQmdfTUlsQzduUFd2UlQ4T2RCd2l5WEg0ZTZKMUlMMk50Tzhxb0ZERkRuZ0JWZmhoR0RpOVNyLWJGT28zaXZETjI2N0l5dWt4enhnZmhzRXhyQWZ6ZXpneGpGZU1ROVVqdVAzbC1nZnQ?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Adda247",
+  "published": "2026-12-16T07:18:35Z",
+  "first_seen": "2026-12-16T08:09:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -473,6 +525,10 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGFzQnVEbVhyY01PcWNKWk80ZzBGVDZvR1RvTmRmWXlvM3ZTQThyQ01qRmJTRzBCYjlkd1laZzNXQ1hiWTdnUUNBXzBBbUl0SWE5V0RkNmZ0Y192NnE2a1NkQmc2RldfeFcyYVJSNDdZRnExREg4UllsSkt2TXRvUnhybml2Y3J0ODBhSkhvV1loazhvZWJZY3pmNEEyVm1fbmJVLVVPcUViZk5Ba3hpMG15X1JVcEh1aTg4bHd1aFVFaGloalNMRVhSRVZxaWJpdm1B?oc=5"
+   },
+   {
+    "publisher": "Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcnhydHpxd0VYbGh0RGJlVUh0X1NaMFFoQWtfNGl5SWtJeERwS2hpMm5UU2cteGxJVTlkSXRTMzR0SlVBQlVacTQxeER2TVliZ0gxUkN2OTVFU2xsUW00OU4wSVdTc1JBY1ZQWDF0XzJWZE5qRDNDcXBUZHgwRFFmVU5kX09BQ1B3STFOMkJKMy0yV2xSOEtUeHl0eVJoYTZoN2VnZ3hfYWJGV0NyTkpmOGpQaUtVbUdES1E?oc=5"
    }
   ]
  },
@@ -11388,6 +11444,35 @@
   ]
  },
  {
+  "id": "7a20bdc55d29b1",
+  "title": "Hitachi Energy, the Government of Canada and the Government of Quebec inaugurate High-Voltage Direct Current (HVDC) Simulation Centre in Montreal to strengthen the future of large-scale electricity transmission",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTN2WW5xWHB6SmRpVkF0Mjd1YmUySXBWOVFWR2hTOEhPbi1qTVo4Z0lZTkpidERqOGpLSnl2aGtyTnMxQVlVWE5vVEhiTVd5S1hhZ3dIZklwSnpjRFdQSmM5X1QxeEZvdTYxejl3MHcyeHd3QWJGeUtTbXVXM3V1QlNGNVIwcjNFazVtNDh2TXpVbWVUSUM0?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo! Finance Canada",
+  "published": "2026-12-03T18:07:00Z",
+  "first_seen": "2026-12-16T08:09:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "7a8b750a2c6e83",
   "title": "Skipper Bags Rs 1,143 Cr Orders, Expands North American T&D Business",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdjVtcDhDellPQkttRG1aVkdIRjkxVDltczFpR3lybW04eGx6ZVRaWUlLQVc5UUR2NjFvV0Rnb3M2MDRSN3VUaUFWZFdNOEx6R3lMT0xiSVU4WkxacjM2N1NwbDdqX0wyT1dJRXV5YzNTNUpUNWo3LWlIMWk4TVAyd2RNdzlLNHhWQ1VZc2JvdThjZTRPaU1zVWxPbDlTR2F1T05WWTY4LWNHenhCN2ZWMEduS2lEUS1nUkdwOWY0VHFpQQ?oc=5",
@@ -12774,6 +12859,10 @@
    {
     "publisher": "Business Today",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMjdqSFRCNktWNkw3X1FOVkFGNVRicEJnRkpUcGx2eUZJQk5udUl6RDJ6ZFlmS0JXSFpCWmdwdjJDb3NGeEhFLVd2b1BjYVdDMlV3RUNnekVmWVVqX0c0YUhaa3N6SHVDenhWVzF1cTNzQ19MU0NVM01fQTBvSW1HRnJ1bXJWVjBSenp3RmYtYlpBeUNQQXpZdXN6YkxxM2tYa2I5elY5OXlvS0pIcGpZVE42bzdFcWNqRWRDMW1aUWN0dmwwSkgwVlVHSE85YVhHcXI0WFM5dFVCQdIB3wFBVV95cUxOOWxJZ3luWjQ4S180QzVtMGRkdlNOdEVBbXZ0Q2hEOWhocHBKTUhvOVQ3ZDhydTVmSU1DNVc5SEdvY1ZVTWNaSXdUR3c1Sl9seTN1Q1IwZVg1dkNoaVJnTXFDWnU5WUJpbUhNdHZWRmVVNWlndER4M3l2YXBsYkpOYWFaaUk1aFBNdDBnWVgyVmp1ejRTTnlJZTBxNWJVZm5MZjlQcXg4NWR5OWlnR3ZQSWFqZnUxZi0xLU9iSDd6YTRTNDhPUm45b3VyQmc5dVBaZnJtX3BjaXFxVEV0VnJJ?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdzg1UkJCdkhlRWg3M1lsbWR4X3N6ZDV1Q0dXM2hUclJQcUg5MjBOR0h6M24zeGJXOWVQaklIN2w5b3p1cGQwaG5WYlBJWjl5UG02TVc5QVZrekkzR09zYlNiUUlhVV95ZDg3NElsdnVUOURwaVFaR1dvT0NMeGd3X1c5MHYzUWtGZldTSEg5YVg1UU1EMExNdU9GVmsyNDBRbUd2WU1CR0RncUNONzlxV20taU1PRlN2eW5ualJmQlZMclhCN0g3TnBfQ05fc1RaNWlDX3drNC1wQmRtNENTcVNGbHYxZHd6VDdTM0JsQXBaUmstQ3ZhaA?oc=5"
    }
   ]
  },
