@@ -1,5 +1,51 @@
 [
  {
+  "id": "1a58fc9ba490fe",
+  "title": "Om Power Transmission shines on securing LoI worth Rs 52.43 crore",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNME9uLVM1bVMxOHVyY2tUX241V2tlOEZ5QUVoLVdqNU9EZzVCM0R0Zjd6SE1EWWxETGFFc01taTBTOWt0VkFta0JSVFJCZ3pLRmdPU29Bd2NXVHMzSzhGeHdDSWdFb202eFNERnlKX0g2WmRRTEtSYlZxMTU2cXR2NHBJem4taUJreWRqcURneFhQT1phc2c?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Udaipur Kiran",
+  "published": "2026-12-16T02:29:57Z",
+  "first_seen": "2026-12-16T02:53:16Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 52.43,
+  "category": ""
+ },
+ {
+  "id": "4d19cc802315eb",
+  "title": "HAL, Hitachi Energy to Kirloskar Oil: Jefferies 6 industrial picks with 13% to 60% upside",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbWpvTV9hTllfVzVnVFBUUWpvTzkwcmdnY0FnaHNEbW1KRHU3Wk9yd0tGV1ZrQ1llZkdaczRWZGFSbU5saDUyZWdBbTkyYk53STNDb2RiMGdqUk5aUEFtSFRGSDhCVXotMTVQTkJuMWx1X3FwVW90eTZNT04wYzZhd3k3Q2VTNGJORkwzUW1WSFNKVElQMG82NjJkUXgxcU5xMzVrVllaTTBmR0tpdW4wWmtEbFdSc3M4Z2w5SkIxcnFtYmcxOC1QYmpWNEtNb2vSAdYBQVVfeXFMTXJGYklfVFNtNXM3WEhYWjVOOWE3LWpaaEQyT0tFQnN6dExibXFpRmFrYmdvR0Jjdk5oTkN6alZtSVo2U1pWRHJCQVRZQVZrTmNIOHNhZFItLVAzQmlCbkhwR0pyR2luUEduZTduS0kxVHEyLTlybnpoYkxsRTZURjY2VkFvdS1Qd0V5T1ZJV3NZbmVqRjhjTmJwamJKOFMtUTVETVl1dnJKQ3A1YndpR0JXT2FwOF9lbkp1ZHJra1dPNEkzVGdiNDRRNXlPcGZXUnBWNkJSQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Financial Express",
+  "published": "2026-12-16T01:58:13Z",
+  "first_seen": "2026-12-16T02:53:16Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "788a8cb46ff460",
   "title": "Hyosung Heavy Industries stock wins Macquarie Outperform rating",
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDZkMGExbzh0b0Y5Zzl2bUwzbU14dnJtNGhfdkdXTkROSktxNmpNaUlDU0daalFDNnJickNhdjhaYkFJUVhLM2hEVUVXV2gxejBPeDJuTjA4OUZFbnVsZVJyaEFiZFZ3LU02Q08xWjJBaUxUVk41eWRwNjBKQ3Y4STNfbXhqeHVsMHZHMU1PMHJYT1lCdU1McWo2bUdCOTZLT2FmRVJjZXRKQVRCSGZEV1JmbHVtbjBRdEl5UEhvMA?oc=5",
@@ -3079,7 +3125,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Lawtext",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQeGd1NU5vSmJyN2MxRmdwWmJ4cExTbUE3MHg2RVkwN1pnUWZ3Qm9sYVJqelNZdXQ4UVFfeTItM3hVMEJiaC1GR2c4YnlBU1M5bVFINi14blp2T1lmT2JKb0dlTWkzTTUxaVE?oc=5"
+   }
+  ]
  },
  {
   "id": "ca88a68a4c923b",
