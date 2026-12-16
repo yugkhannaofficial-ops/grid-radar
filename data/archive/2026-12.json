@@ -81,6 +81,31 @@
   "category": ""
  },
  {
+  "id": "af9dc389f673b1",
+  "title": "Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2430",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS\" Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Amendment No. 3; Notice for extension of RFP bid submission; Amendment No. 2; Notice for extension of RFP bid submission; Amendment No. 1; ITP 142 RFP Solapur; ITP 142 TSA Solapur; ITP 142 SPA Solapur; NI",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-16T11:55:36Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "2eb980c8abb5c0",
   "title": "Karnataka DISCOM Floats Tender for Distributed Solar Projects",
   "url": "https://www.mercomindia.com/karnataka-discom-floats-tender-for-distributed-solar-projects",
@@ -153,7 +178,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWdRbkhrVGJ5T0ZvMkswbkVGLWowRmliTDByNmdrTndxYmVzRThaWWt4Q1lmcU16Z1BKR2lPdGpZN1BjbmdMLUNvX1pBZGZESzJjVm5UVGNqdkVZbmdtcC1HQ3JfcTlSWWo2YUtOUVRnc0tEbkRfd2RmSUJkanNPVFdtdF82UzFkTXRGakd6M0Zvd0ctLURHTXN4amVaWThIQ3dDZXZDZ0hvMVo1dU9yQVdKQnBkWFgtOUZCaw?oc=5"
+   }
+  ]
  },
  {
   "id": "2295bb2a1cd12b",
@@ -3650,6 +3681,47 @@
   "category": ""
  },
  {
+  "id": "e6b0feae9471ec",
+  "title": "POWERGRID, Nepal Electricity Authority Incorporate JV for Two 400 kV Cross-Border Transmission Links",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWFxTDNuTzFPQUVTc1ZJamFVOURON1VaR0RERUtGWUpqQzlfeUs2LV80Uk1Pb3pNLVp4cUVqMTB6R0VYVFRzR2NWRnVSakdveFhWbXBxci1aa3ZKcmdrYjc2TWxiZmFxTFJKM0xpNXVrOHZuNHpIZURDV0w2eXhnRjZRcjRHOW44aWhLdUFDUVhuTjBWWWxOd3VuZ3dFckpTaUJwcUZlb0FhU1NsLUc4bVhwS0pwSzZtU2ZJb3pDMUZEbFHSAcgBQVVfeXFMTWxkMGtLV2hfd09sNDZPR0N5M2xac3l5ZzNxRnNURXVUXzhMcXhYczg1czBuZkdrQWc1QWc4R3lnRTExbFNrZ1ZzRTRfMlZPeXpEaVEzeFVQYzluUjRZUkw3cUh3THhIVHJGTjdZbkRJV3dFa3BOT1ZpcFhiU1VmQkJGS3BYdXJFeFZFVkYyTnRTelA1dHlaR3ZqaUdVTm1YdWoyWXlxaXd3S1Zadk94dklKUUs0aWpYamZ6ekVKWDVuZEFXemxqNUg?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "T&D India",
+  "published": "2026-12-12T10:08:49Z",
+  "first_seen": "2026-12-16T11:55:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MFlfTGY4STRSdGVlUkJSYUhQRTlXNzNVMkV6bDk4Z1hLTWxfdFFXNHZGNWJvWlV6ZmlBRlBDSHVQQVdKSWRYdTUxcngydW1DZGVveS1YRnFkcU5WS2FqOUN0dFlkV1k?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/powergrid-and-nea-incorporate-jv-for-india-nepal-transmission-links-12906219"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/powergrid-forms-india-nepal-jv-to-develop-cross-border-transmission-links/136649853"
+   }
+  ]
+ },
+ {
   "id": "ef4e7d602ccf3f",
   "title": "GQG Partners pares 1% stake in JSW Energy for ₹713 crore",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFJENUtFS2F4ZEdaMXlLRzFmQ2FjYk5fa2lkYXhFMVdYUGlPbkxsc2xYeGRWVEl2Y1RzNVhsc0RjRFZNUERtTkhIcktrcFVmeVh5Mk1NaWVtMXVlcUxxSTVMbTA3QTVhMi1VSFhmWVk3alV3cTdEWkJneXNoZWN0Wk1CcDNZb3d6dHlTQ213Wnc1SmF0OHVNVEtYR2pSY0RNMm9aeWJwdi0wcTJ2bm8xNzBKZXZ4NHNETTRN0gHAAUFVX3lxTE9WS2t6b2xtdEgxRzJjQWl3Z050WjJqY1ExMHM3UXJTcV9jWUtOdDZFQkRNUk93VlBabzFCUURJQkNMY29HUWV0RXlUUEV2a0pIOUdsbnNQZ29GeFd5MWZ0OWxocUItQUVKZVpnQTloVzJsZk9iUUQ3LS1KbWROc3EzNmJ0Q3pCdXZMNzdOQ1lqTkdqeHJGdHdrOFBjQ2ZiSFlrbUo5aWZUS2ZXZUhETUdUd0w1cWFCWU5PMDk0MHMzSw?oc=5",
@@ -3995,6 +4067,57 @@
   ]
  },
  {
+  "id": "3cf17ce60f4170",
+  "title": "Jindal India Power challenges ₹385 crore arbitral award in favour of BHEL",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmxtSWZ5RWM4c1M3cFo1a2gyNzFSOWdmUE40RUlDV0pxcjlvbTRtVEhMX3FfRXB3N0tpZnRpZklxVGhESlJTT3YwRkZ0WDZaUE4zT25SUlhmeDNITzZldldSd2VHSjVUY0FGVWJienpVNjZSczBwai1sNDFBVS1XdVBlRnd5bVc5Y0JXNXNGLTRxREIwbnRMZ0doemZHeDdqcE9OdnRYVWM5SUJjdUtaUDIwNmlVQ1hGdXFNNmM1MTNhOTF4N2pxVXNxT2dJQ21KUjV0SHFJRmHSAdgBQVVfeXFMTUJsbUlmeUVjOHNTN3BaNWtoMjcxUjlnZlBONEVJQ1dKcXI5b200bVRITF9xX0VwdzdLaWZ0aWZJcVRoREpSU092MEZGdFg2WlBOM09uUlJYZngzSE82ZXZXUndlR0o1VGNBRlViYnp6VTY2UnMwcGotbDQxQVUtV3VQZUZ3eW1XOWNCVzVzRi00cURCMG50TGdHaHpmR3g3anBPTnZ0WFVjOUlCY3VLWlAyMDZpVUNYRnVxTTZjNTEzYTkxeDdqcVVzcU9nSUNtSlI1dEhxSUZh?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-11T11:57:30Z",
+  "first_seen": "2026-12-16T11:55:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 385.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaDlJS1ZYOU1kbWNJbnVTLTFldFJDbWdGRUF4WHpsQTEyejl0ZmVaWW83NnNnVXp1SHlVRWt3bjRzU1d1UXE0bzF6ZHVIVnNvVkU4UXYyZ3NWeHBYdjljZzdRaG1TSXBQNlZuSkZoYVdrbC05dlExZGRtc0lkT284VXFjMXROX2RXZDdFVmxGVVBwVTI2YXZDN0lsbHRiM1ZtS09YWWZJbGtoYmgwTUw3YzhaX09nSVQ5TlM4OUh5TmJ2c2Q2UFlVRmNZYWhwbERZaFgw0gHYAUFVX3lxTE1CbG1JZnlFYzhzUzdwWjVraDI3MVI5Z2ZQTjRFSUNXSnFyOW9tNG1USExfcV9FcHc3S2lmdGlmSXFUaERKUlNPdjBGRnRYNlpQTjNPblJSWGZ4M0hPNmV2V1J3ZUdKNVRjQUZVYmJ6elU2NlJzMHBqLWw0MUFVLVd1UGVGd3ltVzljQlc1c0YtNHFEQjBudExnR2h6Zkd4N2pwT052dFhVYzlJQmN1S1pQMjA2aVVDWEZ1cU02YzUxM2E5MXg3anFVc3FPZ0lDbUpSNXRIcUlGYQ?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzlwSmZEclQ4NGR5YTVsYUJtTkswSFk0YWFJQ3pFLVdNazh5R01Zd0E3cWtTYk5KRVFlZG5mYmZnU0dNb2JqbDIyUG50WUdCQnFERWE5eFJaUnpFQlZqX2lDX19jSWtIMVNEY0IycUw5aW0ydmNFckJDTUE4bWZJZEZ0VHV6OHpkdGI4MDdaZERienFTRGxIaUtzXzNGR01WYWQ0YzBUekF3Ym9WZDBwbW5MNEcwS3dxNXVn?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDZiN294OEpuT2ZnbThwSlJhZUU4a1pZQXN5aFFQYnh6U2Jlb2hmM1A5SDRJRHl2dndJeE16UWdLR0NRTm1YYzVZNHhLMC04M0E0YzRjbDA1RWhvUmRwWDQzajdQOWZvMU50TVFUMWRPTkFmOEs0ek9lSjE5czZLWGRlTjE4RFAzanZsMWVsejVFck5fdlFtb1A4X0dwSGdVZXRWWUVpTjVmSVctSndnc2I0VmVIaUhNN1BzeUhfZ0tZYUtIcDRwOHNDaFBQeThhX0Z0aDM0SlA4ZHpsVnRkWFlFd09VdDA?oc=5"
+   },
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeVJ2ellQRi1Hd3h1emRQdDJTUnBmdHgxSzFLZzhKTnk4Njl1QUF1SGJBX1VPOUdQelJ0MURCVXI0NmtTYkxDUjB1czdyUU8yeTVMdUFZZ1c1V2dKWWVWSHAtZy1oalRtRVRLUEdXWHhVOXE2aEJtV0JJQktyWEdvYmJlRGxSeHlDQ0tsT01hZ1pwLURpdlV2eWlHVVlnM3FlYXQ4bmdBT2QwcGp0Z2MtYmdtYmRTeVJnZ1E3LUdic2tWbnJXS1p5VFh5c0xBQdIB2wFBVV95cUxQUzcxT0JETjc4VHJRM0VEenYtQnlTV0NzVEt1azZlUzN1OHoxUEhnbUxpOVdQWmhSVEs0Z3dIRWg2MWh3ckloNDQzcnRvR0Nremk3ZnZfNDNaYzktSTV2TVNReDR3UERyYmpwUnZtblc2elNjdU5uX29CWDctNmFacV9qemxGTU5ZV015d3lHRUxlQ241Q0xvS1RUSllJalYxNXg4TDd5UnVtTTJ3eVR0Y1Y0UGNNZUJxTEcwdWYwSm80UjQ3N1VlNWVoZGJrZUJrMVZZUkNTWWFjQVk?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEZEQ21ZYlhfQmx5Y3ppMG0wYTJCSmp6U3lLYnYzU1E5akYxb1lkR3FKallhWlRWbmliaGh2UGxDN0VhXzNnTmk2dmNQOEZGZklFQ1hLaGhtS21TR0JoSVphVGltRnUzdkoxU1JwODU1anhVVG1tV09waXN2VmRwNmZaNkZsYUxNRk1scUZyVEtLemdfYXpHQm8wanFicTI4aFRfNzlvcjBTazg5R0VQYjlabWN4VE3SAbwBQVVfeXFMUE1XTUdSX1hmY29DTmtjRzNpZDNhb0lkbjRuMGdHU09waHVHOWI5VW8yRTdtS1Z5dVlPZEtUQzFMTjlfN0R2M01wemJCTTBFYjFLQkhUQ3ZaRjVNbDRtSk14SENMd3lNOWlscEd3TGh3UGU2S1ZOOG1FSUkxR1V6MGFlOXh3S0ljcjZLLVlqaWNFaWJjM0NvME5lY2NMSmdzbVA0c2FBU1BQY1lDWHMwWlJVN09jMVpHYnFBcEU?oc=5"
+   },
+   {
+    "publisher": "The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTJlQk0ybUFGdVdIbGNIRlV2RUpSN2ozRUxuOUVhR1NBNkl4MWpNN1BVZTZ3RWREQnlld3lOalozVmpZV3FRbm0tX09hM2pLN1ZxU1ItREJISzdHWWRmaHBvVWJqU09NTkJVZFZ4RTFxRlFiRzhzWWdpWS12N2RfN1NKbVpfOFNEdlhKVHZvbmhhVkVGUFhHRTJYQXhQRDR6QUQ4SUtnbE9XREJaTDV1Nml3aXYwWFJ5RkNHek5SWTNwbFV5aW1INXhCd2liZ1pMNnhmONIB2wFBVV95cUxOMEJRVVZSMzNlZ3JfWFdXQXJ6Y0l6S2Z2T0Y0UmN1a21rbmZVUEplSHRZNjUza3FfUTZkNTZOUDBEZlhFb0RfWjN5Q0pOajhsT0JqODQza0cwOEJUWFpTQ1lnY1lvc0N2TmFzSF9EYmtRcGx0bEM1MnBQUFNVenZFNUNYdThnWk5YYWo4WnBqUVN6enh3ZjR3SUp1TzA3VVNWczF6R01hRzh1OXN4Z01iTnN6RUEwTVRzR3dQMXFaWExTb1EzaHJjclVncHItemZrdksyVFNjZTlZeUU?oc=5"
+   }
+  ]
+ },
+ {
   "id": "2cae65c3a92bad",
   "title": "BHEL Turbine Contract Worth Up to Rs 2,500 Crore",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX041QVBfUk5HaGRLcUZIOVdoQXNELVhyYjM5NG5QODVDZlNQV1BzQ1BjdkJuLVdJWDZJMjFGdEZDUWpqZGYyeVdKRlFRWlRrZzBYUVlNQVlQUWJaVW53QkFVX1lEbFJYQkNEbmdMTVdBMWtQUm9MUk1WSXNuenVVRGZCcV8?oc=5",
@@ -4098,6 +4221,65 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "60130b62b73930",
+  "title": "BHEL wins up to ₹2,500 crore order for gas turbine generators in Nigeria, Ethiopia - CNBC TV18",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGtoc3dkSHFURVEzY3E3WHdnVFQwWjBkRWRuZHNOSXlsV0pHOHc4UlBJVi1ndVNYUjhyZUtTWWM3OEZjS0czQTd5ZGNPLXdYRFF2cmJOY1RUZjRhSmFrS1lfQW1wa1JkVWNWV1dLdmFuOUtLYjlBVVgya093RGpJdDBzM1phR3c4QzdaQnRDY2FPaDJwYnhsTjdsd1RtRV96UVYwRmltZzRKQTFoSEx0V0s0VEJHdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "LinkedIn",
+  "published": "2026-12-11T10:59:52Z",
+  "first_seen": "2026-12-16T11:55:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2NDdG1ISVlMbWI3NzVicmQ4SWZFc3Rqa2lYRWIxMWt6TG1pMGlwVXJNOVhXNXBDeHVkSDRBOFpGVkpHNFNyZGt3SkZMclBvLUcxU2draDhrOVRja0lVeDg1UjBKdDBVVlVNejBQcDFkX3BzTkNnNjA0dllNajE4RnhfcmpxdFZDaGRDZUR1UExCUngyRjhZNVNDS1UyVEgteFVVa1F5M2tJVl9GbDVjdlFWeHJTOERmdmRPX0pZbw?oc=5"
+   },
+   {
+    "publisher": "The Tribune",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUNpS0FRemVlU1lBR194cGJnbUtZaWxkYnZNZmJ5ZVEteU1MaGxITU9wTkJBbnlkYUZNRi1LM1kyT05hT2NKU0lwQVBKcG9TYXk5RXZJanBEandsamJXR2FiYjFpbUtGSFdLNlJIWnJaRV9jZ0dvRk12NzBjOWpxS2tmbkFmMG9lcWU2U3VBSHpoU1NRMHlMenVSVDZHa2pFZTM0OHk4V2tQZHJRU3ZRcWNIbURIVGpsWkI4TmhXb2NLZ9IBxgFBVV95cUxOckYxYWgzQW9lT3pISWU5czN4N09kdDdJVW1JRjRaM0hBbFBGcmVqRnVsU2dkaTI5Y05qSGgtWWthNnQxWmVMZ0tWV3BtZTIyeXNRYWpnR29rc1cyVWNCZ0F3TEtlTWFVYjRmY3gtQlNVR2lVMFNqVFpQaW9UMk9mUncxMm5tLUdNcno2NFBfX3pZRFlIM1B6ZGttYkZhRWYwNnpnYmhNZzYwS1d3cUlHdXhkQWpGc0w0bld5dHlrUUozU0hxTVE?oc=5"
+   },
+   {
+    "publisher": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNnJBNU4ycHE1cEkwcVI3eFFEOWxvZWtBUWtneml0TlhSR2lseFJtUl81WjhSSEN6WDZjM1VIZGJtYUJNWWpFYzEwLWJUalYzLXFQQWU3SDZrX1hndnRCa0xZVWtjaFZFeDYyRmFDSS15WWZac0t5eXZBd29DcDVwVDRkMUhyOTc1MXdmdEtncXB5V09LMzF5cUdlb08xMlZBMllkSmpJc3VDZFN6Ulkw0gG0AUFVX3lxTE9HckZhTnNnaDQycTZmWTVSTkNoZlZRT2Z3MUhpa0xFUWJQN3pSd3dVdWlUc3pZbEVzM2hFY3A5Z21yWHVhRmhMakpqMlRyTjBBRzVXTkQ1V2pabF9PZ1RJUURNVVcwa3lSLTM2M2pzbDFESUREbEk2YWhPclpTQVd0OFZmM0x4Q0Itdm1WNTV5UTFzeHVoTkpYZkcxamRWRmVUZTFvTm13WDdybElQLTZNaHdHSw?oc=5"
+   },
+   {
+    "publisher": "Billionaires.Africa",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa2MzcnZXbmJneS1rOE5DZnRiUnlRZldMVjFvbWFOa3FvM0lxZ2QycU1uOW00a2hiU1FEeUtYWDZSYzNjaE40S3ViSG5sVUliM3N2TWMyT1lYVng3VDRhZXNlbjBSWl9saUNEeTBCRFNkb21rbXNUbXlCZnBwVVJxZ1dzSGhwTnRzY0dYd3NWVEM2bm91U2ZfTnhNMEc2V21kV19jX0Fra0dad1JqYWhvMzlKOWE0UzR5dnJTT2p6bnE1bVEw?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTjJJTUw4U2I2Y3V5LTBIb19GeGZGVzdQRS1iSHcxcmV0MXJuY2dGYlI5X0dTSHhaNmZLcVh3WWVMOWcwQXNlOE9Vc3hDQmlFSThDNnFDNmQ2V2FHX25rZU9YX2N4ME5sazlYVk1zdGwwV2N5VW1OQWZDaFAwak9PMUFsUDduQWNRMF92dEZuNnVJQWlTUmFXMFVTbzNFLVNIbDVHRHZDVE1qSUNKY2Zpa2N3QXB6R2hVdklyNWt5ekpyeHNpN0RtS0Y0MDdWUzZ2MVZhYUR0VnRONHJ5VF9zU3BqUXZwWVZ4TXczTEZsMNIB9AFBVV95cUxOTzR6MGVwZ2JDSl85N3RwdVJYMl9OUEV5aTllNUdTeUduUnE0X0ctd0ZjOXJnMC1KZVRnREpiY1lxSk1JazVycG4tbWN5SzZURl9MczRNcUl4ZFZEem1UVi1yU3pnaDZ4QXRMUjBLNnBLS0tqQ2hqSUN3SFpHRk5EbTA3VzRRaHBiTFRWTnVMUFRoazZ6bWZRbF9HdHZfdzd4elJkMUU1T2E1UGhZdXc2V0d1WTE2WmRtcW1Rb2JsbW9KbDd6eno4MW1uQUZucFdJdnFZRU1rU0tsQkM5UXhaZG00R2ZwNWk4aWd2UWZNeEdxSjI3?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2VMNGNtSW1FUzg0NXphTTRhd0JMVmh1YWU2TTFURWhqVUx6ODFPSGNkNHJhTmthQ0hGVEx0TFEyN1JEZ2dGYTBvNnhQSkNiN3prOGUybHdEek9BSFJJMWdjZnF4QVpYcHdxOTJTNG5fOE41UnE5ek85X0ZtbFVSSnI0S2tzM2JwM1g5Q1JtRDJKVFd4azZWUHlqemJTYmFpT1BZWmw4ekVvVnRGcC1NNWZvazNnZEw0MDV4ekE4T3VVVTZNY0JHaGYxRVBMdl82ZFR3elFsaW1SSDlSN2pOT3lZc9IB6AFBVV95cUxQdTJBaVphWlVydjQ3QWEtazV2RzVXMzZYUWJmdlJYNE9IakNfZ1hvRl9JdEQ3MVpKTkRMNWxVdXMwZExsNHNyem53WXdGLXVPbmF6bDYtYzBQUUJBSkNkTEFWYVllU0RkbGY1ZVF1VjYxanY5SnFqcUVfU2lEWmRxcVo3SVMtNXZ2Vi1NaVhaTDdIOUliWXZwYWd1VnVrdS1sbnZ6SlpZYWc3c2dXa1Q2aFQxSEZCM3JfNnBCMEhuVGFPVUxrM0VraUJPNWt2YXVweUI0RFpmb0NORTh1RFE4d01MNXRtNGpG?oc=5"
+   },
+   {
+    "publisher": "Asianet Newsable",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjBZV3p6RFZSanhVN0tJMWlrUUdyTHM3T2dOb0pvVXJQNVlDcUFhVEgwZjZnUlB0ME8xSWJaRjhpTkE3QmQ4WEZnaFpYaWNkbHFoQzhReXJLaHJocXdnUVV3anNNNzkwQnNWQ3pUVER4eXEyRmY1VzF5VlBPcGctbVBTRlY2cDRVZEpkODUxMUJQY2s4amhQUjZoOXRueHplQTZGNkRjbWdIaV9KY212bXdLWG9SZ1ZReXoycnFvcExoQ2JKLUNR0gHMAUFVX3lxTE9vTW44LUU4YVEtWUdYbjBGY0RHTTU3RWw1elVHMmtqSzYzU1VVUXU2Z05KOFQwbGxGU1RhU3J1WkxiVGhHeUVrRVhSbC1OcXVEczZWYmV2YjROS3VBQkhseWpSdWhNWDBSVU12UzgtcDBZZUEyWHJUWWhUeFB4UWxCZF9rNXg3MWpDTlZQZlBvNFZ5Mm1HVDFZNlJZMHEySUFhVmNBUElTUThpUHNXemtUTWR5U25HdkVtSU93amhwVHVzTkt0UjN5WUxSaQ?oc=5"
+   },
+   {
+    "publisher": "theopenpress.in",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3U5UmNDUU1sZHktV0M1YzY2QkR4R05zcTVhMXQzTnRaSF9JNS12SEZsM2NfSEcxdzBNVUoxcnFheC1XaXh1Y1R6Q2FQeWtkTnF5S3pGVmE1YWVzS0tqU203c2pfVmozZkNaVmJTR1B6clJtUUF3Y25HZmdRbUt2alQwWTFpU21jdlBwQ184d1BYS1BPMlAya1ZRRmdnazdWQWdSeXBtOHdFSm8?oc=5"
+   }
+  ]
  },
  {
   "id": "49ac8499871540",
@@ -10663,6 +10845,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeHlWZTRMWWE3NlV6X01LRHdJRkxqZVNWaTRPME1Mb0prc0tjVXZoeGtvbEJ2YWVNS1F3TzloZGNHV0tkOVZDbnFqX2dZTjVfcGUxMnlCLS1GS3prRWNfaS1ldDhZWnZUcVJ6Tm9MMU1YbGswTnNTbFlRNUh0Q0x5LTFENEdUaXhFRzlQWTZlWUJOem1ZYjExTmFLVFc2dWpCZEZmcWZnMGZEZzlSN09tZWp0bnl2Tng3UVM0dW4tZkpxZ3NRT3fSAcsBQVVfeXFMT2JDQmRncVE0bDYtVDZ5V1BUNUZzbkR6MV9sSjFCVEx6MS1RTUFISnl3RTg5LXZiUUJYdHBIZXlHTF9nLVVEUDlxMUpzZnRFbC1DOThMX0xmWVZEX1BpcGd4VGh6RUNSWVB3dkpNaEducDVUUmN1aHlQT0ZtNW5YWmhYdF93VndIc05pcXZnMEMzekJzRURNQmdxdWJfa2pqMXRSR3JVQzdFNWxha1llbFh4aEJUR1pWZVAtMTlzR0llMTZBS1Uta0JSRFk?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWREQWo1dXpuRHY1dFhLZzFJV3ZsdEctdUk5RWswQ0VRNVNTb0lTWjVWR0Z3clBjcjlRM2JhbmFqbjc0OEQ5U3YyS2JsaTNxR0k4SGpSRmlCSndRb1A1cjVXZUd4SHE2c1Rzekc1U0wybGJQYmhlcDhhZ185WnN6TXBMUmgzaENMdEtNZFdVbHkyNE10T1FMRGZOOUxjUEZLYUd3RGxsc1U3ZGowYTNpcnpiNDhod3VDMnFrM0VLbFhCTFJaOFNGM0lCM2Q5ajd0aHc?oc=5"
    }
   ]
  },
