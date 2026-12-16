@@ -224,6 +224,18 @@
    {
     "publisher": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE9kUllSb29ZOFMxb0V1a1NyUEwzc0VyVjl5aHJGZUFJY2pmTm54LUJ6Tmt6OENUaE9MVDNsU2d4ano3anJyalJkSGhMeW9objNxblFELVpiUTh6TDJsc0lIRGdJb2NJLUY5UXJRWHQ3MUNtN000b0hWak11NlhaWmdfY3B5OHowYS1ORENRUnNvWkFZLW1OakpOQThXX2tPdG1EY1dmcjNXZw?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0pIcTN0R3h5cW1HdnFmdjA1dzIxMTVaSXJjclFkcDhLUzJyN2R4bkFsUUVoUzd4Q3luWk1rUHl0WnRRVGZmTHd1bXJUSmNCaTY3dExfNjdCeWZ3YTdtMEJwY21PTEFkX05XYktuaVhYbEFZeHFDSkY0Q3JrcG9HUnc3TVlpSUFaVTNzcjJNTlVESTdZYzRHLUF3MGtrdzZSLVVz?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWg4TWt6N2w0bEh6T1dUYVdNQWs2V0pTaHBLRVM3VkV4RUw3M24xeHJyb0JiREtIeVdRMkxSTTR0cDBESXg0bUNzRDh2ejJONGNYaG9Jd0ktOWV6TjlGQXBkNmcxOHhMVGNzcXFkNTh3SVBkbk9nb2ZzMzB6eUlDdHFROGktTEhabmhrdmNheS1lOFI1UC02RUFabUU4dw?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVHJsbDEyYVFlUW1wNzFpcTYzSklxZExvU0VMM2ZlbkhkejgxYU45ZlEzYVg2RV9jbnRPeHFOWjlDQ01Cc0Q3QWRGYl82ZDdQT1FGTU5jRU1pTUs1M2dOcEpjeEw2bGlMMjdxcDMwSVUxUjlQVWZNUVUzbXFST002TjlfWmVJZUZoeDBJMDhwVk5TTDBrNWg1SFBfb1NSUER3cWFkSUhBZGNrQ0NYQmlJb3JjZ09NWkEyaVk3WFQtUWczdlI2M3M5b01KVzJQMTBIYmQySkdseXpFTjRKZnhma0JTVUNqWDhXNU9abER1NmhIUEVk0gH6AUFVX3lxTE1tUU5rX1JjTmhST2NkeWxFd3BNQUg5WVlsT3VXNnFtcl85blY1NThJa1lVWDd4b3dkZHZrcGVmUjlYVDg1VVRYdXlSVHdXaXY5a1VaSldUVmd5RWQtOEM3MXlLb0M0R2l1V1FReTVuUlJDbnF1U0gzS2trYkRuX0VoUGZ6R0x0Z01fbjZMVnRkRF9YdHVST1dJdDRxeHRiX2oxc25IelZYa1F4LUhwUUNGM2k2UlM5TThhaXQyd0RFS3VfVzR5enV3QXBXa25SYTJLUjg2dkRvZnZGWXQ4MUo3TTlGTGNjdzA5ai1sMmZYMVhqWFRGTjNSdWc?oc=5"
    }
   ]
  },
@@ -280,6 +292,10 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjh4T0F6dWU0LXZRX05PWnZDek5sTG9HNXhzdWRDWkd5MW1JNkJiV0hQRnNESmtjLWE5dVNXdFlxOGZHaXhKckFjbGtuWmNuNE1DaGFrcjl5ZUhXdVNvOUJfank0M09ib1JuQzgwemEySmVCSlBfam1IM1VEYTNwWmlmWm1HT0NraE5hRkN3?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbDRqR2dsdENSdlNvd0pJSXQ2THg4NE50SllNOUp1R0xsN3IzbnU0SGlIUlU2czRRZ013OXUzRU0tYk1qR3o3cjVJaEJIWlpMYm10Zk8zbzU4WTJTSDJCM2xmMEdTbHdQRXllcHRyS1BNZkxfcTFtazdWZGs5YkE2YWhkanFhZWllWXNXSHNuQjRpcUpaQWwyRXVlSkM3ajBRS1o1V0JuUWVxYUZxZWJmZE1hNDdsclRvMjFPcg?oc=5"
    }
   ]
  },
@@ -365,6 +381,33 @@
   "route": [],
   "scope": [],
   "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "758c1494ff77aa",
+  "title": "SC stays proceedings before different HCs except Delhi HC on challenge to CERC's 2024 rules",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUlV5TkFncTVwZ2U3NzRSQzU5Nkgyc280TThuTjM4Tk5xeWhXaXVtZ2lhNXJmWnJoNFYxbkJFWUhYTGtFakJxMDhwX3lXdVl0b3RKUlVoOG5HYmxlM2hSUUdaRW9IYTZEaDNUbXMxdXkxV1RSYlpBVk5ndUZFdmcwVUVXZC0zQ0g0RlUyTWl0RkNiNUhTZzBzRnYxc3A5QmZqd2xVNEVsQ1BlVjFNTVpfankySkxrc0toNDJUN0VxR0RzTkZNbVpqS252VUtNUGxIX195Tmc0V1BVaFRqMTZIdmZQT2JpXy1XUGs40gHwAUFVX3lxTE9RaEp1dkhQZlEyMGtLLVExWm1FbjJFRWhkTm95d1dtdjUzOWE2b3hIX3BfM1JTdUR5eU9tVG5yNzJ2aFAzbjJFdFVsQUh4bEtmQVBwMmVNeTFjMHpGOUlWRFgzd1kwUzJkcGtJYzNRaGFrQ0p0cTB4b1BLYm5mci0xaXNLbFRrSlpzenBoUFhKa3h5N2NxQmFXUmh1djZoT1kwanZxcERITHVsUGVZeTNnd0had2F2Vzg0Z0sxOG5XV2lMM3hncUVCSkIybHN0d3gtVkRNdGpCQTQySWxYVGxVeDhXdjVHd2Q1M2hHa2ZZXw?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-16T14:20:00Z",
+  "first_seen": "2026-12-16T17:46:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Delhi"
+  ],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -2217,7 +2260,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PW",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Z1dRTGtISUd2aGhiNVlXeVBmNm9EWi16bmlJNHNabzJDSmRic0drbzlTNy1zcjRKS3piWTJqRXY2NGdpa0pldGN6aUdfejNsV19GTmM0YW5kQWFyWEN2VkM0SW00dmdGS2tNbER5Yko?oc=5"
+   }
+  ]
  },
  {
   "id": "8b054798170847",
