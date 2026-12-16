@@ -1,5 +1,84 @@
 [
  {
+  "id": "15050af98e8a8e",
+  "title": "Modified Land BG",
+  "url": "https://ctuil.in/uploads/assets/179739603154LAND-BG_Format.pdf",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": null,
+  "first_seen": "2026-12-16T05:52:26Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "71dd36cbc58240",
+  "title": "Power Grid acquires Pune West transmission project in India",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdHJwZGw3UVItVTNaRG1XYkw0NHIwZHJZcDdFYlphRGdkMEtzR1FxaTQ5NDE4YjBkdWVKOGZldDZhSHBuVGV0Q1VjdzBGNGVsSTBKclMzYy12WDRvczd0YTMxNUJKOGdEdElLdlc3c1N3QXVNTFB0eGxxRW5pLWJES0l0cDVTNWlqY2VUbXQ4ZXEwU3c4QWY2TUFTQk5GaTJ5eHJIX2hzRk5JMUx3RWF4R1d3bkt1eVU?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "TradingView",
+  "published": "2026-12-16T05:29:00Z",
+  "first_seen": "2026-12-16T05:52:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlJhRWE5WHBRSk5Fa1JDQ1BLY21rdktqYmpnQVdYTFFBNTZteXU4dWxMczV2WFpuX1hlOGQ0OHVTbHdtS3czRUVhZXhmd1lDMm54dkZQdDR3YW54SVBrSzk4RUxmQm1RZ2VWV200dkFYRC1FWHhhYlF5Y3V4aUl0QTRjTEVoNWpCQWt1R0VnVVJGMFlFYTJxVTdzVHExSEJYdFJmZERaUHNKckNpaUNYdGFtY2ZhQQ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "4d2560ee822ffc",
+  "title": "H.G. Infra bags Bikaner V Part D transmission project in Rajasthan under TBCB",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjhXSG1Ta2pxMzMya1dFZnpuWWgzUnFWVFBMTWJUVjlzYkR0eFN0dTVNbVIyX0FURzJfaVE1UUg5ajBGZ1Z1cHByNHBSM01PWmtsc1dGNDVnMC1hWWJQb1k2Wjh3dlUxR3pTV1kyRTZsYlRrTnJEQ1ZRUGNVQ0d1cUVWVkJlSndiSXBPdHBhMWZSZE1UX284V2R2X1dkOHBUQ2JzUS0wOTlOWklueVRZOW1qOEI?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-16T05:25:05Z",
+  "first_seen": "2026-12-16T05:52:26Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/hg-infra-bags-bikaner-v-part-d-transmission-project-in-rajasthan-under-tbcb-12913530"
+   }
+  ]
+ },
+ {
   "id": "d5641927707b61",
   "title": "Siemens Energy India Share Price Target at Rs 4,496: Ventura Securities",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEs3VnVUSGVmMVdiWEp1eEU5SGc0RlN2VW5GRmlZUFBHNDgxc1FMZ2hqTFdEb2htMTNUTUt3Z1NwTkR3N0p4TnFWZVY3emRqanRzcm9ZVjRnZWxBUEVRdmpBSml4Z1RfUmNrRjRKcS1tME5vVnN4Skp0cExFWC1JX25ucGVYTDAtTGdBN0NIUzZRV1ZOOEp0ZA?oc=5",
@@ -468,6 +547,10 @@
    {
     "publisher": "Energetica India Magazine",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzRpcjB6R2J1WkpUTWp0dmJaSUF2azdNYnJ5al9UZWstbGhfdlkzSU1wNzdWeV9ZMndPb3RUMXN3cWlKMWx6Y2pDYWNUeHhaalcyb256YzZjNEkydWs2WkpGZkExQ1FxMGtaU0Jqd3piM2ZsUFYxWHpvWWg5UENwXzEzWS1Ra3lLYUdTOC05eUtyUUU?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjJzMF9xbjNka2Vqb1VTcmE4SVMyRm54LWRnYkVPaWM5ZmRWaF95QkRpTnFKcVlCcmZWSmFOcEk3Mklmblhia0d6NHdTMmpWVzNhdWJVTWNpYnd5MVhzQXNrNmF1eTRBSmVnb3Fock03MnI2T21pQnpXNzR3cS1TRTl2allSUEY2MkxxYjh3?oc=5"
    }
   ]
  },
@@ -3748,6 +3831,10 @@
    {
     "publisher": "Yahoo Finance UK",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IdzB3RXRzaS1fX3BUX1dGaGJoSG12ODhJSXN1cVBFdHBnb2dzWDB6REQ0NktJYnpvZElaM0F1TmNzakpuSGplTl9jRGgxSVYtemdvT0xpcjFVSFk?oc=5"
+   },
+   {
+    "publisher": "Upstox",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNd3EtSHdHZ2s2SkxYRVNfYzNVeFVUTjBTZ1VtR2IwZXpJTjFzVlpkUzFySDVsSWVPMWVPZXA0VjBVMU5TN3dPcWdnMnVDRG9ES0g4WTlNWDJBdXFuUjRjeGhXalYzU2NET3c?oc=5"
    }
   ]
  },
