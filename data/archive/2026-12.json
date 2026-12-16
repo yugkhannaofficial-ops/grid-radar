@@ -54,6 +54,89 @@
   "category": ""
  },
  {
+  "id": "b68aed70eb87c7",
+  "title": "Atlanta Electricals Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+  "summary": "Name of the entity awarding the orders or contracts: GUJARAT ENERGY TRANSMISSION CORPORATION LIMITED; Leior cinor registration number of the counterparty: U40100GJ1999SGC036018; Name of the country in which counterparty is exists: INDIA; Amount of the orders or contracts: 3050826576.27; Significant terms and conditions of orders or contracts is awarded: The LOI involves the supply of 127 Nos. of 6",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T16:51:48Z",
+  "first_seen": "2026-12-16T16:53:38Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": 305.08,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_25360_WebXMLFile_20261216_222147841.xml",
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "GUJARAT ENERGY TRANSMISSION CORPORATION LIMITED"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "U40100GJ1999SGC036018"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "INDIA"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "3050826576.27"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "The LOI involves the supply of 127 Nos. of 66 kV Class Power Transformers, aggregating to 2,100 MVA, comprising Mineral Oil and Natural Ester Oil-based transformers, along with associated accessories, as per the technical specifications and other terms mentioned in the Letter of Intent."
+   ],
+   [
+    "Nature of orders or contracts",
+    "Manufacturing and supply of 66 kV Class Power Transformers"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Rs. 305.08 Crore (Net of GST)"
+   ]
+  ]
+ },
+ {
+  "id": "063b9771942f68",
+  "title": "Atlanta Electricals Limited – a Press Release on receipt of order .",
+  "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_16122026221052_Press_Release_final.pdf",
+  "summary": "a Press Release on receipt of order .",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T16:41:05Z",
+  "first_seen": "2026-12-16T16:53:38Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "afc000e479ffde",
   "title": "Terra Clean Tenders InSTS-Connected Wind Energy Project in Gujarat",
   "url": "https://www.mercomindia.com/terra-clean-tenders-insts-connected-wind-energy-project-in-gujarat",
@@ -74,6 +157,97 @@
   "states": [
    "Gujarat"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "37c7bdc28f1b49",
+  "title": "Atlanta Electricals Limited – Bagging/Receiving of orders/contracts",
+  "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_16122026220817_Order_Intimation.pdf",
+  "summary": "Bagging/Receiving of orders/contracts",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T16:38:40Z",
+  "first_seen": "2026-12-16T16:53:38Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4a4b82191c61e0",
+  "title": "Atlanta Electricals Receives Rs 305.08 Crore GETCO Transformer LOI",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdzNVVm0yNnl0WnVDNVlIUkpyUzRwdGxFUWNwVHRGTmdPVzRyNXRldG5iLW01aUZ4YmFfUVhYbnRYY2RWcFpCWVpnX0owRjlkYkFGaTdFMlVaSTBHNGtkOE9aQnVkVVd2alVCcVJDSUZibUlZRDVpdnBobHVGVFBuRGxjdFUzYjFGdFZidHVnb3dOUQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-16T16:32:26Z",
+  "first_seen": "2026-12-16T16:53:38Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 305.08,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nSzFFb0NqcTZYZlJGbGFsbE41enNiSjBFMDE3VTh0VUppLTdGVXhXdWJXaFJVbERvdERB?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE9kUllSb29ZOFMxb0V1a1NyUEwzc0VyVjl5aHJGZUFJY2pmTm54LUJ6Tmt6OENUaE9MVDNsU2d4ano3anJyalJkSGhMeW9objNxblFELVpiUTh6TDJsc0lIRGdJb2NJLUY5UXJRWHQ3MUNtN000b0hWak11NlhaWmdfY3B5OHowYS1ORENRUnNvWkFZLW1OakpOQThXX2tPdG1EY1dmcjNXZw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "dcb6b49e4a8a3d",
+  "title": "JSW Energy Limited – Effective Date of the Scheme of Arrangement between GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and their respective shareholders under",
+  "url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_16122026214735_SEintimationeffectivedate.pdf",
+  "summary": "Effective Date of the Scheme of Arrangement between GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and their respective shareholders under Sections 230 to 232 and other applicable provisions of the Companies Act, 2013 ( Scheme )",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T16:17:53Z",
+  "first_seen": "2026-12-16T16:53:38Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
