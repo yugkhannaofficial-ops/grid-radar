@@ -236,6 +236,14 @@
    {
     "publisher": "CNBC TV18",
     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVHJsbDEyYVFlUW1wNzFpcTYzSklxZExvU0VMM2ZlbkhkejgxYU45ZlEzYVg2RV9jbnRPeHFOWjlDQ01Cc0Q3QWRGYl82ZDdQT1FGTU5jRU1pTUs1M2dOcEpjeEw2bGlMMjdxcDMwSVUxUjlQVWZNUVUzbXFST002TjlfWmVJZUZoeDBJMDhwVk5TTDBrNWg1SFBfb1NSUER3cWFkSUhBZGNrQ0NYQmlJb3JjZ09NWkEyaVk3WFQtUWczdlI2M3M5b01KVzJQMTBIYmQySkdseXpFTjRKZnhma0JTVUNqWDhXNU9abER1NmhIUEVk0gH6AUFVX3lxTE1tUU5rX1JjTmhST2NkeWxFd3BNQUg5WVlsT3VXNnFtcl85blY1NThJa1lVWDd4b3dkZHZrcGVmUjlYVDg1VVRYdXlSVHdXaXY5a1VaSldUVmd5RWQtOEM3MXlLb0M0R2l1V1FReTVuUlJDbnF1U0gzS2trYkRuX0VoUGZ6R0x0Z01fbjZMVnRkRF9YdHVST1dJdDRxeHRiX2oxc25IelZYa1F4LUhwUUNGM2k2UlM5TThhaXQyd0RFS3VfVzR5enV3QXBXa25SYTJLUjg2dkRvZnZGWXQ4MUo3TTlGTGNjdzA5ai1sMmZYMVhqWFRGTjNSdWc?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hMjM0dUY4RXZkNmtpMDl1aVNGdkdsY0FGTU12NEZMTkE0OTl0bzY1MTJrQWhsX2ZaTTRZ?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0ZCbkRNbTVYRWk0T2pITEdKRE0tVjIzVHFwVWhwMVhmWU5Mc1B3a3d4STRtWmtNWGtXS19FVFFDZnBwMWRHN2t6c2FpTUFBZXluaTR2c1RVS3JSWFZ6ZDhHZzBKVDM0Q1A2dkVESk0tMDVWd191SDBMLWpXbG9jUWdmOGhJVGgwbHAxYVlNR2kyT0dnMHoyS09obEI4R3dWY2VOUkVlTzhfRkw1RHdFWG9jWlZQRmRwamRSXzRQWjd6bmJocDc4T1M2T2JVOXd3c053?oc=5"
    }
   ]
  },
@@ -256,6 +264,27 @@
   "segments": [
    "owner"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "513878873231db",
+  "title": "PFC arm incorporates SPV for Gadarwara-Mandsaur transmission project",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3NaVWs4NFcydWp4cjl6R2VwNFJ4NzdKT3NVdFozeDVqdWNtM1hZSVU2WEt3bjV5MlB1Y0hLT3BxZS1Mek5QYnV5Zm1FTzY1OG5aZFE2YVN0WEpYT09SRVEtRURlX2VjMW1iamQ3dFdRZUZ1ZFZIWFBrNllNbW40WGMyUFljSmo2TGdVaE1acV9GckJaRVlzdnFiNTgwd05MOHA40gGwAUFVX3lxTE1ua3FjY2l1VGI4T1Vsa0xjQVNlRXlKbFVTN1JBZmkwZTU1cGl0NHpKeHZCYXNheHVoZGdkRTJUbUQxYWVLdUZJTmktemZtZUJZeWIxWVVNS1ZuTHhUbHB2Tk9PM2pjUzYxMmltd0xiVHAxVnRoSHJjTmN3QlZMRHpKTkZ0OHVlNU94UjRyVk5ZOGtETktaRUp4QWlEMXdMbUlJaERyRm12WXE0V090dnlh?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "PSU Watch",
+  "published": "2026-12-16T15:46:23Z",
+  "first_seen": "2026-12-16T19:49:19Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
@@ -5023,6 +5052,41 @@
   "category": ""
  },
  {
+  "id": "b80dfb1819ac1e",
+  "title": "Power Grid Corporation of India Ltd. Share Price Live Today",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnhsQk8tdVNOTkt1aDFadzlSTm5Zell6Z1JCOGh0LUJIMGZvUXhrcWdScDVZUU5xcWEzRWZLVlY5UWZKQkRlNUdQM1BlNVVEUU8xX2ZKLWtCWG9NLU1QLU1lcTBEZjhUc184T3k2b01pV1VIWWxoaHF1bmc2MTlKZkRHM3pzZzhoZU43RUN3R3ZOZDlUU3c?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-11T10:29:00Z",
+  "first_seen": "2026-12-16T19:49:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMG1kVV9ocDR2Q0U4TXRCd1d1dmVYVlVuWms3WTZWV3o1UUVVSXZOVlE4ZUltUE0yWk9TbkIteUxQYUdWVXBsb09rRjB2Uks2NXBxamY0d252T2hRRkp2WXhZUDRIbFFubXRXQnNRTlNqcGlMckdxenZ5bWFNX05tRVFzSjJwY0hsRjRKZ0Z6UERfRUUtdl9TNFZLMWRrNVlJZF9yazQtcU5MaGJiVE5CSFRtTVNpRWJyTGt3YTFKZll2bG13NDZHellXUGFDMGlubFZsVXd6bmpraUU?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlJhRWE5WHBRSk5Fa1JDQ1BLY21rdktqYmpnQVdYTFFBNTZteXU4dWxMczV2WFpuX1hlOGQ0OHVTbHdtS3czRUVhZXhmd1lDMm54dkZQdDR3YW54SVBrSzk4RUxmQm1RZ2VWV200dkFYRC1FWHhhYlF5Y3V4aUl0QTRjTEVoNWpCQWt1R0VnVVJGMFlFYTJxVTdzVHExSEJYdFJmZERaUHNKckNpaUNYdGFtY2ZhQQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "ba645b26515c94",
   "title": "Bharat Heavy Electricals Limited – Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
   "url": "https://nsearchives.nseindia.in/corporate/BHEL_11122026154225_jindal11122026.pdf",
@@ -7048,6 +7112,31 @@
   "states": [],
   "kv": [],
   "value_cr": 73.18,
+  "category": ""
+ },
+ {
+  "id": "6ee59bd2daa3b6",
+  "title": "Power Grid Corporation of India (NSEI:POWERGRID) Stock Forecast & Analyst Predictions",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTDNHOVFOeFI5REk3VEh4dENiVmZQTVAzYjRWd3Uwd3ZUWkd2MTVYNnZPUERwWEphYWJXYlBUaXBCZTFRRVZJbkFmRjFaSmdmeEdZSzE0bVk2Y0ZzLW1QUWNoNkhuSGRIU1Z4cW1ZbjQwNzFEVEdnaWozU2NGUkFQRXhSVm5YelBoNnNCcDlFTXQ5T243VTZZVFdNejZLUi1iT0ZV?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-10T08:00:00Z",
+  "first_seen": "2026-12-16T19:49:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
