@@ -172,6 +172,33 @@
   "states": [],
   "kv": [],
   "value_cr": 2711.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajhpQkl6N0ZkUmo5M0g3NHlyNWJhQlRCVG5iaDFlSUZmQnMxbXdnM1QzZkpEZ3R5eENsZUlGaHZkYmRoVHZ5aGl2amQyQk05TERsbGF0Q3pxMTRlend2VGpJMzNpX2tabWtSaGdyM3Y3QnNkQVA2eWl2MTkzd0xUV2NBcG5nUWdhZ2EzOXpadjNrWVZyM1h3WUt3OXdndnlyWGc?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "a316a188d4c663",
+  "title": "Power Finance Corporation establishes new subsidiary for transmission project",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlJqWnE4X2Eyc2NTYjRJNTRpQ0VtOHI4VVBxRmtlSzVNcXI4V0lqakRuYUxzYng3QzlRTWpuVmJhTVhTdW1TaXA1UW1SRkUwZFZYQ3ZzeWxnZ1AtU2hZdWxNQnFDckdpYWtxeEk0RkNETUtmOTRPVkNfbHc5MTAxZkluWE5PamhaVWVlVzhZQXI4ME1zNFk2WTNId1BLQUdDVGx5LUlKMlFUZFU2LThhbWlaejI0WFE?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Business Upturn",
+  "published": "2026-12-16T13:00:14Z",
+  "first_seen": "2026-12-16T14:59:27Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -798,6 +825,31 @@
   ],
   "segments": [
    "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "cd8481dcfbeaa3",
+  "title": "APAR Industries Brings 280 Jobs to Spartanburg County, SC",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNEF2RDNZdU9Wb2I5R0VBYUN4RnRVX1d6N01naUprbl9lSm5MSHViX0d0ZHIwREJiMHlwaktfck1PaGZBYm01QmVjX3Npb2p3b3JMRWZZLUFoN3BpemFBVHIydW1pV3BBVl9pN3FEdWFtVlltWmdIR08weXF6LVRLU1hWeGUzUjJ1ZGRGVVNkOU9nTjFMbk9Xc3JieXU4S0ROcFE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Hoodline",
+  "published": "2026-12-15T18:46:21Z",
+  "first_seen": "2026-12-16T14:59:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
   ],
   "topics": [],
   "route": [],
