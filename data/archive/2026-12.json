@@ -79,6 +79,123 @@
   "category": ""
  },
  {
+  "id": "37e286795bd83f",
+  "title": "Apar Industries subsidiary acquires 50% stake in Lessius NV for EUR 60 Mn",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWm9CWE1yby1OY3ZuSnQzRWdWdmhKeHRRZWY1a0NoekdSS3VScTJNVTY4bTk3T3Z1WHBYYndoTmhlQ0ZkMEhKX3FzcHdNckhLX1p6OTBfZGFQQmFGVnFzeG1CRTBTYU5wVENLQ09OSlAyQWlxWF9ZS1lFRm01UmxDdVV3cHpOZU14UTh1akNCVEZTUWtKLS10Vk1BR1huT3dGQzhUSDJOcXQyZk5BNU5tMDJPTkVCUzRL?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-16T15:15:24Z",
+  "first_seen": "2026-12-16T15:52:16Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNjh4T0F6dWU0LXZRX05PWnZDek5sTG9HNXhzdWRDWkd5MW1JNkJiV0hQRnNESmtjLWE5dVNXdFlxOGZHaXhKckFjbGtuWmNuNE1DaGFrcjl5ZUhXdVNvOUJfank0M09ib1JuQzgwemEySmVCSlBfam1IM1VEYTNwWmlmWm1HT0NraE5hRkN3?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "09371795b95746",
+  "title": "Apar Industries Limited – Acquisition (including agreement to acquire)",
+  "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_16122026203538_IntimationofAcquisition.pdf",
+  "summary": "Relationship of acquirer with the listed entity: Subsidiary; Name of the target entity: Lessius NV, Limited Liability Company (“Lessius”); Turnover of target entity: 17659000000; Profit after tax of target entity: 183600000; Net worth of target entity: 5438900000; Other financial parameter of target entity: The above financial parameters of the target entity represent its consolidated* financials ",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T15:09:19Z",
+  "first_seen": "2026-12-16T15:52:16Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2205_WebXMLFile_20261216_203918886.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Subsidiary"
+   ],
+   [
+    "Name of the target entity",
+    "Lessius NV, Limited Liability Company (“Lessius”)"
+   ],
+   [
+    "Turnover of target entity",
+    "17659000000"
+   ],
+   [
+    "Profit after tax of target entity",
+    "183600000"
+   ],
+   [
+    "Net worth of target entity",
+    "5438900000"
+   ],
+   [
+    "Other financial parameter of target entity",
+    "The above financial parameters of the target entity represent its consolidated* financials for FY2025."
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Lessius is a Belgian Holding company which holds 97.66% equity stake in Lamifil NV, a Belgian operating company which is in the business of manufacturing and supply of aluminium and copper conductors, cables, wires, specialty rods and wire-based products for electrical and mechanical applications."
+   ],
+   [
+    "Objects and impact of acquisition including but not limited to disclosure of reasons for acquisition of target entity if its business is outside the main line of business of the listed entity",
+    "The rationale for the acquisition of Lamifil is to enable combination of Lamifil’s technology & industrial expertise with APAR’s scale & product portfolio creating opportunities for both companies. APAR will strengthen and deepen its presence in Europe by leveraging Lamifil’s strong technical and R&D expertise and local presence."
+   ]
+  ]
+ },
+ {
+  "id": "1b19d853b600f7",
+  "title": "Apar Industries Limited – Acquisition",
+  "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_16122026203538_IntimationofAcquisition.pdf",
+  "summary": "Acquisition",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T15:06:05Z",
+  "first_seen": "2026-12-16T15:52:16Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3075ec321bfc88",
   "title": "Polycab India set to engage with institutional investors and analysts in upcoming meetings",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMzZqNVNPZDBmNUUwYy1HZVNNRWgzYWI3N196OUxvRGdMM1dUVE5LMkZOTjhjUkN0SHZZa0tic2Q0eUhsMUNXeV85bjlGcHYweUpXMDFHY2xKcGltdHJmdWlyQWlrejFyM3lmLWFQaVBrd2dWQlh4S3dVN1lqMmlEcnBLMlVLTEdJZk5JM0FlbFh3QnJxNUh5MDctQnRyQ0RSQTdrQkJfb0dOMUFRNDJWMzE3N1hqNndnQmVTY2hQdVhQLWJRaHc?oc=5",
@@ -857,7 +974,21 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "SCBiz",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05MG5LbXIyYkcyYVVFN1JneDVxbm93RTU0c2tlX25OLWNfUXNwTlZPbjhRWVhLOG9FdjlrVE05bkVNdGVibEsxcTRiVnR0cm56czZ6cXhoNTlEOWphaERWVnZEZ19VVUVsYzlwdVFVRjFZZkNKQXc?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTRMUUtLdTNSS2RFV2ZFQ0lzOFp1Zm9sWndnWG4xeUo0SXZVTlJlcTZ2c1kxLWhRTkoyYkIwU1MtQUhwNHQxTzRUQUNxalBrdkhlSkVMU2x4cmNQeDA5dExHTGRRbjhsNnJ0c2pRWkhCR1p6eDJGek1SbVdaZXV2TzRuZ053aHVaSnRGZjl1ZGRCbWtGYjAyX04zX2g0Y0lCSjRnd2Z3?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWdoQUV4X2ZnZV8wZ3BhUVBNczNkTGpicUtkNkx5SkhiOWlqUnc5MmpEazlaRUQzUkUxNDVialZNYjRZT0lnb21VUnU5bjhodjFzeU0zUFNxbEVZb3FBek9OZ0pZRzNjVnJBM09faHV4UTU5aEVDNGwxODVrcjVNMHEtZWRTVHNXOHBrSTJlQk9nZW91QWN1d0M5ZVkzeDdaRG1qaE5falRKYW5MY0VJZXRhdHM3aHBXLVJxSDJDMDBQTDNlOWc?oc=5"
+   }
+  ]
  },
  {
   "id": "f92144a1bfcf51",
@@ -1045,6 +1176,10 @@
    {
     "publisher": "Udaipur Kiran",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVVxTGZObklqcDdIRDRzSTdXSXRKQU9fOXQyc2wwaERuRlRvbkJhWHlaNHFJaF9ybGpiQjBoblYzdlBXaHBRWlJWMG4zNlZQOHFlTmgtRXZoVzB6ZFhLTXRLQU9iYVdaUUhmcUxzTmk2c0pGY2hVUWJNX3dwRzFlQ2g2ZzhVb2xZd0ZYeDRhTl8yRHBZb3Z4NEtpSmV3c3Z6S1YzZ0pIN1RkZkxw?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMG1kVV9ocDR2Q0U4TXRCd1d1dmVYVlVuWms3WTZWV3o1UUVVSXZOVlE4ZUltUE0yWk9TbkIteUxQYUdWVXBsb09rRjB2Uks2NXBxamY0d252T2hRRkp2WXhZUDRIbFFubXRXQnNRTlNqcGlMckdxenZ5bWFNX05tRVFzSjJwY0hsRjRKZ0Z6UERfRUUtdl9TNFZLMWRrNVlJZF9yazQtcU5MaGJiVE5CSFRtTVNpRWJyTGt3YTFKZll2bG13NDZHellXUGFDMGlubFZsVXd6bmpraUU?oc=5"
    }
   ]
  },
@@ -6500,6 +6635,10 @@
    {
     "publisher": "megaproject.com",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeURMaGdUWGNwS2lwZmU3dkNoM2xlanJPNjlURHZOT1kxdUZRSVhrS3hJbUFrNnJDNzlYa3dsYUZPa1RONl9LSlBzempPVm5RT3BJdHJaY2ZrbjhQN3QzNU1PODJ6NVRvbTJPNU1oenQyZE40TWVXcjBaTUlTTFl4NEFrMG0zYlVZMXdWNjlvYWxjOFVsRl9Pb2JXSzBmYmxSX3N0NnpVTWl3V2xGN0JSUzNCUlRYVWtk?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEFYem9tOFJIQkpVWDRGdkI4TTAwd0NwaXVleG52RGFfY1NYMHJuYWR6YjhVVVE5dWR4emFEUlhidFZZZGs2QmZHSmI5czQwdXNoZy1xOHNxUTlaSHJJUW05eHFwdGJjMnBaVTJUcy1PX3RsOU9OcE12d2EyX2xuWmxwdXl3WGNJRHVfRl8zQldsTzAyUU9KcVZLMGFCcndrTk9WOWhVbW9NYzNmOHfSAbMBQVVfeXFMUEhxb21vM3ZTa2VTTVcwbDUyT2pHNDAtR2trT0FJRzFYSEJzTW1laGNrSHduNE1fZ0dmZzNLZUFORG8yRTE2OFVhZVBvcDZWRGtlVHctcFNkczFPczdEYnU4XzVSRlZBWDJiZ3hCRnFGeEc2LXNGODZ0UjhrX0owUVY4dHVJREt2SkxqbTlsdEMyVHRUTGJEb0hOamxUWGJ1bC1DbnFidVFXUDAzeVNzWUtTa1k?oc=5"
    }
   ]
  },
@@ -12389,6 +12528,10 @@
    {
     "publisher": "Simply Wall St",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU09HZms1Qm9NaWsxaTVvQWFNSTVHaWp6QXBwQm53MkhYczZ2NXJHNmtvaS0ycU44SDdSNGhPaU9iTlNZNVBIc1NkcnRTOFlNNDA5Rm5nZ1pDMTFqU2xNNWdYcTlQNE5vOFZKQmJzcTFIeWJaWl84OHMwek95elVhNnZ4MkZGRjJFVVNmeEI2bUhOVkFjUzJhYXRKUkFYM05rSzlvRjIzS0FpSzBSb0NoTGRtdWJpdnF4SlBMdXdqODFnS3JzSFBvQUtvMUVOenRKTG42dVFNS3JCWFN1dkVMeGo5R01HQkpOWVHSAe8BQVVfeXFMT0pnenFGRmMtM09KVUIwV1BCWWllcGtOcUkxNjAxQWhsNWVkcTFONFdtcHlWRFBZcGNzN0tDajdXQlRrZHo3RHRMVlVHaWtGZWN1YW5IRHFVVWRhX0VHRGp5SWp3aUZkTGRuT2Z6VWg1Tk43ZWNRZzVTTkJULWRHTzJoano1MExKTy1Ma0k3S1R4ZTBwaXlYazFTVVpBS0ctYmFKaE1YOGNlRE4xQWs3MU54Y2Z4TWNzZVVEZ1FFaGo3b1pLS0djdWVNVVBPOHdNZ3pMR3JOZ29mRUZlczdDZTF3WDJHb0hKZUpIczZGRnc?oc=5"
+   },
+   {
+    "publisher": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXFYbkt1Z1I0SGwwY2oxTlB1Y1ZsUXo2MVhheFJvR2ZLSndEOGZmV0dPQ1Vvb3FHSzNkVUwxX293cXM0elVrblVNOEJ2VWVVdVZSY3NWanVtNThza1BWVng2QVJJSUFSOXE0Q0RET3NubnhJdUUtWV9PUHBtaEpaQ05MYmNYamd5VVFCdXF3SGJmVHR2U2tTc1NZNF9ZTzlzelE?oc=5"
    }
   ]
  },
