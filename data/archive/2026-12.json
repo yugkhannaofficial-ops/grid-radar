@@ -1,5 +1,114 @@
 [
  {
+  "id": "2eb980c8abb5c0",
+  "title": "Karnataka DISCOM Floats Tender for Distributed Solar Projects",
+  "url": "https://www.mercomindia.com/karnataka-discom-floats-tender-for-distributed-solar-projects",
+  "summary": "Gulbarga Electricity Supply Company (GESCOM) has invited bids to develop grid-connected distributed solar power projects to solarize agricultural feeders in Karnataka under the Mukhya Mantri Soura Krishi Yojane.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-16T11:05:06Z",
+  "first_seen": "2026-12-16T07:11:33Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "35f32ef6aec905",
+  "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
+  "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_15122026212542_BSENSEReg30dt15122026.pdf",
+  "summary": "Relationship of acquirer with the listed entity: Listed Entity (self); Name of the target entity: Pune West Power Transmission Limited; Turnover of target entity: 0; Profit after tax of target entity: 0; Net worth of target entity: 100000; Industry to which the entity being acquired belongs: Power Transmission; Objects and impact of acquisition including but not limited to disclosure of reasons fo",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-16T06:29:55Z",
+  "first_seen": "2026-12-16T07:11:33Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2660_WebXMLFile_20261216_115954387.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the target entity",
+    "Pune West Power Transmission Limited"
+   ],
+   [
+    "Turnover of target entity",
+    "0"
+   ],
+   [
+    "Profit after tax of target entity",
+    "0"
+   ],
+   [
+    "Net worth of target entity",
+    "100000"
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Power Transmission"
+   ],
+   [
+    "Objects and impact of acquisition including but not limited to disclosure of reasons for acquisition of target entity if its business is outside the main line of business of the listed entity",
+    "Pune West Power Transmission Limited has been acquired by POWERGRID pursuant to POWERGRID emerging as the successful bidder under Tariff Based Competitive Bidding. Pune West Power Transmission Limited is engaged in the business as that of POWERGRID i.e. transmission of power."
+   ],
+   [
+    "Nature of consideration for acquisition event",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "id": "9ff4d6816279c2",
+  "title": "Modern Insulators Limited Approves 1-for-50 Modern Denim Merger",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZTk4QzhFVF85UFUzT3VWTWVuRFR0NzI5MzQ2OU1RWEY2ZlJTOFBmX0R0TWRTX012MEFiUHBuYlhFdS1PblQ1a3JwckFsUi1mVDdjOTAxdmgtQ1h1YnpkOXNfakJ5SndPdGtaek9fWXFPb2xLTHMtODlCVkZpQWdKb1RLR2ZVREdTTVM4MA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-16T06:09:43Z",
+  "first_seen": "2026-12-16T07:11:33Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "modern-insulators"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "15050af98e8a8e",
   "title": "Modified Land BG",
   "url": "https://ctuil.in/uploads/assets/179739603154LAND-BG_Format.pdf",
@@ -433,6 +542,10 @@
    {
     "publisher": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGdscTNaNlh6c2hCRUtPOGkxLW1uaGFaNlh6SUhGQ0pqT1FuRExqOTdnWGlfNFNHeVRkSlhNdXl6Mmo4T3paV19fOExrVWx6UnRMazRGdTJVQ1MxUW8xaWh0bWpUbnFUT0xVLUtUaTdzOWY3b3pEcEZKLUxwUER2dUFscTUyVFNFOGhyWkYwZVZ3VDV5cjVSakVncG1temoxTDB2cXNGMGRWc2NVbzVYVHFlUmlVdU5nVUJRWS1DTl84LUhpNWEyNmVMTUk0dDVqUzFiSg?oc=5"
+   },
+   {
+    "publisher": "Udaipur Kiran",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVVxTGZObklqcDdIRDRzSTdXSXRKQU9fOXQyc2wwaERuRlRvbkJhWHlaNHFJaF9ybGpiQjBoblYzdlBXaHBRWlJWMG4zNlZQOHFlTmgtRXZoVzB6ZFhLTXRLQU9iYVdaUUhmcUxzTmk2c0pGY2hVUWJNX3dwRzFlQ2g2ZzhVb2xZd0ZYeDRhTl8yRHBZb3Z4NEtpSmV3c3Z6S1YzZ0pIN1RkZkxw?oc=5"
    }
   ]
  },
@@ -551,6 +664,10 @@
    {
     "publisher": "Energetica India Magazine",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjJzMF9xbjNka2Vqb1VTcmE4SVMyRm54LWRnYkVPaWM5ZmRWaF95QkRpTnFKcVlCcmZWSmFOcEk3Mklmblhia0d6NHdTMmpWVzNhdWJVTWNpYnd5MVhzQXNrNmF1eTRBSmVnb3Fock03MnI2T21pQnpXNzR3cS1TRTl2allSUEY2MkxxYjh3?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQ2pVWk9EVzVHMHFHcFo2N1lpVVh2aUZJQ3FVcGQtYTVwUTJuYURhM2JMaEcwNDFWMjhDaVJWZTF6bUh1Rk85RFgxcU5BR2NtUWlVM241azNKZw?oc=5"
    }
   ]
  },
@@ -598,6 +715,10 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWdoQUV4X2ZnZV8wZ3BhUVBNczNkTGpicUtkNkx5SkhiOWlqUnc5MmpEazlaRUQzUkUxNDVialZNYjRZT0lnb21VUnU5bjhodjFzeU0zUFNxbEVZb3FBek9OZ0pZRzNjVnJBM09faHV4UTU5aEVDNGwxODVrcjVNMHEtZWRTVHNXOHBrSTJlQk9nZW91QWN1d0M5ZVkzeDdaRG1qaE5falRKYW5MY0VJZXRhdHM3aHBXLVJxSDJDMDBQTDNlOWc?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zOWRjV0tteGVPTF9sUS1DZ19EcDVVUzZlX0gzZHV3bDZSSHVNOUdkWl9qc0J1Qk13SFRUN1JvLVYwcGRxcGIyVEFBZ1NkSXktc0Q5NVREMlpiUkNvRU96Wg?oc=5"
    }
   ]
  },
@@ -3119,7 +3240,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zU0MzRWZhZnl6enYtYTlQdVNSd2dqZmxDVXFydXpzOG9kRktyQlBiVXZndmwzYjFZUEZwLW1XU09CY0RxQWwwVzJIWmkyblI4RkdiTXFCSDctT1FJbUdrZmZZVVJRM250ME9NLTU2RnNwYkxGWktEejZn?oc=5"
+   }
+  ]
  },
  {
   "id": "61b229a842590f",
