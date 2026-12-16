@@ -1,5 +1,38 @@
 [
  {
+  "id": "2e50d115aec8ae",
+  "title": "WBSETCL tender: Construction of G+2 administrative building and allied works at Bankura 132 KV Sub-station Colony premises under Bankura Area Office, WBSETCL",
+  "url": "https://www.wbsetcl.in/uploads/tenders/CE(O&M)–IIBANKURACIVIL 2026-27_24.pdf",
+  "summary": "West Bengal State Electricity Transmission Co. CE/(O&M)–II/BANKURA/CIVIL/ 2026-27/24  ",
+  "source": "wbsetcl",
+  "publisher": "WBSETCL",
+  "published": "2026-12-18T06:30:00Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [
+   "wbsetcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "West Bengal"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "3638e9c0010999",
   "title": "Karnataka Tenders Rooftop Solar Projects Across 52 Warehouses",
   "url": "https://www.mercomindia.com/karnataka-tenders-rooftop-solar-projects-across-52-warehouses",
@@ -122,7 +155,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Jagran Josh",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWVl6aG9mM1dzcXpjTkRrcXRQcl9oek10WGk3SUlmamtvQU9BeEc1ampRYmVOTGNtdTNzSGJfdzYzejVnajRjX3F3UkgyTzVhcTFocXpFbVBDT2hwSVpVYjI3VGtfSjlDU1RaTlIyb0U2NjdhSGpNXzhyY0I5NFNiUV8tUEJQLTZzdFJkTlVxbUZ6LU16V3dnQTVUNzMxTmNPenEtY0ZnNXBCYWhiOUtJamlUWFp5WndKbHhGcUFKTUc2N2lyQU5fR1ExX0tycFJORXFR0gHaAUFVX3lxTE9Ba3M2N0hTSGpIM3FxXzkwSkMtTXpHVGJuY1ljYWpGNDRQWW11eFFiQU9XOUlBTk56c3hZcUVubEVVcEJQMHZCWGVJN05waGh5N18wV01MaHo4Snd5VldfQTEyaGdRSTcxbHQxVXFaYmo0NHhVUlhJMmxsMFZRUVBLNkVudnNMeEtRVngyQk9GVEpmaTJtRjNfMHEycVpvcHljRzYyMldMemVrclU4UXFUSnJncDJhbEpuYnJHYVlZNFY0Z01pSTV4Z2c2ajdDMUk0eVBxRzZPRTZB?oc=5"
+   }
+  ]
  },
  {
   "id": "35f32ef6aec905",
@@ -286,6 +325,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/hg-infra-bags-bikaner-v-part-d-transmission-project-in-rajasthan-under-tbcb-12913530"
+   },
+   {
+    "publisher": "Indian Infrastructure Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFlTNklzeUJQdWlwWkxuUDEyUjhPN19ISmhjVV94RjNfTlprcUZ2dDRfSlZkdVc3N21tQWlIN2hDMGUxSDZ6enREeHRvSi15WnBLQmZEMFJ6Rlg5MXFqRnRGS0VhUkVNTVFhbGRGNURaRHF2Snp5NWxYRWlUZkdsWkZPbXFuQ0N2c0tEeENocG5DQi10cE9tR1ZQWllRWWdaMWtQTndfSThNb3JObVBwbnd6Z2FzMFRBTDJOWnRHWQ?oc=5"
    }
   ]
  },
@@ -833,6 +876,10 @@
    {
     "publisher": "Dailyhunt",
     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOC12ZkhNZ2ZSb2cyaklUbzAzX3hqT29iVUJ5cV83b1FCcTE1Z3BLbGUwNEhuNnVMS1loNF9BU054WTRvUmJtR2FVdTUyVzNpdVhvaWl5cXcybFVOQjRDMHNRUnprZVk3dGUwZHZGY1dITDV5VlV6RHdRWUVUYm8zUFFRd205T2ZyWUlFMXpuNkZQOUE1Yy05d0RWMmNTNjRtSmpldVIxajF0TDAxOUVvdlc5NE9PSFdQb216TjdjRHhuR2JITHR4X0w1amZsWDR0YUQwVGo1VUM4Zkd1cHBMMDlaRFpuN2J5cURXc3FDeDdENTdfZkNtdFYyWXBEbXFNN09jVExnWllJSGVmeW1QU05aTmpMbWxnelNDSUtR?oc=5"
+   },
+   {
+    "publisher": "Upstox",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdVhRY3Z6Z2VhcVhLNjViQ2tEZ0tQRkRmYXVtQkxnc19PS0VEWFhpZHRyNUd1U1lxeHdibl9oaWFsbHg5LWJJVGY1VnNsbHVrbDJVSmVlS0VBTXJhc2FaM21VN1k5TWZmVEVXR0tYUUNmczZEYklNd1o2VUo2a3FWM3pfVUJqaHhfMDU1SzRhUlM3VWp6UFpTSU1fRTZieWFRdWNpVS0xVUNFeVVpR2pib3czWHBiWGhUTEVObXlwekdkTThpRG1FZmJiam5ud182bVNnNl9uMHlMb0plU3E0VWlzQnh1bktnQnFHSXlYZ29mMl9FbVd0T2NJbjVKaTl2?oc=5"
    }
   ]
  },
@@ -1880,6 +1927,70 @@
   "category": ""
  },
  {
+  "id": "6ec7e8c423d22b",
+  "title": "POWERGRID awards 110kV AIS (New) Substation Package SS 154 (including Transformers) to Salasar Techno Engineering Limited (SALASAR)",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=56e888f5-b078-4fa3-aad7-1c9f98415c7c",
+  "summary": "110kV AIS (New) Substation Package SS 154 (including Transformers) for Establishment of 11022kV Substation at Thirubuvanai in Puducherry, Shifting and erection, testing and commissioning of released transformers from Thirubuvanai Substation to Thethampakkam and Kalapet substations, Augmentation works at 110 22kV Substation Villianur Substation, Establishment of 110 22kV Substation at Thavalakuppam in Puducherry, 5 x 25 MVA, 110 22kV Outdoor Power Transformers. Bids: 5. Qualified: M/s. Ashtech Industries Private Limited (ASHTECH) M/s. EPC Infracon Private Limited (EPC INFRACON) M/s. Lumino Indu",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-12-14T18:30:00Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "salasar"
+  ],
+  "segments": [
+   "owner",
+   "tower"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
+  "id": "3e2ea7a49fcbc7",
+  "title": "POWERGRID awards Transmission Line TL01 to Associated Power Structures Pvt. Limited (APSPL)",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=8125a9cb-0d55-41bb-bd68-dd206121ccb9",
+  "summary": "Transmission Line Package TL01 for A Construction of lines 1 Singrauli-III Vindhyachal PS 400kV SC Quad Line on D/C  Multi Circuit Towers and 2 Shifting and termination of existing Vindhyachal V to Vindhyachal IV 400kV DC Twin line at Singrauli III under Singrauli StageIII project and for B Construction of 765KV SC interconnection Transmission Line from GT Generator Transformer Gantry to the existing NTPC 765KV Sipat Generation Switchyard under consultancy se Bids: 5. Qualified: M/s. Associated Power Structures Pvt. Limited (AP M/s. R. S. Infraprojects Pvt Limited (RS INFRA) M/s. Shyama Power ",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-12-14T18:30:00Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Line",
+   "Tower"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
   "id": "211376fe871910",
   "title": "Cabinet approves Rs.14,500 crore Viability Gap Funding Scheme for development of 92 GWh Grid-Scale Energy Storage Systems",
   "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQTWlDUzVRX0dIeXM0dE9ZNzZEZW0tbWJGMEpqM0lZbnhkeEpTb0dMOGc0MGJubThkNHdfSjVJSkxwYk1acGVPcy1hOEJ1VW1tdktsRG5lbTFVZ0dCS0ZmcGQ5Z3RKdGt0MElpejFkN2dWazZRWHdTU1lDTFp1MnBqeGwyMUhYaG9IWEtZS2daWmw5NnRiOFZJVXU3SERZX3F0QzlVcVhoSkJ5NTFGYk50UVBZemVBcnAzek4tVEtGcmpULUIzRUJUWlZlR2hCd1p6Qy0yWDRwRjVoVHdfWXc3ekdzUGVPTXJfRVoycUpnS2gxejFNWktWekcxSi1LUHRodWhaQS1PTnRFLXU5eGVlRHVsUldBS3NodHdYTEhucXZyUVo1Wm5lTThoTko3VjZVRFk2ZWViVWdZLUUxVzMtNnFZZ0xyTUFzckNoa1NLbHlwM1ozZ3RkckZEdTNRTmYwR2dYZ3N1QW9QSXhyVkdjLUhmeDRrZzcwcG5MdTB3?oc=5",
@@ -2130,6 +2241,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "134e265b298bf1",
+  "title": "India’s BHEL Wins Equipment Order For Dangote’s Ethiopian Fertiliser Project",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rbHI0c1BNaFh2Nzk3Y1Jta19oUE54ZDFERlRaMnA3S241TEE0RkN4aWZaYmNUNWVLd1RETTdZWHh4S2luWlFHY2dweEVPdm5VZndsWg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Reporter Ethiopia",
+  "published": "2026-12-14T12:21:16Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -3564,6 +3700,53 @@
   "category": ""
  },
  {
+  "id": "50a52444b465be",
+  "title": "BHEL bags largest-ever export order for 9 gas turbine generator packages",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOamFnekRRa1hTWE41dk5RSl9jTFh0eFlqbjZkRUMzMVRvME1OeXVIQXlROFUyX3FnMTR1NDU0SFFzcTVLRURYTGE1WTRlRzRlanZ1MTRHamE2TnRLdU9aSklwaF93QW9PTksxaUo2cjVvNEhsdGYtUEZZVXRKR0VjZzRjZEstODR4WnFyNklFa2RKVWFoVS02Qmp4WWVPR3NBWHNTR2FBTXA2ckhPMTZFNFpBVUxLd9IBtgFBVV95cUxOamFnekRRa1hTWE41dk5RSl9jTFh0eFlqbjZkRUMzMVRvME1OeXVIQXlROFUyX3FnMTR1NDU0SFFzcTVLRURYTGE1WTRlRzRlanZ1MTRHamE2TnRLdU9aSklwaF93QW9PTksxaUo2cjVvNEhsdGYtUEZZVXRKR0VjZzRjZEstODR4WnFyNklFa2RKVWFoVS02Qmp4WWVPR3NBWHNTR2FBTXA2ckhPMTZFNFpBVUxLdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "PSU Watch",
+  "published": "2026-12-11T15:11:20Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTjJJTUw4U2I2Y3V5LTBIb19GeGZGVzdQRS1iSHcxcmV0MXJuY2dGYlI5X0dTSHhaNmZLcVh3WWVMOWcwQXNlOE9Vc3hDQmlFSThDNnFDNmQ2V2FHX25rZU9YX2N4ME5sazlYVk1zdGwwV2N5VW1OQWZDaFAwak9PMUFsUDduQWNRMF92dEZuNnVJQWlTUmFXMFVTbzNFLVNIbDVHRHZDVE1qSUNKY2Zpa2N3QXB6R2hVdklyNWt5ekpyeHNpN0RtS0Y0MDdWUzZ2MVZhYUR0VnRONHJ5VF9zU3BqUXZwWVZ4TXczTEZsMNIB9AFBVV95cUxOTzR6MGVwZ2JDSl85N3RwdVJYMl9OUEV5aTllNUdTeUduUnE0X0ctd0ZjOXJnMC1KZVRnREpiY1lxSk1JazVycG4tbWN5SzZURl9MczRNcUl4ZFZEem1UVi1yU3pnaDZ4QXRMUjBLNnBLS0tqQ2hqSUN3SFpHRk5EbTA3VzRRaHBiTFRWTnVMUFRoazZ6bWZRbF9HdHZfdzd4elJkMUU1T2E1UGhZdXc2V0d1WTE2WmRtcW1Rb2JsbW9KbDd6eno4MW1uQUZucFdJdnFZRU1rU0tsQkM5UXhaZG00R2ZwNWk4aWd2UWZNeEdxSjI3?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2VMNGNtSW1FUzg0NXphTTRhd0JMVmh1YWU2TTFURWhqVUx6ODFPSGNkNHJhTmthQ0hGVEx0TFEyN1JEZ2dGYTBvNnhQSkNiN3prOGUybHdEek9BSFJJMWdjZnF4QVpYcHdxOTJTNG5fOE41UnE5ek85X0ZtbFVSSnI0S2tzM2JwM1g5Q1JtRDJKVFd4azZWUHlqemJTYmFpT1BZWmw4ekVvVnRGcC1NNWZvazNnZEw0MDV4ekE4T3VVVTZNY0JHaGYxRVBMdl82ZFR3elFsaW1SSDlSN2pOT3lZc9IB6AFBVV95cUxQdTJBaVphWlVydjQ3QWEtazV2RzVXMzZYUWJmdlJYNE9IakNfZ1hvRl9JdEQ3MVpKTkRMNWxVdXMwZExsNHNyem53WXdGLXVPbmF6bDYtYzBQUUJBSkNkTEFWYVllU0RkbGY1ZVF1VjYxanY5SnFqcUVfU2lEWmRxcVo3SVMtNXZ2Vi1NaVhaTDdIOUliWXZwYWd1VnVrdS1sbnZ6SlpZYWc3c2dXa1Q2aFQxSEZCM3JfNnBCMEhuVGFPVUxrM0VraUJPNWt2YXVweUI0RFpmb0NORTh1RFE4d01MNXRtNGpG?oc=5"
+   },
+   {
+    "publisher": "theopenpress.in",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3U5UmNDUU1sZHktV0M1YzY2QkR4R05zcTVhMXQzTnRaSF9JNS12SEZsM2NfSEcxdzBNVUoxcnFheC1XaXh1Y1R6Q2FQeWtkTnF5S3pGVmE1YWVzS0tqU203c2pfVmozZkNaVmJTR1B6clJtUUF3Y25HZmdRbUt2alQwWTFpU21jdlBwQ184d1BYS1BPMlAya1ZRRmdnazdWQWdSeXBtOHdFSm8?oc=5"
+   },
+   {
+    "publisher": "Lokmat Times",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFpMcjJSZXVzamlFYi1vMVI3NEYtcmJOZm85VklUSXZSOEVfQ2ljME9uZUhfM3JVWV9LZDQzd0NXWHN2N2pvMGJNRUIxZ2VmZFlYeXRQQURBTkpLVkhSNjdRWmU4cmY0UmpQX1VDOEMwNjN3TTNNcXVkc0FqTXFBRjhsa01Ob2dibnBCMHQ3N0VMbXJJcUtCWjBBMjJRczRLZkZqYURzbENkNjRVQlRYVmhwN212UVpxRkM0MVYzTDJudDRPTHlYUnd2b0dQREZqaHfSAdIBQVVfeXFMUHhaTHIyUmV1c2ppRWItbzFSNzRGLXJiTmZvOVZJVEl2UjhFX0NpYzBPbmVIXzNyVVlfS2Q0M3dDV1hzdjdqbzBiTUVCMWdlZmRZWHl0UEFEQU5KS1ZIUjY3UVplOHJmNFJqUF9VQzhDMDYzd00zTXF1ZHNBak1xQUY4bGtNTm9nYm5wQjB0NzdFTG1ySXFLQlowQTIyUXM0S2ZGamFEc2xDZDY0VUJUWFZocDdtdlFacUZDNDFWM0wybnQ0T0x5WFJ3dm9HUERGamh3?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/bhel-secures-gas-turbine-generator-order-from-dangote-projects-12910330"
+   }
+  ]
+ },
+ {
   "id": "7e7e28e96bd3f0",
   "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
   "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=POWERGRID",
@@ -4043,6 +4226,31 @@
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQmxtSWZ5RWM4c1M3cFo1a2gyNzFSOWdmUE40RUlDV0pxcjlvbTRtVEhMX3FfRXB3N0tpZnRpZklxVGhESlJTT3YwRkZ0WDZaUE4zT25SUlhmeDNITzZldldSd2VHSjVUY0FGVWJienpVNjZSczBwai1sNDFBVS1XdVBlRnd5bVc5Y0JXNXNGLTRxREIwbnRMZ0doemZHeDdqcE9OdnRYVWM5SUJjdUtaUDIwNmlVQ1hGdXFNNmM1MTNhOTF4N2pxVXNxT2dJQ21KUjV0SHFJRmHSAdgBQVVfeXFMTUJsbUlmeUVjOHNTN3BaNWtoMjcxUjlnZlBONEVJQ1dKcXI5b200bVRITF9xX0VwdzdLaWZ0aWZJcVRoREpSU092MEZGdFg2WlBOM09uUlJYZngzSE82ZXZXUndlR0o1VGNBRlViYnp6VTY2UnMwcGotbDQxQVUtV3VQZUZ3eW1XOWNCVzVzRi00cURCMG50TGdHaHpmR3g3anBPTnZ0WFVjOUlCY3VLWlAyMDZpVUNYRnVxTTZjNTEzYTkxeDdqcVVzcU9nSUNtSlI1dEhxSUZh?oc=5"
    }
   ]
+ },
+ {
+  "id": "4605b4918014b6",
+  "title": "Bharat Heavy Electricals Limited Reports JIPL Award Challenge",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWHA5VEVCSHFDem5mN0YtMjZTWF9TbElUZXhPanV4WmJsT0lLb3UtMUdLQjRjQjFfc2xuRUpVT19Rd2daNUxOWDVERzVsR2NpMnRaT0tTNDZhQVFPd1hRbjdWY1F5Nk5BdEFBYVJyM2tDeXNpZHN4LVhLYkhEOXNjeVVnWDdUc1RhWEVXdFh1MXNZMXhQRmgzMlJWNkc1WTQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-11T10:10:17Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "7519ef6560f7c8",
@@ -11143,6 +11351,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ef59b611349b56",
+  "title": "CERC Allows SECI to Encash Rs. 1.62 bn Bank Guarantee",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQLUhINnBrem51RW1RYTRpYUZhdUFpdGk3UEp5TzdyNVk1bHFmeDFPZFB4ZldqM3pUTU1vZWZTbElic2hhVUQ1S0oxVHd6U21iajhMUjlTdmdDZEp0Nzh2WUZfUU5mSnhVdHdyMHY3akdYN2xDei1qZDFySDNaTmxlM3p5ZlZENXBRN2NqY0tMcTdUQlJiekJKamtYb1lScVdIMkkxal96WUIwd09VME53Z3pxT3FtNUVLSmlJU1l0U29FN055aDNZY0J1V3g5ekFKOVUyNGdKWkNpdw?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Construction World",
+  "published": "2026-12-04T08:00:00Z",
+  "first_seen": "2026-12-16T10:02:04Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 162.0,
   "category": ""
  },
  {
