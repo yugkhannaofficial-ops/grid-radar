@@ -33,6 +33,52 @@
   "category": "Tender"
  },
  {
+  "id": "cef4369d1c656c",
+  "title": "Chennai Port Invites Bids for Rooftop Solar Project with Battery Storage",
+  "url": "https://www.mercomindia.com/chennai-port-invites-bids-rooftop-solar-project-battery-storage",
+  "summary": "Chennai Port Authority has invited bids to develop a grid-connected rooftop solar project integrated with a battery energy storage system under the renewable energy service company (RESCO) model.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-16T17:32:33Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "afc000e479ffde",
+  "title": "Terra Clean Tenders InSTS-Connected Wind Energy Project in Gujarat",
+  "url": "https://www.mercomindia.com/terra-clean-tenders-insts-connected-wind-energy-project-in-gujarat",
+  "summary": "Terra Clean, an Indian Oil Corporation (IOCL) subsidiary, has invited bids to develop a wind energy project connected to the intrastate transmission systems (InSTS) in Gujarat. The 100 MW project can vary by ±3% from its capacity. The tender envisages the end-to-end development of the project in Gujarat on a lump-sum turnkey basis, along with comprehensive operation and maintenance services for 10",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-16T16:39:08Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3638e9c0010999",
   "title": "Karnataka Tenders Rooftop Solar Projects Across 52 Warehouses",
   "url": "https://www.mercomindia.com/karnataka-tenders-rooftop-solar-projects-across-52-warehouses",
@@ -54,6 +100,72 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "50a980b96ad965",
+  "title": "Armenia signs contract for construction of HVDC converter station in Ayrum",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wT1AwdWxjZEtOLUJaR1hoMzVBZm4zMEFrMmE4TEltTENFWTd6LW5MNXA1R3lnNnBoaHB1cGJNanpBaFNaamlRb19zSDdCN2lMc0HSAVdBVV95cUxPSmF3SklHTkM4Q092ZzFSdktsUjB3Z1kyN3VJeWM2d1NxdExSazIxU0duOWZzSWZIZGw5SWhiUm9PTVpTNkNJWUYyRjhYVW93ZFBZazUyV1k?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Armenpress",
+  "published": "2026-12-16T12:48:00Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7cb58da34cc07d",
+  "title": "APAR Industries to Set Up Transmission Conductor Manufacturing Plant in US",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHFoVUZMZlpaVThFeGRQUkdvYll3UDRBOVNYTjFEaVY1SmxuZk9mRjA2YkR0Sy05N3BxVnRZdENSeHVVMWg0V2RTdkhPY21ZRnV1SVFRaVJ3aGlrTjN6NDJsM19HQU9IZjUtSl9lV0s3RWpQUmJEWjNoUU9hNlFWODBXcTZkaWhCZTh1QTlQNk5xaC02OExxRXlZZ3BkZE5wMDhXWQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-16T12:42:25Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zOWRjV0tteGVPTF9sUS1DZ19EcDVVUzZlX0gzZHV3bDZSSHVNOUdkWl9qc0J1Qk13SFRUN1JvLVYwcGRxcGIyVEFBZ1NkSXktc0Q5NVREMlpiUkNvRU96Wg?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWdoQUV4X2ZnZV8wZ3BhUVBNczNkTGpicUtkNkx5SkhiOWlqUnc5MmpEazlaRUQzUkUxNDVialZNYjRZT0lnb21VUnU5bjhodjFzeU0zUFNxbEVZb3FBek9OZ0pZRzNjVnJBM09faHV4UTU5aEVDNGwxODVrcjVNMHEtZWRTVHNXOHBrSTJlQk9nZW91QWN1d0M5ZVkzeDdaRG1qaE5falRKYW5MY0VJZXRhdHM3aHBXLVJxSDJDMDBQTDNlOWc?oc=5"
+   },
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/apar-industries-to-set-up-transmission-conductor-manufacturing-plant-in-us"
+   }
+  ]
  },
  {
   "id": "462c1f1b4f277d",
@@ -103,7 +215,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "2eb980c8abb5c0",
@@ -220,6 +333,31 @@
   ]
  },
  {
+  "id": "9d1006851a4eef",
+  "title": "BEL, Siemens, HAL, BHEL, Hitachi, Solar Industries, Cummins: Fresh targets for CG & defence stocks",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQTBEODZadm9HbXRiaWlRMTlXRlE0SjVVUWlhY251cHAxYm5tb0s2VGNGUXVDUm1UcFMtalFHcVhrekdVbDFkUWNiSVhoV20wQ2NxVTk1YV9vaEhucldiTlJqS1FNbklwQlJmSjdyWlZXQ3NFWmo5dmVxU3o0VTUycDNuSC1EU3JoUkZMYXN4cjhQMXdraHdoLWlTdF81WVJ2LWFMWXkxbnBBSlQ1Q01tNTQ3Q05xSmpIMTV1eUROOC04cFRiN25qcnpnWEl3M0hzTEFiLXB4bzdSeVllRWRQSFhVOFVHei0yOGZmQ2xmbGk3RUhhMjVmUUJn0gH_AUFVX3lxTE9XRnVfSEh3cU5ZNmZfRFJGWXFYZjM2bkhhXy01cXdQeDg3Wk83QWZmXzBqQlVNbmJuT0JyQ0cwX2h4c1k1YUhMSVc0QkRpNW1nU0hKTzZnYlloelhGWjVJYjNsdlRaQlh6TkVwM29IQi14VUZUZVlIelAwVU4tcmN4MTdIQzM2VDNpMk9iUzR3WjhvVTFxSFVEVF9Ec0dRXy0tLWY3YTRBZjJxZEY2dXZwYW9udjNJaFdBUThHOTQxajNWWm8yYTFMeWhvOU5vQzlPWjBPenh5c3JPNERVZXV2SFZQckFPSmNJX2cxNE9RR0ZTMUc0VHFfME5HUDhpdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Today",
+  "published": "2026-12-16T06:58:35Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "35f32ef6aec905",
   "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
   "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_15122026212542_BSENSEReg30dt15122026.pdf",
@@ -303,7 +441,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzFYejNqeDhEM0JDc3NSR2FHaTNQZ1BoY21DajdMdEpTR0FzdWk1Y0JPOXY5OGpjNkhKOHcxWkFkVEpITEphVTI0UHd6Tk1ITGhGZGZUWHVQbk13N2JMZDdYWTdfcFdCNXdrT0xIXzQ1aVVNS2NiSUpHbXUwMDhwcFVpY0lMWlFNNmI4LWltSUh1ZUNFLVlMMTJjN19randSV3NHd1NzV21KNTFPTk9yM2NURy1GbGdnX2pB?oc=5"
+   }
+  ]
  },
  {
   "id": "15050af98e8a8e",
@@ -10361,6 +10505,27 @@
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QWHNISmVTU3lIQ2dfZzB5ekJHZllfZDJmNEVISmFTTUx3X2JERkFxSlBlZGxqOFZubTVIUXRqN1NQNkJQdk9xQV9ObU5qT0JXblZ2SUIzRjVISGljOEhfQnlLdzF5S01JSjdxYi1lWTdBYndf?oc=5"
    }
   ]
+ },
+ {
+  "id": "43cf82db086494",
+  "title": "December 2026 - Your Gateway to Power Transmission & Distribution",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYNjRuYllfT1c1Q3g5YUtILWx0U0lZUVVMYm4xVFBRak5nT0NaVU5fakprODBWUmRLaEE0Q3FreTBTWUZlSlBoNDM4X0R0SW9JQ05TUExCS1Q0cGZo?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "T&D India",
+  "published": "2026-12-07T08:00:00Z",
+  "first_seen": "2026-12-16T13:08:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "6c2bc33cc31b14",
