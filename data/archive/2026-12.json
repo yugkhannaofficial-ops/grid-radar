@@ -184,7 +184,7 @@
   "published": "2026-12-17T06:10:35Z",
   "first_seen": "2026-12-17T07:13:21Z",
   "dated_by": "source",
-  "tab": "news",
+  "tab": "awards",
   "companies": [
    "getco"
   ],
@@ -199,7 +199,21 @@
   "states": [],
   "kv": [],
   "value_cr": 229.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGhXWkxpQ1F6LXJ6WjBpVHc3VDMzUlUwbmIySjlyMTluMUpwTGlIc0M1VkE1aWZKS0kzTGFJOWtzTTVoaTZfUWJoUGpmc29nUTY3QW5YYk4yalBNUTJqcXRpTmVjMlFCV0IyanB6OHV2UFlhVDJ5Sm1ZZWFQeVlyazNLLUpFOWVveW45dVhKdW02SUhzWTItVHJrODBxRHc?oc=5"
+   },
+   {
+    "publisher": "HDFC Sky",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QLXA4ekFHWGFDMmJORUxocVBzMmpGM0phZXdtVXQ4bHlWN29ab1AxalVzV1FrZDZ0Ny1EVHU2Y1doQm1nN1huRWJIR0NCVDU2NGx1czd4OVNfbDdxTGxxMlUzWFFQWUl6d3NTdGZMZ1NWRU96ODdVYQ?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnZaWkktV0RDd1JZaVhuSVJzaVo2U3NoZWgtVjh0eTBfR0tZQ0o0UTl1c181VWlCcGl5OGFsdXl0R0FlNlM1UTlaOVpTRllIdFJldmdDaC1rc1VOYl94UkY5d1BIZkN0TlNoTS1VY1ZnUVUxUlg5bnV1cktrVmVmTGt6dGo1Rzk5enlPV2swVUQxNmhvMWVaWWtWZ29VRnMtT3NINUxaQmZULWlqSk1qQmh3?oc=5"
+   }
+  ]
  },
  {
   "id": "655c269813dd49",
@@ -7812,7 +7826,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNV9renRSRkFLaWZ2Y0FTaS1Eckdnbzh2WnlKb3Rzc0ZwSmJEYVpmWDNNUUVOUDEwX3lxS3VpN3d3S0NJTkpGTU41eDU3S3dfMXRmY1lzcnBoX1JXM0c1T3dmbFNDVmRSWlVQVDBmek50dWlxLTFzTExrODF4U2xtczdmWi0wWEE4cFRYd2dkTks2YlBPRzJSNVF0Q1M0Y2RYcW1OWVVJQmpUa1hNSWp3Z2dxZVlRaWFmeXRETnAtUlA0LVVXWktrMG52ZHFKZl9IcG5HcU9fQ2d3Mm5uR3M2MFRsZU1YNVdUeDBn?oc=5"
+   }
+  ]
  },
  {
   "id": "df448561e3a4c0",
@@ -21017,6 +21037,10 @@
    {
     "publisher": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQanBRMm1PYTJ1T0RkdTN3cVJJWGRwZkhDMDYyTUpnNFZJcWhfb3NLR2kwdU5pYUVRSnBjTm1YMzFoUWpodFI0SXdadW9KTjBBTVlmMGZvYm8waDUxa09jWHp6V0ZLaGZZbHZPRGtQb3hMSndjdk5CdWd4QW9qZzNxR1VJejBIUnJJeXhwXzQ1V2dudFNTWDhHaDFaVDZoUzZlUjVjQ093djJwSmpiRloyT2RMQWg2NE9PaFhYNlZ3RDZ3azVKN3lncGRpTldRdDNkWlVsdlo5a1FKM05ONjVJYg?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUVJNlgxdmVvTU1xTFFJSm1pZFZQVEM0VjhiMDRua1VDeVcwM19OaTJ6ZVRGRHY5c3JfSDZtWGotNm9DSEpZM2pnSzh4RU1HRHdDT2twSklmbkNYandpbS0xcnBOMVJHSWQ3MnNyZC1UWTY5X0U0Zm5UUVROSHdGOHNRWUtuTXJCRllfLUdVejBFUlRhb1UyYjVxajhqSWdpazZ6eDc2ekZ6SVBaUmYweEdhLWp3aWdoeFFpMFFmYXp5VGEwenF5QTE3aVY1cmItV3VGdk0yTFZKRTR5?oc=5"
    }
   ]
  },
