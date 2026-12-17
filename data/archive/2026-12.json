@@ -762,6 +762,10 @@
    {
     "publisher": "Mercom India",
     "url": "https://www.mercomindia.com/atlanta-electricals-secures-₹3-billion-transformer-order-from-getco"
+   },
+   {
+    "publisher": "India Business Trade",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1d0a08tbGhGQnZFaVNZMGZNSy1hVDhOTmUzSTA2aXVGNi00TFBBdy0yVUQzUEY2bExrS3F2dy1IYmttQ1VvaWZ5N1FRVm9yQi1iUmlmQ1FMY2FPMmVSd0wwVVIwX3d6bnVKQzZvSUVjWFBReWhfbWlQRGw2SS1OaWtoQVBSNVVXNTFjdmxiVXlqeVY1bDl6N2xPRlBsb2MwLURJd2hVWQ?oc=5"
    }
   ]
  },
@@ -9144,6 +9148,31 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnJTa0VXd2FEblFva0R3Qnk2QmxYNUZHS3dPRk9SZjNVSXlBRDFkWUVVR1lyLTgwd1pld0h4SlN4QUlPanBSVVpZVUdBZVJ1bFVkYTZsUjVXN09YZEtsVFlueFd3YnJHSVV2TEZucm1vVzNWb096S3MzNmlIeVphWEdYMnRXY0tSRm5DQmZ3UkVnaE1pNWVfNVRncHZkNFVUOS1yb3ZkOS1qZ1VSWVJSdGFsVFRaUlY5?oc=5"
    }
   ]
+ },
+ {
+  "id": "4081cac31da158",
+  "title": "Om Power Transmission Bags Contract for 220 kV Line at NTPC's Bhuj Solar Project",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnJTa0VXd2FEblFva0R3Qnk2QmxYNUZHS3dPRk9SZjNVSXlBRDFkWUVVR1lyLTgwd1pld0h4SlN4QUlPanBSVVpZVUdBZVJ1bFVkYTZsUjVXN09YZEtsVFlueFd3YnJHSVV2TEZucm1vVzNWb096S3MzNmlIeVphWEdYMnRXY0tSRm5DQmZ3UkVnaE1pNWVfNVRncHZkNFVUOS1yb3ZkOS1qZ1VSWVJSdGFsVFRaUlY5?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-10T04:24:45Z",
+  "first_seen": "2026-12-17T23:42:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "16dc35c1924efb",
