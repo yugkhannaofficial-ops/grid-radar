@@ -168,7 +168,13 @@
   "states": [],
   "kv": [],
   "value_cr": 2135.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZjJQVzVQOENJa1hzYnFXWEpsTU5fSzR5Q1RUXzlyMXVCOThYbUNPOFVzQ3hpZlIzVTBqV1I5UDBkSTZQd2RXd1hDVDQ1ZlQxdmtEMU8yNlZYOFFyeVlTMnNaXzU1N0RUbVdXbVBWVFJqUWJpTVZITl8yM0xMWGVXQXpmQW5IUlN3WDVxaHRwcDY2Q2FUNFhSdEVGdG93OS16OW9RT0JibjVZMnEwdDRFUmU2RlFvWmJPdUpXUjhmNTJpOG9obHVycVhJcVVDWFEz?oc=5"
+   }
+  ]
  },
  {
   "id": "d1154085bcd3b8",
@@ -11839,6 +11845,10 @@
    {
     "publisher": "Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1dla2dLTElFakh6TmUzS0JPRFBOUmJxWV83c1o1OXQ1TWJza1BrTkdlUW9KOTh2SkkwakhvbUhkQWgyeW0yZXRJMTZOS1oxelBIY3B6cElUSzBZSnFCc205V2dlU19yaC1YejRsSjhMcnlJQVB2bUxSZ1g5anRnbA?oc=5"
+   },
+   {
+    "publisher": "Power Technology",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RS1RIVGE4Q1JqRkFBVmtFbkZZTlJpTVhHM3V6Y0FOSG9EZTVvejlTSTB3RmIxM3c4alFBZHR2Y3l6aEI3aU40VGkyc002WUk1VENuWGJRU2tSb3BHN0R3MXJ6dEhXS2E2VGxueDFfSlV6cl92?oc=5"
    }
   ]
  },
@@ -19283,7 +19293,13 @@
   "states": [],
   "kv": [],
   "value_cr": 1700.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhrRkJmUk93bExaRV85SXJDeFpCWFhJeWMyMkZsZ3lCZE9TNFFKdFZ0QlNEcnBrdnNCeU1wVDhTLUU5SlExYW1PQ2NDcS1Oa2pLbXVDVmU0RjVQemxGZWNkRTJkWjdYNzZKVmVZVkZlVjRpU1RLTzlBN1RSY2ZmVDdQN0FOcUwxdWNIOTZUVjRacTlzN0U4UFY2cDBSNWR2bHVFN3pXTnJITTBXSVhyYg?oc=5"
+   }
+  ]
  },
  {
   "id": "5b829b62608173",
