@@ -244,6 +244,10 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0ZCbkRNbTVYRWk0T2pITEdKRE0tVjIzVHFwVWhwMVhmWU5Mc1B3a3d4STRtWmtNWGtXS19FVFFDZnBwMWRHN2t6c2FpTUFBZXluaTR2c1RVS3JSWFZ6ZDhHZzBKVDM0Q1A2dkVESk0tMDVWd191SDBMLWpXbG9jUWdmOGhJVGgwbHAxYVlNR2kyT0dnMHoyS09obEI4R3dWY2VOUkVlTzhfRkw1RHdFWG9jWlZQRmRwamRSXzRQWjd6bmJocDc4T1M2T2JVOXd3c053?oc=5"
+   },
+   {
+    "publisher": "TipRanks",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnVhWUhTN2xaWUY4NmtoaWF3M050c0dDWTdsVHR1RTI3M1hnUWJvbXVyYjlFU2tDTGlUYkkwNDlBR2ZPcW9TRXdsVzV0dWxaT0xwNXlEN1ZtT1JNRWdrTVVRMFU2cXNPR3BROENINlpybGZ5QjU2NGw1Z3ZwZGpJVk5lcjBPQ2oyOFhMalJsa1BpVVlRaHNkUktiQUhlX2IyVGk3MmpSdUlLaHhlc0pDb0Rpdm9PcVBaa0l2WUxIRlYyQQ?oc=5"
    }
   ]
  },
@@ -379,6 +383,10 @@
    {
     "publisher": "CNBC TV18",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYXBuem1jVm1zRTF3UkJUVGs1bHQ4T20zT2FrR3h0a0FhUy1NaHlCTFZMWW52Yko5dUhvZmdyc0hoV2M2VC14SlllNUhNS2RDRmVsdGlTN091S19WX1k1bndCUllXYVY2dUZKMFNOcUVrVF9TYkUxbk1GY19YVU1veDhBeFZWSzdzOVNzTFJ5UVZVRk1sWUhnWWpqemZrY0lZQVVtR2hHa09aWVBfa0ZzekgyZENiQmZjakN0Sm00Rlkta3dSYVhfWk5POXJLbC1BNTlRY0xmWDVJRGR3cDRfeg?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0Y4bV9ZYUZ4d2Jiem9mZkk5SGFlQjJiYTVDRTkzeDBGM2c1TUdLNnpwcnVuYUJad2ZZSWZoSGFjZFJwUEpmWjEwYzNhdFVXMUZLdDF4UnBrdzZ6dGRxcWJqZXBZd0lwUWFKMWdBRzhkaF9JbVpubTVNZTNBU3lTdjRUMmlET01CS2xvdWFpWUplQmtlcTdlUll4a0JUM3BYd1hlRDR4Qi15TFhzdDhYNmJMcWc?oc=5"
    }
   ]
  },
@@ -1751,6 +1759,31 @@
   "states": [
    "Rajasthan"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "dd8ea7f3b0097f",
+  "title": "Polycab India to host investor meets with five firms in late December",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM2NSMWNDdkhPOXpyNld1Yld5WHhVWGxUVVF5STdNUlQ5QmlvaWp3TGdrUV9objhHNlY1WjdzbjVlUHhORW9OcS1xOGVuaUVSQjFvdlFYblpSM3FZcEFXTjZEMnpOQTM4YW5OdFZpZl9ZTEhfZXFkemhpNUF4V0Fla0QtWFc0WWtGMjU5WHd4d0pyWERfYldzUDdKY3BFRzA2Z0J2LUx3R2JuZEhpUzhrMDZn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-15T14:58:45Z",
+  "first_seen": "2026-12-17T03:52:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -3141,6 +3174,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "beaf3916a64625",
+  "title": "Supreme Court Upholds Appellant's Claim for Transmission Tariff in Electricity Dispute — Key Findings on LILOs and Tariff Regulations.",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQeGd1NU5vSmJyN2MxRmdwWmJ4cExTbUE3MHg2RVkwN1pnUWZ3Qm9sYVJqelNZdXQ4UVFfeTItM3hVMEJiaC1GR2c4YnlBU1M5bVFINi14blp2T1lmT2JKb0dlTWkzTTUxaVE?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Lawtext",
+  "published": "2026-12-14T11:25:29Z",
+  "first_seen": "2026-12-17T03:52:35Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
@@ -12600,6 +12654,31 @@
   "category": ""
  },
  {
+  "id": "feef53f6c024bd",
+  "title": "Beyond The Balance Sheet: Polycab And The Limits Of Section 9 Of The Insolvency And Bankruptcy Code, 2016",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNOUFEc2JBV0tWcEJjSy1fMG10ckVQekNGZmxDTV9qWnlsMlZCaGUwVUxTWmNmZmhOcTcyVTliUXpBT1lEUjBDbEVneHAxcGdwXzlLeC1sSUZFVXM5MGt4c1F5R1JvaXgwOWJrNW80Z1VoUk5ZOHY4UllTVFhqUllVY0h5Y2s1MmdhU2hSQ25PZGt6MGxIS3QwZE5weFkwLUh4VUJ1Z2UwMng3bXFTQ0NQUVBKRjZFaUNoYkNRVUF2ODR1ZkdhOU44N0F6Y01NUlpRWTIzLTFIRV9QbVY1NUg0Y0NJV0tRUFk1Qk9jWmVGQzFTSWxaUmkyNEVFNVBpYnctR2c?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Legal 500",
+  "published": "2026-12-04T08:00:00Z",
+  "first_seen": "2026-12-17T03:52:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "af5380f8609b18",
   "title": "Best Midcap Stocks in India 2027: Polycab, Persistent, Coforge",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40c3RTYW16a1VOX2FRTmI3cTJBdVYwV3dzQUN4bFN1THo3al83X1lSX0RPd2paQ0dPcVhSTThCYl83bUFJZlNkMXk5UnBpMEtJbGstUTREUjQzeTFMYnNRNV9n?oc=5",
@@ -13018,6 +13097,10 @@
    {
     "publisher": "Hitachi Energy",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW9DRXNYamZyNWRKeDhGQWdObUgxVTVBRFZ0b0l0b3JQSTZMc0FVb2hHaTIyVTZkOEM2bzdsVk8ybUhOU2hjb3BxSHA1SDQ4Y2JWeEV5N2hBVnFUcTZ4UW5aQUgyc1RRTjJ6RkVmby1TSEVxMmNURE5xY2tHdWJDZUFyb0szT1Z0WFctcTRGd1FPT0tCM3c1MWxKY2xzWE1UbEwzMWY3VkhiREJnaGp0SW5rM2VQMTBSbXVZNEpRbw?oc=5"
+   },
+   {
+    "publisher": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVl80c3RRWUlEZy1wdHhHdERmQ0RLbUtlUVlWNXdoeTZuZzhqYW81R2NGSkE3Y1UyTFVZOXVibmU1eEx4WjNGdGVaMlpic1J3VXgtaWJIZG1QelhVLV9paXVySHlvOFZ1TzVGNEJfWXdyMUdsN3JEY0hFWTlxWmlocG5SRkxDS2tFSTZxckZnYUFsQTJ4TmZ5dXhOQzFKNW0wbk5JZVgyOEN1ZmVld09LSEhNZ2xFM3JiTUM5S3I2cHZyaHZ2ejRIbllYQ1pIUWNVUGJFVjZyRmRNWW1QV0VSSTJYblYxVEYyd1k2a1VLbUR5c2U2aFEwU0dLdE9MUlFyaTk0QjJhbG05UzR0Sk9lNE5CODV4QU9qdGkzamJvTWFhbjRwYm1pcHZPMWgtWmd6eDJVVGhDbkowbzNUQno2aDZhcDdCaEZBMkNUelhVS2FfM0w3X19BREx0bHNkdXRFOTFxeDhjVnNxbU90SnRwRl9pY1RDUTdjN3pOVXVZYlV0M1RCakdGY3RZUFhQa2o4MFpRQUNWTlFEWjZBc0RCaQ?oc=5"
    }
   ]
  },
