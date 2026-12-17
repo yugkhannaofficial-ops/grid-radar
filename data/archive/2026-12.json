@@ -33,6 +33,82 @@
   "category": "Tender"
  },
  {
+  "id": "2234408f5d0e21",
+  "title": "Why is GE Vernova T&D India shares up 2% today? Explained",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkYwTWtvbnVZNFVteHI5TzkyR3NxdzNrdTZyVTdtdFFCWXplNmhhZHJwbU0xVEVCaU13S2FMZ3g1amJRTVJmelppZXNPVlVfZEtJWk40OHphZkl2TkJ6N215OHNSVTJOU2huUFBfZEhOTlFRQ2VzbTNPSkZXc3NGelFwRVFwdGk4QnBTM2s0LUpyMjNmNl9QV0ZvYzhfZm9VRERhY2xJazFnRnli?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Business Upturn",
+  "published": "2026-12-17T04:35:28Z",
+  "first_seen": "2026-12-17T04:56:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e69c9cf553692d",
+  "title": "Siemens jumps 6%, CG Power and Hitachi Energy gain over 3% as electrical equipment stocks rally",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbG5kRkppTFRaQmIyd0lxdVBNS05MaGpxakpSbTVsNFBUQ0ktdE54QkpaT3M3VjkyS0lrNlRzOWlIT1NaX3NucVpXR2RqRVVSS1EwRjVZOUxXMklCN2RWdC02N2VPUUlubnVJZ1lXY0MwUlhMX2JvUldrb1lVS1phc1VQWHFCWmdpS0xiSnJ3VG9hWFNNYWFzb1FpaGp0TVhLa19hOGt5dXFkOFhST3VGbEVVWFZ1cGhxMFh0MGZDVG54ZG5BcE5xb3Y1RUJBbF9f?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-17T04:35:28Z",
+  "first_seen": "2026-12-17T04:56:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power",
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c696ba4e886b9d",
+  "title": "Dipan Mehta bets on textiles, PSU banks and Apar Industries amid market opportunities",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkd5clhGeEF1ZEZBSHhrYmJYV1VFR2FWRUdZMFdxTHRSc0lmYUxSRFpjUUpKbldaLWEyeDRURTZwUmNuU0M5V2ZvZXl0c2k0YTVFeG1ObDB3Mko1SnJsa1ZyWkhfMWNlUUZhWmZuc0c4NkFWTk5UY1RLZTJrQ1ExQzBKeFpHb0FSc1lzWjJ2eEhURXdlZk1EanprUFR6RlNBbG1MWGlZM1pjdnY2ZS1JNENEbC1NZHBGM2h6WtIBwgFBVV95cUxON3RzOS1CaG9SZ09KazhkM3FCWkJSR1ZyZVlMd3FsQi1zMXFDQUxELW1LZVN0SW5DNnNYWlljNG1hY2lIZFRfQkJGMmt3WWo2OUdpek1tYmVlN0VuNGxuY1RTTTlXbGtPM1dvNUlaZzZaeThhRlhMWnh6V3R1R1VCTXpFM0hPRzE1anZJSXpLeUJUOUVLY3MzMmt5UHJJR1pFcUlXZThqMmJyZ3RhYy0wMnh1bEdWZzZFUmVtOVhPb1g0QQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-17T03:58:22Z",
+  "first_seen": "2026-12-17T04:56:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "cef4369d1c656c",
   "title": "Chennai Port Invites Bids for Rooftop Solar Project with Battery Storage",
   "url": "https://www.mercomindia.com/chennai-port-invites-bids-rooftop-solar-project-battery-storage",
@@ -387,6 +463,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0Y4bV9ZYUZ4d2Jiem9mZkk5SGFlQjJiYTVDRTkzeDBGM2c1TUdLNnpwcnVuYUJad2ZZSWZoSGFjZFJwUEpmWjEwYzNhdFVXMUZLdDF4UnBrdzZ6dGRxcWJqZXBZd0lwUWFKMWdBRzhkaF9JbVpubTVNZTNBU3lTdjRUMmlET01CS2xvdWFpWUplQmtlcTdlUll4a0JUM3BYd1hlRDR4Qi15TFhzdDhYNmJMcWc?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0h1M05hWkoxbkpkNzVkeC1wakFoZXU3MVV0T0ZyQmJlMHBSQW1NZHNfYl9vR0ZZdE5LTlB1d2Q1N24xem43RV84MmIxZjN2Ym96Qm0yV2RtRkxQYk1aOXlR?oc=5"
    }
   ]
  },
