@@ -56,6 +56,152 @@
   "category": ""
  },
  {
+  "id": "356da641a23dae",
+  "title": "Tata Projects Secures Over INR 4,000 Crore POWERGRID Contract For 800 kV HVDC Transmission Project",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEV4enpvcExWMGZGZ1V2YzRyRzltZ0ZkWjZXNkgxOWVPM0x0RUdKSWxXbTZjMzlmZkxWZDZmdWJGaThfU3ptUnc0OXFlRE5wcVgtaDZ6aC1Va2JHZFFEMkw1M0x3WFV4MDhRTExzY2lXVm5vQ2pJS1E5MUsyXzJqRmZBREZ6T281UlhRX1ZUQ0FVcnp2OFRscnQwTS1QM251djZSTmlZQWFHVUp1S3ZMTkJZQTA2MWszZ2NUdFdscHhtMjYyS1JseHRwcXQwZ2s?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-17T07:08:27Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "tata-projects"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+",
+   "HVDC"
+  ],
+  "value_cr": 4000.0,
+  "category": ""
+ },
+ {
+  "id": "ab184bdfc452ba",
+  "title": "GETCO transformer order adds 2,100 MVA capacity",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnhTSUZOa3BLQ05zbU5tSU42bVFRRVdlUHpkc0h6dVQyN1NNUFoyWkh6ekRHazl3LWVjYWhrWExpeVRONkFNRm56SGN3cENxNHRFejd0UUR4RV9MRFp1WDlqWkNNSlNmWjZoa2R0bnR0ZTBUUHdVYmdFMTEwWGdyeVg5bHc?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Urban Acres",
+  "published": "2026-12-17T06:23:15Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVFo4SWlxOFZHNnloRC1VQk9ydUhrR013RmRJTTVBTnlvZUxmaGkzMlVDV2NZaEVpLTFLSUZmMjRVdERlS1N3a01XRFg3ZFhRNThFZTNoVFRlNE9JSHhsTjd4NTg1Y0h4Y3U2WDcyWFFiV2ZIUHp2X1RUYU5vOTZLcnRGZUxFRzFVdVltcTY5ZE5tTEpSaGZWTEloY0hISk5fdWd5dHpR?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "c5dc4fbc8c8aab",
+  "title": "Jyoti Limited receives Rs 57.67 crore GETCO panel order",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMjRDdFNZWS1KSVlOM1FzYm1sOEpiVkQtbnlOQjNVQ1U4TmFJWHU4azVaZXhJMDZ4VjF2UEVxS3ZoblRWMFdvVUFkVjF6REliOTExZWlvTllfSDlkc0dNbC1kbDFoU0tzWUszVzNZdFRydHoyQTJZdDF5LWpiZng4U1ZyMzNMUGxmM1Zj?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-17T06:18:39Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 57.67,
+  "category": ""
+ },
+ {
+  "id": "739e148fffca47",
+  "title": "CERC Classifies Indian Railways As Embedded Entity In DVC Area, Directs Review Of Deviation Charges",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVGcyTl8zRUZpd19fVThoZXBHamxnU0JqVEhkSkJWRmlmZERlZm1RSzE4YjM0c3MyTUEtQmEwdXVjcWNsUDNQaFNiUXIwOGNSUV9EVGM0T2tUZ01MeWl6b0JReExrMnhSdllEOXE2VWVXOTEwYXptUmJvam1JeHBLLTlBRmVPVVJLanppTGZnemJUSlZMcnJESU1IRUVreGhlXzFJVEQwU3RwMFBqRXJIWXg2Mm43MEV5TDRWYUlMcVJqOWhrOUE1VlcyM2Q0MVVX?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-17T06:13:05Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4223e06342edb9",
+  "title": "Om Power Transmission Share Price Jumps on ₹229 Crore GETCO Order",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaU5KY3gzQ3RUU1c5a0UxQi1naHE0dTJUZUx6RE51RXMydS0wSmlUdWg0YkVYeG84VXR2NWhzbW15VUdLNGtTX3RENFFobzFtZGh2TEZJNjN1QnNSbmIxOWJmbUZpVUdzaVNBN0ZyN2s2Vlc3X1FucnJqN3ZSNGlNdUZJMGxwaW9teDZkaWZiR3VGaVJmMmswelJySU5qTUgwMGhCOXdjNzVUNWpUMUhIblE4bHY1NHRPcmZWOUVTMGFxQk1QM2RBTVM3WUN4NVNycGc?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Business Upturn",
+  "published": "2026-12-17T06:10:35Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 229.0,
+  "category": ""
+ },
+ {
   "id": "655c269813dd49",
   "title": "AMPIN and Dr. Reddy’s Laboratories ink hybrid renewable PPA",
   "url": "https://powerline.net.in/news/ampin-and-dr-reddys-laboratories-ink-hybrid-renewable-ppa-12917165",
@@ -791,6 +937,10 @@
    {
     "publisher": "Energetica India Magazine",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQajhpQkl6N0ZkUmo5M0g3NHlyNWJhQlRCVG5iaDFlSUZmQnMxbXdnM1QzZkpEZ3R5eENsZUlGaHZkYmRoVHZ5aGl2amQyQk05TERsbGF0Q3pxMTRlend2VGpJMzNpX2tabWtSaGdyM3Y3QnNkQVA2eWl2MTkzd0xUV2NBcG5nUWdhZ2EzOXpadjNrWVZyM1h3WUt3OXdndnlyWGc?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy1IRFdscUtPeHpudTZNODcxS3pQSXZTMVE3THU2SVBsbVJhSnAtTXNDM2VhYTJfUVZYc29tN2RUMnczQ2c4bVVITTdtbmJmY3daMm4xekpZc2NlSWpKd0RGTFIyTEdrVjQySDFSWmpZUlc5bDROdks5bFpPR1JFQXhMaGtrUWRHaHBHd3JEQTZBM3Bta3UzUm5aRTY?oc=5"
    }
   ]
  },
@@ -882,6 +1032,10 @@
    {
     "publisher": "SolarQuarter",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVnRCUFFyZEt6TnF3OVBuNWpYdjZNa3JFUFVBaEU2QXc4RTB2Z0RpZjZoR1JPOFFVOHFodzJIVE02djZjUk9vQWNYMzJCWUNEZ2lOR1IwMmNhMW9jOEhkOFlzaGs2WnBoaTIxeVpSQjllU193eGRxT2RHNE53WUFvNXUyTmxWTFkyY2h2WGFnb3NCNXFmWGtiYkFtU05JbTkwRTF0SUx2RFA1YjlTbVpDYVppM1pCSUFGUnBVZjV1VjQxMEtpMTZxejlDcWZkUQ?oc=5"
+   },
+   {
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVDVWX2Y0MlJ2Y0dzNEdNdGFSd1RPOTZyMFd4Zml4bmNCWC1OTG9RT1dFd04yRlpfSmwwZXVMb3dCYzQxVnFhdzUzUUNmaG9ldzg4bHVaYjl3cjBnd3BHV01RZGZIdENEbUFGc2FUMXF0SDJpUVVrQzNwUnNCZS11Z0g5cE1QM28wa2JwMUtPN2Ita01LYUtSTjdScXhmcHpDbE9EME5CQkxMOUY2MldoUU9NMDZiYWNva2VFaVp6THVfa1JkY2ZDdjFSVzV2clQ3UkJsNzh5XzVRQU9qYzFOYktnS3lrM1M0Y3AzeG9qVmZBbUhnRzR6aV8zN2p0LXBEdDBZRGF6RQ?oc=5"
    }
   ]
  },
@@ -1251,6 +1405,10 @@
    {
     "publisher": "Indian Infrastructure Magazine",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaFlTNklzeUJQdWlwWkxuUDEyUjhPN19ISmhjVV94RjNfTlprcUZ2dDRfSlZkdVc3N21tQWlIN2hDMGUxSDZ6enREeHRvSi15WnBLQmZEMFJ6Rlg5MXFqRnRGS0VhUkVNTVFhbGRGNURaRHF2Snp5NWxYRWlUZkdsWkZPbXFuQ0N2c0tEeENocG5DQi10cE9tR1ZQWllRWWdaMWtQTndfSThNb3JObVBwbnd6Z2FzMFRBTDJOWnRHWQ?oc=5"
+   },
+   {
+    "publisher": "Indian Infrastructure Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHp5N3JEVE1GR3FwU2ZZRnl2Z09KbGxodllXcER5YWJRUlRJczFWX2djbVlUby1IcFBsU3ZKaVFHenc4NWhJY08wQnVBUkVwb2d2WUt5YmlPSmVIbmlBSmZrajJuLTRoRUlpaHhhZ2JxamV2elFySUhnNWkxNmtuOXA4T3hIX3YtUFc0elQxZG1FRlRJNTFJTzIzc2NCc3h2YVF5SG5zQ1pBcVNoYW9XbTcyNWdCTHpzNFBOZkVVRQ?oc=5"
    }
   ]
  },
@@ -2580,6 +2738,14 @@
    {
     "publisher": "Howl.Link",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nSzFFb0NqcTZYZlJGbGFsbE41enNiSjBFMDE3VTh0VUppLTdGVXhXdWJXaFJVbERvdERB?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGhXWkxpQ1F6LXJ6WjBpVHc3VDMzUlUwbmIySjlyMTluMUpwTGlIc0M1VkE1aWZKS0kzTGFJOWtzTTVoaTZfUWJoUGpmc29nUTY3QW5YYk4yalBNUTJqcXRpTmVjMlFCV0IyanB6OHV2UFlhVDJ5Sm1ZZWFQeVlyazNLLUpFOWVveW45dVhKdW02SUhzWTItVHJrODBxRHc?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnZaWkktV0RDd1JZaVhuSVJzaVo2U3NoZWgtVjh0eTBfR0tZQ0o0UTl1c181VWlCcGl5OGFsdXl0R0FlNlM1UTlaOVpTRllIdFJldmdDaC1rc1VOYl94UkY5d1BIZkN0TlNoTS1VY1ZnUVUxUlg5bnV1cktrVmVmTGt6dGo1Rzk5enlPV2swVUQxNmhvMWVaWWtWZ29VRnMtT3NINUxaQmZULWlqSk1qQmh3?oc=5"
    }
   ]
  },
@@ -3676,6 +3842,31 @@
   "first_seen": "2026-12-14T12:57:19Z",
   "dated_by": "source",
   "tab": "filings",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b04b8104413292",
+  "title": "CG Power & Industrial Solutions Ltd – Share Price, Fundamentals & Ratios",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNXdmWHVvdlF2ZDRpSTVFNUZTMVhvZ0d4eEVncEFsYTFhd0lDQWZQemZKV0t0SG95ZzJ6TmxtTjFLTTVKQU5ZUDl4Y3JmX2NGTDc2RWV1NzJ1YVd1U2EyX29lX01sZGxMZnI5VElxV3diV0d1clREaThFQUd3SzFFQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-14T09:15:59Z",
+  "first_seen": "2026-12-17T07:13:21Z",
+  "dated_by": "source",
+  "tab": "news",
   "companies": [
    "cg-power"
   ],
