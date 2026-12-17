@@ -291,6 +291,10 @@
    {
     "publisher": "scanx.trade",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejYySWotODMwVmJlV21fR2hWeVR3NFlKS0Jhemh0dWhGeWFfaE4zRmtIMnZrRWQxWXpjVTBJLXo1Zng5T3AzdlpUWXNKem9BNXlncUJBT2llV3E2Q3RaS2dOSl94VHAxWVdXWjZnTktrNGhfaHlKUEdkMi1PZGs4SmdzSGJ3WFlaS19jaWN1QmlMaWozVXNXNE01aERhaEU1N0JpZ2tKQWFYT2VhYllXT0trTWItN3NtdHpDOFhR?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmQ1bVVUWE1yaUdnMkxwYzFneDdiOUtERDc4d2ZoV1d4QjRmZ2RPdjJKTDRGdFUtZFhrMGNndUhpNmtKTldFOGo2bmNtdDVmOWJISmpZQjEyOHN0ZzNwUG85NWlNbGJZU25Zek5tbnpDQUZrUzFBN0NxM2VqTEI3SWduSk9qaFF0bjZNeWlfd0VxTFlhTEFIbEQwdzFOLXBfcVNwWTN3eDB6Qk9BWXdXU3VTMEZpczNrdUN2QmFkVUI5SjBZN0hTWmEyU1VyVzJTYnpnQmx4X3JqbEswbDZVRDhYd1ZPdVU?oc=5"
    }
   ]
  },
@@ -5879,6 +5883,38 @@
   ]
  },
  {
+  "id": "a7f20a189c99c8",
+  "title": "Core4 Engineers Secures KPTCL Power Transformer Substation Contracts In Karnataka",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEF1VlJfVUh6Vm1sRWlrN3ZoSzMxTW1LOHFzR1lRMnVsUEFMOENXQWhjc2VlT1d1TkdUMlZtc1ltLVBXU3RWTWk2WkJRUERyUVNFNXlpcTRHTk11c1Z1WXR4MWZjYWluRjNhLTRjU0o2T1NvRUxjenNMRTZ6elNxZ1VVanBzMzdWdXNhMzBwWWJxMGpBZ1VXbzdMcUNGaGdRX0UtR2NyRmxZcmc?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Sahi",
+  "published": "2026-12-11T13:26:09Z",
+  "first_seen": "2026-12-17T15:52:05Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "7e7e28e96bd3f0",
   "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
   "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=POWERGRID",
@@ -7029,6 +7065,31 @@
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pTjduRHY5ZXNZSzdQZ0kzU1BrUDlxaVZJQ21SZ1BHc2NVVHZnRmdpZTRHY29iQmprTE9ZRHpmZHFUQXd0U3RLRHBlUTJQYVVYeWpuME9jOGJzZHFhanRpQ1pWb1RGWGp6TE1DMDJiUHZVUQ?oc=5"
    }
   ]
+ },
+ {
+  "id": "66adcb5ab6248b",
+  "title": "Kirloskar Electric Share Price 26% Below High: What Hurts?",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnBhVVlfRnROQkg2U3V4R2ZuRDdmQWMzaU5saGEzV0hLczRaRi0wNGZkMjVIdldXUW9wUHl6M0Q0ZjN3NEdWOXdpNVNocV9wLWZCNVc5Vm1aTHVCWnFobWlmR19BbFExMk1xUEphUEFNZWJnNnFORlNnY0xMVnBXdUp5aXh3eWlXVXNvaVRDdjVoamhIV25BTm14bw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-11T08:00:00Z",
+  "first_seen": "2026-12-17T15:52:05Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "a6f58f172b3424",
@@ -12519,6 +12580,31 @@
   ],
   "segments": [
    "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "98302e3facd748",
+  "title": "CEA Releases Updated Compendium Of 37 Central Electricity Rules Incorporating Amendments Up To July 2026",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOVp4YWhqTEplZGdMUmN0T2dZaDdZV2FmdGdkQjVQejZxLWYtNzRVUUdSb3o3dVdIVHY2aXZ2cnptdWpEWGxfcGQzOUdaejU5MFZfU2YxemN6ZHE5a1J4QTdtdGZ3MnY5OS1wa2xtTk9vdTF1cHBrMlJvV19Ob3ItRzIzNWdHUVpDTDl3ZHNRQkxMS3NSbmY5c0Z5NDhFV0R4TE10ajFNeUttcjVvM0t4b05Fa1hZWmJHMVVQaUZYRlNJbEdfbXQ5TmF6azFDOU5jRl9Icy1Pd1g?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-07T06:41:55Z",
+  "first_seen": "2026-12-17T15:52:05Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cea"
+  ],
+  "segments": [
+   "agency"
   ],
   "topics": [],
   "route": [],
