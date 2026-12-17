@@ -33,6 +33,31 @@
   "category": "Tender"
  },
  {
+  "id": "6ee153b7ef53ff",
+  "title": "Transrail Lighting wins Rs 701 crore work order from Indian and overseas clients",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVc1MElNWV9nVVBJQVJRSjcwbU1kS01COXNvY09fYlVsakZFb3pLVmloRVhHTlNWM1VvVS1tN2NleU1SdWxVRENiWVpIR1FlSTFmVHpNbEM1XzdjVTlrQlJDcnNKdU1IQ3N6cGppOU5OajI5VFJOU041OXozc25GSElCY3cyRTgycmNhQV84Wl80dHlFTk82c3poMENPVnY1ZWRYNWJENGtzNjljdzBrakxUTXlheXdfbzEyZQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-17T10:44:19Z",
+  "first_seen": "2026-12-17T10:53:43Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 701.0,
+  "category": ""
+ },
+ {
   "id": "535fa9091b112f",
   "title": "JAKEDA Invites Bids for Rooftop Solar Projects on Government Buildings",
   "url": "https://www.mercomindia.com/jakeda-invites-bids-for-rooftop-solar-projects-on-government-buildings",
@@ -219,6 +244,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU3dkMWRtREtQd3dWMDU5OXdweU54eGlBY3RleEdiMTR2MlViUF9QTzNIN0xWZEF1UlJNOF9OVUdsSVNPR3V6YnB6cUJxUGk1cUg4d0tZTGtLdlAyNzlnQUxZNzdCa2dSS2JMUEFYMXZsSDZzTmFfMmJ0YWNSbDRuWXhtWW9wTDRPeWhGX3dyTjZQUkxKMjFVdzVlZU9kdENJMUxBc3NB?oc=5"
+   },
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/atlanta-electricals-secures-₹3-billion-transformer-order-from-getco"
    }
   ]
  },
@@ -1368,6 +1397,31 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1Vid2x3LUdRdjZEZWlVXzJQYk9UZWFkcE5OS004cXNmeHRZejdaM2VUaG00azdNV2tjUUxMVGg3dWxhd1gzSjFfSDQ1QmNoOGl2NVhZSVI0VVhscXFUQ1pWNzVFSllHcHd3aG1VM2dDeXJGRjVQRmxRczRvOWZPZmJ2RTdQLVFFbENmN3VDZEZoQmwtZEJhZGh2SGFsNmJRajNoaHNxRWZQUUFHZnNncWlSZw?oc=5"
    }
   ]
+ },
+ {
+  "id": "ba88c9dc4bffd9",
+  "title": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmhueW1HZFF0ZnUyd19NbVZsUEF1SXVwbUt5dmpUa1lXLW8yajdlZGNrYm44NFVsZlNmQ1VLQUxwOTBYU3FhZFBmZHdCM2ZoTU5EUk5RLWFKNnEwSkZMUHFiaTB6MnBTdTREUnBtdFVXU2NGRDNENlo5REZCQVJ4YmdCQVNJY2VHLXZfVTlRUHRoTkNIUVA2SjhXOVlaalB5VkIzWlIwRG00NFdRVHkwbDR5RVJhTU1fOEJfcDBXMnRfVE5aeHA4R3JMM2tmcVh2UmJVSV8wb2VZb3NwR25abFVUdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-16T07:15:16Z",
+  "first_seen": "2026-12-17T10:53:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "9d1006851a4eef",
