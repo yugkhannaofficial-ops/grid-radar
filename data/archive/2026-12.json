@@ -233,6 +233,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/om-power-transmission-secures-loi-from-getco-for-230-crore-cable-project-order/136814853"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSHNKQ2NpLWZIaVhreGhodmgxaEE1SjU3TjE3MFQ5Q2hPcWZqZjB1YVRhWkU2cEZjSzBjQlc5dEI2RDRtdE1DSzdscm1hbHlDWGdka19XUndsaXFqX3k1SEtuOGhrSzJpbHdPOGEyRE91THYycFNLS1hlNVI?oc=5"
    }
   ]
  },
@@ -13584,6 +13588,31 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01dzNIYTRQbXVwYkFGOTJaalRyZS1TWUZQWkUxdVVlSEEwVFh6SnRSUURWaXRwNXNTQjdtWWdZcjR5Ri0wMEoyQ3A3UjBpbDlmQWRfUFhaQjdvNTdXVnptMTJFMmk2TDNKaHd4Z24yRVRtZXZZNy1HRm01UkxVUQ?oc=5"
    }
   ]
+ },
+ {
+  "id": "4bc09735228286",
+  "title": "BHEL plans capacity expansion of its boiler division",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTnZpYk9SeU5maktkQ3M0NTVXbHJlSkhRV2ZfZWhCWVViMmh1VUJOdnpuQWVScy1WOWNEamRXM193dTBtWUl1eEtvVXRvOF82SVJlb0lJYTc1N1FZVlByM3AwcTRDd2hCR2g4ZWVGa1ZDLS1tLTZTczRLS3duVzZUWmtlYWcxcTZ0UDN3VHV4dmRab1V4?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Projects Today",
+  "published": "2026-12-04T15:15:03Z",
+  "first_seen": "2026-12-17T19:48:44Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "4c0ee4b9d24430",
