@@ -93,6 +93,26 @@
    {
     "publisher": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUnpnUG1hUUVDN2x5WnNQbFgydU40MW9IRktucGVTR0ZoelJnMFpMT0hIVkItOXJ0dmVBQ0xnVzVkX1R3cnRMa3dmX08xcGlBLWliRkxZUjR2d1VONHp2QzJVb2lqNExEYlBReU1RUWhGMWg5MGhxeDVsdFFfVjB5QVBwZU9wcW5KbG8tWGhVNXRBNS1WTkVYS2RhdW5lLVVCbGo3cXVlSlJyRUtpWjFYa294ektPdG5lcVZ6d0w3LTYyaFpUR29FNF81bTY?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE10QUdmT25GbG8weTRSX2lpQnRYV0x3amtxVjNQT1UzQnBDTjhuOVJVNUpPV2VCclpLcjgw?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWFNWGZFN253VkRydW9YaTcybkNpM3JROFpVREFjVkpUTTJLb0lERE5aMkJmWG9mVjVVY1p4VkdQTHJaaHRUVElHQXRkLUF2WTdqdlhzNXE5WUl4MndFTDNGZjVWbVluTFhVTk1HbWxudm9iUm9qS3hpOVl4SmM1QjVIZFRXOHJZczZiNA?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CRmJaM1hIQ3o1d18yUGFXM3g1NEhkVmNQMjBzd2t5OUlPb3E1R3EzdzhZN1hsYjQ1S2R1RUJsbkpYb0RuSU1rWEVwYkZpMEVXbURfeS1ydXlwLURUalVWZkhRX2ZZbmR0YjJsdmF6VFN5eVE4TDlXemRTc2I3Zw?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Kem5xOTJETVpFUURIU0c2czVoQnNXUUVpVG44SXRpUVFfY0xrQTUxT3I3eGFGV0Z6SGs4?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9tZjYtSlVVVEQzd3pKWVF5TkRrOTVoeHhnV1RIMy1PempNR0FybWV3ZUM1WElqWU9FZFhJ?oc=5"
    }
   ]
  },
@@ -375,6 +395,29 @@
   "category": ""
  },
  {
+  "id": "eea75cb1e73edf",
+  "title": "Gujarat+energy+transmission+corporation+(getco) | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1hPckxPQVhJUEhfbG9CdjBCejZJX0VrZkdUTUI1TTdEa0FqU1dKOWV3SXVoXzVrak9vVnptVFNfSm5NZURTdXdKdHpNdHV5Rk5zRnhzU2FmaGZaaG03NURNdlJ0bTBsUzFFeWNQcWd4OWo1LTV5LU1YdE1wYXR2NFlhdFZfajhUMEF1ZnJ6Z2NiWjJoS2VZVmd6Y2Nhekwz?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-17T09:46:59Z",
+  "first_seen": "2026-12-17T14:07:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "b623fe1b993721",
   "title": "Larsen & Toubro Limited – the sad demise of Shri A. M. Naik, Chairman Emeritus",
   "url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf",
@@ -570,7 +613,13 @@
   "states": [],
   "kv": [],
   "value_cr": 57.67,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zMmRuSVZyM1hMM0pCdW1hdXBiUG5OYWtpdkE0djI0a3hNWm9oSktWUy1hVnJPemNvQldTY0pxaDdEbFY4emRMUDg4aXhVU0ZHYXhKMTI1TmdER2laTjUxbUhYbFRNVHJ4YjB1VHMtYkxHemtnbXlyR0l0X24?oc=5"
+   }
+  ]
  },
  {
   "id": "739e148fffca47",
@@ -784,6 +833,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "3535d6821ab74c",
+  "title": "Hyosung Comet vs Kawasaki KLX 140R F",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmM2OE5tM3VJTkxRY1hNcUJEdXFQbkxoaVd6aW5EV3JkdmFobTI3VnpsVFJhQmhMR3BBREtFbThRYnNLOVl1bHpWblRKbWItbzllLUdKc0N2NWdjWXFWc2RkbXJKM21TdXl2aEExS1UtUlozUVJKSEdfQldsV1k0Yko0Wm1JMldQSTR3Q3BRMA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BikeWale",
+  "published": "2026-12-17T02:59:47Z",
+  "first_seen": "2026-12-17T14:07:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -5423,6 +5497,31 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2tpMHZFX3hfY0hXNE5FOFFNWGc1dF8wTzBjeTRBOTk5RkRuRVlNUTFWRUxNRGdiODNwWlVpd1BxMFJWZ3pHdzYwREhaaDk4NFRDZGJhSmF3ZGN2bG5abEh5SHFlZDQyRjNVNktNb0o2SE1lUEpwSXcxaWtqVFlmR0dWeHFMYlFMTDkzTUVfUHlDYnQ1dU5TcThkcEk2cFZkUzhwNXR5bzcxaUQyVEh3UDFmZHhNai1VN3VUX21yMzEwSmMxbWY3OFlnR0Vkc03SAdQBQVVfeXFMTUZUWkZwbFNScGxkUjh6ZHY2c0dnNVV5R20zWEs4a3F6NDl6eTFaNW14QVhQSE9WS0tvdG9WZHc1bW5Tb01RYW9fR1V4andtSENFckpORXRwUHR4V0VhaEpEdDFqUmEtbWZWTkdTclF5NnN1aFk3YUxuSFl1QXN4NWtmRXFpR0ZzUlpXdDN0V1RvLUh6cnNIbVlNZkxKVWhsVUdtT2UxWjhVWVEtT255X0dUREV5eUJ1bkJ6SF9FazNfb0I1ZTBURzU0WDZoT1ZFWmJjeG0?oc=5"
    }
   ]
+ },
+ {
+  "id": "4dd4396fbf507e",
+  "title": "Grid modernisation, reforms key to affordable power: CERC chief",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2tpMHZFX3hfY0hXNE5FOFFNWGc1dF8wTzBjeTRBOTk5RkRuRVlNUTFWRUxNRGdiODNwWlVpd1BxMFJWZ3pHdzYwREhaaDk4NFRDZGJhSmF3ZGN2bG5abEh5SHFlZDQyRjNVNktNb0o2SE1lUEpwSXcxaWtqVFlmR0dWeHFMYlFMTDkzTUVfUHlDYnQ1dU5TcThkcEk2cFZkUzhwNXR5bzcxaUQyVEh3UDFmZHhNai1VN3VUX21yMzEwSmMxbWY3OFlnR0Vkc03SAdQBQVVfeXFMTUZUWkZwbFNScGxkUjh6ZHY2c0dnNVV5R20zWEs4a3F6NDl6eTFaNW14QVhQSE9WS0tvdG9WZHc1bW5Tb01RYW9fR1V4andtSENFckpORXRwUHR4V0VhaEpEdDFqUmEtbWZWTkdTclF5NnN1aFk3YUxuSFl1QXN4NWtmRXFpR0ZzUlpXdDN0V1RvLUh6cnNIbVlNZkxKVWhsVUdtT2UxWjhVWVEtT255X0dUREV5eUJ1bkJ6SF9FazNfb0I1ZTBURzU0WDZoT1ZFWmJjeG0?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "The Times of India",
+  "published": "2026-12-12T13:09:00Z",
+  "first_seen": "2026-12-17T14:07:26Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "9e0c893540a30c",
