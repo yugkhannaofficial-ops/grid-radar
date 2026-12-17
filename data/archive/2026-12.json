@@ -56,6 +56,77 @@
   "category": ""
  },
  {
+  "id": "b623fe1b993721",
+  "title": "Larsen & Toubro Limited – the sad demise of Shri A. M. Naik, Chairman Emeritus",
+  "url": "https://nsearchives.nseindia.in/corporate/PAM_17122026140907_AMNIntimation17122026.pdf",
+  "summary": "the sad demise of Shri A. M. Naik, Chairman Emeritus",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-17T08:39:44Z",
+  "first_seen": "2026-12-17T09:00:26Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0ba23e1ac364e1",
+  "title": "Supreme Court Stays Multiple High Court Proceedings Challenging CERC’s DSM Regulations 2024",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUmdWWGdiaURWdzVQSUppR1hxcjQzY0RVVFNYdG5Ld3lkMGl4VDBJWVpENjRVcndlM1VuSzd2ZmpMXzQxUll1X05IZzNwbGk3N2RJYk4tal9SQmwxcDlvQWxhNmdjenFfbkdack5tQjF4dC1mOUxGUEtWWnA0aUJ6Nkk4eEo2ZmlDZzlnZEVXVjE3TlozN2JYZzEteVE4RXZiUWNjTS15X094VktNNEVweVNGWmV3TlhjVjBkRDl3c1J0OU04MkE?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-17T08:11:13Z",
+  "first_seen": "2026-12-17T09:00:26Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "3c412f703804de",
+  "title": "Advait Energy Transitions wins orders from Ducab Aluminium for transmission component supply",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/advait-energy-transitions-wins-orders-from-ducab-aluminium-for-transmission-component-supply/136814063",
+  "summary": "The two contracts cover supplying 209.5 tonnes of aluminium-clad steel core and are scheduled for execution over three months.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-17T08:00:29Z",
+  "first_seen": "2026-12-17T09:00:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "356da641a23dae",
   "title": "Tata Projects Secures Over INR 4,000 Crore POWERGRID Contract For 800 kV HVDC Transmission Project",
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNEV4enpvcExWMGZGZ1V2YzRyRzltZ0ZkWjZXNkgxOWVPM0x0RUdKSWxXbTZjMzlmZkxWZDZmdWJGaThfU3ptUnc0OXFlRE5wcVgtaDZ6aC1Va2JHZFFEMkw1M0x3WFV4MDhRTExzY2lXVm5vQ2pJS1E5MUsyXzJqRmZBREZ6T281UlhRX1ZUQ0FVcnp2OFRscnQwTS1QM251djZSTmlZQWFHVUp1S3ZMTkJZQTA2MWszZ2NUdFdscHhtMjYyS1JseHRwcXQwZ2s?oc=5",
@@ -212,6 +283,18 @@
    {
     "publisher": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnZaWkktV0RDd1JZaVhuSVJzaVo2U3NoZWgtVjh0eTBfR0tZQ0o0UTl1c181VWlCcGl5OGFsdXl0R0FlNlM1UTlaOVpTRllIdFJldmdDaC1rc1VOYl94UkY5d1BIZkN0TlNoTS1VY1ZnUVUxUlg5bnV1cktrVmVmTGt6dGo1Rzk5enlPV2swVUQxNmhvMWVaWWtWZ29VRnMtT3NINUxaQmZULWlqSk1qQmh3?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Kem5xOTJETVpFUURIU0c2czVoQnNXUUVpVG44SXRpUVFfY0xrQTUxT3I3eGFGV0Z6SGs4?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51emlyVVFWMzAzV0VFa2dheDZ4NkdsNExrTmdhMVVwSXJUeHlGdVE1blZoLVRydnJXbkJOYklmRkhuU0VlR2w1cHZLT1FJZW0wazdMWGoyY2NMX08xVDd0WUx2bGFOUVlCOFhkeVkxWDUyTGU0MjhVRVFoNGo?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3luUGpYekZ4ODJKclJwa0FKLWNrS2l3Mk1uQU8xZGpxaThzWUJhbGpsT3l2cmJyVzBfdFFlRWR0SU05azh4SzkwMDFnN25NSG9jTk5oQklnamc5NXBXQjkxbXphVUtlc18yVHctc05uNTQ2OWtGb1o3TWNWRkNkOXVIQXJ2OTlZSmdHMDhvbmNuR2VYMGctSkhCd1BfakkyRjBXbFExQjhnVUZZUkxtWFd4T0JaRVBFRFU1RlJDSVEzUm1WWTQ0X1BFNWtYcFJWUnBVMC1DMNIB3AFBVV95cUxPWTFkcC1MMWNMNzRmbWFPZVFoSTNGY3dvbkljUU5WR3Z2ODVMOTBKMzlHU252bUJGZXA4LVpjWGQ1bk4ybnQ2MWdYVVlNR0VGZXB1OXg1d01GeVNTYmhZR1RVX0ppNU0yNzdyLVpZSnlJZGZZSy1UU2syUl9KVWJTaGI2Y2lFWFJWNDFKSi1RZnZUbWJ4SjZBQ05ZYXA4Umdrb3RiamRoeDRYOHozWmhYTEl2eWxEM0VtYzRGbVg0OG4xLUxVZUpORTJOeUNtOXRKSXNBMFhZZzVtbGNM?oc=5"
    }
   ]
  },
@@ -348,6 +431,33 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "74c0d221a9f5d3",
+  "title": "Indo Tech Transformers Q1FY27 net profit rises 34% to ₹257 crore",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNanRsdExnQVpzS3p4SnVSOTNPVTlLeGJrbFh6bTdxYkNaZUEyMzJWRklYdk1iWG5pM21qejJIQ29Qd3h2RG95Z2FtUVhpVlZFUFczcGF6dk1BcHZJZ1pvMmxWVllxblM4ODlSWmVSY1ktSDJuMU1LaUsxYzZTbFJEVjRrMnlYWldFS1JjQ0pHMFo1Z0U0aUViQW1ETWhYWkktOERsandMMmREcU1XSWJPR3I0S3JIbEJkMF9KMEVKZjMzQzc4?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-16T17:46:44Z",
+  "first_seen": "2026-12-17T09:00:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 257.0,
   "category": ""
  },
  {
@@ -1240,6 +1350,33 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9365f40fa8be76",
+  "title": "Hitachi Energy transformers advance greener electricity grids in the Greater Bay Area",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcjhpaGFsN1FTcF9ZR2R0dVFhZFdnaEY4TkNvLXR3OFpFQl9WckVQOUgzaVRidER1VEEzTlVVWlNuT19UQWxVd25yVzB5bU0xcF90MXExVVJOQ0txXzF6XzF0cWRWVU1wOUowWTQ5cV8yeEZvWHhFbm9zaF9DMGkxTG9GSVQzTU1xN28tcG5mRUtPX19XZ1ZRNXVQb29iZDVRYndodGg2emY3cmdWQ01yRXBBb01zMlU5Um9sRGdxeFhPWDJtSDlkb0FudlNHZTBqdnZzNTdwNlgyTWZhZUFWb1lvS0FPYnBRWjNRWkpxMUExUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Hitachi Energy",
+  "published": "2026-12-16T06:55:42Z",
+  "first_seen": "2026-12-17T09:00:26Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
   "route": [],
   "scope": [],
   "states": [],
