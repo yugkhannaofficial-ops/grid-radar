@@ -1,5 +1,52 @@
 [
  {
+  "id": "4291b3013e46c8",
+  "title": "Status of CON-4 Applications",
+  "url": "https://ctuil.in/uploads/assets/179759791245Status of CON-4 applications.pdf",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": null,
+  "first_seen": "2026-12-18T13:05:56Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e32586e72a22b5",
+  "title": "Hitachi Energy vs GE Vernova T&D: margins, growth and valuation",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmM2aW9BUzVLcnZOX2VSZmJjYld4WXNCUUc5UzdyTDg5UTRqWjEwQ1psN3JVcWVMSWZ1M1ZXUWFXNWgtSlhSVlBjdjkzTEdKbXpWbGdDTzF1TzdiQkRsMFNaMHZYb0gwcVJvN3FhT0lKRkxQbHluR2gwR3ZIYjNXWjFObzdCb1hDRF9Yb1FyYVFpYlplRWVJQTBkV09LdmdUdm5MYnJNN3IzRlZnVWxj?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Value Research",
+  "published": "2026-12-18T12:34:15Z",
+  "first_seen": "2026-12-18T13:05:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy",
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "e42f8ccb4578db",
   "title": "Power Grid inaugurates ₹440 crore data centre in Haryana, starts with 250 racks",
   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVGttcUNVdnNDSzZhRThyQXhIbTd6SmloSkpnR1QwRGcyVXJQMW1wYUpMMFh1MXVvQTNvcC1mWktPZU5LcXNiVHM0VkN6ZHVwWG00RHJhakNmNjVjQm4yNFpQYmktUUg3T05jb18zU0xlcTVCcmhvQi1rU2tOUVFFWV9vWGQ3c3RtS0p6cHlEeUZyUXZvTGdUVkIyblhlZXlERUtGQXUyQXRjN2ZiWnZGZkU2a2hEOG1RbThjeDdFOS1EQjB3bWNCNkMyUmFmWkpsYi1QeEtzY0ZHLTJENDIyUnI1U2lZZEZOOXBxQkVINVFwRWozMUVRRkk1ZENEbENHOVhldUZWNmctWmM4clV1a9IB3wFBVV95cUxQQVpPd2owaVRKS3NCX0xpR1NjYWE5VHpMX0ZfSTl3R1JZMk93eEhteC1xcUhzdlR3djNwQjN3QmZPekswSE9rcFRTNXRjUnBhOVRXcm1DSTI5dVFMaEpINVJSRlJ4Rkh3cmo4Mmd2MHI0UTc2SjFBamJjVXljMUEtM2QwSTVkWE1GaW0wcmlBNmw2OFFRM3N6RHc2ZDBUNjV1aTFlRUVxVHNrTDRPZjNqZTMxV3ZIRTR3M3BMVnZEV1RkNmpDSkJaX2JMMEoweFRzSnQ0eGF6TndtWFNWZGZB?oc=5",
@@ -20,7 +67,13 @@
   ],
   "kv": [],
   "value_cr": 440.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/power-grid-inaugurates-440-crore-data-centre-in-haryana-starts-with-250-racks/136850317"
+   }
+  ]
  },
  {
   "id": "89d30f686bbebc",
@@ -47,7 +100,21 @@
   "states": [],
   "kv": [],
   "value_cr": 570.55,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUjhaeW1PQm1sTFMyLUVLUDBxN3Rkei1xZ3FmbTFyNHZXQXVXOTJkVUQ3QTdBb0M2SlF0VE5tdEVBVzg1MTlvNU12NGdfZmNtdy1ZbFpzVUQwZ2VXa2pfRjZKTE9Nb3NVaENxRUZVbWhNemVQSEVTZU9vNVlHWlpramhoZ1lRbGlLa01PdU84NEItNDkzcjM3TmloSzRvZ0ZTbWJraWRpOTN5SFlyZXhwWWp5SWQ5UjM1eUsteXhpVTVYOXA5SmtCYnZHWlNVNUxpNk9DeXE0V3F4V3ZxNzJwWWxrRXI3YnFFczFSaTFtZ9IB9AFBVV95cUxQTjVPVEtRYjc2dFBjanJNQXladGJXdzRhUXFSR0JSeXRKZ3dOY2hBZzg4ZXkteTFTUXFSbVM0VmYwZ2lWam1WQ2FRTEo4dzM2TFlWdGVYYk5yQWduTEFycEVwN2RNMTBJbG9ZT1V1VWwwREZUZWdrX2xfdFF2X09tUEJZOEVscjZWWE9Wdkpud1N4UGVwM2RBdGZTeWszV1NpNEIzei01cWlIZWUxYjdSN243eVEzaHNHcTItOF8yWHQ4UG5WMWN6R3NSR1Q4UllvSFlPdkhIRGttanlmdG9KWXRLa0l4ZVJROERzVUFEQ0JwV29r?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGo4SGJCNmJyOENYRmc1aVJ5dUtsVGtRU0xDMXZKRW5CeUxoWDNKRHpwUWNQOFkyVWdCRE1BejdCd2NSeTlRa1VGX3RwblBSSTVpN3hnNXJVWmhqOHM1SFkzU3Bsbjc1ZHBmR2NrUEdZS3NJNVV4RlRkcGlaQU1iMXBsa3NxY1B0MS1PbHduN3JaQV9EMVdMNVJJZFZYNDlvXzdxa1VaOGFMY0VjMWJ5cDYwSk5jd0dvN2tSVFktSzFERkFM?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX0hsVWZuOTB5N1dlUHV0M3R6NHhCVzU3YWNmckE2ODFWcFR2WmZtZFlucWZpenhxTUZNaWNQUmNKam9XUm43em52bkxHOXZZZkhoNzJzbF9hRFFibEFUcFFiUGwyZjRkWk9yUGFSb0I4NjQtLTdud2I4SEp5aElNR0ExSEpHSG5OTVdrdFJ6MTdyaW9ZTmRqY2w5VlVjTzlfeXNMdUxycy1qQ1FMTF9HeEFwdi1jQ3BsQ09FMkV0Q2FmZzNERzk4c2JhdDR5Vzl2cGdhN3BfTWhROGRWSW53aVEybExtVlZBRHhaSNIB8gFBVV95cUxOQkJqWDFaRGhBMW16S1kxREdpdXRYRllURUFseGJndDZhcUtGSGk3UUxhUnlHc2h1UmgzeTJuaTdFcXFzMnMzWE5RZDRQM0RpZ0dKSlNaN0J0OE5WNHM5a0xmNnlJSlVaNmQ0cXl6YmVxTjNfUGtETlZURjRDdDFPdXBwZkNnWWh3TFBjd2pIODRoazFPTS1YSEo3Ty0zUVVBdDR0V3g1d3ZYMGJKcU9tTFJMQ1hqZE5PTXk5eGFMR1MxWWtlMnhwTk13a2lQLWt1TjY4YmZyQXlfYVk2N0VnN0NPQl9PSGg3YWpmTExzOVc0Zw?oc=5"
+   }
+  ]
  },
  {
   "id": "81ed20d8d34f47",
@@ -360,7 +427,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Connect",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQWo5enpZQ2VZbVlzVjlXeXUzSkM1WlpQVS1HcnoxUXJXYkNROWhPRjdxamN6Zm4wbjY4S0IzQjRuSzNoanE5YlJlNS13Y1UxdWFiUV9McWNjcWs2NU5HdnhLRG9rNlZST19pdXE5ZU50RWQzSGJGSDNYSmhWM1Zsa0NoTTZuY2EtbUliX25NRXA3RnU0STR5bG9EY0lXOHljY2FvQkYxdDhnQjloWWlxd3U2TlVVRDZqRXc?oc=5"
+   }
+  ]
  },
  {
   "id": "57c89363be0a82",
@@ -986,6 +1059,63 @@
   "category": ""
  },
  {
+  "id": "197554d23f3320",
+  "title": "BHEL wins Rs 21,000 Cr order from MUNPL for Meja STPP",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVEZSYzA4NDVnZlpVdDg2Zkd4MWdjZFg2M29SRzRKWEpsRXhMaHhhRGh0eU5vbFIwNjZ1WVBld1pTU0N0a090N2lWazVSZ1RwbWpUempGZ1Jta2xWSVJ1elZnSE95b3Z0R3pQM1FrZWhKSjZkSXVnN01yTXVYYkt0U1VlaF9aTlVOMU4wN2hfM0lRR0ctSkRHZnJjNE10MnNIUnA5cWlVTQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-17T19:07:23Z",
+  "first_seen": "2026-12-18T13:05:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 21000.0,
+  "category": ""
+ },
+ {
+  "id": "356d023e441ee1",
+  "title": "POWERGRID awards Reconductoring Package OH01 to JV of  K Ramachandra Rao Transmission & Project Pvt. Limited (KRRTPPL) and  Galaxy Transmissions Pvt. Ltd (GALAXY) (JV of KRRTPL & GALAXY)",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-aoc-details.aspx?aocid=2d145ce8-7de1-48d7-a140-601aa49a37cf",
+  "summary": "Reconductoring Package OH01 for a Reconductoring of Somanahalli Bidadi 400kV Dc line with HTLS conductor b Reconductoring of Maheshwaram PG Hyderabad 400kV Sc line with HTLS conductor Reconductoring of ISTS portion of Dimapur POWERGRID Dimapur DoP, Nagaland 132kV ckt-2 ACSR Panther Sc line with Single HTLS conductor and Reconductoring of ISTS portion of Dimapur POWERGRID Kohima DoP Nagaland 132kV ACSR Panther Sc line with Single Bids: 5. Ref CC/NT/W-COND/DOM/A00/26/07413.",
+  "source": "pg-awards",
+  "publisher": "POWERGRID",
+  "published": "2026-12-17T18:30:00Z",
+  "first_seen": "2026-12-18T13:05:56Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "Award of contract"
+ },
+ {
   "id": "b3940067a641f5",
   "title": "MNRE Proposes ALMM Mandate for Solar Inverters",
   "url": "https://www.mercomindia.com/mnre-proposes-almm-mandate-for-solar-inverters",
@@ -1406,6 +1536,10 @@
    {
     "publisher": "Udaipur Kiran",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXVWVnBxYlphQUJFN0hfUnRrTkU1YzhIX2R3cm1SWkJqVkxiRWNhbHBhYV9UWWRHM240WEFXbE04V19FYWtlSHJValRBWXdSRXFTdXM1QVBpTmxpLTVTcVB4Z0FQcTdkSERlZEZoZS15RjN6blRrMzlDSVBxU3Z0UkNWRlRlVldrZ0xUdzNJbGRSS2M?oc=5"
+   },
+   {
+    "publisher": "www.marketscreener.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa0l5czdFMUpHN0hzd1o1SWJpcjI5dU5OcUYzQkpGNWtZOEQ4Qnh1TlFiVGJoNDRldUJPc1pnN0RFRURlMTltcDU5Nl9Gbmp5OElmbjlSa2NRQlFINkJZRHdOeXZ2U1VJbU9DdHMydnV3ZGFVZHhaUk04R0ZiNDNKVUZ5QXJnbjYyVkdBOWZOLWctOXhLNWdoekd1M2pNMVNXUnoyNUJ4THdzdW9WeS1CMVN6bUFibHRwSVAxbjFVQQ?oc=5"
    }
   ]
  },
