@@ -1,5 +1,139 @@
 [
  {
+  "id": "ee6d048151a0a4",
+  "title": "Data centre surge: CG Power, ABB India, and key power infra stocks in spotlight",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWVkQ01pb3hvX0NZNEk1bFl5TnpRNmJvWmJRSWVOMEI5UWpjM3FGenV2RGlWaEJaSUhONFNtV29leVVEeEdQdlFkbnM0QXpxdE9CZmdkMDN2dU9hTzE5TU1BMTdIVEg4ck5RWWFEeXVNNTlYZEF4Q1FXMXAzRENSZWNfX280V0hyV3pDWG81aHk3azVMXzB3UnBJWVhZeGgxLTBUbEp3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "FlipItMoney",
+  "published": "2026-12-18T10:49:13Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f1ed64692dd576",
+  "title": "Kalpataru Projects International Limited – Action(s) taken or orders passed (sub-para 20)",
+  "url": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_18122026150246_SEintimation18122026.pdf",
+  "summary": "Actions taken or orders passed domain: ActionsTakenOrOrdersPassedDomain1; Persons against whom actions taken or orders passed domain: PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1; Type of actions taken or orders passed: Imposition of fine or penalty; Actions taken or orders passed by: Statutory Authority; Name of authority from whom actions taken or orders passed: GST Authority; Number of p",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T10:41:20Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kalpataru"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_500_WebXMLFile_20261218_161118725.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Actions taken or orders passed domain",
+    "ActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Persons against whom actions taken or orders passed domain",
+    "PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Type of actions taken or orders passed",
+    "Imposition of fine or penalty"
+   ],
+   [
+    "Actions taken or orders passed by",
+    "Statutory Authority"
+   ],
+   [
+    "Name of authority from whom actions taken or orders passed",
+    "GST Authority"
+   ],
+   [
+    "Number of persons against whom actions taken or orders passed",
+    "1"
+   ],
+   [
+    "Actions taken or orders passed against",
+    "Listed Entity (Self)"
+   ],
+   [
+    "Name of person against whom actions taken or orders passed",
+    "KALPATARU PROJECTS INTERNATIONAL LIMITED"
+   ]
+  ]
+ },
+ {
+  "id": "cd4194abdf3b20",
+  "title": "Resonia bets on drones, mechanisation to cut transmission project costs, targets ₹1 lakh crore AUM by FY32",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/resonia-bets-on-drones-mechanisation-to-cut-transmission-project-costs-targets-1-lakh-crore-aum-by-fy32/136848406",
+  "summary": "It plans to bring construction requirements down from 1,500–1,600 to fewer than 300 man-days per kilometre, while increasing drone-assisted conductor stringing to 90–95% of its operations.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-18T10:20:35Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.01,
+  "category": ""
+ },
+ {
+  "id": "532d8c01607ebf",
+  "title": "REC and PFC set up transmission SPVs for competitive bidding",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zdzl6VkliRW1NQmxPVXZGR2t2MzlYOWs2dXZNeTQ5UndZRGNEaDg0ZU1DT3RwOURtMEFGc2ItOUpXVUZhU3NVQS1aYzN3QWhvSEVrYjkyYWpZVGpzeDd6SEZLYzVOV2NwUjYzcEFONE52VUxkWFpJSWZUZlZTZw?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-18T09:55:21Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "a9b8c7d14bc3c6",
   "title": "Rajasthan Rajya Vidyut Prasaran Nigam Limited – Disclosure Under Regulation 51",
   "url": "https://nsearchives.nseindia.in/content/debt/WDM/RRVPNL_18122026151519_Intimation_under_regulation_51_18122026.pdf",
@@ -611,6 +745,33 @@
   "companies": [],
   "segments": [],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "5e794787d6b98d",
+  "title": "UNIVERSAL CABLES LTD (UNIVCABLES6.BO) options chain",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBRUZMWUVaNmtEWF9keU9XMnM2bzFxWU1uTzcyNVFMNkpiaDlXR2xFYnBMaXl2bjFnbG5pUWo0OE1oaDRGWHVHMEpvcTYzRC1wcXpGWmhUaXNwaFRodkllNHlqc0h5eXNQTWc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo Finance UK",
+  "published": "2026-12-18T01:15:41Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "universal-cables"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
   "route": [],
   "scope": [],
   "states": [],
@@ -2530,6 +2691,31 @@
   "states": [
    "Karnataka"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0999b5858d78fc",
+  "title": "Siemens Ltd Sees Sharp Open Interest Surge Amid Bullish Derivatives Activity",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS29HaDRDczFVMkpZRnBTdndCd0hlTE9CMUpHSEtTT1RfQzZsSGVsYzdjUFFvV2NHV3dEOXV3dlhoVmI2bG5ya3JyM185YzhfUDFXcHRJazdJNnROLVVPc2Z5NUNXbkRqQkR3NDQzczFNb3VWbld4WHgxQmZMV1lNUHZ6Qjl3LWNYSlU4dy0weWdmNmlJVTgxZFdxdjdBMVhCanRJS1k2NHZjMEhjSzNGek1BMlhhZUlWTnNEOGJOVjJLcDZYVkU4TmdYTVk3cWc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-16T09:30:09Z",
+  "first_seen": "2026-12-18T10:54:30Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -7818,7 +8004,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDdhZVh6anM5U2hRTktSTGN5QTRBdEljM1FSaHotX0R6aVYtVWNNajdCV1psNVl2S0pMeU1KUU9UcG80N3R1WEd4cWhIbWREdTdUeHlCRkVKalBaYkcxaHh0MVYzbHQwLTlMQ0hyZFZUa2FGdXZkN3ZYYng0TjhOS0h0dTZ2WEZTYVA0MEFuSDc1N3FTNHlLRHJ1SVRobWpUeGRnRVNDUnp0djYxWnR2OHZFdThDVFMyYXNwMWh5SXE2VXNncHgxcjNnSQ?oc=5"
+   }
+  ]
  },
  {
   "id": "cb3e8ee552c191",
