@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T22:45:24Z",
- "last_run": "2026-12-18T22:45:24Z",
+ "generated": "2026-12-18T23:42:31Z",
+ "last_run": "2026-12-18T23:42:31Z",
  "segments": [
   {
    "id": "owner",
@@ -430,7 +430,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": false,
-   "count": 14
+   "count": 15
   },
   {
    "id": "kirloskar-electric",
@@ -560,7 +560,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 1.2
   },
@@ -570,9 +570,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 2.2,
+   "seconds": 3.8,
    "last_error": "2026-12-18T14:56:09Z"
   },
   "ctuil-home": {
@@ -581,9 +581,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 2.5
+   "seconds": 2.4
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -599,111 +599,111 @@
   "pib-power": {
    "name": "PIB: Ministry of Power (via Google News)",
    "tab": "policy",
-   "status": "error",
+   "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Apib.gov.in%20%28transmission%20OR%20%22power%20grid%22%20OR%20substation%20OR%20%22Ministry%20of%20Power%22%29%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
-   "seconds": 113.7,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 0.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
-   "status": "error",
+   "status": "ok",
    "fetched": 5,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
-   "seconds": 0.1,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 0.4,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 30,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 0.3,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-tenders": {
    "name": "Google News: transmission tenders",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 16,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 60,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.7,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
-   "status": "error",
-   "fetched": 35,
+   "status": "ok",
+   "fetched": 34,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.4,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
-   "status": "error",
-   "fetched": 44,
+   "status": "ok",
+   "fetched": 45,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-trade": {
    "name": "Google News: T&D trade press",
    "tab": "news",
-   "status": "error",
+   "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.7,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 0,
-   "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "fetched": 517,
+   "new": 1,
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 0.0
+   "seconds": 35.5
   },
   "mercom": {
    "name": "Mercom India",
@@ -711,7 +711,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 0.1
   },
@@ -721,52 +721,52 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 0.1
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
    "tab": "policy",
-   "status": "error",
+   "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-mop": {
    "name": "Google News: Ministry of Power & CEA",
    "tab": "policy",
-   "status": "error",
-   "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22Ministry%20of%20Power%22%20OR%20%22Central%20Electricity%20Authority%22%29%20transmission%20when%3A14d&hl=en-IN&gl=IN&ceid=IN:en",
+   "status": "ok",
+   "error": null,
    "last_error": "2026-12-18T22:45:24Z",
-   "seconds": 112.9,
-   "fetched": 48,
+   "seconds": 3.4,
+   "fetched": 47,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z"
+   "last_ok": "2026-12-18T23:42:31Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
-   "status": "error",
-   "fetched": 12,
+   "status": "ok",
+   "fetched": 11,
    "new": 0,
-   "last_ok": "2026-12-18T21:46:33Z",
-   "error": "RuntimeError: Google News is refusing requests this hour; skipped (will retry next hour)",
-   "seconds": 0.0,
+   "last_ok": "2026-12-18T23:42:31Z",
+   "error": null,
+   "seconds": 3.3,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "nse-api": {
    "name": "NSE announcements per tracked company",
    "tab": "filings",
    "status": "ok",
-   "fetched": 0,
+   "fetched": 34,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 8.3
+   "seconds": 41.8
   },
   "pg-tenders": {
    "name": "POWERGRID tender site: new tenders (big packages)",
@@ -774,7 +774,7 @@
    "status": "ok",
    "fetched": 4,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 3.9
   },
@@ -784,9 +784,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 6.8
+   "seconds": 6.3
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -794,9 +794,9 @@
    "status": "ok",
    "fetched": 77,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
-   "seconds": 3.5
+   "seconds": 2.1
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -804,7 +804,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 2.0
   },
@@ -814,10 +814,10 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-18T22:45:24Z",
+   "last_ok": "2026-12-18T23:42:31Z",
    "error": null,
    "seconds": 0.1
   }
  },
- "total_archive": 880
+ "total_archive": 881
 }
