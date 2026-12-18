@@ -24,7 +24,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXJwSUgyLXNLN3c2U1g2Vzk0dXIwc0ZwaVlsUmZsdktldjYzVmgzWXZOX05IZG1jaW82WVktcHg0WDdzN2k1YnFDYVVtYm0wd2Y3c2x2VWxCZzZOTGlCVkNqczFJdkdySU5DcVVzQWthMlVRTzd0T2ozUjJVMUNXNDZ3dVN3dTNTQjNMbEJ4MmFqZUJfMXlxaHNXQTA5Zw?oc=5"
+   }
+  ]
  },
  {
   "id": "66b33387dd03b2",
