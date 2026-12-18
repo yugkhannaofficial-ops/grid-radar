@@ -27,6 +27,29 @@
   "category": ""
  },
  {
+  "id": "285fac200e0b46",
+  "title": "66+kv+xlpe+power+cables | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBidGVWWFlTNmxSWGZQZnE2SlJEeHV4QlJTaUFDQ3FrS2tBZkcyX0NxT2hmS2ppUTg5eGhoWlF5YmpkN0JiZzdDY05LR0VZdnJyTGViTHQtNE1EQVBIYzNwT1c2WFJ5bGpTVDhxbUZSWjgyLUtodk9PUHZHcw?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-18T18:32:23Z",
+  "first_seen": "2026-12-18T19:53:11Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "81ce5ee4275083",
   "title": "How Siemens Energy India's Plan to Quadruple Transformer Capacity Can Boost Its Revenue by 86%",
   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHpndUo2T3ByUnR1bFN6d0RmZGNWU2xaRHdSN001VS1yV2dzVnFEWm5EdlhnR3YzT3lEbmQyMGZVa1diUkJucjFTNlRRb3QtbnRkeE9ubTVVc0lkaVVvS3pNS0ZXOUFlQ2V5WGxQRDFlNWVkdFFVMHhQckMyX1R0UVUtMnlEQzJwVEk2OXZMLUY3aHhmYm5KRngwY2RjbnYwRC1FSnpKbnNyZE45YWxpTW5Dbkt4SzVqT1YzNlpSQl9Oa2JmYThsdy15WWItN216Q1h2ZDZ3?oc=5",
@@ -1188,6 +1211,35 @@
   ]
  },
  {
+  "id": "a34cdcb17ed98d",
+  "title": "Karnataka High Court Hears Writ Petition by State Transmission Utility and Load Dispatch Centre Against Central Electricity Regulatory Commission's Order Striking Down a Condition in Open Access Clearance. Central Electricity Regulatory Commission held",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUEIwZFA4Tk43RDMyODliODJwenE1ek1kZFQ0NHFzZC1iN3p0T0U3MGIzeTRqOElYSGhweHV5T0VSNGFNOGJ3UWlMTEhBYTc3ekpRMVZrc0huQXU0c2dxN0pZYmg4dw?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Lawtext",
+  "published": "2026-12-18T04:45:08Z",
+  "first_seen": "2026-12-18T19:53:11Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "03bc1c5b61c6a0",
   "title": "Data centres to remain ‘secondary driver’ of India’s power demand growth: Ray Tay, Executive Director, Moody’s",
   "url": "https://energy.economictimes.indiatimes.com/news/power/data-centres-to-remain-secondary-driver-of-indias-power-demand-growth-ray-tay-executive-director-moodys/136838735",
@@ -1200,6 +1252,31 @@
   "tab": "news",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b7b2fc836572e3",
+  "title": "Atlanta Electricals holds 38th AGM on September 21 to approve FY26 results",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdGpZU25ZeFBpRTc1a1VCRjlfaDdVQnphWlpmaEFVcmdFcERIY3J6Z2NHUFFBcXMyVUszTFJ2TGcxZUZDVGRpNUVYVEZFSkpOX3MzMGdVMVhKYV92Q1lTUDFObkRGeHhYal9uVG5LMGZGSTdLRFNQUEUtLW5ZR2p2NHNyS3JBa04tOUNKNUNHVF92dnJEUUZScjRXQzE5dVN4M3MyX0x1WWV1WmQyTjJwMHYwWDBvdVJG?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-18T02:06:43Z",
+  "first_seen": "2026-12-18T19:53:11Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
@@ -3948,6 +4025,10 @@
    {
     "publisher": "Indian Masterminds",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcnhydHpxd0VYbGh0RGJlVUh0X1NaMFFoQWtfNGl5SWtJeERwS2hpMm5UU2cteGxJVTlkSXRTMzR0SlVBQlVacTQxeER2TVliZ0gxUkN2OTVFU2xsUW00OU4wSVdTc1JBY1ZQWDF0XzJWZE5qRDNDcXBUZHgwRFFmVU5kX09BQ1B3STFOMkJKMy0yV2xSOEtUeHl0eVJoYTZoN2VnZ3hfYWJGV0NyTkpmOGpQaUtVbUdES1E?oc=5"
+   },
+   {
+    "publisher": "NewsIP",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3VG1fQlRQLXBrNENuS3BtMjdEUzNXRWtpdU5Wbl9yR0tBemxCSm45QTZhTG5IMFVZUHJDczRHTmdzM1p2a09IYjVqZnIxQkREM1p1UlN6ZTNINEk?oc=5"
    }
   ]
  },
