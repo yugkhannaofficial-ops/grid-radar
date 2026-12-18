@@ -1,5 +1,53 @@
 [
  {
+  "id": "81ce5ee4275083",
+  "title": "How Siemens Energy India's Plan to Quadruple Transformer Capacity Can Boost Its Revenue by 86%",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUHpndUo2T3ByUnR1bFN6d0RmZGNWU2xaRHdSN001VS1yV2dzVnFEWm5EdlhnR3YzT3lEbmQyMGZVa1diUkJucjFTNlRRb3QtbnRkeE9ubTVVc0lkaVVvS3pNS0ZXOUFlQ2V5WGxQRDFlNWVkdFFVMHhQckMyX1R0UVUtMnlEQzJwVEk2OXZMLUY3aHhmYm5KRngwY2RjbnYwRC1FSnpKbnNyZE45YWxpTW5Dbkt4SzVqT1YzNlpSQl9Oa2JmYThsdy15WWItN216Q1h2ZDZ3?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Trade Brains",
+  "published": "2026-12-18T14:30:38Z",
+  "first_seen": "2026-12-18T14:56:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "66b33387dd03b2",
+  "title": "System Failure: Address Underlying Weaknesses In National Grid, LCCI Begs FG",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ21NdkxhcTBnLV9VanB6ZnNPQVBhT1VpTEswT191YmoyS2UzMVZhQjZjWlJUQWU0S25ydzI0M2dpbG9RTGtzamNHV3FmWWNsSFpYYVZJcVpJRV93dVZvVWxpclVaN1NPN1QtUlgtQklLSERjRERUTTFaMjJCbTRJcVAxWEpkSVA5SVB1SUQyb0N3QW1jVEUyUFIzeEJCZHJ1dVBibQ?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "New Telegraph",
+  "published": "2026-12-18T14:25:17Z",
+  "first_seen": "2026-12-18T14:56:09Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "3e1ee6495c2d85",
   "title": "Ruchir Mayank appointed as Senior Management Personnel at GE Vernova T&D India",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlAzTjRyelhZVkpsbFQtTngybGhRdVpTSDJiNTRqV3hsSXJ2NHo5QTZFdUlMaTljSHU1TGZ6Qk1nYURSMldfdTJwM182UjdKdWV4TXZqNS1GekpoX3ZvbmpTcW85c2tBNnExU2taV2JZdU05UzlkMjRaaE85SExicC1SY3VieW5wbl9sX2ZTM0h5RmVsS05xdmlhRGRBSmtTbzRWQUl5Sl9TMnR4RURRd0l4OXpkQQ?oc=5",
@@ -22,7 +70,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjFKZU51RFM4T1FySm5CTU5hT1lrRVpXX3JpU0ZLSVozX2ljbEVmWEo4V0ZtMVFqTzdYczBYa0VmS2lKNk9Cai0xcFZ1ZUFzWWR2dnpFWnF6SkZ6SnNaaG5pdDFLcnVBZ1lHNGZpdENzTlJzZTZQakNpU2xRdFpMRU8wN002TEI4SGV4V3VTQ2pPMU1YeVZsZmgwaHFXSVR4Z3FySVNiRFktY3pQeXVBV2E3RXMxb1h2TlM2SXdLR1FpRWN5cWhFUQ?oc=5"
+   }
+  ]
  },
  {
   "id": "20ad9604628282",
@@ -681,6 +735,14 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0dhNzJjeGx5cWQxNTVHOVhYeVBPcWdHMmxadjE3SnVGNy00NW1VVl9aRnZ4a0sxXzJEekZNT25yTmdnMEZ0MEVsbkZOTkxGanlYYXpjQ1hXS3duWVJDVXgyZE9GWmtQQnVzVEVoOEJ6UW9ONnZQdk5ZZTMzLTZRRVg4LXp2blE?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVg0VG1zcDFkMnF0TDNNXzJUMlJ5RlcydmU4ZGZwVGpCeUpucWkwYnlZTl9UVnZWSy1RNFQ3RGhmeWhPb1hJZVByTV9salhnejZCbWdIZVA3TVNHRkNLR0REaEllNVYzYlBhOXFrWGk0VzYyZGRkTUVYTmIwZlgxSGM2SWhPelNoV3RjZ0hkdk9VMU9NVXhmb2RPWHhIMHZDSExfWkhKdWp5by1Uc0xYTW1MZzFpdXhvV3Q4RUhwdnV0UFhxcmxrTkEzV0lhNmkxZUHSAdIBQVVfeXFMTm1YNFRtc3AxZDJxdEwzTV8yVDJSeUZXMnZlOGRmcFRqQnlKbnFpMGJ5WU5fVFZ2VkstUTRUN0RoZnloT29YSWVQck1fbGpYZ3o2Qm1nSGVQN01TR0ZDS0dERGhJZTVWM2JQYTlxa1hpNFc2MmRkZE1FWE5iMGZYMUhjNkloT3pTaFd0Y2dIZHZPVTFPTVV4Zm9kT1h4SDB2Q0hMX1pISnVqeW8tVHNMWE1tTGcxaXV4b1d0OEVIcHZ1dFBYcXJsa05BM1dJYTZpMWVB?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/rajesh-power-bags-252-74-crore-getco-order-for-cable-infrastructure/136854081"
    }
   ]
  },
@@ -7727,6 +7789,37 @@
    {
     "publisher": "PSU Connect News",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQm9uemFOeFFLVURGWGtmZVBTdzJ1R1FNbXBwYzZndUoxWk1qMU0xLV9IRjhSQVdUWGdlVTBXbGlDQ3ZuZkVOQ0N3VVZNQm95VnA2R2dGN28wYnRwalBWTHl5WEdfWjlPanlYTHJIbjhpSWFYbmxaMVBGdmFVNkdNamgwYjVHM0NfckdPVFViOVdLY0t6ZVZSLTVUbFdjdw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "c78a9f2fd3346f",
+  "title": "BHEL signs contract with Dangote Projects Free Zone Enterprise",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORnB6N0N6dUtBUmh0U19yVmlJOHVVa2NGaTgxc25yZTczZEwtN2lramN6UldwdktIbkNLX01uZUc5cUV6QWhYWVVZbzY5SkppZHk0cUJTaXFURmcwc0RZYktfekdESUlNbWZ1RHBqVFQ4ZTd0cmhDdEJkUlZVRDlTSlhWMDVuUTExaUw2Q2RjaGc0UE9nYy0xYlNkQkQyUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "EquityBulls",
+  "published": "2026-12-11T10:56:00Z",
+  "first_seen": "2026-12-18T14:56:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV0dHY1c5RDk4X2I4Q1lrbTBFV0dBWFFEbzJYbmtaVnVHMU9QVzZpOTRULXhrWGtBXzJwZk1uNXhDLXV6cC1SZm0xX24wb1dlZUJWWFVuMDVwa2djZUxLZzFHZFluZFkzTW5SQ1pudXFIcVJfZ3VFaGMza0xkelJfcWp3clRfaGh6Y1YtU1VDN1pMdmN2elV2enAzVlhDclFaWWtSYko4d2RnUl9jekFacUxEUWJPVWhnVktMUlVFdUhaZUZhQzhid0FnN09jZnPSAdQBQVVfeXFMT2FyWTAzUndPX3VfT3d3U0JSNkNIRVVVRlJZTGxlM2loTVNKeXctRHFFOTVPWGEyNHRwQ0lTcWstUm4zU2JJb3BpZUx0N2Y0OFRsMjc5bmFBYXlZeDhyd3k1TU5raVhTWlQ4RkpPYUpfTzI5U25XVno4RFJfUHA2RWo0cm43UkFyaFktNjdQZ0pXN1A1SjV0UGxHN3ZmbGN3RElvdDB2TjhXSjdzZVJDSHQ3T3JFdnZkazJ3NTVPdjIwYlJ1N1V3aUp0S2g5aHhFQWNhVkQ?oc=5"
    }
   ]
  },
