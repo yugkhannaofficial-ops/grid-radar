@@ -1,5 +1,30 @@
 [
  {
+  "id": "054c0f3501a8ff",
+  "title": "Adani Energy Solutions Limited – General Updates",
+  "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
+  "summary": "General Updates",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T07:17:01Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "2e50d115aec8ae",
   "title": "WBSETCL tender: Construction of G+2 administrative building and allied works at Bankura 132 KV Sub-station Colony premises under Bankura Area Office, WBSETCL",
   "url": "https://www.wbsetcl.in/uploads/tenders/CE(O&M)–IIBANKURACIVIL 2026-27_24.pdf",
@@ -33,6 +58,81 @@
   "category": "Tender"
  },
  {
+  "id": "cf367654ade3e0",
+  "title": "Siemens Energy India Announces Resignation of Finance Head Nishith Shah",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT0JRYmhFM1JPYWVQRkxNYjZSOGJsYzFtY0xwYXdlUVIyUHNFUWlCT1ROS09oYkNrbW5fcWkxajB3UkJLNFNXLVVzemx0bTlneG9SZEJ2cmU1TGFLdjcyYkRWSXpRaGUwVldXMW1FMTdmcDdteXZBNmNTSVRmNmRrNWFxbmRQcmJURkI2TkloenZwdFI2c3BfX1N0bDJFZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Sahi",
+  "published": "2026-12-18T06:25:16Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "64870873c7d8bb",
+  "title": "Siemens Energy India Limited – change in Management",
+  "url": "https://nsearchives.nseindia.in/corporate/ENRIN2_18122026113043_Reg30SMP18122026.pdf",
+  "summary": "change in Management",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T06:01:03Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ff139b039b6e82",
+  "title": "Kirloskar Electric Company Limited – Significant increase in volume has been observed in Kirloskar Electric Company Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform",
+  "url": "https://nsearchives.nseindia.in/corporate/KECL_18122026112250_SE_Spurt_In_Volume.pdf",
+  "summary": "Significant increase in volume has been observed in Kirloskar Electric Company Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, had written to the company. Kirloskar Electric Company Limited has submitted their response.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T05:53:46Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kirloskar-electric"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "b8a611fbba8f5a",
   "title": "Creation of 400/220 kV, 2x315 MVA S/S at Siot (earlier Akhnoor/Rajouri) as ISTS",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2431",
@@ -59,7 +159,8 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "477f4797684f7d",
@@ -140,6 +241,31 @@
     "url": "https://powerline.net.in/news/getco-awards-transmission-equipment-and-cable-work-orders-to-four-companies-12920599"
    }
   ]
+ },
+ {
+  "id": "1a70316d6c38a2",
+  "title": "From Bharat Forge, Sona Comstar to Polycab, Dixon: 10 sectors & stocks set to win post India -US trade deal",
+  "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNF9Ha3NHY1JTdmJmSXRKdWg3eC1xWmpscWdWT3RhcHZLLU5CZGVlUGRmdlNmU1dxNFhQQXBIeEpyS1NTNjg4ZTRZV0dCV2c1WWs0TDR2ZGVhM2k5VzRpX3kwaHdBNTAwcWIySVhRQTVoY0lndV8wS0R5LUFTZFk3ckt5bzVlUjBoWUlubDdoa0hMNEhvTVBIeHptNnhRY2VESEVfdjFncjVMY3g1TElNTmZBZXdybG8tUTJXajRiZnBjRnJHQzBvZUJka0pJT2hFTFZFcm5XbFptd0doMXdmN2JCdnB3YlhycUhmLWRLQ2NxV2NtTWk4OWp0d0I3RU5vaDA3cExZNlh6MUtaQTE5UHZGSWFBOEVHMHg4bGhrbVQyMUhlRW1zUWVFNm5QTC0tX0ZfMUVqYXhFMzV4VVRuWV9BVGgtdW9mMUdRY28yaw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-18T05:26:15Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "d6dc0e686771cb",
@@ -279,7 +405,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/mnre-proposes-almm-framework-for-solar-inverters-12920622"
+   }
+  ]
  },
  {
   "id": "c82a0f9496041a",
@@ -671,6 +803,10 @@
    {
     "publisher": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmQ1bVVUWE1yaUdnMkxwYzFneDdiOUtERDc4d2ZoV1d4QjRmZ2RPdjJKTDRGdFUtZFhrMGNndUhpNmtKTldFOGo2bmNtdDVmOWJISmpZQjEyOHN0ZzNwUG85NWlNbGJZU25Zek5tbnpDQUZrUzFBN0NxM2VqTEI3SWduSk9qaFF0bjZNeWlfd0VxTFlhTEFIbEQwdzFOLXBfcVNwWTN3eDB6Qk9BWXdXU3VTMEZpczNrdUN2QmFkVUI5SjBZN0hTWmEyU1VyVzJTYnpnQmx4X3JqbEswbDZVRDhYd1ZPdVU?oc=5"
+   },
+   {
+    "publisher": "Udaipur Kiran",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXVWVnBxYlphQUJFN0hfUnRrTkU1YzhIX2R3cm1SWkJqVkxiRWNhbHBhYV9UWWRHM240WEFXbE04V19FYWtlSHJValRBWXdSRXFTdXM1QVBpTmxpLTVTcVB4Z0FQcTdkSERlZEZoZS15RjN6blRrMzlDSVBxU3Z0UkNWRlRlVldrZ0xUdzNJbGRSS2M?oc=5"
    }
   ]
  },
@@ -772,7 +908,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/sjvn-invites-bids-for-rooftop-solar-projects-government-buildings"
+   }
+  ]
  },
  {
   "id": "eea75cb1e73edf",
@@ -1996,6 +2138,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXYxT0szbGRSenNwTnZ1RUZqT2MzaGwwbjgxQWZBNDhhTW1sODFXVXhhbnJLbXJyZUtRLTRDWURHRGNzSFVZN185dmpTNnQ0enNGX2Z6WS1vbFY1RzZCWndRQ2lUWXRKNEowOTZfU2VHYlBLNDRfOE9wUTFNbTBRbk9SczJkeW1uODh4Z0xXSWlQdkN1X1YtRXBGMzhlNzQ?oc=5"
+   },
+   {
+    "publisher": "South Asian Herald",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOellONTZvQVJDekJlZWtIY3piYVo5bmhTb3c0UUdtMTgzOG9NdTZZYWVNblducUMtNWdjLTEtdldmMVdBTVJ6a2t1ZHNXSXhLLVRBRG1ucUkxS0haVWZVZUxmS0lkeUdWdWxkTldJNHNCSzE1Z0trQ2tPLW1Lc3h3aFlpTUtyaXhqanVhRnJnMVFiMGhlczY5cC1iTDYteFM2NHBMemVVWEx4b3c?oc=5"
    }
   ]
  },
@@ -2048,7 +2194,13 @@
   "kv": [],
   "value_cr": null,
   "category": "",
-  "detail_checked": true
+  "detail_checked": true,
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2432"
+   }
+  ]
  },
  {
   "id": "2eb980c8abb5c0",
@@ -13710,6 +13862,31 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTM3bEFSczlpNGYxcTE5amd2aXhveW1SaXIxbXlRRXVpNFhGdF8tWUVsMVA1aTJqVFRnMHJ1R3FPd0ZURmNkWVNaYmxWRmpTeXN6MkhYVU9zdnlTX1dSb3c1VVJKclJPd1V1YU5WR2JTRm9lMjJVZzQxeEVCck9JMlZwNG9CRElWd2k3RV9wZ2hldGVWWUNESzJpckx4emJCTjh4emtSeDgxZ9IBrwFBVV95cUxOUzZGYmVTdjZlMnJnOHU5b1VMUEpMSVduU2xmMkZKQVZKQlV3UkRMTThod0ljbTZPeVZ0LXh3ZDhBc0ppTkRxVGVBSF8wQmVFUVljcTBCN1lXNjF5R2pKWVhLODhsNkJYNnlDc2hFanBhcmNfRGZXRUdrRlY0MVZ0akhMWU51YWdEM2hCNW5NYVJvckpPUEZybWRQeHpiZnB4SzJuUVRkLXNOZFd1d2NZ?oc=5"
    }
   ]
+ },
+ {
+  "id": "6aec90622880fa",
+  "title": "Shri Pankaj Pandey assumes charge as Director (Operations), POWERGRID",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUVhSGdUMG1CU2l6YXZPelpJVTFtdENPZkZPZGowZy1jcWJibTNsdXBkUlFfN21RVHREbzdzY1hsOGdGeEc5SFBpN1BOUk0zM3luUmNkRjBRc1NIM3JQbVhaTTNtMERrUG9UcnVtc1lmLS03dS10NEs1NTkyeHNjSjdFLVY2RnplM29MUVRyazlpRlpqS2pIQ3dVNlA5dy1Oc0ZrcFM4MUx5SldGY3JNam1NZ9IBwAFBVV95cUxNcDF3eWNvWmEwWld1NVo2LVkxdG14NEFqZnhDZkg1TE9IYjgtRVZ5RzJ6c0NZX3oyc3I3TU5ZNFpzLTZRaVkydWJFS1o2eVJIcmIzaGMyTTQ2Y2NLRzBJYjlaRWFUa2t4emk2by1vNk5xRWRGM0ZkSkVFMl9CV1ByRy1IX09JeW1WNmFOUm9CMDc0NmlYT3ZPNFpCWFNrdEZmb3U4U1R0d3psTE1taWNlRnllMFZEVXM4QWNFODhDeFE?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Metro Vaartha",
+  "published": "2026-12-05T13:06:54Z",
+  "first_seen": "2026-12-18T07:17:06Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "992b4a90630491",
