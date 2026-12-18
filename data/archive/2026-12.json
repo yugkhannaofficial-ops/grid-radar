@@ -447,7 +447,13 @@
   "states": [],
   "kv": [],
   "value_cr": 0.01,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET Manufacturing",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmd0b19kWDQwVU9sODFXeS1oMjRIbzlOTzFjWXFiWHAzWFNkZ3FfaEgxTVdJQUZ3VURIbjFVc0VLRi1oZUxhbE5pMVRpQ3o3QlNFQkpWelhfWkd5RFpvOW91M3ZlZzM3YzZfcVZiZUdWSUJOQWhPZHNiTk5kYnNYeWMzUXJ3MEJ3OWhzemRYdHRxUFYtVUVaal9SR2hxN29YcFFzY1VxNW1oZmhCRDdfZVktNVVIRUdDdTROd0dBNnMyZldtaUdxQ1NtR2JvRVpockdjT21zOGpBNHUzZC1IaWM5ZUNrc194NUVSM1l1V0RaSi1WcHE2UVdPQWFtYnlMaUlzSzdNONIBjAJBVV95cUxOdzl0QmI1NUYyX1U2N042bmswQ0Jyb1dSZU1mSDJ4VnF6d3EyMm56SXBTREl4Q1JPS3UzSWFTMTBFRkR4dldoendVbGw1UWwzcDZiTWl1LXlFa1JENUZscGhSOXdNR19VcTlqMmFXbXJESXp4UHl1RXJJbEctLXJXaDk2aVlpYUtvYVB3ZVhqQXYwS2RQWjVsMW0yWkNHTnJ0UmxmU3BBZjhPZEtqdm5oLVJ2YzVkcXpnUk56Y0c2emZWWnpuQ1VycW03OHpGRThwbWx6NmJDOXJmME5DV29FV01jaEoyTFNRZk1DRWh0V1BOdVhhRUhGa3VwVDhwTVFzbE9uZ1ZFSGYtUm15?oc=5"
+   }
+  ]
  },
  {
   "id": "532d8c01607ebf",
@@ -846,6 +852,31 @@
   "category": "Tender"
  },
  {
+  "id": "10dffe0c16da3b",
+  "title": "Additional transmission system for grant of connectivity at Krishnagiri PS under Phase-I scheme (Inter-state TBCB) · Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/AmendmentKrishnagiri_18122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-18T06:30:00Z",
+  "first_seen": "2026-12-18T17:44:55Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "cf367654ade3e0",
   "title": "Siemens Energy India Announces Resignation of Finance Head Nishith Shah",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT0JRYmhFM1JPYWVQRkxNYjZSOGJsYzFtY0xwYXdlUVIyUHNFUWlCT1ROS09oYkNrbW5fcWkxajB3UkJLNFNXLVVzemx0bTlneG9SZEJ2cmU1TGFLdjcyYkRWSXpRaGUwVldXMW1FMTdmcDdteXZBNmNTSVRmNmRrNWFxbmRQcmJURkI2TkloenZwdFI2c3BfX1N0bDJFZw?oc=5",
@@ -1163,6 +1194,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "50ceb2d255e770",
+  "title": "Salasar Techno Engineering Q1FY27 profit rises 48% to ₹477.64 million",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGxSWmYwMjhXM1F5SnQyWkh4Z1hIcTBLa3RITnc2aHd0M0hNRGxKRE5nU3NfX2NLT2NBOXlPemdhcUxYZXFmVy11RENKRXh2RC02aGJSam9DWGlCdjE4SmRJMnJ3aHRaVV81bjZkMVNEaV9HWXQyQ29JbUJNQTJ3T0daeTBTd2VpSjRab2tJb2NBa0pPRUR0WHNWWlZING9Fc21SeFBXaHg0MTlkbkpvUTlobVZOSnFGdGc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-17T22:49:23Z",
+  "first_seen": "2026-12-18T17:44:55Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "salasar"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 47.76,
   "category": ""
  },
  {
