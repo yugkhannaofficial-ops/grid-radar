@@ -1,5 +1,192 @@
 [
  {
+  "id": "57c89363be0a82",
+  "title": "Adani Energy Solutions Limited – Awarding of order(s)/contract(s)-(Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=ADANIENSOL",
+  "summary": "Name of the entity to which orders or contracts is awarded: Maharashtra State Electricity Distribution Company Limited; Leior cinor registration number of the counterparty: U40109MH2005SGC153645; Name of the country in which counterparty is exists: India; Amount of the orders or contracts: 2500; Significant terms and conditions of orders or contracts is awarded: As per the provisions of the instan",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T08:18:23Z",
+  "first_seen": "2026-12-18T08:18:37Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_12931_WebXMLFile_20261218_134822929.xml",
+  "details": [
+   [
+    "Name of the entity to which orders or contracts is awarded",
+    "Maharashtra State Electricity Distribution Company Limited"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "U40109MH2005SGC153645"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "2500"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "As per the provisions of the instant tender."
+   ],
+   [
+    "Broad commercial consideration or size of the orders or contracts",
+    "The contract award is for supply of RE RTC power of 2500 MW."
+   ]
+  ]
+ },
+ {
+  "id": "4afaa1cd806bc8",
+  "title": "Adani Energy Solutions Limited – Awarding of order(s)/contract(s)-(Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=ADANIENSOL",
+  "summary": "Name of the entity to which orders or contracts is awarded: West Bengal State Electricity Distribution Company Limited; Leior cinor registration number of the counterparty: U40109WB2007SGC113473; Name of the country in which counterparty is exists: India; Amount of the orders or contracts: 2500; Significant terms and conditions of orders or contracts is awarded: As per the provisions of the tender",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T08:15:02Z",
+  "first_seen": "2026-12-18T08:18:37Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_12931_WebXMLFile_20261218_134501701.xml",
+  "details": [
+   [
+    "Name of the entity to which orders or contracts is awarded",
+    "West Bengal State Electricity Distribution Company Limited"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "U40109WB2007SGC113473"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "2500"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "As per the provisions of the tender floated by WBSEDCL and subject to the conditions stated in the instant LoA"
+   ],
+   [
+    "Broad commercial consideration or size of the orders or contracts",
+    "The tender was for 1750 MW with 750 MW Greenshoe RE RTC power for a period of 25 years through competitive bidding process"
+   ]
+  ]
+ },
+ {
+  "id": "a7e82bd927b464",
+  "title": "Apar Industries completes amalgamation within promoter group entities",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamJfdmZfMGRwOTczZjNNRFF6TDBWRkdvaXdIanRpSk91clNOMHhHc1U5TXVfM2d1UHloSWM2OXBlUWF4b0k2eEJnTmx6eFJISk5mOVRMeENqRWpEbk1SWlEwanphdzQ5MlVWdVYwU2ZQOW9aOVhmSkotd290bWZXQkZGQUpwNVJEUW54SzRoQXdNVnI3RjNfYTFvb0lQd1FFWlk2WHFQeDJ2UQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-18T07:53:52Z",
+  "first_seen": "2026-12-18T08:18:37Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ea0592d181ceb4",
+  "title": "Apar Industries Limited – 'Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group'.",
+  "url": "https://nsearchives.nseindia.in/corporate/APARINDSSM_18122026131129_IntimationofPromoterMerger.pdf",
+  "summary": "'Amalgamation of Promoter Group entities and subsequent Change in name of entity forming part of Promoter Group'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T07:41:51Z",
+  "first_seen": "2026-12-18T08:18:37Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "46117598bd38a3",
+  "title": "Rajesh Power Services Secures ₹252.74 Crore GETCO Deal, Strengthens Power Infrastructure Portfolio",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQnZ1ajRrU05LZm1EUTZ5RDBzZ25EcXowRE5kOGUyVnVCQWl0QnZXNV9tbXdERTZFOTNUVEhDVWY0bWMyb1FIUVVPeVlxOWNRYjJaQnhrLUhkQ0QxemUxUWtlaldNUGxLVDVWYjNNZHAxeXhoYWhORl80bTVoX1dqSDVuaFNoSjhtU3lpbGdIM1kwMlFBRTBBQmY1NXlNWHg3YUktVjRqZW84VUtkeHZMLW1KejlrOG9PRnEzQThSTVdfenhDZFdDcjc5dGkzbGlvS0HSAdcBQVVfeXFMTjJGbE5XeDdZVncyQ1JJd1g4V0VuSXdSMk1Sb3NRRjR0azlTdGlIUnZRdEJhZVhrMGRaRkswZjFuSWsySWFhT2pHa1FEajV0UThJYUJfaWxsZWVtSWpleXBUUlpWRjBRdW5aZloxLURCWGQ5OVRjcTl4cmJGV08xNVlaRU1XUFN3V013ZFA0NWVrZDQ3RTEwOGdCeGU0Z0VaLVFZS2ZQeFhfVWpjdlBUMHMyTzIyUG5TVUItbnR1RzJWY0Jrb2xtS1dGYkx4dm5vY2htYTR3M3c?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Free Press Journal",
+  "published": "2026-12-18T07:18:05Z",
+  "first_seen": "2026-12-18T08:18:37Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 252.74,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTklQdjJSZ3g4Q3FiaFl4MTR2WXVKV2tBTEtROGJZXzFCcmIyVTlOUU0td0JQamZvVVZIeXM1THFpM0FwYTh2TTV1UDRyelJOTW1CMFJTR3ZWeDktcHRoVGVmMEFRMTJYcEpmQXhwSi1RMjJkcHNqc2JoRnNPbzBlbk44MnMyajNmc2kzZXBCT2MxWTlYcURUeG1sMG5Xank3dlZyVEI5WlV6aVFZX2FQT2NtYmFxZWhMMlVTWldSVHl3d1g4Zm02dmR2YzVVeTdtSE9VNUdVWHp0WFhTZDFoQVJ0ZGtOUlVP?oc=5"
+   }
+  ]
+ },
+ {
   "id": "054c0f3501a8ff",
   "title": "Adani Energy Solutions Limited – General Updates",
   "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_18122026124650_AESL_-_SE_Intimation.pdf",
@@ -80,7 +267,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3k0Yjh5alRNYjdldkQ4NnJQUDllNjVkb20zOWVPTEFNTEl0eEZHcG1oZGRJdXN4b3ZYZmpqZ3lmZTZ0NFIwQ045enRIandtRktOWkdsYVc2QkpoUTJJOVQxS3h2MV9BRmJhTGhpU2pQVklvTFlSS0lSNk9UbHMtMlRfVGpzdm1weUl0ZXJsdw?oc=5"
+   }
+  ]
  },
  {
   "id": "64870873c7d8bb",
@@ -290,7 +483,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVQ3SE1VNGppV1AtNjdsUTBGaXZtbTZvZnVqZEFtS0FYSDNoOTlpLXplOEdoVkRLV2FSbjRHWWFaVXVsWDBnS0h6RmZzRUt4bmlyLUppU2hpOWlhOGxQQ21UQm5oZVl5aEhGMlhIT0VCS0g2U1BwQmpNN29WbXdBTUZRSmZmSFYwbTVVZUR4dmtDY2JmOWVUZ0F0aVNabXBacG91Z3hGRU1PNTdEVjlGSHZSQjJidy1MNXpDNUdYTkp1LXFHWnZRNw?oc=5"
+   }
+  ]
  },
  {
   "id": "03bc1c5b61c6a0",
@@ -1144,6 +1343,10 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zMmRuSVZyM1hMM0pCdW1hdXBiUG5OYWtpdkE0djI0a3hNWm9oSktWUy1hVnJPemNvQldTY0pxaDdEbFY4emRMUDg4aXhVU0ZHYXhKMTI1TmdER2laTjUxbUhYbFRNVHJ4YjB1VHMtYkxHemtnbXlyR0l0X24?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU0dhNzJjeGx5cWQxNTVHOVhYeVBPcWdHMmxadjE3SnVGNy00NW1VVl9aRnZ4a0sxXzJEekZNT25yTmdnMEZ0MEVsbkZOTkxGanlYYXpjQ1hXS3duWVJDVXgyZE9GWmtQQnVzVEVoOEJ6UW9ONnZQdk5ZZTMzLTZRRVg4LXp2blE?oc=5"
    }
   ]
  },
