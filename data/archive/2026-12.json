@@ -1,5 +1,132 @@
 [
  {
+  "id": "e42f8ccb4578db",
+  "title": "Power Grid inaugurates ₹440 crore data centre in Haryana, starts with 250 racks",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVGttcUNVdnNDSzZhRThyQXhIbTd6SmloSkpnR1QwRGcyVXJQMW1wYUpMMFh1MXVvQTNvcC1mWktPZU5LcXNiVHM0VkN6ZHVwWG00RHJhakNmNjVjQm4yNFpQYmktUUg3T05jb18zU0xlcTVCcmhvQi1rU2tOUVFFWV9vWGQ3c3RtS0p6cHlEeUZyUXZvTGdUVkIyblhlZXlERUtGQXUyQXRjN2ZiWnZGZkU2a2hEOG1RbThjeDdFOS1EQjB3bWNCNkMyUmFmWkpsYi1QeEtzY0ZHLTJENDIyUnI1U2lZZEZOOXBxQkVINVFwRWozMUVRRkk1ZENEbENHOVhldUZWNmctWmM4clV1a9IB3wFBVV95cUxQQVpPd2owaVRKS3NCX0xpR1NjYWE5VHpMX0ZfSTl3R1JZMk93eEhteC1xcUhzdlR3djNwQjN3QmZPekswSE9rcFRTNXRjUnBhOVRXcm1DSTI5dVFMaEpINVJSRlJ4Rkh3cmo4Mmd2MHI0UTc2SjFBamJjVXljMUEtM2QwSTVkWE1GaW0wcmlBNmw2OFFRM3N6RHc2ZDBUNjV1aTFlRUVxVHNrTDRPZjNqZTMxV3ZIRTR3M3BMVnZEV1RkNmpDSkJaX2JMMEoweFRzSnQ0eGF6TndtWFNWZGZB?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-18T11:48:46Z",
+  "first_seen": "2026-12-18T11:51:10Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Haryana"
+  ],
+  "kv": [],
+  "value_cr": 440.0,
+  "category": ""
+ },
+ {
+  "id": "89d30f686bbebc",
+  "title": "Diamond Power Infrastructure secures ₹570.55 crore order for supply of power cables",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazJhWjlTN0VqU0FwbUp3aDJBUGRKQkd3dlRtNzJxYkVFTzJiSjNDWnVMaEdUSVFmbE5VVVMyMTRLNm1wM1JHb2JmWXF3RXY4WHp2TGhfUWdYV1RxMk9oUGZ6WC1oTk9tY3ROZHZGeEEwdUNGZmtUcTlRSXZTMlpuSGR1QVJGa3dHblphZ2dtU1A1d3o1U1FQRi1sbE9hc3ZXNFhUbFh6YmtlQ2pzT3JQNnFyQ1RaRFlEeWV6NHJB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-18T11:34:12Z",
+  "first_seen": "2026-12-18T11:51:10Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 570.55,
+  "category": ""
+ },
+ {
+  "id": "81ed20d8d34f47",
+  "title": "Diamond Power Infrastructure Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+  "summary": "Name of the entity awarding the orders or contracts: Cemindia Projects Limited (formerly ITD Cementation India Limited). Order to be executed under the EPC contracts for the projects, through Siemens Limited, Electromech Infraproject Limited and Cemindia Projects Limited; Name of the country in which counterparty is exists: India; Amount of the orders or contracts: 5705500000; Significant terms an",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T11:29:41Z",
+  "first_seen": "2026-12-18T11:51:10Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 570.55,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_21180_WebXMLFile_20261218_165940289.xml",
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Cemindia Projects Limited (formerly ITD Cementation India Limited). Order to be executed under the EPC contracts for the projects, through Siemens Limited, Electromech Infraproject Limited and Cemindia Projects Limited"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "5705500000"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "Design, engineering, manufacture, testing and supply of HT and LT power cables (aluminium and copper) for the NMI01 (30 MW), NMI03 (80 MW) and NMI06 (80 MW) data centre projects at Ghansoli, Navi Mumbai. Quantity: approximately 2,200 km of cables. Delivery basis: DAP site, Navi Mumbai."
+   ],
+   [
+    "Nature of orders or contracts",
+    "Letter of Award / order confirmation dated 18 December 2026 for supply of HT and LT cables; formal building-wise purchase orders to follow"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Basic value Rs. 483.51 crore plus GST at 18% of Rs. 87.03 crore; total value Rs. 570.55 crore approximately, including GST. Base price subject to price variation."
+   ]
+  ]
+ },
+ {
+  "id": "190876f075ec23",
+  "title": "Diamond Power Infrastructure Limited – Bagging/Receiving of orders/contracts from Cemindia Projects Limited",
+  "url": "https://nsearchives.nseindia.in/corporate/DIACABS_18122026165437_Final_Intimation.pdf",
+  "summary": "Bagging/Receiving of orders/contracts from Cemindia Projects Limited",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-18T11:27:52Z",
+  "first_seen": "2026-12-18T11:51:10Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "ee6d048151a0a4",
   "title": "Data centre surge: CG Power, ABB India, and key power infra stocks in spotlight",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOWVkQ01pb3hvX0NZNEk1bFl5TnpRNmJvWmJRSWVOMEI5UWpjM3FGenV2RGlWaEJaSUhONFNtV29leVVEeEdQdlFkbnM0QXpxdE9CZmdkMDN2dU9hTzE5TU1BMTdIVEg4ck5RWWFEeXVNNTlYZEF4Q1FXMXAzRENSZWNfX280V0hyV3pDWG81aHk3azVMXzB3UnBJWVhZeGgxLTBUbEp3?oc=5",
@@ -362,7 +489,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcjFBcl93MG9QRWd5RkZPU2pKTEJDNWJEb1hfNmdKQUx1TFpLMzVPeC0tVWowMGduTWF0MUxSMEVNeVBhU09qN1VBQnA1RGRSR1QxR3FEMlAtM3BEMWxOS25OeEtnWlpHRVpxRzFPcFhTWU9RWm03N002YU0tUjZBQUp1SzNpMFozVEtMcFBaRTl2clc0Y3ZOSDNpcl9BLTA4RkR5QUJHTk92YUc3bjdyZlgwQkwtNFBMT1I5NXln?oc=5"
+   }
+  ]
  },
  {
   "id": "ea0592d181ceb4",
@@ -15675,6 +15808,10 @@
    {
     "publisher": "The Globe and Mail",
     "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPVl80c3RRWUlEZy1wdHhHdERmQ0RLbUtlUVlWNXdoeTZuZzhqYW81R2NGSkE3Y1UyTFVZOXVibmU1eEx4WjNGdGVaMlpic1J3VXgtaWJIZG1QelhVLV9paXVySHlvOFZ1TzVGNEJfWXdyMUdsN3JEY0hFWTlxWmlocG5SRkxDS2tFSTZxckZnYUFsQTJ4TmZ5dXhOQzFKNW0wbk5JZVgyOEN1ZmVld09LSEhNZ2xFM3JiTUM5S3I2cHZyaHZ2ejRIbllYQ1pIUWNVUGJFVjZyRmRNWW1QV0VSSTJYblYxVEYyd1k2a1VLbUR5c2U2aFEwU0dLdE9MUlFyaTk0QjJhbG05UzR0Sk9lNE5CODV4QU9qdGkzamJvTWFhbjRwYm1pcHZPMWgtWmd6eDJVVGhDbkowbzNUQno2aDZhcDdCaEZBMkNUelhVS2FfM0w3X19BREx0bHNkdXRFOTFxeDhjVnNxbU90SnRwRl9pY1RDUTdjN3pOVXVZYlV0M1RCakdGY3RZUFhQa2o4MFpRQUNWTlFEWjZBc0RCaQ?oc=5"
+   },
+   {
+    "publisher": "Webull",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MancxMm5MOEx6RVF0WmZheVlYOFdtblVtMHBDUklha2s3TllUUFpFcnllejM5LWJJTnZWdkxrWkEtdkN4VF9ta2ZJNnUyQ3hLV1V6NUkxT28?oc=5"
    }
   ]
  },
