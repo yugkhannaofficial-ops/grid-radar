@@ -33,6 +33,27 @@
   "category": "Tender"
  },
  {
+  "id": "03bc1c5b61c6a0",
+  "title": "Data centres to remain ‘secondary driver’ of India’s power demand growth: Ray Tay, Executive Director, Moody’s",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/data-centres-to-remain-secondary-driver-of-indias-power-demand-growth-ray-tay-executive-director-moodys/136838735",
+  "summary": "Tay said India is an investable market for renewable energy, however, execution and grid flexibility will be key to unlocking its full potential",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-18T03:45:47Z",
+  "first_seen": "2026-12-18T04:57:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "e183d21a84a12d",
   "title": "Gandhar Oil Refinery wins Rs 24.6 crore work order from BHEL Jhansi",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZml6aTVjbktUM2trNlpZdUhyaTZ6REhOS2x5TWx4bzE3alNtdDJzc1QzY05SdVRBZUp6QlRRSGNteXFJSkV1Q2NhQkFXSVpUeExmMk9DR1hRUHlKZEt1MHBEenhidk0zcnVDX0tWQ0FoOFBYekt3ZnlNaS1YVk4tV19SZG50TlU3N1JOOWxhVjZkVHlmZTlZQXFJbUtPN050YzA0RnI2ZUdLLTNTUUR0bHNWb3lLOU9pQnRj?oc=5",
@@ -55,7 +76,13 @@
   "states": [],
   "kv": [],
   "value_cr": 24.6,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0UtX0ZORG5NbzBMdnM1YV9MTnJXcm55SUl1VDNZLTgtSGxoWkVOZWhPVFcxTG1kV05qbktBbU4tWU92c3NUekU1NWdVZXNXaWdLY1Y0ZEFHNzl5aHZXcFMzUFcxRlMydHI3ZEg3bmNKNnRGeEQzQ1B5N3NXY2hnZVJiNHlsTXhUSzBGcUhlaUNvbzdteE9SdXhrM0JJWnA2Z3ZKRzZpaVFETE50c0RDUUROZm9oYTFGQ3N6bWxVb1R5M1E?oc=5"
+   }
+  ]
  },
  {
   "id": "159940a0e95749",
@@ -175,6 +202,40 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZjJQVzVQOENJa1hzYnFXWEpsTU5fSzR5Q1RUXzlyMXVCOThYbUNPOFVzQ3hpZlIzVTBqV1I5UDBkSTZQd2RXd1hDVDQ1ZlQxdmtEMU8yNlZYOFFyeVlTMnNaXzU1N0RUbVdXbVBWVFJqUWJpTVZITl8yM0xMWGVXQXpmQW5IUlN3WDVxaHRwcDY2Q2FUNFhSdEVGdG93OS16OW9RT0JibjVZMnEwdDRFUmU2RlFvWmJPdUpXUjhmNTJpOG9obHVycVhJcVVDWFEz?oc=5"
    }
   ]
+ },
+ {
+  "id": "a71ca221f121d1",
+  "title": "POWERGRID tender: 765kV GIS Extn Substation Package SS 207T including AIS Extn for Extension of 765 400kV Dharamjaigarh SS associated with Augmentation of Transformation Capacity at 765 400kV Dharamjaigarh Substation by 765 400 kV 3x1500 MVA ICTs on Bus Section-B through Tariff Based Competitive Bidding route.",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=34638976-195f-4b2f-9427-0f1ddfa92e42",
+  "summary": "POWERGRID tender CC/T/W-GIS/DOM/A00/26/15985. Location: Dharamjaigarh, Chhattisgarh. Bids due 12 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-17T12:30:00Z",
+  "first_seen": "2026-12-18T04:57:25Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [
+   "Chhattisgarh"
+  ],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "d1154085bcd3b8",
@@ -1444,6 +1505,10 @@
    {
     "publisher": "Udaipur Kiran",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbnVFbkJSWnNRa2JITkk4M2lvay1iR1lteDF6LWVlWWJlT0FYWDJJS0UtNXFCRXR1OHhWZ19URHpNajhxVlY0eDAwMF9PdUtacVBITXJNRnJXODF2VVlaZ0d1UFB5MV9qY244cElUVEJyb3hkQThBQXBDVkVIWkhEb2xmakE2cHd2bThodGNmaVphcHI1d2o2Zg?oc=5"
+   },
+   {
+    "publisher": "Legal Desire",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkUyWk80TUQydDBlUFRtYTNSSTRPX1BlYkR5aXB5cWE5N0JpMk16V2F0MVRESUJVcFk5Sm9vcTNDeTFLRHRHbGptZDM5alRzQkxGZDVmV0FMcU5jaDhrU1p2ODFjSFNKRXlwVHpaZG5VeHJkbFViQ3NZS0F1X3FCbnQ4aFFwSHluWDltdFQzQ1pXSDNsTGJVc0xEenJLcndjV0tBUS1jdVpqR2ZyTk5pUWZWbUQ?oc=5"
    }
   ]
  },
@@ -13760,6 +13825,31 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01dzNIYTRQbXVwYkFGOTJaalRyZS1TWUZQWkUxdVVlSEEwVFh6SnRSUURWaXRwNXNTQjdtWWdZcjR5Ri0wMEoyQ3A3UjBpbDlmQWRfUFhaQjdvNTdXVnptMTJFMmk2TDNKaHd4Z24yRVRtZXZZNy1HRm01UkxVUQ?oc=5"
    }
   ]
+ },
+ {
+  "id": "a9639769de7013",
+  "title": "India 1150 kV Transmission Lines to Cut Bulk Power Costs",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnY1RjhXeUZCWFZHbzZSdFRLbU5EZlJzLXJfMzZGTkN5TVVkYzNVNUVySThvbER3YjdGcXFzZ1UzN2ZxRkhQVk1jZDRqdzdDcHFsQUpHYWpKaHF4aDhldE1mVVgtOEQzT2U4bXBQUm4zaFdaQXFad25POXBMOEZERTdBZGZNbjY1NkE?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "https://www.mvapulse.com/",
+  "published": "2026-12-04T15:39:49Z",
+  "first_seen": "2026-12-18T04:57:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "4bc09735228286",
