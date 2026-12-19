@@ -24,7 +24,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGFoc3dpWktQcEpPeXRpRVVzVUFaSjRKOVJqaUxXal96WHJBNjJTdHREUEtFMVFDRGV0cGZnQXdmemhGMWVCN203RGp2UFNKcUFQdmhsb3ZKaWtNTEx3UHIybU1XbUJsVEJGWUFSREJEQ2NtSHF2UTYxckdMMlU0NlJ0MzlsUHdxWF9vVjMxU0xKN1EtSDE1QU90dVRMeWxTRmdUTWVidE1XLTVzNUlVRmZKX0RYaWtmRFUyb2NZcFV1dw?oc=5"
+   }
+  ]
  },
  {
   "id": "f83c65458a46dd",
