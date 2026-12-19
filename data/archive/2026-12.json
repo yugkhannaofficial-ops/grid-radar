@@ -1345,7 +1345,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPVWczaDQxYkd1dVhIdFNGdVh4aURKQ1hfTkFabUg1VHhxcE5nWU1jTzVMcTl0dVRPWFRUb052UHpYd1dad2hIUS1QLWVEdjJ3alo5bncxeExoT2h6S2stcDdtOXBKZUNkNDdkSFZfblJVbHRISUxfa0JZZnFhdG9KUFkyMkt0dlByUS1rT3h6d3RLNUYzMlUyNWZNWG5CWDU3Tzh3NHhhdTJYQ0lzbGZ3MGFGQjRVYVIxMGVKSC10RGhQWGVzNVNnOTRIQmR3SnI0b1VPMk03U3FTbHJKSktId1ZlcWg2emxPMFRTakpmeFNzekhQS1BBTWlfRjRtNm1WQzZEM01UMlpxWkp6MXpFd1c2djY4UGVnd2V5NzR3dFZNTlZCSzFIdmxZcDVmd3RRWWtQeUZDenlySl9uVEM1SllqcDRzS0xYSlFXWm9fdjdVRTdIbkwwakJiZ3BYdw?oc=5"
+   }
+  ]
  },
  {
   "id": "d6dc0e686771cb",
@@ -9279,6 +9285,63 @@
   "category": ""
  },
  {
+  "id": "40af33357f18b9",
+  "title": "Government Approves Rs. 314.28 bn ISTS Scheme for Leh",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMDhiYWVZWTNuMjlOdU9kRWp5N0FSbEtZTmZzTlYzclRfTEtwcjZwZ3NKRmlyVmp5TnZPRHRVak93dURIU3lvb204a0dZVUdyaDNxa2N0SVdoOVNwSDdWQlRqOU8ya2FubDlLbVYxa1ZqaDJwSGlIa08td3dLNUEyTVZLNV93Zl96Q0dPbk1zTzVzbTk1U240N3kzRk8ySFJYX0hCSW8tanJJTjVKU3d4V3FKOHdjcUl2Z04tbHhNdzlTXzRfWkJGOXcxd3hZV3BITnRUMGhCYjlOZw?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Construction World",
+  "published": "2026-12-11T06:00:06Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 31428.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "ThePrint",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHdmeWtZN3JqTmZIOWdlMVNscW9KS0RhLTNTTlphYVBxNENNdUtkdE1KTXFoMnNSdk10eVJXbFg4ME9KWm0ycDI5eE1nMmQ1RHFQNl8xbnhnenR6OHBRNEwtazVJbDloSlJmaHdoT0M4NXZqa3ltRk1ZdkpQU3BjYUtablgxN3hnVjdWX291WDdrcTBSdi01X091SkFZSUdpTU9KZTlVeDjSAa4BQVVfeXFMUGdwM3M3VUNqN1ZIODRVVEdBeE5admt4QUhxSHVaNGpwanhHN0dKU3pRa2U4bXRtOGZmM3M3LW01bHRrZXVZUmJIZGdVNUd4aXVGbzRYdWFMZ050NVQtYjdZQzVFb1JSOUo2bFp3SXo4LVBiN0dQMUpOTE82R0ladkdobG9SUHRLY0ZNdnJNMDhhTnVXOWJKNTNHdEJfd0V1TnZLTXltWVRNdWx2RldR?oc=5"
+   },
+   {
+    "publisher": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1QwUU5fcVkzUGM0Tmc0T18xVkFscnI1RVJEQkNYdjd0aFhHUm9hYkJORDJMb1NxQXgtcnJRdFV2dUc4NGVOcTU1UWhZQUlsRnhpZnNHdWJuX0VzWU9XbVBCc3kySUVEbWZ5b2pwMV9wOFVoYjE5Z0paMnJOT2MtcnRqS0ZUVWVkX3BCekFadGRZTFhWWmdUNXlpbVBTMUFPS21oZXphUVRMY0M5TW1sR1Vld3oyZkEwbVVPYmlMWHBKOHM5VEowUkRVWlZscHPSAdQBQVVfeXFMTjEwOTVXMmdmUE9YRHJsQnE3TUtVWHlxTVpCcFczT010N2xrRFZ1Yktyb1FhSm9Rc1h1OWVJWWt4ZVY2enozSjFXTmEyal9DbUVRQW1SUGVjelpLMVpxSzFLckw4Z3o0NVhFTlVDNGdkMHlEM3dXcVMxNDhRMUpvT1E2dkdJR19jZHlKOXpTRGcyRDMyWHZBQ0k1Njl0cE15Q1o5SkpqSm55MzZLS0VfVjRtdHhZUjhOTWNIeFlLdmZYTmNZRGpKRFM4MEI2X3JGLUxPY2g?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDM1alVKSFFHUWMzMC13bk5BRFl6MmdzUVhIakZ6SnI0dzdsOE5MdlFBZ2EtSEQ2QmNnTnAydExHZzhreHVnUGR4WDJCSmJNb3BHUHFDejRucm5SSjN3ZjNuNzlyUmhNNURkcHppQmV2anhES016U0FxTEN0ZmIxU0lOTl9kZE9ncUdmTHlwR1o5dUxrUjlpdk1pNFdRRmlJbGVMTVBtMXRvUjVnSkc3cWZzNThXWVYtNmNORHBsemRUOTBXdjBKaTFDUGhNWnAwSFFydUZqOVVvY2ZMS0dfOTFEUkJvbE1XMjBMVFc5dmM?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONmp0UGlfc2lEX0tzOU40M3gwZUhEWTFRQ21mR1U5ZkNVUWt4YTJVM3FYTXpCTzdPYzBfRnZIWDIzYXBoSUphcHpVRk1XNXBSNDZYQlhuV0RpRWYzWGR1VjJVQk1tRTAwaFJPRFc4dVNSakJTZUJaR2R4TWNZOE1lT0RxdnZ3d1VRVEFQRjdGUHhKRlBudHNDbHZaV2pDYXBPM2xXN2RfX0dLa0lLUzE0ZUtoUWhVNW8ta0JiRzhKVW5yX2NFQ3EtZnQwVTRMOGw3NVdWOWlGOFpKeUZKLXh0RUNKRQ?oc=5"
+   },
+   {
+    "publisher": "NewsIP",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92Wms2akZOc0VJTFA3bFdxLTlsTDFuR0xxT1BSZGdqZTNwSHhMRVl6ZzRjenVWZkhlZGgzOVhEc3B0cG1WYnJERkNQUlV6UnBLUU1qeXJJMml0dUlmdGYyZE1hbVlCdw?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0pqOGZEcVZrMm9aM1pEaE1ZOG4zY18xcnA5MGtZMzNFZzVMYklRa3BxS2JYbUhXZTZNQXhjUVk4dWszR2ZSYWpBaE8taTNITFQ5YktiMWNDRmZMMnJ1UkZKdGkxdC1yTnl0MUJlelNsTDFZd2t4VmdXaE9FT0pMSzg5S1ZuOVhWODRPalEzVmxWWF9JajFqU2tfc184Ni1iaW5KVjVMcTdtcVc4TlpYRWxNOVZEUXZPUkNyd1pUek85Mk1aNW55dTVsbWR0VEtoVXlla19sdlg2UlF1V25F?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2p6aFUxcmR4U3J6MUdTSmp2TmVmUmo5akhaV2JPRlFuQ3ZSTGFiSjlqV0xleFVkM0tnSXktNzBQVHZvSWNVY1JZYkRfbkUyU2FCOTZfR21aYnJCcnVVZWhIM1g5blNwNHM1dEhZT29wYjBkTXVaTG50T1IyQjhrdEpGb3Jld0R6THNVNHhNbExna1ctWUp3WGNLR05QbFE?oc=5"
+   },
+   {
+    "publisher": "The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObDRmVVFEZmc0S0ZtczY4Q0tqdjFhQ2RiQkFsclQ1ZnBFOFdadFE3bmFQc25NemFoRUNBRHpWcVRtcWs1aW9yOEdGX2lHeGZOMlpkQ1VZaEpZT2xwbk5JaVpreDNfbGkycko2NjN3VllEalhnN1lTRFBIVjAyYVZIb3loU194cWV2QzRmaUhXS1g2elk4Yi1MWkpEcWNubzU4N2U4RHdIaTZSR1hEOEh0bW9fWnFfZVZZNmRNajd3RDI4a3hJX3VvTzNlcDhrNzNNLWctaWx4a3QzQlMxdXVCbtIB5wFBVV95cUxPNDV0MVQyVG9TeC1pUkVpYUF6X1hEYjhEd3pjajlPRTNLdGxvY0ctOU5hVlFiOTBqdHY2UjltTUtIOFlTallzdEFmQTI4eHJJOE9tYXloWkw5Q2RXOWMzNWlDR0lGVDNWcTdRNUV0S2kxbXFJQnJlMGlKVTVEM0RSR1JITy1fT2xTTWRhN19yWW5uS01EcDVEa2g3TjVoSjVMMGNsOW1iRXVnMDk2MXFfSENmWEVHR0VIWkxxVk1XbVp5eVhyazVkYnZVeVBnanhVcGN5WEIyRTNaWkd0OFlLX204eGc0S0k?oc=5"
+   }
+  ]
+ },
+ {
   "id": "c989a277be9618",
   "title": "Om Power Transmission secures orders for Bhuj solar and Khavda wind projects",
   "url": "https://powerline.net.in/news/om-power-transmission-secures-orders-for-bhuj-solar-and-khavda-wind-projects-12897985",
@@ -10629,6 +10692,45 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNV9renRSRkFLaWZ2Y0FTaS1Eckdnbzh2WnlKb3Rzc0ZwSmJEYVpmWDNNUUVOUDEwX3lxS3VpN3d3S0NJTkpGTU41eDU3S3dfMXRmY1lzcnBoX1JXM0c1T3dmbFNDVmRSWlVQVDBmek50dWlxLTFzTExrODF4U2xtczdmWi0wWEE4cFRYd2dkTks2YlBPRzJSNVF0Q1M0Y2RYcW1OWVVJQmpUa1hNSWp3Z2dxZVlRaWFmeXRETnAtUlA0LVVXWktrMG52ZHFKZl9IcG5HcU9fQ2d3Mm5uR3M2MFRsZU1YNVdUeDBn?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "de6c7b23a6797b",
+  "title": "Govt approves ₹31,428 crore transmission project for POWERGRID",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa1B4bGJMWTZRWUl3RXZxcE9SNERmcEl1MWlxMnBvUGhSTnJEeGwyREJ5S0E4NXFJalBVTWowZHdzWWk5V2EyUXVLV0IxaUMxLVl4cVRDeDNwMWVrN2d5dkdkNDl2QlJhMEdRVEkxSEdqU2tGZzM4U3VneHFmejdlU1Vlay01X2Qtamo4aVJ0MjJMcHpLbFEycHphWWNidEg1M0NkTklRMEl4cTJqRUJ5bUZGcS1WTGd3WUE5VllOaDU0R2fSAcgBQVVfeXFMTkh0aHExZ2Z0dzg5Z3pjOFRJamtrRG5USXFPOVJkN29qSGIzWkJRcUhUdUVPU3N5ckhiOTFYRkJjd2RLOGszNXRYam4xMFZraWVRaVVNdUZ6LXV4OXhxY3BUeXV6UjJaanA5YkI5Q2xwSW1YTlVrRkdwUmJzMEFsbGNoel8tdW5JNVJDWmJQcXB1VXBPSW5rR0tjOUM1NjhoQXZ3X211Q2lfbWtyM1RWUDNYU2RZWl9KUjBwSl94cHNlY0d1WXJIaXE?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-10T08:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 31428.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObDRmVVFEZmc0S0ZtczY4Q0tqdjFhQ2RiQkFsclQ1ZnBFOFdadFE3bmFQc25NemFoRUNBRHpWcVRtcWs1aW9yOEdGX2lHeGZOMlpkQ1VZaEpZT2xwbk5JaVpreDNfbGkycko2NjN3VllEalhnN1lTRFBIVjAyYVZIb3loU194cWV2QzRmaUhXS1g2elk4Yi1MWkpEcWNubzU4N2U4RHdIaTZSR1hEOEh0bW9fWnFfZVZZNmRNajd3RDI4a3hJX3VvTzNlcDhrNzNNLWctaWx4a3QzQlMxdXVCbtIB5wFBVV95cUxPNDV0MVQyVG9TeC1pUkVpYUF6X1hEYjhEd3pjajlPRTNLdGxvY0ctOU5hVlFiOTBqdHY2UjltTUtIOFlTallzdEFmQTI4eHJJOE9tYXloWkw5Q2RXOWMzNWlDR0lGVDNWcTdRNUV0S2kxbXFJQnJlMGlKVTVEM0RSR1JITy1fT2xTTWRhN19yWW5uS01EcDVEa2g3TjVoSjVMMGNsOW1iRXVnMDk2MXFfSENmWEVHR0VIWkxxVk1XbVp5eVhyazVkYnZVeVBnanhVcGN5WEIyRTNaWkd0OFlLX204eGc0S0k?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0pqOGZEcVZrMm9aM1pEaE1ZOG4zY18xcnA5MGtZMzNFZzVMYklRa3BxS2JYbUhXZTZNQXhjUVk4dWszR2ZSYWpBaE8taTNITFQ5YktiMWNDRmZMMnJ1UkZKdGkxdC1yTnl0MUJlelNsTDFZd2t4VmdXaE9FT0pMSzg5S1ZuOVhWODRPalEzVmxWWF9JajFqU2tfc184Ni1iaW5KVjVMcTdtcVc4TlpYRWxNOVZEUXZPUkNyd1pUek85Mk1aNW55dTVsbWR0VEtoVXlla19sdlg2UlF1V25F?oc=5"
+   },
+   {
+    "publisher": "PSU India",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMG5JT3d1UFlYSTBDT3BKYTRDUHRmZDdBX0RXeG5uWl9IUmEwLVB2UkFqcDUzcEFGTy0xZGQ4OW5acjVhYklUMGlxd3Z1UG02UXZLT0V3V3dvRk9BX3NsSXdxU3FSY0lUa1c2WHRJUzZyNl84QzMwOVdNOFgwOGpHUlRVQWNCbWt5SlFfRHhMYThPZkdJSnI5U0JQRnZpa0Y0Z0JMSmdKdFlLd0lMWTV5QVFCWnc0WmEtZUxaQTlKY2hTM3dXcUdZcExXTkVhMm1ya3ppZ2paRnNqYnRaWTF4TEE1U3dsandaV2fSAe8BQVVfeXFMTnZ2d29oWWxOSUZ5QzZGV2xyUE0yZ2cydlpocTRiTFU5RDdyR1VVbXBQeGVKZ3dFbV9YdVlYdlpuQmVWVXFGWHNOMGdtRXZSeENMRnNGdjlkc2lRRHRFVExsbmwtNERHUnBReGJLeE9WeDNBaGZDblRLbUgwU1EtZDUtUkF0R1RndXNleUNKdThDSkFZbks1Z2ZXdkw3NDNDM0FMWG5CYmtaOGxVNkpVc2xyUjZDTHl3Z19yTmE4ZV9NT3U0OF9aZGR0YldvVkZtbmV6Mjk5N2VwSnhjOGJlWmNjR0l4WmZOTHhMdndzYlE?oc=5"
    }
   ]
  },
@@ -12101,6 +12203,41 @@
   "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_590_WebXMLFile_20261209_120607323.xml"
  },
  {
+  "id": "6c62ef9fd19a16",
+  "title": "POWERGRID Approves ₹373.86 Crore Investment For Northern Region OPGW Project",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ0Q1MzlXX0NMT3lLTmdFLUhZXzd2NElGOHNUbEVxbF9OLUVsOUp1YXYzcnFkeEVQOU10V09tb3ZJZ2dIZk8yYVFJbElTenQ4b0t4clVHNHVtU2JRVkpkN3pxRTZHNE40VGthbW1oTVFERkl6cmljR243QUdWUVVJeUZwb0Rqb2F3NVdjRm0wQzQzbFd3WHNFWTcwZVFhRko4aHNR?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Sahi",
+  "published": "2026-12-09T10:32:13Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 373.86,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Connect News",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ0gwSU1uVkZnZXpyYVJvUXVyYUF2TFVzS29MQnB2QkxiSGNmbS1LUnNZaFpJak5PcUNaNU1ST21jOGZpX0lBUG5NNjB5SG1iMFBXejdJVG1RRHlaSjVRNnhNbzVOOFcxUVhHNnVFQmtRTWliZWgtR2xRUkxlYWg5R3NHbkY4US12c3VzWGxYb21LSFZXNHNJUHg1dW1wU3B5N1k1VDZxSVJTN1hpaGUtRHVJNUdLOGp0TFpFWEQ1SmZKbV93Y1pxb0JqOXZJX1JNMElJUklR?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlZoc1ZjMEFOV0lUZnEzRUtEWDFzZVBfcDRLNnF4dTdIYV93Zk0zcTNuWW84OWJrV0NyNnpFMjJNM3FidnlydHVPVGpvRWZZR2dTcHVvT0NxRmdHdEZfUWNrMFl4U0xlX0U5TlFWbG5NTVJJdU9nMU53ZEVJbGZ4QUlXaGlfdmp6UHZTTkIxbVB2c0xhNXBEQXFGMGJySlNGdlprUVZBdUFwbWpiU1dfYUduVGItM2RHYnhidTlBcTl2V1E?oc=5"
+   }
+  ]
+ },
+ {
   "id": "4e063ca66ffd17",
   "title": "Govt approves ₹31,428 crore transmission project for POWERGRID",
   "url": "https://energy.economictimes.indiatimes.com/news/power/govt-approves-31428-crore-transmission-project-for-powergrid/136588997",
@@ -12512,6 +12649,31 @@
   ],
   "segments": [
    "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7e1fe228aacbca",
+  "title": "CEA issues Amendment–I to the Manual on Transmission Planning Criteria, 2026",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVm15bWNsQ0pzM0k4dG1USVFPV0tVQWRxajd5b1JvN3hzLUZHWFc1aGs5WlpmdFg4a3VOWUNzUGI5NnZ3WFNKYzkzem5BSnF1Njh1c2RhQjhaRE5ETVFwS1B3WFhOMUNvVVgtRzhDMGZPNnloU1AwTVF1OWdpc0huVDFzNmVUaTBiTU5vVmRDb21oNUF1ZUo4TUlmZW5sSGF1QllvblUzdlRFbjhTSmFFVUFqMA?oc=5",
+  "summary": "",
+  "source": "gn-policy",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-09T08:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cea"
+  ],
+  "segments": [
+   "agency"
   ],
   "topics": [],
   "route": [],
@@ -13098,6 +13260,31 @@
   ]
  },
  {
+  "id": "ba22784e56e2bb",
+  "title": "Danish Power wins Rs 41.94 crore work order from Leading EPC Companies",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0c0aVJRRUxxTlVjTnJIVnVnWlpQZXJjbjlnVGhDeldtT25CbE5MRGV5N0lVc2hnRHBNdTEzR1l6eFFsbGVpX3M3WGJvMGw5dXhLNlBaNDVKMUk4cEd2TUV1SjhPUGRlWGM0T05jVElfRDFVWXhOM2JCMUF6OG5VcjUwTVE3NXRMQk4zdEI5LVlPMndpMERjYkxKa1lpNUY2alpyTnBWRXJGcVFwWUJTMlpmaS1uM2ZyaUYxaEtvVQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-08T19:11:50Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "danish-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 41.94,
+  "category": ""
+ },
+ {
   "id": "84cefd50bf8766",
   "title": "BHEL, MPPGCL to set up 1,600 MW plant in Khandwa",
   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3VIQVp4WTRnM0padHlndXBKSWxsVjdDRUwyY1VwQjEyWFluaVlxZU5Vd2RuWW5hUExjSHlRY3MtRGFDZlRUcjlUV3dXZ2dmU1ZTU0ZTMFJvNGE5MGloemVDaFNHbUhFR19rZVM1UXRtSGQ1aHJQRzEyS0xKUmktMzRGWWdmNS1TR3poSw?oc=5",
@@ -13655,6 +13842,72 @@
   "category": "Press Release"
  },
  {
+  "id": "6d9686215fd92e",
+  "title": "Tata Projects secures 800 kV HVDC transmission order from POWERGRID",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmFCNUJucE5jaXM3MkJoNWZLanRtdVpVODNfVXlCNlpmX2J4UU00czZoaGpVbHE4QVdsNkdiRHh1Vlp5S2plZ3N4MGluNUp1OGI0T2RzODlvVTEtZ0o2SDR2MENOMUtKaWtOV3AzbXFwQlpRZ3o4bklaVjhTYzNXd04zYmdLS2oxd1pCMC1uVFZDM1FxYzJRaU9ibjRlZ0J6cWFDUHE4UUhYZw?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-08T08:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "tata-projects"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+",
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVI3bFg3MUdJdFFBLWxybk9jQ2pXZ3JMVlQ2TV9wYXZXUTgybHMxcXpfSHdtS2lTanI4cG9ob2d6WjAwUU1Wa1hTT2dFNWtLVGdLTExETkIxSVVRbURraXpYS05vUmZORFk1RHNKZ3E4WnQycEVHeE0zbXJaSDdBSzlTRGY0YXAyNXdPeDdiMkNfdG16T1ZLczlweExqWkdSYXNjRW9Cbk1MODRuVklLTkJveko5dWw1UzU5bA?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2xxVXJMTm9kOFJXS1pYcmpQTklQLVZ0a2d0MVpwdlVvUGZUU09WYUlYNkZPejBlQWpXMHhETGl1TUo0NVVucm5YaWN5anhDbDdBWjNMVktPcVlROUYySFNLMml5SGVfMjVWUFlKUW9qa1c2b2N5YU54QXNxUzVCamlSWHZrU0NualZpaHZsQ3hzWnJRY2tMR3VDdEJjeDNIY2FCelA2RmxNdmtUZXdZSk45ZVdvUWREM2tONzdEd2R5cFJjeHNNNEdVSEhDM2VWYlBxMFcxR3F3TzTSAeABQVVfeXFMUEhpcTVQb1dNMlNQTEdvT24xNzZEbkl5VkJhTnFLaU13UnpLeFhqTlJlYTZrbHc1QW95NGZ6S25CVjZ3SncyTGx6UHhidEpIRFcwUDZsWkVHUWdBd21xZk1OTU95UTMtOF9hczkwcmg2WlVrTWRIdUJtWnBMVUxUVkYzVnVWeHdUSE5obGhRWDBsWlU5bHJtQVI3cmVPOEg0X2xlWEVSNENpYkVBRjAtdnVsYk5DdEx6RWlKSEdsTGNrSXk3a0xSbHhtQmRnYm45dWhVMHBycVJ1VV85RGlVRl8?oc=5"
+   },
+   {
+    "publisher": "Rediff Money",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRRUVlkZWthVGplZUlLZlNpNU91dDJGb0RJRlFacjlkSUxTd3F0UlUyTVJRSDhEWEpaQ3dzVEtwZHk5Um1sOTFUbTRvR0FuaHlnVFlYZ1BSMkRiWm1hTWV0cFFXZzVZMUw2NlhaOTVSQVo4X0RlQXU3R3pzdFJOTEVRS200V1VxSUR1U3pNVXFNSVdZV3FKbmhVZkhSZzZaX3pRaTU2d9IBrAFBVV95cUxPNEVkcWk5aEg1ZmhINTV6WENKSjlDNEYxYkhCUDV5cDJMN19CWXd4Q3BRUXpqRFBVejhKRk9ORldrY3gxNDdlYWwwcnltc0dzeFNLU05VVHhNX0JTb3hBSEdXVG1lZjZzcTQ5bHZKVGJjMmtjN19hOE02cFRFaGl2X3l0TE9iX2VVV0NYdEluUkw0R0d2Q2VGaVh1MzVWajRQNGM4c3kzQzJJcnVj?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWllRUjV5V3d3RTlnbHJGaEpGY1p5Um5rNFBoczU4b2ZIb2psYkVlcEJUODBOa003UEhSYUE1M3JMT2t0MS1BTEZ2SlVPanpkSkJMd1pBQjNrbmdtZHNpeWZJMkRoRmxEZnU3Q25kVndXT0dETlZ3UjUwSDVBTDlnT3lrTHpiYURUNk5pRnFZZ2oyb0FiU3pQU0xmZ0MwS0RQSGpJTmxVQnZmak13dFJtUnR4a2FsTV9BelNUZVAwV290b3pud2JVVjZRcjNubEMzUzBpaXlDZGo?oc=5"
+   },
+   {
+    "publisher": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzA4eVRyX1dLU09IZ1haeXVHZHJEanB4REN6NnhZQ0VhMUp0N2dtQkUxbVFSVlkyaGtvaW1UWV9MaXBIMHJrdm1IS2hZLUdRNHEydUpWZWFySkdlR0FiSkVKQkxxUS1uSXlsU3ljLTFfRXQwOU5pNGwzODZYYjhCeGNrVTRXWUhLcEtWQXFzbGtGUkJvQjNWcVc1eGpBazRKUWJLMWNSTGJ2dHRlSlJCc25Kc0R1eThHbUtEVQ?oc=5"
+   },
+   {
+    "publisher": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3FUTkFZelpxZ1E0MlBJN0NIV0VnRXNTMDdSZU1sNnJJRHNQRnRuQTZ1LXkzSHlDWHM5Q3BJbGdpZlZxOGNoQXQzbWdpanp0VkNMWkpBejViRzhHOFVzbk5aVmI4czdrbXNLOFNSYUJYNHVtVGh5Qzh0TE01Um1VSDBUNXdYQQ?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWZsXzRwWkIyUm5pZjFGZ3g5ZERzajlBM0FIS09MVHJDY0ExclZ6Tm1qdXo4T19leWIwYUEzZGRCbnA5cV9NTG5iWHpBcGJmWFVaR2ZWVnFtcGpkUVVjQ2xRZlA3TVhWU3JxWExzMDhsNjF5V2REY3FCd29yVmRGLTBZUXpPbzhyVzdrZHBvODVuNmVCaVdYY0RPRHZXTFU1cmFYeXNndTRFOXU5Q3hFT29pb3QteENsS3l0TG1OTkNzLTVlUXhySUJDN2Zqd3dkVC1VZWl6b9IB3AFBVV95cUxOUXFWN245VVI5c09jajlESFRFdDduUXdsU0ZydVEyUXRnTnBOWlZMVEI1amVBTGZuby1GWFV6YnZ5TnpjU0dqdEV3YnNFMnlxLVN0WnZHeks3b3MyZFFRdTNZZWF0aDV2MXNRMWVDSzh0bl9MM1BOcEROcXhucVRhdVBhN0tiOVFUa2VMV09UQmhuNEE5T01IVGliUW1wdmNtMTJqcTZOcU1jbjQ1eE9hMm1nZ2xfS1IwTDdmcHhPUTI3cU5TWGhDelVxS2pGbzlYODkzZnAtYXlvekxS?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlhnelFaZ3F6ZFY4U3d6S1Jrc3RRWXkzaUt1amNHQllTeng3dWhORldlQTRyQmtLeW5xcFVjMG1zMW1UR1J5VmV4S3hwUkRZdllycVBMdENWS3ZIcnhiaTQ2WHFrN1N6cllVTmdzLVdCeHJWUXMxYlZaRFZwZkJ4cVB4MUc?oc=5"
+   }
+  ]
+ },
+ {
   "id": "ba463c9bb2aa5a",
   "title": "Larsen & Toubro Limited – General Updates – Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limite",
   "url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
@@ -13852,6 +14105,67 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "2b1319bd1ea222",
+  "title": "Tata Projects Wins Over INR 4,000 Crore POWERGRID Contract",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVlaMkwxWWNHNlB1dlhZU3ZmTkZtdXpNbENPbVZNQm1lazRqX3pSRjRSTmNSZGtTNVlwa2FRQVQwN3Q2aWxLSVhYYjQteUJ0MDh4ZXFCNDJaZTR3U1o0YWY4WWZ6b3VnS1Y2dHdxbXZkQVJCNzdNLTc2ZXZlQkFRWlotRFdFMHh3WXpWMXRXUkFLak83UzE4YzBfWQ?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-08T06:43:57Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "tata-projects"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4000.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEJJbGs3US16RkI5YWp6YkVrenZKaXdYYndfNHVld2dmaUhDUlQ1NWN1d19WdjhHcEFhRHF1aWZ5VExxSXJDUmxqcTBXUVFkQWxkQThxV1JybndOblFOQ2JuMlY5czVNSThCcWdQTi00X3NvM2xETVpVbjZtUlRieUs5QWliLXlSNUFVUTg1MVVtZ0VoeGFmd3NXZkRtRDRqTWFMb2draGlxTEpIQzlQeDdZb0pZemliWTQ2eTBFNEg4MklyTG1Zb0hYTdIB0AFBVV95cUxPMVJsNDlPdlh3dS1kV01NTnZzVXBIQ1NwR1dNSlVTb1QzMXZrUGZaUFE4cGdPQTJMdWRBX0pFZGk4bUE4SmRaVmdKRzA2TW1uTjhQRGdwQVNvbktheW5OYTM4MTc5cWZHSTFyS2VsclRSQUFDNFA3Q0tVUUVEbkd2OFVFOTVDY0JTWkJaMlJmZ3g3ck1TMlpZaUpWc0JDWVNQc2ZmcmhCQlVrMDJrZUlaNlEtTWlJUHVTS3EtNHlZMkNpZk1ONXFEbmZPYmItb1Zl?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2xxVXJMTm9kOFJXS1pYcmpQTklQLVZ0a2d0MVpwdlVvUGZUU09WYUlYNkZPejBlQWpXMHhETGl1TUo0NVVucm5YaWN5anhDbDdBWjNMVktPcVlROUYySFNLMml5SGVfMjVWUFlKUW9qa1c2b2N5YU54QXNxUzVCamlSWHZrU0NualZpaHZsQ3hzWnJRY2tMR3VDdEJjeDNIY2FCelA2RmxNdmtUZXdZSk45ZVdvUWREM2tONzdEd2R5cFJjeHNNNEdVSEhDM2VWYlBxMFcxR3F3TzTSAeABQVVfeXFMUEhpcTVQb1dNMlNQTEdvT24xNzZEbkl5VkJhTnFLaU13UnpLeFhqTlJlYTZrbHc1QW95NGZ6S25CVjZ3SncyTGx6UHhidEpIRFcwUDZsWkVHUWdBd21xZk1OTU95UTMtOF9hczkwcmg2WlVrTWRIdUJtWnBMVUxUVkYzVnVWeHdUSE5obGhRWDBsWlU5bHJtQVI3cmVPOEg0X2xlWEVSNENpYkVBRjAtdnVsYk5DdEx6RWlKSEdsTGNrSXk3a0xSbHhtQmRnYm45dWhVMHBycVJ1VV85RGlVRl8?oc=5"
+   },
+   {
+    "publisher": "Rediff Money",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXRRUVlkZWthVGplZUlLZlNpNU91dDJGb0RJRlFacjlkSUxTd3F0UlUyTVJRSDhEWEpaQ3dzVEtwZHk5Um1sOTFUbTRvR0FuaHlnVFlYZ1BSMkRiWm1hTWV0cFFXZzVZMUw2NlhaOTVSQVo4X0RlQXU3R3pzdFJOTEVRS200V1VxSUR1U3pNVXFNSVdZV3FKbmhVZkhSZzZaX3pRaTU2d9IBrAFBVV95cUxPNEVkcWk5aEg1ZmhINTV6WENKSjlDNEYxYkhCUDV5cDJMN19CWXd4Q3BRUXpqRFBVejhKRk9ORldrY3gxNDdlYWwwcnltc0dzeFNLU05VVHhNX0JTb3hBSEdXVG1lZjZzcTQ5bHZKVGJjMmtjN19hOE02cFRFaGl2X3l0TE9iX2VVV0NYdEluUkw0R0d2Q2VGaVh1MzVWajRQNGM4c3kzQzJJcnVj?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWFR0d3dkc3REYjUxRVZ1MXpWdkNqR0h1X1Q4ekVIbWlMcFp5TS1RVl9UMTdUSmdaYVNyeHlqSUx5elVSLVdWUHVtZm12dEhucEZWak96QjI3UGYzTkRKcUQyLThnRDBCS0FqZHJDVFNiU2xQX19maXAxY2R3anh1ZFB3RUNPU2N4cWxJYWtaaXhyTTRWenNVR3JsMHg4RXI5bVRBWkdWdlBGNENyc3JQb2VLMXlhTHQzSk5xMjBQM2NjMEV5Rk9sSUktR1NGRDRyV2JCRtIB2gFBVV95cUxQcWotbVh4WmR6R3JMUEg5Q1RRcjJyOU0zdjUtRjJyLXhkQzg0YXIxdDdPeDJDMzd1cHRvQzFtdlFnZzA3NUhWZmhXOFFGTlpmZWhqT3kzMWxLOHlmSlNKbnN2S1dOcUhtQnhaYkxHdGlzYUZXNklZZmRfdHhSOFI1YU1EbE9EZlNDaTNkcnJYZHdURzhsanY5amRkcjdmR2dXazlUTEFZbHRNNndjVFRYVW1lRTlkTV93TXBwZWhhZGpJeFlPYVRfMjJlcER0S3lPTEZqTkpBbUVFUQ?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlhnelFaZ3F6ZFY4U3d6S1Jrc3RRWXkzaUt1amNHQllTeng3dWhORldlQTRyQmtLeW5xcFVjMG1zMW1UR1J5VmV4S3hwUkRZdllycVBMdENWS3ZIcnhiaTQ2WHFrN1N6cllVTmdzLVdCeHJWUXMxYlZaRFZwZkJ4cVB4MUc?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWVdmSVI0OWhvc1VDWUJnX2czM1Z6TWtLcXI1WV9wdXAwdlVwWHhMaHNvZWczVkF2M1NNS2cyaXRweEY1NUVZX1B1bmttQUE1eC1XNlRDN2FFRDRvaDNHWENnSV8xR29qMU5QdTk1RGpBbm5zaGJkRl9qeXBfazYxZW1nTTJYdHBZZUZ3VU9jLThYMnRaYTdqOVphN3psMWxwVHRPcG1yU2ZTczRYMFlNbWxhYlpfWnpXOFBLekkxYXJnelJhcHV0LXdGYjhIMVpMOU9kZ3liOA?oc=5"
+   },
+   {
+    "publisher": "DeshGujarat",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDNlaGwxRHEzeXdBbEdyYTlUQ0Q3THJhNTAzeG9DNFBtaGpIYVROR2VNM0lDR3JxemFqVEJmZlo0VjNhMDFvbkVFekRaY2t0MWFjNmFIdUpTX2F5cHZDVTVwbW1DTkxjcWJSYmNQR2ZZZVI0eV9ldDRWWjZGM0J3cnVJOFZCZjgxVFQweVhDR0NLOGNjVWZZVjRIWDBsVnNCT1A0MDlRYzVvVHZ2VkFCS2F4bUIySFhOWnVfbDFWVU85eUdM?oc=5"
+   },
+   {
+    "publisher": "BusinessLine",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlpueVRwZjNES2F3a2VHWWVqWnUtbmZKcURHU0h6MHlKTjZDZGtBRUtqQW4yRjdSM0xGX3JUOUl0UkYwYmp5X1hGVG5aQm9yck4tUkN0NUJKYzkybGtNUDg2dkVNamQ2MUV3b2I4MGl5WWxHVUpidWphZF9iTElRVjRiWkktdHJoNWpUdUdVY3YxeWlOTzhSYVVpN2hIeE5TRFU5RkpGblZlU2dPaU55X2o0R2tkekZpWHRkV9IBwwFBVV95cUxNT3FLNVhmVG56eVRIRWhCUWk5eXZ3VjM4MGZVRHVKbFNKVUhDUFdPdVZYMGwzanRINFBDeE5tMlktTl8wX1RZUmRpOFJvRGdxcC1NNU5jSE5KR1VGUDVoQnJtUC1ZeDE3dWNsdXpHZDVhU0JvZnVvUDNwQm1raVhnc2xlYjdnT0I3Wlhia21MLWZUVzdEVm9ucS1fWTJEdjlkVTJOUUcxXzJ4Z3F4TFFiOFFPYWloRnpTRDRFSnZnV1RSOVE?oc=5"
+   }
+  ]
  },
  {
   "id": "da05b35c71c09d",
@@ -14053,6 +14367,45 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/cea-issues-amendmenti-to-the-manual-on-transmission-planning-criteria-2026-12879500"
+   }
+  ]
+ },
+ {
+  "id": "631083090a7ecf",
+  "title": "Sterlite Electric secures MSETCL order for 132 kV transmission line upgrades",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUy1keU1qVEhjcTdjeGlhXzFjRGhhYkoweVcyTW04blVTbUFDOHJRM1hZcF9NT0JyTmY1RmN3N1RuTEZjTG5HM0xNTV9UcUU2NFBlWkhrMmdEZ2hUSUZKeVVLOHJwUHV2S19Pa1VUNWNmUzVkdGpNR3p2SVhfMjZGMndickNkTXp1Mzg3TUdJV1ZycmZHd1JsR3BjcWp3V0MxUXpvOVBQNmVnWHA5UGtEbEZCZmlsUQ?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-08T04:49:15Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "msetcl",
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc",
+   "state"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTh2VUVkWUYwNy1JLVF1dGJxTVNzZUJ3Q0JZOHdLbURSWU1oTnRlTmtKdFV5SjJQSUdiTjRtVkpxOUxScGduUVBfbUxsbVZSY2g1SUdFYW1PNXppdjBXdndXZ1dleVNzZkV4c09jeEY2TTg1TjJFOTVOXzlGUlVQVw?oc=5"
    }
   ]
  },
@@ -14767,6 +15120,35 @@
   "scope": [],
   "states": [],
   "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "26895eacb8ed35",
+  "title": "GE Vernova T&D India Inaugurates HVDC Valves Facility in Chennai",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOWREQWo1dXpuRHY1dFhLZzFJV3ZsdEctdUk5RWswQ0VRNVNTb0lTWjVWR0Z3clBjcjlRM2JhbmFqbjc0OEQ5U3YyS2JsaTNxR0k4SGpSRmlCSndRb1A1cjVXZUd4SHE2c1Rzekc1U0wybGJQYmhlcDhhZ185WnN6TXBMUmgzaENMdEtNZFdVbHkyNE10T1FMRGZOOUxjUEZLYUd3RGxsc1U3ZGowYTNpcnpiNDhod3VDMnFrM0VLbFhCTFJaOFNGM0lCM2Q5ajd0aHc?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Construction World",
+  "published": "2026-12-07T08:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
   "value_cr": null,
   "category": ""
  },
@@ -21794,6 +22176,35 @@
   ]
  },
  {
+  "id": "6f0c00da2224c1",
+  "title": "Bajel Projects wins Rs 200 crore Tata Power substation order in Mumbai",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxbWFEMlJ6dU16Mms1b2VreWV6aGsyUGlXVTU3SEk4bGNta3JRenBPNGtrbHYwZHltNFZ5TEhRYTlUMkpXNjQ0ZEIzTG1fXzUyaGxyY2RuYVgxZFdXNEhETWxkczYyS3BwRnYtTzJtbHFmdHJodE5pbFB1bTk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Power Peak Digest",
+  "published": "2026-10-26T13:06:56Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "tata-power",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 200.0,
+  "category": ""
+ },
+ {
   "id": "d3acc2f8cc0a0f",
   "title": "Bajel Projects bags ₹200 crore order from Tata Power for 400 kV substations in Mumbai",
   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWWRFdTNDTWp1dkpjSWIxWThhV2FobFdnRFhfaEl4M1NQdXphRzZpQ1Jmdmw5aGNSTGhsMUMxVzUyNGczcjFLbWQ4RV9lYlNzUkJZWGJOd2FMZkRMZVdIZjJMVGFvWGhmS0R5V0dwSjByOVd3bU8wQU9RTmtWZmZtS05tN3gwQTZUeTFXWFQ0Uks0dGw0M2xacG9rR091eW96SU44RVo4eVhISzZvOFA5czNxa2licjI3blNaRlBNVVI2WWRraFktbzh6Q0M2RGlqU0ZUWmF4eDVFeXllYU8tcjJlRmNGZ9IB6wFBVV95cUxPR1plOEc0TVljaHhHZ1dlX1c2aVc1dmZGQ09WcjFIUlkzU0ZiSWtuUG0zc05ET1ZVMUZqcXJKd0RsRm82YXRUUXBrNlNORzN3bkI1NnVwcllfMnRwcW9JUUJqU2ZvWHdzSmJWSDFvREFvajJ0SWZBb0ZvU2Rjd0ZYRlhXTVA5WE5la2o1LXBvSjFCZk9UQVNRX2VmakZuc3paSy14dEFHUFZuTllZalVQQkg4WE1hUWY3SVEwRWhQWXVkakJydzhRSHZ2dWlseXFfSnFRNV9fZXBacTRmWWFHcEotNzhEdjBhM0ZN?oc=5",
@@ -21851,6 +22262,102 @@
    {
     "publisher": "SolarQuarter",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlKSld6RlU0aUp0ZnZ5VEhJcUI1ZWs4UnVHV19BQjFTSEdIZ013b0hTeWpHTWpJNDJTay1ucVEyUERfNGd0Zkx4X2ZOQk1BblRrOVB3TWQ0T01GSjZ3X1Bpel9oNTBvdHM4NktpZHpxZFpFSXlBaVJKa1N3RlVxLUoxUnRlVGFMVW84THIyS2NVMXh0aGo5elJFTDI3cUVHSlBoRXYyWTcxck9XQnJWSm9hWGEyQkM4VnlEdg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "865d65696888c7",
+  "title": "Bajel Projects wins largest-ever ₹1,500 crore order for 765 kV transmission lines in Gujarat",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVkdOSGlnYngydE1WVXlxR0c3emJ3UFo4WmdaUTBuVFJKWkFsTDFjNmVwRFBIUjNUZnpVRmpHRG92SkNtWnJIbXRzdlVCejlOZ1dTQnpOSVdpT3pzeEZmS096WWRWWmlwOEUzSU5xV3ZORnp2bFhMV3hMNnNHRE9LTmUtT1BncW9mak9fa05WVGNWVmlhYnVsWFVxeVZ3b0l0ZzBSZlpTeU5sWGFZX2J6NUQtUW9RS0NuTjJMb18xNzRBMGM1ek82d1dveHcySDVreTJPNHdmVWhzY1RtNWZrQVVHd1pKV2ZpYUw4aDNB0gHzAUFVX3lxTE1ucW1adkZhOEpqWHVBdUNNTjhVTlljU3BydFFYY0JhcnVmM01sQkJaS2daVWM2QTd5b2dDdmc3RTBJTjFmbVc5ZVVqbTZCUTVwZFBuYk9MZVZOZFVlMDc0dWNlMU91ZFJOM1JvZC1ETzlHQzAtOTJ5SUswZkR6YXNIZ0doZ25GOUg2Smd5TDBkQmI0UzR3c0F3NnRYQXZydnQxTGRzajdwN2p1UmNCME95ams4bXBaQ1MwcExqQ1J2MGdSbWE5Mm9rWUdHb0xGYXQtNVJjSmkwcDNxR0dYZDN2TEhzMmJRRHVWYXhtOGN6dnpfaw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-10-26T07:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 1500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Fortune India",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDVjazRLNy1NN09LalphbWN0UEktdWN3d253MkYwZjBvN1liVnlwRTRPOTlZMTFXRDZ0YkFsNHlfaV9TMnl3aTdobjllQnpTbFZXamdzQ0ZHUm0tZVduaGtFNkphVUdHeWVzQlZpTmRPTktacnozeGFsS25lbjBvT0VXU08weTc5Y0NWWkVHUTRaM3I2cG9fdWQ1VGxHSld2ZXhvbjl0UjhJdmRULXZhb1FwUXhfVXBiajZ1T0p6bkZoVjhNYVJzb2Q4eDViRjE3QXktTll3Q1FrNXPSAegBQVVfeXFMUFZqY0JUNkRKQU1DZm5KMGFjYTBlLUE2dUZTTmVLcy1Hd2luMDI1SXljaDJpd0VWZFlVSXlDc1BiVVlzeFo0b1ByTGY2NXRLdGJqbUFzdUZ0Mmh3SDEtTkZ3RmthblpVMS1jN2h5YktfLTd6djhqR1Y4R2Jkc0JNdWJScGs3MXFVTnlhcDBwQ2NxWE9kVVZjZ1hCTEY0VXNUancyNGwzQ2J5MkdyYWU1dktZWnpnU0FLaWRyaHRIalJYaDItQktLekQyMElFYms2NDY5ekRqcnhLRkE4N0VOa19iYkFESFd0bA?oc=5"
+   },
+   {
+    "publisher": "Manufacturing Today India",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KZWZvY29uY1NFcFFOLVU5SEpjYTRrVWFkalNDbHI0aU1yMzFUR3NnZkQxM0NBcHBpRUlkZXFwZ2xmOUNWemdBcmZfU1M5bmFKNEhGUEhRR1FEOFZ3Y2Y4Y2Q4VnBja2k3NENha05TVlBSM0ZLNnFrTnJnV1ItZw?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnlqMEFsaVpvSTNtQjJXQThXNTZDeXZVb0dpd005dnZiTHQ3UlVYX0E3OTU0WmdnY0JwUXpPT1V2R1VvTGZJT0RKbkJIbUZGaF8yT25PLXh2Z3Bib2s4WlZwc2QwVUpvQmVoaEVEWE5CbjZhcUxXV3c5Y0RKcnRpT1huZkwyMzJWQk1HN1FQeXJHd1REUnk2cjd5SW5wV2hDdkhtemI0YXFReDBJ0gGyAUFVX3lxTFB4RG1WR2Q4ZXNyNmN6VXFBTm9aUjJPelh5NEpzdS1PRmlXYkg0aWFCclJqTkg0VllrVk95TXZrNDhrdjc4NW0tNmRDNDhEYmg5UGllRklqNThLNS1VbTVUVDBhVU5fSC0tYXExMGhmQkd2SEVkLUNSNHU4djVKUFRZNUNjcWxRWWs3LVFBZmdWOHZEMzkzaTRhbUt0OGtDTVRTMDhLbkh6TWxWLUJuU0RoLUE?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVS1Ud3NrWnB2MHdzTF9YLVZ0cVlqMFdZbHEzblZDaVFaQ0VJN1NaMlZ1RTNhaGRWdEZoNWd0RmdzanBjcUh4TklOVmxzREVuR3pQMEJTeS02V0Jucm53bFdORDhOcnIxZG1LUXFvelBOd2tBZXUxS3o4T0JuSnpwY3FBUF9LSnd0X3E3ZFg3aklGaXVZcUVQeHVKdmoyU1ZSZm9kMWVRMVFjVFNSalpTczQ4c1FvTjM2djlxbGxaR3FKQWU5Z2FBLThkSmYxYTQ1ZmVwOFlpYS1yS1BVUGZULQ?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTlwXzZQTjlBcEd0bEJVenh1bzhtMkI0aVNudjhfaE43SWdNLWx4elJEUVlFdkplTHdPLUlhMlRwSTVRdW5IZDFEV25qN1F6UDVYSGItbzlIWFphVUdxM002SmgtLTYwcWgyc1EzQ2JfeHRUQmhRYjZKUTZjT05uS0gta2tGYUNPclFHWFhoZjJCeHJRLTkwanBDNjdsSGs4VDdmMEtkc01PUUdMMWQwZ1I0cXFtUGp0dnVpRkhJTkhreVBwMjIw0gHMAUFVX3lxTE1pekVXVHluWDdyZi1LYWJHRnZVSmpuZHRlamFmZjZEempmNW96RER2X2lQZVV5V0otdndEeGhqSWFtRFNTQkdSQzRZSDRlcTU2SDMyZGNvYXFqY3JsQ0N5Y2tDbkFkbi1YVWotZXp0UGxRM1ExbURldTVlbDBVVnUwYVp6Qy16eENPbncxX29UZDFhSG9fbjhiQTRCSzhBX01SdjF5czdFUnhxQUItNVVzMmNJZXpDQ2ZEMTlDenBaZVpBRkJjaU42X2NTag?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11N1dFSGwxVFBBdHc3Sm5HV2k3eGl6NDlfcHZKQ1pDMmtSaXhLRDJJY200ZjJjZ2VlbVAyQkd6dmhBUnltSnY0NjhGbmQ1cUotRXlJVDB6YnYwNzZrWkRB?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlKSld6RlU0aUp0ZnZ5VEhJcUI1ZWs4UnVHV19BQjFTSEdIZ013b0hTeWpHTWpJNDJTay1ucVEyUERfNGd0Zkx4X2ZOQk1BblRrOVB3TWQ0T01GSjZ3X1Bpel9oNTBvdHM4NktpZHpxZFpFSXlBaVJKa1N3RlVxLUoxUnRlVGFMVW84THIyS2NVMXh0aGo5elJFTDI3cUVHSlBoRXYyWTcxck9XQnJWSm9hWGEyQkM4VnlEdg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "c6710cb3f8b20c",
+  "title": "Bajel Projects Secures Transmission Order Worth 15 Billion Rupees",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWDk3b1BCQVlKYXVCSXBuNVZ4THdrMHZJTnRXYVlhaUtZRm5GS0JaQ1BEZVJhTTRTZ2p6ZlU0LXFqUWVTd0oxU29MZFFNSXBCQkpNdkJhdENWRlR3Sm5Uelp1emdwQXFROG5oNGFFeklpdGE4MmpCem9QUnVxcndwNjNRMkNEdXJjYzl6WlNCNWstVDdjNzNpa2c4QUJTMHN5T252ZEFjUGM0SnhXSWNZNHdHNUlNMktLMkU4MnRGOXpiSWwzZUlleTNPMnNEcFdf?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-10-26T07:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZmhvUzNSUGExLVVBMUpocGYtNG9wNFppanJWd3ppZW1DVXEwMGxIcHp3NnlsZzBOVlhsYnRMMlEtM3hNOVdLdHZTUkJ2OWJSSG5RNjc5a1c0RWlKak5KbmYyY1Nzam9GYWZ5ZTRJMXFzRVNfcHhIVW9QSFV3eWo2Yjg2YmNyYk9yR3NYblQyZTJBX0JvS3VKcTdjLWYyX1NYZlRpaGdaN1lKZXVJR2tXYjdVZlZ1UU5SRDdZeHREZk4xR2lUSGFkeDV2TDY1Q0xfbzd4RXhFS2VNSmFCYUktNEY3RzZ6bW1Jcjk1VGdFdy00YW9VcU4xTVJB?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYllWNVFMNm5uYzNfa04yMXhSWEVUcVF2U056RVREc0NCc3AzVzBURGZ5ck1sNTc0NmF0VkgzbjhIam1KbG1YbkI1T1I5RlFnSTZJNVRfQzFlUXVCQk9xQlBsRDFkYnRaVW1BUmlDaDhudlplSXZLdVhEQndVU0JYbQ?oc=5"
    }
   ]
  },
@@ -22581,6 +23088,49 @@
    {
     "publisher": "BW Businessworld",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RXRk5xbW9BRFhkOVBwNm5xeG1LVTZBLV90M3RJakp5Mm5rWWJSR1E3X0tGTkJNTDdUcGxzeHY1Z3B0S20weE5TNHd3MDFjakdHTzRRaU91d3RQUWVnT2hBbVpwTVhiQVRxNmFUQnUtbnVBdWJzNGN2QUJFZUVaLWtIUlhYS3REdFkxM3hLcTRJVDIyUkRFaTVPNFZrSGQwbWpSWktNblY1b0pWMnBETFZSZXRPY0I1?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "0f0a6c135eff46",
+  "title": "Bajel Projects Gets Rs 200-300 Cr Tata Power Order For Mumbai Substations",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RXRk5xbW9BRFhkOVBwNm5xeG1LVTZBLV90M3RJakp5Mm5rWWJSR1E3X0tGTkJNTDdUcGxzeHY1Z3B0S20weE5TNHd3MDFjakdHTzRRaU91d3RQUWVnT2hBbVpwTVhiQVRxNmFUQnUtbnVBdWJzNGN2QUJFZUVaLWtIUlhYS3REdFkxM3hLcTRJVDIyUkRFaTVPNFZrSGQwbWpSWktNblY1b0pWMnBETFZSZXRPY0I1?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BW Businessworld",
+  "published": "2026-10-10T07:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "tata-power",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 300.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVdwUGhicThsMDhrTHlFTE0xbE5NT2JRTXk5Mlh1VVBsTnhCT0J0U1k2WTBuYkhsRXJSZUdxM0wwdFNBV0FTV0ZadDJzcVBBME03QmVIQ1lBZ2hsNloxZVZndmJJbVg5SzNnakFCUnNpQ2xWRXE3RXpLdDVpdjFMUTV0bGRBdEtnYXlPR1NBMDgzMUlocEx2dlNEU1R1dkJkd3gw?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNGE3WnNRYXlrWjJzc2h3a2hQYl92eHBZdHlIQ2dlMHJYQTdRcU5mUWQ0OG1oN3llMHRaUmNVVW9KUHYyd2lpTGZFYjM0RDVVc3MwLXRJTmVqYjg3SldOWFdGTGRONXJMVGxjeDZkM1VJc0Q1c0xtVW80RnhmTk1UZU94b2xnMUFjRWo3Z1BPcnk4Rnl0U1o0M1BDdFJHVHRraEI2aVRxbGYxTlByRjJ6OFlKZ2FOT2JXdHB1Nml1QkphLS1YNThzT2ExTjA3bU5FTFNPVEtLV09hX0Q1UzNwNmp4ZFp1UkdNU1pidGItWkM0WmtU?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGNqc2l3LVd6bXJoY2F3YjBrTmZBNHBBZ25QUkxjQkptNGVrZTZOMjhDZkYwUm4zZzBndVBRMTdsVjVPZVp2aG1ZdFNMd2xtZGJQRFkyNmRxWXlRUzZ0NFhtMGdHZ3NTUEwtc01wS2RRMFN1azVOZEVOTk1FaVROMA?oc=5"
    }
   ]
  },
@@ -24047,6 +24597,37 @@
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUmpWMTg2N3I1LWxVNVJWV1o0bXlFWGlWVXZVZldVV3lqaENiRF9hM2dUbW05NmxZWlpIZmpoTDZzeWptWUFLZmN1QnhkZFcwZW9FOWljc013bl8xUU9BcmZRVERXWnVwdkdWbXlQWVhCWlZmdU1LdFJPUHdFSnQxZWFWODA0MGgydmQzZDF6LVBENXhjRXYyZm16X0FCSVdJbmxONGRFVnZTMzU3ZnhGQTk4TGNjNlIxajRmZDM5em1YcjJpSjR2TjJaaXU1U2d5MWVoOTh5SnZQZmhZRkh6UEdCdEhSZ2FQWlZEZdIB8gFBVV95cUxQeldDQWNhSDJkT3h4RFlybGhqZDFuM1ctd2dkbVdPaWg5RzkwcFFWcmtic1NmbEcwY1hQc1JHNTFsWUk2M2JqU3pPT3FtbEpvbzRLUG9WNnV5RGdURWFyVXpHTi1lMTBhdlBQNXRNMkpFR3hULTNrWUtvaG1XNFllblZ6QzRXVVMwNFd4MG1NZUJxNU1yMGZ0MGxOSzBLOVVyeTVfVm5FZXRhS3dWcllHY0R3VnNwZDZURVFhRXd4TGxkWFFwbHZIQlVFTDVONU0wN2pIU1VCNmJBVHdFeGV1S1o4NTl0a0U5bHBqVnpqVEpPdw?oc=5"
    }
   ]
+ },
+ {
+  "id": "3ea017871c4e48",
+  "title": "Bajel Projects wins ₹600 crore+ order for 765kV transmission lines in Chhattisgarh",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaFZ1NkpyaU5OMFNCWU13S2RyRi1DaEFDM19sMUJ6NmVSWXVpTzVaLUV1X0R0STgtanVXWUJkY2FkQ2Q5M2xfVjJxcFJhTXVrU1IxMGpIVFdWZ2JKR2dkRjczZElKRXlOcXpDbTExTklNWTN0N011T1k0cUV1VVN1UnZxV1VlSEUwN3Zfd2p3Z2xVYkEwWnBldDhZNmJfaVJtbXZBZHRUYU01OEZLNzFfU3IzWEFCVndrTFA5Uzk2UEw1MGoxdk53cXN4VHNBdU9CYUFjd3p5dkRJZkk5T2U0MtIB5gFBVV95cUxNZGVzY3lrRV9hQmxTQi1UUVB2UmR3VFZmTWRiSzRuYWcyMGpETG1kTW5uTXJHaXF1eUpkQS1sSWVTZHc5dkZxejlIYVd3eVp3UGFyVGRTNTk1aURYMWN1ZWtPR0Z3a2tvQkU3ZTZEbEZQMEdtcFZQalZHanI1QnBYWFVXZmdCSG0tN0lXTlVkSmFsX1lsa0FtZ1NTSWhhQUk5cWxrcTRPYlo1NXZralZBbG0zNzVhS1VOVDUwM2xUSmwtcjJfbjM2VGcwR01MRUFCUjZ2NE91dXM0NzNQajVhYVVaNDJwUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-08-12T07:00:00Z",
+  "first_seen": "2026-12-19T11:43:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Chhattisgarh"
+  ],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 600.0,
+  "category": ""
  },
  {
   "id": "0d1be1519d5d8b",

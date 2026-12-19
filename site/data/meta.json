@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T10:44:09Z",
- "last_run": "2026-12-19T10:44:09Z",
+ "generated": "2026-12-19T11:43:25Z",
+ "last_run": "2026-12-19T11:43:25Z",
  "segments": [
   {
    "id": "owner",
@@ -38,7 +38,7 @@
    "segment": "owner",
    "nse": "POWERGRID",
    "listed": true,
-   "count": 82
+   "count": 86
   },
   {
    "id": "adani-energy",
@@ -54,7 +54,7 @@
    "segment": "owner",
    "nse": "TATAPOWER",
    "listed": true,
-   "count": 10
+   "count": 12
   },
   {
    "id": "resonia",
@@ -134,7 +134,7 @@
    "segment": "state",
    "nse": null,
    "listed": null,
-   "count": 3
+   "count": 4
   },
   {
    "id": "tantransco",
@@ -262,7 +262,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 4
+   "count": 6
   },
   {
    "id": "techno-electric",
@@ -286,7 +286,7 @@
    "segment": "epc",
    "nse": "BAJEL",
    "listed": true,
-   "count": 20
+   "count": 25
   },
   {
    "id": "gpt-ie",
@@ -294,7 +294,7 @@
    "segment": "epc",
    "nse": null,
    "listed": false,
-   "count": 7
+   "count": 8
   },
   {
    "id": "power-mech",
@@ -358,7 +358,7 @@
    "segment": "transformer",
    "nse": "GVT&D",
    "listed": true,
-   "count": 22
+   "count": 23
   },
   {
    "id": "siemens-energy",
@@ -398,7 +398,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 8
+   "count": 9
   },
   {
    "id": "quality-power",
@@ -542,7 +542,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 6
+   "count": 7
   },
   {
    "id": "cerc",
@@ -560,7 +560,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 1.3
   },
@@ -570,9 +570,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 4.4,
+   "seconds": 4.6,
    "last_error": "2026-12-19T06:59:54Z"
   },
   "ctuil-home": {
@@ -581,9 +581,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.2
+   "seconds": 3.0
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -602,29 +602,29 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 400,
+   "fetched": 456,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.2,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 28,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "fetched": 29,
+   "new": 1,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-18T22:45:24Z"
@@ -635,20 +635,20 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 61,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "fetched": 62,
+   "new": 1,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.7,
+   "seconds": 3.8,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-hvdc": {
@@ -656,8 +656,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 35,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "new": 2,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 3.3,
    "last_error": "2026-12-18T22:45:24Z"
@@ -667,21 +667,21 @@
    "tab": "news",
    "status": "ok",
    "fetched": 15,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "new": 1,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 57,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "fetched": 44,
+   "new": 1,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 34.0,
+   "seconds": 3.6,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-trade": {
@@ -690,9 +690,9 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-companies": {
@@ -700,8 +700,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 516,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "new": 6,
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 35.5
   },
@@ -711,9 +711,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -721,7 +721,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 0.4
   },
@@ -731,9 +731,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-mop": {
@@ -742,18 +742,18 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-18T22:45:24Z",
-   "seconds": 3.5,
+   "seconds": 3.3,
    "fetched": 46,
-   "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z"
+   "new": 2,
+   "last_ok": "2026-12-19T11:43:25Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 13,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
    "seconds": 3.3,
    "last_error": "2026-12-18T22:45:24Z"
@@ -764,9 +764,9 @@
    "status": "ok",
    "fetched": 32,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 45.4,
+   "seconds": 45.2,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -775,9 +775,9 @@
    "status": "ok",
    "fetched": 4,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 4.6
+   "seconds": 3.8
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -785,9 +785,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 7.0
+   "seconds": 6.0
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -795,9 +795,9 @@
    "status": "ok",
    "fetched": 77,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 2.3
+   "seconds": 2.2
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -805,9 +805,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 2.2
+   "seconds": 2.1
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
@@ -815,10 +815,10 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-19T10:44:09Z",
+   "last_ok": "2026-12-19T11:43:25Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   }
  },
- "total_archive": 892
+ "total_archive": 906
 }
