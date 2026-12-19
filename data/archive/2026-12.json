@@ -29,6 +29,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbGFoc3dpWktQcEpPeXRpRVVzVUFaSjRKOVJqaUxXal96WHJBNjJTdHREUEtFMVFDRGV0cGZnQXdmemhGMWVCN203RGp2UFNKcUFQdmhsb3ZKaWtNTEx3UHIybU1XbUJsVEJGWUFSREJEQ2NtSHF2UTYxckdMMlU0NlJ0MzlsUHdxWF9vVjMxU0xKN1EtSDE1QU90dVRMeWxTRmdUTWVidE1XLTVzNUlVRmZKX0RYaWtmRFUyb2NZcFV1dw?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVM1WVVJakQ3eklWWGxtSnNmRk83R2xTeTJaY3ItYXo2LWQ3MlFVLUtUNndjeEljeFU3Ujg3MmJwSmZVeWd0UkwtQUFRV3NWNS10MHdtaWZ3WGpCS0h3NExlSVhKTW9rREw4RmY2ZWJ6TnpvaldQLUNHVEZ3a1k0NTdBekh6OUxzdVpxLW1KbnJXWW5SNXpSajdZeUl2Tkk2WXZLb2NZYkNMSFpka3h5Z3BZNUpBbGhsRUJNdGY0aw?oc=5"
    }
   ]
  },
@@ -340,6 +344,33 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8004cf7af57923",
+  "title": "Voltamp Transformers Ltd Forms Death Cross Signalling Potential Bearish Trend",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT3J0MDEteWk4ODhxZTB0OEdjM1liOXZDdGk0eDBFWEdNR0g2SWlKNVFCeUN6RTQ1WTJ2T1k0MlRjSkxYQmdQZENxbEk5U2RFUmthSUh1NklURVBBRlhQZm5IbkxMTERuc0puNUpfZmNYNHBLdE1idWg1NC1DTGZ3QzUzU0VnMmpWX1VGSVRmR01IdWkySGVRS0hvcEVFSDlpdGt1TDA3TklDNXBLMUFOTGJDQVFCRjBKWkhMOUJYWFBSRklXLWxyTTd5SXhZOUJL?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-18T12:31:07Z",
+  "first_seen": "2026-12-19T14:43:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
   "route": [],
   "scope": [],
   "states": [],
@@ -2234,6 +2265,31 @@
   ]
  },
  {
+  "id": "f3ba25cec390ed",
+  "title": "Shilchar Technologies Ltd. Share Price Today - Shilchar Technologies Ltd. Stock Price Live NSE/BSE",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQek80djI1ZUtSdGR5Z2lzZzFTQWRSNERiS2o1UUg2SVhFUW5GM091Q1JUOU9fMWxOZlg5QkpUazg4YmswbVU1MmtudnlpT3R3QnpwZ3BxNmY1X3BhaTV3MUx5a0ZDNngtYlVJck03SGo4bDA5TDQ2cFh5ZFROeG95OGRmejFpU0c3eXBzRmJR?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-17T10:26:00Z",
+  "first_seen": "2026-12-19T14:43:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "shilchar"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "eea75cb1e73edf",
   "title": "Gujarat+energy+transmission+corporation+(getco) | Tag | energy",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd1hPckxPQVhJUEhfbG9CdjBCejZJX0VrZkdUTUI1TTdEa0FqU1dKOWV3SXVoXzVrak9vVnptVFNfSm5NZURTdXdKdHpNdHV5Rk5zRnhzU2FmaGZaaG03NURNdlJ0bTBsUzFFeWNQcWd4OWo1LTV5LU1YdE1wYXR2NFlhdFZfajhUMEF1ZnJ6Z2NiWjJoS2VZVmd6Y2Nhekwz?oc=5",
@@ -3770,7 +3826,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Hitachi Energy",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEVCUktxRXNCdWUxUXBCOGN2QlFhZU5SZVNSRl9jNzZfc05MZDdWWDJfcjkzbGpZamlzX1JrOTZSSUtlZkkzdWxDdm9Ra0ZwTGUzenFfT05EdThNWU1WYlV1QVhkY1cybURzU0JzVlh2M0U3WldTQ2RMNWplNHNwUXpBT1F1NjJabC05RENvU0RjZGJidTVLOUVNazRpMTBMNWRlUGVDbnNRNnoyUDlaOFV6a1BXQkpoSzZIYlItWjB6eDAxcWZkeWwxaXZEM0tqZ1NnRnh4bE9IVkxVSU96R3lzejFYamp4RVk5QndneVV2Zw?oc=5"
+   }
+  ]
  },
  {
   "id": "35f32ef6aec905",
@@ -12701,6 +12763,35 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "cc42576a31d866",
+  "title": "Hitachi Energy opens $140M HVDC simulation hub in Montreal",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV2xLMllSdDBWYnZBUEhPZ2k4S0ZEaklHazdhZFJPSGp4WTlTbFhlZWttSmotR1FZX09IZ0M2UjBOQ19xTWFqREtZTWhKZmZEZGNjT1hVNDZMNEFTd25kZHg1a3dfUGZpT1Q5cF9LemU5RnZGbXNaeVZjTWllelN2dV9vaDFOWlZzRzJ4azVvcnBxZy1TVFJwN0RUZUtyMzljMG80RGg3R2FOTWZod1JJcjdQaEZPNXZHemlqVF9uWWREcUU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "constructconnect.com",
+  "published": "2026-12-09T08:00:00Z",
+  "first_seen": "2026-12-19T14:43:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": 1232,
   "category": ""
  },
  {
