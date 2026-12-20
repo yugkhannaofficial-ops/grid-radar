@@ -1918,6 +1918,10 @@
    {
     "publisher": "Machine Maker",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzdYNU5uTTE4eUlfaXhyZkEyTWRHUW4wd2VIS3FuZG9VNVBhMnV5b1V4T3hvNEE4a1JOaDZuSS14QktIajhwaFlJSW9YdWN0bG1zNko2U2luMTVncmZUVFg4OXV2Wkc4WU9Kcy1adnlvNnc0ZmlFVG5sZUZqYzZlUFBPS1lTZTNrN29iMmJIQVUwaE1rY3JzSTBIa3o1bjlNRXF3dVA5dHhvQlNOUEFLaFhHOE0?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOW9LcGlEbDhkcGR4M01oVHFTMHlvSXJjcldNR0VXUm03U0U2enVzbnpUOThDbW0wMjhQYlJHcDM2V0huTGYyX0lZQThqVnRLS2ZxX1RoQlJKektpNlFkYkZvbGlMMXY5eld2SjRIalZBTXdNSGYyM28ycU5ZN0xIME50NnAtdS1fZmM4VHdxeHV1Q3M?oc=5"
    }
   ]
  },
@@ -2926,7 +2930,13 @@
   "states": [],
   "kv": [],
   "value_cr": 257.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYVltYzRkWjdGWlZZUFhkYzR3ZEhwUmpFamZNeDNBN3laOXhxUW5hOU5oWkVMWTAtUVRaRFRQWVlsVXZ2S2VpV0xDdVA0eGV2SGdhcUhnbTdmSmRVM2lsSDlGT0ZzVWQ4Ujg0NXk3R0lmaU9RWk1BYkRSNXpkUzg0R2tIdDV4ZS1ZT2haM18yMzlpNG5ZeTROOVFQU0JJNUJJcG9Bb0R2Yw?oc=5"
+   }
+  ]
  },
  {
   "id": "cef4369d1c656c",
