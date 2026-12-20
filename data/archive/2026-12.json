@@ -1,5 +1,28 @@
 [
  {
+  "id": "667d3b368376ef",
+  "title": "BIS Chennai organizes ‘Manak Manthan’ on Code of Practice for Selection, Installation and Maintenance of Transformers",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13Y19VZTJtWmMxeGN4R3huVTFaQTd1UGo2V0VDLTJPeGFuSGVmRjhwVks3dURXdUhwU3Q2SGlIUnlrVFFzYkFDVmg5YVBPS0VuOXJzZHdtTzVmdUtzcTZrVHd1TklQSzFGWGFSS2xyQURBX3R3RDA3QV9Tc2E?oc=5",
+  "summary": "",
+  "source": "pib-power",
+  "publisher": "Press Information Bureau",
+  "published": "2026-12-20T09:14:00Z",
+  "first_seen": "2026-12-20T11:43:20Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d8853d80519ddf",
   "title": "Universal Cables appoints Sutirtha Bhattacharya as Non-Executive Independent Director",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM3UtUEg1eVMyVUZMWTlxTW5TNm1IekltV3p3TkVLaHIzaktsaWxfVUVEdWdRSHpFZEd1NXhpVlVjZm1qYlpUWGdNdmxCMjdmWGVka2hGc0c5RFB1blhIS1BzWnJsWFdxTWxDeVp0bVNIQ1pXTGxfRnBwMzdPRXk5elVYOFM4S0x2ZHVycmQyVkVOaUZXbGt0c1NtVU1tZ3JjZkxxZnpLbGxpV05kRXB4OVRGNXd2WjY1VW41Z2IwZ3dKMVNh?oc=5",
@@ -4544,7 +4567,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "New Age BD",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TeVdVNEdmQjMyN1JxaWR3OG4yRGFPTVpUdUxmS2RJa3NFRlVFcEQyZU9IcW54TEVxX2EzbjRXYWIyTjlFaFB2NjRIZmhjcXhMc29YT1k3WWVoOER4ODFxS2N6VFR2eVU?oc=5"
+   }
+  ]
  },
  {
   "id": "f92144a1bfcf51",
@@ -5464,6 +5493,31 @@
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb1piT0lXZ3BrejVyRGtwOHloOUdkSWhwNjJKYjMzWnA1Ynd3cHdPYXBuYzVua2FkYWNEY3ZJUXpzUWhzQVdjUWU4cGtmTTctWEVQVnlsOEZSMkJ5ZW1tX2wyVGNveFhSY1M2eTJXNXh5Zy16U2RVazhDak9SY0gzbmxOdnRGTWFWMDRMTEdyTS1EQkVDLXIzbTdmU0hyZ1QxZ1lPS3BSbU90VXJYdzlEX1d3S1N4SWktTEI1WVd0ZVR3V2hObHh1UVFPbXdSaVk?oc=5"
    }
   ]
+ },
+ {
+  "id": "610938bdc26aef",
+  "title": "Buy Atlanta Electricals; target of Rs 1750: Choice Institutional Equities",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb1piT0lXZ3BrejVyRGtwOHloOUdkSWhwNjJKYjMzWnA1Ynd3cHdPYXBuYzVua2FkYWNEY3ZJUXpzUWhzQVdjUWU4cGtmTTctWEVQVnlsOEZSMkJ5ZW1tX2wyVGNveFhSY1M2eTJXNXh5Zy16U2RVazhDak9SY0gzbmxOdnRGTWFWMDRMTEdyTS1EQkVDLXIzbTdmU0hyZ1QxZ1lPS3BSbU90VXJYdzlEX1d3S1N4SWktTEI1WVd0ZVR3V2hObHh1UVFPbXdSaVk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-15T09:35:18Z",
+  "first_seen": "2026-12-20T11:43:20Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "183a212ca4aad3",
@@ -10677,6 +10731,39 @@
    {
     "publisher": "Moneycontrol.com",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1QwUU5fcVkzUGM0Tmc0T18xVkFscnI1RVJEQkNYdjd0aFhHUm9hYkJORDJMb1NxQXgtcnJRdFV2dUc4NGVOcTU1UWhZQUlsRnhpZnNHdWJuX0VzWU9XbVBCc3kySUVEbWZ5b2pwMV9wOFVoYjE5Z0paMnJOT2MtcnRqS0ZUVWVkX3BCekFadGRZTFhWWmdUNXlpbVBTMUFPS21oZXphUVRMY0M5TW1sR1Vld3oyZkEwbVVPYmlMWHBKOHM5VEowUkRVWlZscHPSAdQBQVVfeXFMTjEwOTVXMmdmUE9YRHJsQnE3TUtVWHlxTVpCcFczT010N2xrRFZ1Yktyb1FhSm9Rc1h1OWVJWWt4ZVY2enozSjFXTmEyal9DbUVRQW1SUGVjelpLMVpxSzFLckw4Z3o0NVhFTlVDNGdkMHlEM3dXcVMxNDhRMUpvT1E2dkdJR19jZHlKOXpTRGcyRDMyWHZBQ0k1Njl0cE15Q1o5SkpqSm55MzZLS0VfVjRtdHhZUjhOTWNIeFlLdmZYTmNZRGpKRFM4MEI2X3JGLUxPY2g?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "812504c6956796",
+  "title": "Toshiba Signs ₹737 Crore MoU with Telangana for T&D Manufacturing Facilities",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEFYem9tOFJIQkpVWDRGdkI4TTAwd0NwaXVleG52RGFfY1NYMHJuYWR6YjhVVVE5dWR4emFEUlhidFZZZGs2QmZHSmI5czQwdXNoZy1xOHNxUTlaSHJJUW05eHFwdGJjMnBaVTJUcy1PX3RsOU9OcE12d2EyX2xuWmxwdXl3WGNJRHVfRl8zQldsTzAyUU9KcVZLMGFCcndrTk9WOWhVbW9NYzNmOHfSAbMBQVVfeXFMUEhxb21vM3ZTa2VTTVcwbDUyT2pHNDAtR2trT0FJRzFYSEJzTW1laGNrSHduNE1fZ0dmZzNLZUFORG8yRTE2OFVhZVBvcDZWRGtlVHctcFNkczFPczdEYnU4XzVSRlZBWDJiZ3hCRnFGeEc2LXNGODZ0UjhrX0owUVY4dHVJREt2SkxqbTlsdEMyVHRUTGJEb0hOamxUWGJ1bC1DbnFidVFXUDAzeVNzWUtTa1k?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "T&D India",
+  "published": "2026-12-10T11:43:57Z",
+  "first_seen": "2026-12-20T11:43:20Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Telangana"
+  ],
+  "kv": [],
+  "value_cr": 737.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET Manufacturing",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOE1LRjByM3hxMmZNdi1XQlFfWGRsd05DMF9QOGlrZDdzZnZXc0VCM3N3T2NQQWZydUxWa2MycUtDQWxNYXN0b0VjanBVVVh4d0N0OWtNTHN2VlZ3R3k2OU14VWhHeXI4ajRpLUI0aDFybUw2UTRMWkcyZjVIM3o2aVQ1TmlsSUFQQmc4ajUyX0ZhczRqRWZLSnFMRm9WZFpRSERaOEZxQklaWFVnTkdIOV94dE91bDBUelA2Y2xyeUhCSVBwUmFOQ21xMVlkd1NXcFZDUFpIdDXSAd4BQVVfeXFMTlBZZXZIN1MxRHpnWVZIVVVoRVl0LUFoY21wUHV6T3A4QkhRS09uN2t4bzJjWGw1b2lrYm9KN01qUmF4YjBzdTktUVE0WjJqeUVsNnhQYXNnSi1mVkVpOXdNTUhKeU9rckdwVXBpX2RKWF9SazI3eGRXYVByQmsxbG1ScDROSUI4ZEVnbUF0TWF6b2VGbTZocHVoY0c1QjVWaGtNUGd4NjYxT3J3Vmp4LVZRNlRaYnJEZEVpbzVuYi05a0x3YUNCZWZWUnZNaHB0SDA3UVYyYU5UTVdaT1dn?oc=5"
+   },
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHYteFhZSzJjbms0TVhueTdRVVM1TnNnc3JjZGhLX0psNjAtSlowZENZeENqbFB5REZ5QnFlSlVFc0t1OVEtUkZVOGF6MU5UYTk1amJrNDNjbmJxOFVMYS1jSlR4OXVQWHVsRW1oN3J6T3pfX2pTQjN5RHVYU2Q4RnRqa2RjdzhYSnp5YUpZamZlUEE5UHBYZ2tiV3FnUkJxRzJqYVNGYUMxUnRxYmxteUlwRXZQS2NSMUZ6UWxFYVRQOHRFQkNON3VnOEozZ3Q0eW1Mb1JBb3MyZmtjdnprYkFneHNuUHUybkFKT3dB?oc=5"
    }
   ]
  },
