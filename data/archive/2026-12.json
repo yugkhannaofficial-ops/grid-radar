@@ -275,6 +275,31 @@
   "category": ""
  },
  {
+  "id": "5a06f67193f867",
+  "title": "Salasar Techno Engineering AGM set for Sep 30; seeks ₹1,500 crore borrowing limit",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2JSemw5MHM4bkhyQTEyR1FpcFExZHJtZkZSaFBKZDY5OHRaclRvWXRaUEZDMUpveW9OcThISngzcXpsd25DOUZfZUxEUmhnRTE4VFd4UGJ0Q2R2d2pLNUhXY3VjNWhPeTVrV0JOUnU1U2JaZUNmaFc4SENOeEowblpBcmZEbWJab2NUcFdTRFdzYktJRTBXUjlzWTRtR2NiMGo1RGN6SFQ2bHNkOFZlWldDMmhVazRQdEhVeXZyZlQxZnp3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-19T06:41:00Z",
+  "first_seen": "2026-12-20T22:55:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "salasar"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1500.0,
+  "category": ""
+ },
+ {
   "id": "6fbb7ae634dd2b",
   "title": "Pankaj Pandey Takes Charge as Director (Operations) at POWERGRID",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlVwQ1puX2M3VlRfZ0tGWGdSX0hzejB1aVFTR3hzNjZQeHdxaV82eU90d0dQaWUxTXQ2a3BrTFhQVG1kQklIbmIyY0lQTVZxNnhpR2otaEFSLWVVV2RGYm4wenVlaUIwMmRKS3lXRmVYcGc2SmJEa3hCdzZpZ0dLWWgtMktxMlBXbWc?oc=5",
@@ -2031,6 +2056,35 @@
   "scope": [],
   "states": [],
   "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "78545400be8184",
+  "title": "South Korea's Hyosung Heavy Industries Puts Voltage-Source HVDC Front and Center at BIXPO, Leading KEPCO Localization Demonstration",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94NTJaZnQ3U3Z1UjNmaFh0WHg3UUJSVUNnLVAtcFlEQjY4RU5rbkc2ZVlNb1V1NmRDVWtIcnRNRkcyVjVrTGtXZE9Yd2dRaDlhM1d6aUcxMWYweUF1ZFBpN1dFWFFVQlA5VnJYdnlodTliU1NScnc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BigGo Finance",
+  "published": "2026-12-17T19:31:04Z",
+  "first_seen": "2026-12-20T22:55:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
   "value_cr": null,
   "category": ""
  },
@@ -5028,6 +5082,31 @@
   "route": [
    "TBCB"
   ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a0e1ce56570ef9",
+  "title": "Power Grid Corporation (NSE:POWERGRID): What Does the Pune West Transmission Acquisition Mean?",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGFzQnVEbVhyY01PcWNKWk80ZzBGVDZvR1RvTmRmWXlvM3ZTQThyQ01qRmJTRzBCYjlkd1laZzNXQ1hiWTdnUUNBXzBBbUl0SWE5V0RkNmZ0Y192NnE2a1NkQmc2RldfeFcyYVJSNDdZRnExREg4UllsSkt2TXRvUnhybml2Y3J0ODBhSkhvV1loazhvZWJZY3pmNEEyVm1fbmJVLVVPcUViZk5Ba3hpMG15X1JVcEh1aTg4bHd1aFVFaGloalNMRVhSRVZxaWJpdm1B?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-15T15:55:00Z",
+  "first_seen": "2026-12-20T22:55:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
   "scope": [],
   "states": [],
   "kv": [],
