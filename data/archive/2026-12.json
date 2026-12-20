@@ -1903,7 +1903,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ1QyZjcwdU9KUy1zblpSNnY4VXpCRVQ3UHU0MEtGR1FWYTBtWERUWldBMHZpLXBaRC1CLU5WT3dYR2thMHlmQkpjZVZiUlFER2Z1WWJpRGFNNXM3TzJocVJIYjJBZzRFc0xnNkh5UHlGYWh4NGd2aWdCTTh3RVVhcnNiU2c?oc=5"
+   }
+  ]
  },
  {
   "id": "50ceb2d255e770",
