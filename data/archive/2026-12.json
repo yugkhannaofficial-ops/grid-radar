@@ -1,5 +1,93 @@
 [
  {
+  "id": "bfbaaef9f94ae4",
+  "title": "Skipper Bags ₹15.2 Billion Orders for Transmission and Distribution Projects",
+  "url": "https://www.mercomindia.com/skipper-bags-₹15-2-billion-orders-for-transmission-and-distribution-projects",
+  "summary": "Power transmission and distribution (T&D) infrastructure manufacturer Skipper has secured new orders worth ₹15.2 billion (~$164.51 million) across domestic and international markets, taking its outstanding order book to more than ₹120 billion (~$1.3 billion).",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-21T19:37:36Z",
+  "first_seen": "2026-12-21T15:58:02Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 12000.0,
+  "category": ""
+ },
+ {
+  "id": "7e36167dea6714",
+  "title": "Danish Power Limited – Danish Power Limited has informed regarding Disclosure of material Transaction",
+  "url": "https://nsearchives.nseindia.in/corporate/DANISH_21122026204813_Intimation-Material_Transaction.pdf",
+  "summary": "Danish Power Limited has informed regarding Disclosure of material Transaction",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T15:21:19Z",
+  "first_seen": "2026-12-21T15:58:02Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "danish-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "41c10ce3a0e64d",
+  "title": "Skipper plans Rs 700-crore plant in western India, eyes UK grid contract",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmd0X1V3N0ZzaW5FWDZkZmVKUlVjWVU3UzVMQk5CT1VkZU11NXA2bEw2VnlqUlRBUzY3cHI2SllCNmNmSjZXMDk4VlZHbmNIbUgxa090eEcwZ01XbjU4T1JLb092NUxMSzIyRUpESlRCbDZxNFBJZ3FlRHpGalBmRDhVeGVJanpTNHB2RjlHQkFTMUc2R2hpLTZWaXRLRVdOOThfbGxLaTBRR043S2JkdVVDM0NHVGpWWkp5RGJ4d2s2QUZBVXAwOTNEONIB0gFBVV95cUxQdmhKY1BtQjJnb0htRDRMZVVraUZ0TVgxbjZjUlQ5dFYySGw1RnowZDF2VGRRblZCMzBfY3o3WF93bUNKRWxlWm1ieEVRdjlrVE1nOGpiQ0U1LUlLamtfN2Jmd3RDT3RZUTM1TnF4XzFYbHpaYkg0U0piSjJ0ZGx5eEwtTWZROHBvR0thT1E2MGdBN056SWFjTXdfQ0dhY2NCU0JlWTBSaUhEc09jam5MQ2ptYkl1YVBwN2IzUGRUOWlBMDVrejJYMDA0YkRNQ3VpV0E?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "The Financial Express",
+  "published": "2026-12-21T14:49:51Z",
+  "first_seen": "2026-12-21T15:58:02Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 700.0,
+  "category": ""
+ },
+ {
+  "id": "988a26af2b9602",
+  "title": "Vikran Engineering Appoints Two Directors, Plans Stake Acquisitions In Five Power Transmission SPVs",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdW5Ud2xQTGRES1BXYkRWRERnYXB0QVEtbnVCYlViMFdzbFpjZzhDTkgxOEVzVTl6NUpNV2RxdHlieXB3NjhBSE1XTWE4cGtOTFBIaWdzUnppeC14dlZmMWFqSWJqbDdJdHpxYnlyNTVHYmZycTNPZ2R4c2VmYWNkaUlMX3ZzMEhpQ1lWXzhqcVFlN2tRM09mNllGVGVTNUJxd2xkM0I2eDFDSVhlOGxGX3RCUHVLaVJvU2dZclNXVEp0dw?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Sahi",
+  "published": "2026-12-21T14:35:26Z",
+  "first_seen": "2026-12-21T15:58:02Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d58415fbbce7a3",
   "title": "KEC International Limited – Action(s) taken or orders passed (sub-para 20)",
   "url": "https://nsearchives.nseindia.in/corporate/KEC_21122026183021_SE_Intimation_penalty.pdf",
@@ -4144,6 +4232,37 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "6acc4117650cb3",
+  "title": "APAR Industries to Acquire 50% Stake in Belgium-Based Lessius NV, Strengthens European Presence",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0h1M05hWkoxbkpkNzVkeC1wakFoZXU3MVV0T0ZyQmJlMHBSQW1NZHNfYl9vR0ZZdE5LTlB1d2Q1N24xem43RV84MmIxZjN2Ym96Qm0yV2RtRkxQYk1aOXlR?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-17T04:22:11Z",
+  "first_seen": "2026-12-21T15:58:02Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Legal Desire",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkUyWk80TUQydDBlUFRtYTNSSTRPX1BlYkR5aXB5cWE5N0JpMk16V2F0MVRESUJVcFk5Sm9vcTNDeTFLRHRHbGptZDM5alRzQkxGZDVmV0FMcU5jaDhrU1p2ODFjSFNKRXlwVHpaZG5VeHJkbFViQ3NZS0F1X3FCbnQ4aFFwSHluWDltdFQzQ1pXSDNsTGJVc0xEenJLcndjV0tBUS1jdVpqR2ZyTk5pUWZWbUQ?oc=5"
+   }
+  ]
  },
  {
   "id": "c696ba4e886b9d",
