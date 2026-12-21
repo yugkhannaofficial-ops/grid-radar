@@ -151,6 +151,29 @@
   ]
  },
  {
+  "id": "cfc083fa915f80",
+  "title": "Karnataka power transmission network to be strengthened: Energy Minister George",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONkE1M0c1N0tpSDdvakpPU2pDcUxJdHF0X0FITmZKX0o5SzI3SVJtM2hKU1Y3eGdMdmt4ZlhMRDhjcnFCR0o3M2pibFZfN0U3c3V2YkdFS0xnZ3J5OUxrbG9hb1NKMy1pX0tUQnhEQzJnczhwUlRVcnR2a09vMnc1b0lYRHhuOW00ekxzSXltZF9UaFdtQ3d2bnJuaTJpcTM5YjJ0RWkzbXhxWThGS2pEMzAwUdIBuAFBVV95cUxPaWI4U01YQU45WEtMSkF3aDZBTFZKaDJTenhPV1AtdkpMX0hPOGtYam1ueGFmbXhrUmlPcDVBVHFYbUFxVFNuaEFMZk9ZWTYwaWpUb2NUUlFwcGF0bHdneFlmeXFIYXVoTmQ3b0dabzBtbTk0LVZJdExYS3ZSZjZybHcwY3dQbldkd0Vrblh0MnlHNGpmZFFwQjBRZnEtbXhSVWNVWURkamlJRDVITnRFdktxQS1lbXdn?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "ThePrint",
+  "published": "2026-12-21T12:49:05Z",
+  "first_seen": "2026-12-21T14:17:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "9e241c0edaeb26",
   "title": "Skipper Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
   "url": "https://nsearchives.nseindia.in/corporate/skipper_21122026093022_PressReleaseOrderof1520Cr.pdf",
@@ -226,6 +249,48 @@
   "topics": [
    "Transformer"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d5506470902a01",
+  "title": "Power Grid board approves ₹10,000 crore unsecured loan from SBI",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2xiOHVrUm1Cd0p4ZUQ5bFoxbEVMTVJkSTVEOFBXeDRpMDhDWTFZZm5NclhnSTAtSGx2NFlzRHVxWmFVSU0zTUk5MGRZUGdTYmhpajJKUkVLb0hiN2s2b0FtcDBFTmVNdjRSQVpCUHBLdGZEUWhMZkNDTmptakc1eXJlamJlaHB3dVV0TENXQjE1c0NoZXZ5UUlJZG9oUWZtRnVCVkJ0TWxPRmpfX2JPWW1JM3lzdmVYcUQ4?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "scanx.trade",
+  "published": "2026-12-21T11:54:05Z",
+  "first_seen": "2026-12-21T14:17:58Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 10000.0,
+  "category": ""
+ },
+ {
+  "id": "582c8336460832",
+  "title": "Budget 2027: Will The AI Electricity Rush Lift Power Transmission Stocks?",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaFYtZWZITUJEVEx5YkxBQWg5XzM5R3NKUWhhQ3lTekEtc1hDUDBjRDN5Nm5WSGRERU1Wb1hkajFrTU95Y191Sk0yakpUUWotV3NFakdvM1NvS2d1YzZhTzlfZVNNTnFQRlR3ZFBQZWRfaFRvWHBCZUpCUzFocGVpMnFwYjJySXNaOUw2MGE1M2tRd3NOMl9lSmwzUkNyN3N5YkJyOU1jQ3hlNk9TQ000OHFNMFhfQdIBvgFBVV95cUxQSWY4YXJrMmNkaWFIMmJ4Vmh6YmZXRzBRZERJMktKM0JCYmllbnFZMGhhSm1fRGM2N0JiQ1ZHN3ZYUlMzWEFxTmg5Yk01cE5yZDJGQlMzWmRKc1pCWndyMzRuRFFlY296ZmNLaF8zZDZ5SHpRdnA4cXpfXzY1bFFXM1dmZmFiUUx1ajliNm1IRk5CYS1PLS15eWtoZlp0SEhjMC1mQzVjbmR1UjJObzJiRWdCUTlzLVFKTkxtX2ln?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "NDTV Profit",
+  "published": "2026-12-21T11:19:11Z",
+  "first_seen": "2026-12-21T14:17:58Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
@@ -1918,7 +1983,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "MarketsMojo",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTF1RzdIektNNTh6NzZHRnhhZ1p5c2NUV3IxN0ZiUVNyX245WlFNazcyWGN3WGdDSkdKUUF1ZlRYMzl5ZDJ3QmttYnZaRG10amxEX09fdWN2RENxVUNEMmVRcE12RXNXaHNndjJRa0ZQZEUxMUVHWExDcTgtamVUSDVfV3VvNUJKSU5wTUVITnFjeEFPanA0ZlltUzQ0cXBRZjZCVTRjT09tVzZSSXdORA?oc=5"
+   }
+  ]
  },
  {
   "id": "532d8c01607ebf",
@@ -2181,6 +2252,10 @@
    {
     "publisher": "NDTV Profit",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRmVmVWNkUVBxaVFVckVTQ3BZc2hBWkg4SENRaVIzRWV1YTRieHJPQjIyVlpucV9CN1lCdF9vbHoydHFyazZYdmRCUnBCUDYwX29HVC1vT05aRzBQODJ0UkhKcGpLT0lRaHI1dTNKdXRMeGJKQkg3NHg4RWZ4TVBMZElR?oc=5"
+   },
+   {
+    "publisher": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDJWclo1V1VQeUhjMWwyNnpPdV9Ud1k5Tk9TNzFRT1ZzdktTREJsalI1UVpNTi13Ykh5emFpOHg2dVhBR0xEZV9mVkFub18yQWJGSU1YbnNnekg1cjlRN1MxcDdMa1BwTmp3VmpQWjR4cW9OdnlnZ2twS1pXcUxHT2psMW80WkV5WkRJTk14M2lUcXM?oc=5"
    }
   ]
  },
@@ -3154,6 +3229,10 @@
    {
     "publisher": "CNBC TV18",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZjJQVzVQOENJa1hzYnFXWEpsTU5fSzR5Q1RUXzlyMXVCOThYbUNPOFVzQ3hpZlIzVTBqV1I5UDBkSTZQd2RXd1hDVDQ1ZlQxdmtEMU8yNlZYOFFyeVlTMnNaXzU1N0RUbVdXbVBWVFJqUWJpTVZITl8yM0xMWGVXQXpmQW5IUlN3WDVxaHRwcDY2Q2FUNFhSdEVGdG93OS16OW9RT0JibjVZMnEwdDRFUmU2RlFvWmJPdUpXUjhmNTJpOG9obHVycVhJcVVDWFEz0gHWAUFVX3lxTE8ycUdUSTVUck5zeEplMkJ6TTAxRkY0Uk1pNUtwMTBKUlVNaVlkVkh0ZkdacHc2SWlTc0RXNzNIV1k4Z3NtMkU5Q0tGTE5kMmExUzFIcUc2dVhpaE9CbkdxdEt2a2NnUGhaWjZEUS1COVVjcW5sbTJrR0lqMEZlaXV0V2dhMjJTMks5Ykd0YzZHUFNVU2cxc0dSMjlqY2lSSG1EZllaRU9tNTRCVk4tRE1HSlZ6X2ZZLVo0MDNnVVhLeFMzRmxCMW9uYU5YVGRuLUVKQ1VJN2c?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG9MWExTN1dzaXE5MWU0Wm93NHl2QjlOTWlBaXJsbVdvUGoyY2pyTmFwMzdnRXVUb081TzBfWDNsNXhWTS1WNVpmeEtseTRLRFF2cXpzOXZqUGVjZDJublI5aDBMbUUxVEoyMHFJLWdrLWVLRXFvNFBCa0dWd2dKSzZiTjVZTHBveFoxbnVIN2tRc0lSemc2VzFiUU9aSkR6LTBnNkRlVEFqdXRrUVJPMVRlazlfYnFVU2FfM1VaeDRYSE56?oc=5"
    }
   ]
  },
@@ -4957,6 +5036,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tSjZ0djNmaDRieXlBVTZSelZuSVhQRzkyTlVWYU1KeXBNTTFBNWJYUnZBM19RZl9YaDVRVHlXdmpjRGJNYUNOTlZtS0VxanBQUHZyd0dtdVlRRjk1cmhRM1EyWHg0dzdXNVBPelQ4WkU4LXVoaF9pZkxR?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONWdoQUV4X2ZnZV8wZ3BhUVBNczNkTGpicUtkNkx5SkhiOWlqUnc5MmpEazlaRUQzUkUxNDVialZNYjRZT0lnb21VUnU5bjhodjFzeU0zUFNxbEVZb3FBek9OZ0pZRzNjVnJBM09faHV4UTU5aEVDNGwxODVrcjVNMHEtZWRTVHNXOHBrSTJlQk9nZW91QWN1d0M5ZVkzeDdaRG1qaE5falRKYW5MY0VJZXRhdHM3aHBXLVJxSDJDMDBQTDNlOWc?oc=5"
    }
   ]
  },
@@ -7112,6 +7195,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ21meFZKTzhmWGE4bGdkYjRjcWgwSG5SM3BSQms3aVVrWlFnLWsyZ1NjbXZ4LTlXb1BsM19rZWtadUl4VEUxcHVjMU1wT0N2ZVFfRV9SdlFTSU1KM3Y0Smx2Nnk4QW5ZNHpSOVlnR3puSXlqNmx2N2NRNjM3b040Wkt5RUlGSzdoQzFCcTg0akgzNHpsV21LS2FWN05LOFVnMEF3aFQzODE?oc=5"
+   },
+   {
+    "publisher": "Solarbytes",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWZ0LVNhbUEwTUJJT0tjNkVIMEs5S2xNZ3BtaGxYZURoYXJ1TWQ4VnZFaHJYZDNhYjFoWXdMdEs4ZGNHVDlMRFEtVEsxOWphNFFuUVA5ZmkxOWg5Y1pMVTN5c1JnY0JnTVk2U1B5OEpwa2JqWDFzVEJYMkdNMHFOaWFHV1BJWkN1ZHBJWTVrRGlCNzdwZHFrX0Z1RTJNbFBER0dwVjhzMnZiSFpjVURTYXNTZmFVVG9DTVQyVzlidXNWWGNGYVlJ?oc=5"
    }
   ]
  },
@@ -15000,6 +15087,10 @@
    {
     "publisher": "Simply Wall St",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU09HZms1Qm9NaWsxaTVvQWFNSTVHaWp6QXBwQm53MkhYczZ2NXJHNmtvaS0ycU44SDdSNGhPaU9iTlNZNVBIc1NkcnRTOFlNNDA5Rm5nZ1pDMTFqU2xNNWdYcTlQNE5vOFZKQmJzcTFIeWJaWl84OHMwek95elVhNnZ4MkZGRjJFVVNmeEI2bUhOVkFjUzJhYXRKUkFYM05rSzlvRjIzS0FpSzBSb0NoTGRtdWJpdnF4SlBMdXdqODFnS3JzSFBvQUtvMUVOenRKTG42dVFNS3JCWFN1dkVMeGo5R01HQkpOWVHSAe8BQVVfeXFMT0pnenFGRmMtM09KVUIwV1BCWWllcGtOcUkxNjAxQWhsNWVkcTFONFdtcHlWRFBZcGNzN0tDajdXQlRrZHo3RHRMVlVHaWtGZWN1YW5IRHFVVWRhX0VHRGp5SWp3aUZkTGRuT2Z6VWg1Tk43ZWNRZzVTTkJULWRHTzJoano1MExKTy1Ma0k3S1R4ZTBwaXlYazFTVVpBS0ctYmFKaE1YOGNlRE4xQWs3MU54Y2Z4TWNzZVVEZ1FFaGo3b1pLS0djdWVNVVBPOHdNZ3pMR3JOZ29mRUZlczdDZTF3WDJHb0hKZUpIczZGRnc?oc=5"
+   },
+   {
+    "publisher": "Transformer Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZsb05iUFJER290bkZSaGJ0Sm90MmtiY1FnQVNzeklVQ2pvRmV0Nl90SThlRGtRS19EbXJlVUd1SXRuNFAtVXBhY3hWUWJiOHg1LVFFVldOWEZMRlZVM3h2czhYdk1UdXFPTTNkbTdPYXVoVWs5S1FSRndGNHFMUkRPVmFLc3FLS1E?oc=5"
    }
   ]
  },
