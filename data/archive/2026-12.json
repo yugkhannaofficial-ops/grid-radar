@@ -8892,7 +8892,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MFlfTGY4STRSdGVlUkJSYUhQRTlXNzNVMkV6bDk4Z1hLTWxfdFFXNHZGNWJvWlV6ZmlBRlBDSHVQQVdKSWRYdTUxcngydW1DZGVveS1YRnFkcU5WS2FqOUN0dFlkV1k?oc=5"
+   }
+  ]
  },
  {
   "id": "b806ca342c0f74",
@@ -17109,6 +17115,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTh2VUVkWUYwNy1JLVF1dGJxTVNzZUJ3Q0JZOHdLbURSWU1oTnRlTmtKdFV5SjJQSUdiTjRtVkpxOUxScGduUVBfbUxsbVZSY2g1SUdFYW1PNXppdjBXdndXZ1dleVNzZkV4c09jeEY2TTg1TjJFOTVOXzlGUlVQVw?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVVuSU1JNnpFclpaRjNCaVRpVDJSWmRtdS1NRzRVR1lCRndrM3RJczB0RkJrY1ptT0lOam1PY3R3Rk5OMFNLMVhhOFdiNUhiYUxNZnVmZnR4TFJmampvVkdLcVlhOXAzd0Jmbnc1WEUtcGswVkI1aWxDYWZnVjhUWkEwSVhJUlNPdGJ1aGR5RVdabWRpME5rNE5FYzhtNkdPd21aQVVGYTY0eWdOVlU1UkY0RQ?oc=5"
    }
   ]
  },
