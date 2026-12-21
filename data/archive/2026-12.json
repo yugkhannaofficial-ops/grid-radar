@@ -510,6 +510,27 @@
   "category": ""
  },
  {
+  "id": "20acbc9f7cdc2b",
+  "title": "India+transmission+tenders+2027 | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlJMeUVrc0hsb0I4b0NMQk9JOGxrUVlmNGVrT3A1SEJlek9yVzY0ZFZ6bHAyXzAyeTBGMzBIWk9BSkxwdUlEaTY5UVZOQTBudUQyLVdRdlV1NGVlb3ZiemVYUWdkVHRaNHR0T0hUaThJSktHYmtIM1dKS2dwU2NVTnhPbnhadw?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-21T10:54:24Z",
+  "first_seen": "2026-12-21T22:50:48Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "b278954cfe770a",
   "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
   "url": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
@@ -3127,6 +3148,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1e0ec8332d314d",
+  "title": "GE Vernova T&D India Publishes Postal Ballot Advertisement for USD 151 Million RPT",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWGxjOWFNMElHa0hzTXlBMHd3YkVEdWFPZm9Jd0V6RTd4T1p6TF9vYm1RcnFuUUNwejhzNy1VSFlRWElibW1rOFlVYTVQMWdTckQtVmJoNW1jY0xtcjNic3hIZWgtSHB3QXUyQmZVOVp2YVhRa0MzcGZHVTBfbjNkamdlSnZuNXRsOXlXZ0tjYWxLN0RGYkJDa1ZwUldGZmxDWlhNcWdmUzJncFVuRDFPbUVRQTVkNEkxbXpvYVVuQ3U4YUdrTmdnbnplMG1kVDV3NTYxa2JyTkdkd1dNcDBsOHlRa1RQVWtYOElDTTdqUm42d1l6YkhjT1Rhemw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-18T01:01:39Z",
+  "first_seen": "2026-12-21T22:50:48Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1329,
   "category": ""
  },
  {
@@ -15589,6 +15635,33 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVm15bWNsQ0pzM0k4dG1USVFPV0tVQWRxajd5b1JvN3hzLUZHWFc1aGs5WlpmdFg4a3VOWUNzUGI5NnZ3WFNKYzkzem5BSnF1Njh1c2RhQjhaRE5ETVFwS1B3WFhOMUNvVVgtRzhDMGZPNnloU1AwTVF1OWdpc0huVDFzNmVUaTBiTU5vVmRDb21oNUF1ZUo4TUlmZW5sSGF1QllvblUzdlRFbjhTSmFFVUFqMA?oc=5"
    }
   ]
+ },
+ {
+  "id": "1a6b590aa09db7",
+  "title": "APTEL Sets Aside CERC Order on Scatec's ISTS Waiver Dispute, Orders Fresh Review",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZnNDcGZRemdSNWtqbTdVSnYzRW9Yb1R4LW9DUmhpZzRYc3MzdmRaNVUzZ29vZ1A1UHlTdUM5bFN2ZU5NalQ3TG8wdVlVdm1TUGxGRF9iNVRPeE9hNmwtZ2x5dm9UaGQ4RmNya243d01wYmducUpHNXM4NDR6cUltYnBFbHUzTk5UeDZZemRGd0dnRkJzMzVwRkNLc3MzV2VpWW5tYzByb3hEN1FQYmJEZ1Ezb0xTT29XUGRmaVQ0ckotNU9kcVNXRGp2blI?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Saur Energy",
+  "published": "2026-12-09T04:45:44Z",
+  "first_seen": "2026-12-21T22:50:48Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "e00893950fdec2",
