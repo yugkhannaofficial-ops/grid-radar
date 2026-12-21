@@ -1,5 +1,30 @@
 [
  {
+  "id": "57b60d47c89136",
+  "title": "Terra Clean Floats Land Aggregation Tender for Solar Project in Andhra Pradesh",
+  "url": "https://www.mercomindia.com/terra-clean-floats-land-aggregation-tender-for-solar-project-in-andhra-pradesh",
+  "summary": "Terra Clean (TeCL), a wholly owned subsidiary of Indian Oil Corporation, has invited bids for land aggregation for an interstate transmission system (ISTS)-connected solar power project in Andhra Pradesh.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-21T11:13:53Z",
+  "first_seen": "2026-12-21T07:37:33Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Andhra Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "84e5186017a09c",
   "title": "Proposed ALMM Mandate for Solar Inverters Could Raise Project Costs",
   "url": "https://www.mercomindia.com/proposed-almm-mandate-solar-inverters-could-raise-project-costs",
@@ -16,6 +41,58 @@
   "route": [],
   "scope": [],
   "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b076e5f9a7ffaa",
+  "title": "Siemens Limited – change in Management",
+  "url": "https://nsearchives.nseindia.in/corporate/SIEMENS57_21122026121031_Intimationnse.pdf",
+  "summary": "change in Management",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T06:41:10Z",
+  "first_seen": "2026-12-21T07:37:33Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "siemens"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1b44e5d68e1f00",
+  "title": "AESL subsidiary to supply 2,500 MW RE-RTC power to WBSEDCL",
+  "url": "https://powerline.net.in/news/aesl-subsidiary-to-supply-2500-mw-re-rtc-power-to-wbsedcl-12932148",
+  "summary": "Powerpulse Trading Solutions Limited (PTSL), a wholly owned subsidiary of Adani Energy Solutions Limited (AESL), has entered into a power purchase agreement (PPA) with West Bengal State Electricity Distribution Company Limited (WBSEDCL). Under the PPA, PTSL will supply 2,500 MW of renewable energy round-the-clock (RE-RTC) power. The contracted capacity also includes a greenshoe option of 750 MW. T",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-21T06:19:55Z",
+  "first_seen": "2026-12-21T07:37:33Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "West Bengal"
+  ],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -43,7 +120,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSmxrMzhJYXFNTWhWbG44RHpEWTBzQTlFeTRGc0VIZHlwNmVtUG9KRmpIZVg2MTBxU0dGSWhyR3k2eERCUkl1UmFCWTBnUzlpQ21BYnFPTWo4Z2dUX0Z4VzItSWdocE9KdU5Cd1RyZGJHT0ZEZF94Mm8yVjNELS14bmVYbUZBdGVUWUdHVy1nRkotNnBaRkxreE9PSUNpdkRQTnBBOVUzRVNvbEI4VFBsSWgtZVh0SGFjYm82ZmEzV3ZfZw?oc=5"
+   }
+  ]
  },
  {
   "id": "7667948b3b2c0d",
@@ -148,6 +231,14 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/skipper-bags-1520-crore-td-orders-taking-order-book-past-12000-crore/136911634"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZXpVMzU0YXNkakxmSGxLU2NjZnNoUDR5V3ZvYklvS2Y4dFJKUHJTRXZvaml2ZS1GUThLeG11WXRTMm9oa1l2X2dkWXItMkN1WFUwc3lxT2Z4bWNqTk92UmxQVk8xOUxhVHZPUVlyM29UampVdmg5MDFEdjV3cFZHYWVVUFBEanZFc3QwZC11ZXM2UUtnM3JqZ1NteGN3enF2dVhWTXd0Qnl3T2xkMUN4R1hGSE9HdFU5Yi1IcUh0ZDVodFdlTVBlMWgwZU1SZ9IB0wFBVV95cUxQU2xkMC11MTk4ZFlpQVp3WlVDakpvRTJ2MVU0dHRWNzU5VUYtWDVZX3BmTERlWWNQc2VfRGQ3MmowYUVXRGJsbUpBQkdCNHpNYjFvNEp6LXZ1aGs5aHQ4cUk2NUVVbUFLN1BMSjVoLXRubFpxTFUzaGVTVGpUM3NUelBqc3doN3F2eUpidVN3UDdvQjc2R2d0RzBaMm42RGlpR2JPeWFMaWxHcTlzQTVkZ1BWbmRvVk9za0lGOWlPcTlfOG5LanFvaGpnR3N5N1lkZHdF?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb3FERktKQ1B2a3FGMkJvWmZWdlVsRW5SUmRiWkJRck02bnN2eGJKcnoycW52bFl3S2RISHVXLUtSQmNIV0hFbm9xX3piWHdYY2hZOEZLOFVCZ0dDZm1BdGliQW9wTEZtVmpfTEhvYWNkTE1OOUlxd0dMQ1h5VkQtX1BTMGFiYUxnSUM1YmhiZ0YyZ3pOTFJHMzFXV3c4LWp3SjJ3N0RyN1NTUVNVMjlmWWNvZw?oc=5"
    }
   ]
  },
@@ -5543,6 +5634,31 @@
   "route": [
    "TBCB"
   ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "44d076bd57fc5e",
+  "title": "Power Grid Corporation of India Limited acquires Pune West SPV",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONXVzMlZDOVVKbGFtb19lQlJ2LXdFdVB0czJURWVka0VRbDQ5ZTZ4ZHBJOUxmQ0ZtdGV5MlVqTlBkR0s1YWxCM2hXZVhncW14YmNYYmNDRHh2OGR0SFhia2x4SmhHZFpoX3pIbmFFY3d0NUFBWGlNaU42a3BneG9ZVzlzeHdLeWdHRjNmenplWTVWUi1iWHFV?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-15T15:55:26Z",
+  "first_seen": "2026-12-21T07:37:33Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
   "scope": [],
   "states": [],
   "kv": [],
