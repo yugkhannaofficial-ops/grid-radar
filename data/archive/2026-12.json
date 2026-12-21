@@ -1,5 +1,239 @@
 [
  {
+  "id": "d58415fbbce7a3",
+  "title": "KEC International Limited – Action(s) taken or orders passed (sub-para 20)",
+  "url": "https://nsearchives.nseindia.in/corporate/KEC_21122026183021_SE_Intimation_penalty.pdf",
+  "summary": "Actions taken or orders passed domain: ActionsTakenOrOrdersPassedDomain1; Persons against whom actions taken or orders passed domain: PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1; Type of actions taken or orders passed: Imposition of fine or penalty; Actions taken or orders passed by: Statutory Authority; Name of authority from whom actions taken or orders passed: Assistant Commissioner, St",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T13:04:28Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "kec"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_2370_WebXMLFile_20261221_183426574.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Actions taken or orders passed domain",
+    "ActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Persons against whom actions taken or orders passed domain",
+    "PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Type of actions taken or orders passed",
+    "Imposition of fine or penalty"
+   ],
+   [
+    "Actions taken or orders passed by",
+    "Statutory Authority"
+   ],
+   [
+    "Name of authority from whom actions taken or orders passed",
+    "Assistant Commissioner, State GST Officer – Delhi"
+   ],
+   [
+    "Number of persons against whom actions taken or orders passed",
+    "1"
+   ],
+   [
+    "Actions taken or orders passed against",
+    "Listed Entity (Self)"
+   ],
+   [
+    "Name of person against whom actions taken or orders passed",
+    "KEC INTERNATIONAL LIMITED"
+   ]
+  ]
+ },
+ {
+  "id": "ad616ced0afcdd",
+  "title": "POWERGRID tender: Engagement of 3rd Party for implementation of SFQP during construction of 400 kV DC Quad Tumkur-II Madhugiri Transmission Line",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=f5b3a522-8ded-462c-b916-815b50d4592d",
+  "summary": "POWERGRID tender SR2/T/W-MISC/DOM/C00/26/15999. Location: Karnataka. Bids due 20 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-21T13:03:00Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "0d15d800437a61",
+  "title": "KEC International Limited – Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Circular dated January 30, 2026, details of the Order received from Assistant Commiss",
+  "url": "https://nsearchives.nseindia.in/corporate/KEC_21122026183021_SE_Intimation_penalty.pdf",
+  "summary": "Pursuant to Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and SEBI Circular dated January 30, 2026, details of the Order received from Assistant Commissioner, State GST Officer, Delhi are enclosed.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T13:01:01Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kec"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Delhi"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b0496b9454a34c",
+  "title": "Skipper Limited – Arrangements (Sub-para 2-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=SKIPPER",
+  "summary": "Scope of business operation of agreement or joint venture: To establish a strategic business collaboration between Skipper Limited and HAD-FAB Limited, UK, for jointly pursuing opportunities in the UK power transmission and distribution sector, including the supply of fully fabricated transmission tower steelwork and associated engineering, technical and execution support services for UK grid infr",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T12:50:19Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_12452_WebXMLFile_20261221_182018291.xml",
+  "details": [
+   [
+    "Scope of business operation of agreement or joint venture",
+    "To establish a strategic business collaboration between Skipper Limited and HAD-FAB Limited, UK, for jointly pursuing opportunities in the UK power transmission and distribution sector, including the supply of fully fabricated transmission tower steelwork and associated engineering, technical and execution support services for UK grid infrastructure projects."
+   ]
+  ]
+ },
+ {
+  "id": "9e241c0edaeb26",
+  "title": "Skipper Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_21122026093022_PressReleaseOrderof1520Cr.pdf",
+  "summary": "Name of the entity awarding the orders or contracts: Powergrid Corporation of India Limited(PGCIL), North American and South Asian Customers; Name of the country in which counterparty is exists: India, USA & South Asia; Amount of the orders or contracts: 15200000000; Significant terms and conditions of orders or contracts is awarded: Supply of transmission towers and monopoles for T&D projects in ",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T12:47:51Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV",
+   "765 kV+"
+  ],
+  "value_cr": 1520.0,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_12452_WebXMLFile_20261221_181751073.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Powergrid Corporation of India Limited(PGCIL), North American and South Asian Customers"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India, USA & South Asia"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "15200000000"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "Supply of transmission towers and monopoles for T&D projects in North America and South Asia and Three 765 kV and 400 kV transmission line projects from several reputed domestic developers."
+   ],
+   [
+    "Nature of orders or contracts",
+    "•Exports : Supply of transmission towers and monopoles for T&D projects in North America and South Asia. •Domestic : Three 765 kV and 400 kV transmission line projects from several reputed domestic developers."
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "1520 crores"
+   ]
+  ]
+ },
+ {
+  "id": "f710389ca515d9",
+  "title": "Transformers And Rectifiers (India) Limited – The Exchange had sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure R",
+  "url": "https://nsearchives.nseindia.in/corporate/TRIL_14122026095545_OutcomeBM13102026Revised.pdf",
+  "summary": "The Exchange had sought clarification from Transformers And Rectifiers (India) Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company was required to clarify the following: The response of the Company is enclosed.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-21T12:19:32Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "taril"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "57b60d47c89136",
   "title": "Terra Clean Floats Land Aggregation Tender for Solar Project in Andhra Pradesh",
   "url": "https://www.mercomindia.com/terra-clean-floats-land-aggregation-tender-for-solar-project-in-andhra-pradesh",
@@ -45,7 +279,13 @@
   "states": [],
   "kv": [],
   "value_cr": 14500.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZElZMjlpbV9reFRxa2VjeWR6Q3cxWHltbjlNYzYzbTFVNUhXYXV2RlRRN2pUMFA3QXhvX1VuUXhUT0ZrRHozZksya042RG1rZTc2Qkh5YWZBX0ZDUVp1SkxWNmkwa1Z3aV85M1JjWFpYT3c0WExqMHRfM0NyTEtRS3FkUDJRTXdiakZiaEpZUjJPY3F1UmdZNGMwMWRkalRVRF9scVpPdXNIemRsNW9PWk9uSzJReF8xaERSQm5USmUxa2JmcmtaOVBEaEF0ZWJP0gHWAUFVX3lxTE85MWRzOWhZcm1pLTdqWkE1RV9JcGt1TGtFelYyRkFFNnNIdGJDaFF3WEUxQnlHbDVBb1JSNEphMjR3ZjFuYnRRZUZxNndJMVVPWG9sRDFZNk1fR2t4ZWExcGlveE5nZFdrcWxGenJZUlV3N1p0NzdiZGFFZjBTNk9ZNk9KZE4tX3B5ZDJweU54bk9rSlNuNzZ1VU42X0hKRFI2bDVNRGpTVDJBTDdja1JrTnZ3ZjRWM3NHeXVOSldWRThGeWd1WU5GWnd4NFc5RWNqUlQ3Zmc?oc=5"
+   }
+  ]
  },
  {
   "id": "84e5186017a09c",
@@ -4656,6 +4896,63 @@
    {
     "publisher": "South Asian Herald",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOellONTZvQVJDekJlZWtIY3piYVo5bmhTb3c0UUdtMTgzOG9NdTZZYWVNblducUMtNWdjLTEtdldmMVdBTVJ6a2t1ZHNXSXhLLVRBRG1ucUkxS0haVWZVZUxmS0lkeUdWdWxkTldJNHNCSzE1Z0trQ2tPLW1Lc3h3aFlpTUtyaXhqanVhRnJnMVFiMGhlczY5cC1iTDYteFM2NHBMemVVWEx4b3c?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tSjZ0djNmaDRieXlBVTZSelZuSVhQRzkyTlVWYU1KeXBNTTFBNWJYUnZBM19RZl9YaDVRVHlXdmpjRGJNYUNOTlZtS0VxanBQUHZyd0dtdVlRRjk1cmhRM1EyWHg0dzdXNVBPelQ4WkU4LXVoaF9pZkxR?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "bc1fca1ec424e2",
+  "title": "APAR Industries to Set Up Transmission Conductor Manufacturing Plant in US",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXYxT0szbGRSenNwTnZ1RUZqT2MzaGwwbjgxQWZBNDhhTW1sODFXVXhhbnJLbXJyZUtRLTRDWURHRGNzSFVZN185dmpTNnQ0enNGX2Z6WS1vbFY1RzZCWndRQ2lUWXRKNEowOTZfU2VHYlBLNDRfOE9wUTFNbTBRbk9SczJkeW1uODh4Z0xXSWlQdkN1X1YtRXBGMzhlNzQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-16T12:41:39Z",
+  "first_seen": "2026-12-21T13:16:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVnRCUFFyZEt6TnF3OVBuNWpYdjZNa3JFUFVBaEU2QXc4RTB2Z0RpZjZoR1JPOFFVOHFodzJIVE02djZjUk9vQWNYMzJCWUNEZ2lOR1IwMmNhMW9jOEhkOFlzaGs2WnBoaTIxeVpSQjllU193eGRxT2RHNE53WUFvNXUyTmxWTFkyY2h2WGFnb3NCNXFmWGtiYkFtU05JbTkwRTF0SUx2RFA1YjlTbVpDYVppM1pCSUFGUnBVZjV1VjQxMEtpMTZxejlDcWZkUQ?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zOWRjV0tteGVPTF9sUS1DZ19EcDVVUzZlX0gzZHV3bDZSSHVNOUdkWl9qc0J1Qk13SFRUN1JvLVYwcGRxcGIyVEFBZ1NkSXktc0Q5NVREMlpiUkNvRU96Wg?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmxNVmR1TGdTZjBqb2lsMXJIbmRDYU9qU2tMSXV1T0VBLUhPOG1FMDNJTnp5NkljNUpkYV9aa1JGd2lNTG01VXJMQlpIQ1VXY2FfQ1BJNG9TTDBlZzhaendLRzFKaVBua01vTlNSaktPUW1MS3ZIQk1IYmRPSi1LZ1lPN19hSjJaOVBNRS01dTVOMW1iTjM3QUQyMVZPRTlKejZubTN2VDJudFdYSFVEU24tbTJrTDg?oc=5"
+   },
+   {
+    "publisher": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVDVWX2Y0MlJ2Y0dzNEdNdGFSd1RPOTZyMFd4Zml4bmNCWC1OTG9RT1dFd04yRlpfSmwwZXVMb3dCYzQxVnFhdzUzUUNmaG9ldzg4bHVaYjl3cjBnd3BHV01RZGZIdENEbUFGc2FUMXF0SDJpUVVrQzNwUnNCZS11Z0g5cE1QM28wa2JwMUtPN2Ita01LYUtSTjdScXhmcHpDbE9EME5CQkxMOUY2MldoUU9NMDZiYWNva2VFaVp6THVfa1JkY2ZDdjFSVzV2clQ3UkJsNzh5XzVRQU9qYzFOYktnS3lrM1M0Y3AzeG9qVmZBbUhnRzR6aV8zN2p0LXBEdDBZRGF6RQ?oc=5"
+   },
+   {
+    "publisher": "South Asian Herald",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOellONTZvQVJDekJlZWtIY3piYVo5bmhTb3c0UUdtMTgzOG9NdTZZYWVNblducUMtNWdjLTEtdldmMVdBTVJ6a2t1ZHNXSXhLLVRBRG1ucUkxS0haVWZVZUxmS0lkeUdWdWxkTldJNHNCSzE1Z0trQ2tPLW1Lc3h3aFlpTUtyaXhqanVhRnJnMVFiMGhlczY5cC1iTDYteFM2NHBMemVVWEx4b3c?oc=5"
+   },
+   {
+    "publisher": "Rozana Spokesman",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUklOdVlQLUljVVJFdldibkZPWWVYY2JqNXZDUzcxaGNneGUwcnZmd1FKTWh1eFlDOXo1bGJVSkEzTGk0SXRndk81bWl2bWQtaGNMejhSX3Z3d1hhSkd3c1dJaXJwY1JVdnFmTGZNbUEwSkdlNFJnak1xdG9Vc0tNb1I1bnl6M0JPRzJvNXoyS2NnMVBhNGlXVmc5emNzVl82RVZ0Y1RNY3FKcEM1eGpqcER5aVlxdzFSRzA3SFdjRnc0bllEUjBr?oc=5"
    },
    {
     "publisher": "Urban Acres",
