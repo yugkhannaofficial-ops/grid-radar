@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T05:09:51Z",
- "last_run": "2026-12-21T05:09:51Z",
+ "generated": "2026-12-21T06:09:48Z",
+ "last_run": "2026-12-21T06:09:48Z",
  "segments": [
   {
    "id": "owner",
@@ -382,7 +382,7 @@
    "segment": "transformer",
    "nse": null,
    "listed": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "indo-tech",
@@ -494,7 +494,7 @@
    "segment": "tower",
    "nse": "SKIPPER",
    "listed": true,
-   "count": 12
+   "count": 13
   },
   {
    "id": "salasar",
@@ -560,7 +560,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 1.2
   },
@@ -570,9 +570,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 4.5,
+   "seconds": 2.2,
    "last_error": "2026-12-20T22:55:47Z"
   },
   "ctuil-home": {
@@ -581,9 +581,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 2.9
+   "seconds": 2.8
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -602,29 +602,29 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 162,
-   "new": 1,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "fetched": 235,
+   "new": 0,
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 29,
-   "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "fetched": 28,
+   "new": 1,
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-19T17:40:48Z"
@@ -633,9 +633,9 @@
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 17,
+   "fetched": 16,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-19T17:40:48Z"
@@ -644,9 +644,9 @@
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 67,
-   "new": 2,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "fetched": 68,
+   "new": 0,
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-19T17:40:48Z"
@@ -657,29 +657,29 @@
    "status": "ok",
    "fetched": 34,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 3.3,
+   "seconds": 3.4,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.4,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 43,
+   "fetched": 46,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-19T17:40:48Z"
@@ -690,7 +690,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-19T17:40:48Z"
@@ -699,19 +699,19 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 541,
-   "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "fetched": 544,
+   "new": 2,
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 35.6
+   "seconds": 35.5
   },
   "mercom": {
    "name": "Mercom India",
    "tab": "news",
    "status": "ok",
    "fetched": 10,
-   "new": 1,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "new": 0,
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 0.1
   },
@@ -721,7 +721,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 0.1
   },
@@ -731,7 +731,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-19T17:40:48Z"
@@ -743,9 +743,9 @@
    "error": null,
    "last_error": "2026-12-19T17:40:48Z",
    "seconds": 3.4,
-   "fetched": 42,
+   "fetched": 43,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z"
+   "last_ok": "2026-12-21T06:09:48Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -753,7 +753,7 @@
    "status": "ok",
    "fetched": 13,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-19T17:40:48Z"
@@ -764,9 +764,9 @@
    "status": "ok",
    "fetched": 33,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 44.9,
+   "seconds": 46.8,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -775,9 +775,9 @@
    "status": "ok",
    "fetched": 4,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 4.0
+   "seconds": 4.1
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -785,9 +785,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 6.7
+   "seconds": 8.1
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -795,9 +795,9 @@
    "status": "ok",
    "fetched": 77,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 2.2
+   "seconds": 2.8
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -805,9 +805,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 2.1
+   "seconds": 4.4
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
@@ -815,10 +815,10 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-21T05:09:51Z",
+   "last_ok": "2026-12-21T06:09:48Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.8
   }
  },
- "total_archive": 951
+ "total_archive": 954
 }
