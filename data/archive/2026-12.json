@@ -25,6 +25,29 @@
   "category": ""
  },
  {
+  "id": "b278954cfe770a",
+  "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
+  "summary": "States are expected to translate ₹1.86 lakh crore GEC-III and ₹14,500 crore storage VGF schemes into project pipelines, amid rising grid constraints and renewable energy evacuation challenges.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-21T10:28:19Z",
+  "first_seen": "2026-12-21T11:01:44Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 14500.0,
+  "category": ""
+ },
+ {
   "id": "84e5186017a09c",
   "title": "Proposed ALMM Mandate for Solar Inverters Could Raise Project Costs",
   "url": "https://www.mercomindia.com/proposed-almm-mandate-solar-inverters-could-raise-project-costs",
@@ -93,6 +116,27 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b925951baf35da",
+  "title": "Powering India in 2026: Record demand met, 22-hour rural power supply, Rs 1.4 lakh crore transmission push - 15 key highlights",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdXNzS3U5VVJ1b3J0OEZTcGZLNmpwRXRBSndLb0dQUGhLM3ZNeUN4UWZzZ202RUhrNTZmTlZ2dUkzWWEyWV9wUWdjMU5GMHRBMjJfcGRUeVdJU19XYXlkOHUweTN3VlVnd0h1N2FRUkVZR1NGZzZMMUVfQnJiUUxwTmhZamtYUTZVSnRBVWRCTC1XRTlYZ2VoaHBEZW1JdTN5OHUxZ0I5QVZ3Q3N6VHlqMnFFRHJmSkdNdGJ4Q0JDVHVyRkxZbFBNamQ0NUNxbXVkQlgzb0FWX3VYTnh2T3fSAeMBQVVfeXFMUDB6MW1DbWw2TkdqTjlVcU9GNkhGcjNvaXpGY21tekNvYVZoeG5FVlc4WVBHZ0JsWE1vZHdacVg2WXNVU2plV2tELUZqQmtJdlJJb19aWjZUQl85TWpIZ1JndkhuLWtEWmdsQ2VEaHBOaXhNcFBJSjFIYVpKdGRkMWJpUUxfdldVSi0zTEM4dzRQTW54d21uaHNlTmVDdmtnUjgxajU0ejNHa2RnZDA1VG5DVmgtMHVTS3RRcDJaSDFJSHZHbk9kOFNrb2tQUkV3ME8zT0pvanBoVzdHU3BnN1owVDA?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "ET Now",
+  "published": "2026-12-21T07:54:23Z",
+  "first_seen": "2026-12-21T11:01:44Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.01,
   "category": ""
  },
  {
@@ -6738,6 +6782,39 @@
   ]
  },
  {
+  "id": "9f721d244af909",
+  "title": "CERC Directs Restoration Of Grid Connectivity For 150 MW Solar Project In Rajasthan",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcWdRbkhrVGJ5T0ZvMkswbkVGLWowRmliTDByNmdrTndxYmVzRThaWWt4Q1lmcU16Z1BKR2lPdGpZN1BjbmdMLUNvX1pBZGZESzJjVm5UVGNqdkVZbmdtcC1HQ3JfcTlSWWo2YUtOUVRnc0tEbkRfd2RmSUJkanNPVFdtdF82UzFkTXRGakd6M0Zvd0ctLURHTXN4amVaWThIQ3dDZXZDZ0hvMVo1dU9yQVdKQnBkWFgtOUZCaw?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "SolarQuarter",
+  "published": "2026-12-15T06:26:39Z",
+  "first_seen": "2026-12-21T11:01:44Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ21meFZKTzhmWGE4bGdkYjRjcWgwSG5SM3BSQms3aVVrWlFnLWsyZ1NjbXZ4LTlXb1BsM19rZWtadUl4VEUxcHVjMU1wT0N2ZVFfRV9SdlFTSU1KM3Y0Smx2Nnk4QW5ZNHpSOVlnR3puSXlqNmx2N2NRNjM3b040Wkt5RUlGSzdoQzFCcTg0akgzNHpsV21LS2FWN05LOFVnMEF3aFQzODE?oc=5"
+   }
+  ]
+ },
+ {
   "id": "44f471becf95af",
   "title": "Odisha Strengthens Power Transmission with Rs. 180 bn Investment",
   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbVFRTEh1dUxrX0RnM3pRbmFZY3RndzNCZWlyTktUWklSTzZCYmZxOFdQQU9SaUdKdkdhcHUtQ3ktLW9VSnVMZ29wZlJJekkyYkRQYm1pQlltTHhpbGdpRE9QVExHTHp5dHFtUWhCVV9hV1AyLWZBTWg4SFhnSm1Ga3NXUERnQ0pabk9WazQyMVZrMmhNMHhfYkF6dFFfUTVpUnd3R0hqZEVxa3A0d1RVbXRaQmhQYW55OUQ2VTllLXlvZ3pIc2hKdEtsOTV6dkZLNm1ISTM4RldfS213SEh1SkQ1TFpRZHRu?oc=5",
@@ -9614,6 +9691,26 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtTTFIU2s5MW1QX2FZTE9LMm9XLUVTWVFNWmppVllIMnJiM251M3dCc1BJS1FQMUFTYXVJQlYySHhkZ3NnMGdvdDJCc2RuUzBqZmNObG9LNGNGb2haS1BXeEtSZFhXczI0OWtSWHRHOEpxQm5IV2ZONg?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFA2VFdzX0tPanFSaHB2Nl9pOWdPQVc1bGlvQmdxcjJjSTNqRHNVNzdQeDd5Q0tYMm9ua0o5eUYyU1ZKeEZVeHM1RWtVVlI2SXl0amk5Y3JlTGtmNzQ0VmhGVm1TWGFfdFNXSHhXaTVfRG56dDBXSVdQSEcyYjc1c0lwTjdCLWNKLVY2Q1VoS1pDaHlab1QxQWJ6SGFhNHdRZk5ldFE0SW9zd294YkFxYlZyWVhTQV9tbFFFYXZmVlJ3YjU2VlZrTEszc3ZpRmRGX0IxOHQ5NzhxYUR6VENLVW9fc9IB6AFBVV95cUxNa3gyVGxXdWVjQlQtU1BwSHF1YmtEV05nYm8takdfWEMySVc3ckU4dGJFd3pqTFhORUpiR2xPdHFIWUZVaVdsaTZYN2F1Yml0ajBxclRULWZzaXBXYzg5VXVCc2c4RS1fZWRGUGhDaUpMOXNZSHBIWFd4NlcwVjllNmR2V1BFWVZBSWxvc3pwSVBjX1NiNldZTnAzc0VUdC1OODdseWR1SVItck1wTURtMHRFNUdacHBwWjI1T1RKalZmWGZ2aDRzZHhzdnV0RW9ick82QVEwQXBHZVl1Y2Nwb1pDRHpLbUls?oc=5"
+   },
+   {
+    "publisher": "Swarajya",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWWQtQkhXelJBMjZtNTI5LW5wSC1ISEdIQmpUZWsyQWdVU2lyNm5TM1NCcWx1SDA3YzIzYjFMbXZ3dTNuMmY3ZEwwRUg1U01Od01JTXByZzZvM3J1Q2hDbE5jWW5TNDNLY1c3QU5lbWkzUU9zb0R1dU13RXQwZWtrcUlyUDJYanBCZFhCM05QZUxvbmFlVmJwY0Z1OUt4WnFYTm1lRmtoYUpiOTFkcmE3MFBtNFdVRVphRFNTa2NaRk1fTjI3eVctU2QzVERqQURnYVJGOVMzSlJJbHRj0gHsAUFVX3lxTFBWZlFfSlNhMUN5ZUltVEFTbGxOY1BMMktfNGxNR0pWeVBCYXd1UkxCQlJlSVJ6RDNYd3FrZ19yT185RVc4NU5wcUNBUW9QRlJERTFNdllPNWpjQWhHWENZaTRDTkNfRTVsNDdlTmxCSTFMbnlydFp1RHNXMVFnOWRfdnRnNWFxQkJRWU5lYzhfV2lfLTVUXzZmb0JPVENjVUVJSE9tUDFTdUhDdGNTT01fa1JKZUxUUEktcEtybTM0QUFDYjNJRmRmczF5dDRPVTFiUHU4WGFMdG15Skg5VEpqRGZUTkI0Tk9ZaG9q?oc=5"
+   },
+   {
+    "publisher": "ANI News",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcWNWbFdGdGZtdmlQTDlEMmZhczNTd2cxN25uVEpCdUNHR0lLZC1mSzhhUk1TWkJ4MG44ZkpkOWlPMzBCbUxiVjZKNHQ0Y25vLUR0b1hESUVDc3lTaXp0SW5YOXNNdUdMdnRBLVhrcWttTGV3VzMtTzRaTHQyR2QzN19PUDVHV3gzNmZacDBZSmZUUXNRajZzX2NwVHp5NHppOWhTRGVxWmhpY000REJxOXMwTEpYRmhfZ3RrMDgzal85SDNGTEZSUWg1eTQ?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm9OTXBpbGFZZTcyT1dMRnowbEtkYmxRMXlhZVFjU1pkb2RjWmVBRm9nenhYUVZFeG13NnMxUU1URl83Tm94OHhrdHlPYXZtX2JGaXpJcmNTdzJlNWVEVmRGQ2VKbHJOWFk4XzUxUjdKMXpPRnJHRE1FdHRGczlVLVV4clF3SWFFQzItaG5HZ1ZqYXh0QklNYkUyNkU3dW1rVm9uakItWkV3REQ3U1BUV01kdHVLTGdsYjhfdy1zWHJQM2JVX2xKdW9B?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNFEzNzlqdmx3MmRlc1VpYUJ1NV9mdTRRWVpsc1B2aXhqczFMeGg1U05rbjdlZDItdEZzTm5YYVM5RWlDekM4ejI1RHZOUUhlNzBKdkYyQUp2U1Z2a2xiSGFVR1JxeThra2tFbm5PT1RfM05kellfMDdVM0htWXM?oc=5"
    }
   ]
  },
