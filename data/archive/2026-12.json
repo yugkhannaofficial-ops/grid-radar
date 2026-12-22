@@ -23,6 +23,56 @@
   "category": ""
  },
  {
+  "id": "a4f0fdccf46d68",
+  "title": "Bharat Heavy Electricals Limited – Action(s) taken or orders passed",
+  "url": "https://nsearchives.nseindia.in/corporate/BHEL_22122026171811_TBGfine22122026.pdf",
+  "summary": "Action(s) taken or orders passed",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:49:03Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "afaaf5a148f879",
+  "title": "Larsen & Toubro Limited – Acquisition",
+  "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf",
+  "summary": "Acquisition",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:46:48Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "29d70a7d062a41",
   "title": "CMPDI Floats EPC Tender for Solar Projects in Odisha",
   "url": "https://www.mercomindia.com/cmpdi-floats-epc-tender-for-solar-projects-in-odisha",
@@ -41,6 +91,252 @@
   "states": [
    "Odisha"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "908f7c1d116414",
+  "title": "POWERGRID Infrastructure Investment Trust – 'Relaxation from the applicability of SEBI Circular relating to unitholder nominee director-POWERGRID Infrastructure Investment Trust (PGInvIT) regarding'.",
+  "url": "https://nsearchives.nseindia.in/corporate/PGINVIT_22122026165755_INTIMATION.pdf",
+  "summary": "'Relaxation from the applicability of SEBI Circular relating to unitholder nominee director-POWERGRID Infrastructure Investment Trust (PGInvIT) regarding'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:28:35Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid",
+   "pginvit"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "644854ac7cbc99",
+  "title": "Indo-Tech Transformers bags ₹297 crore order from AP TRANSCO for 21 auto-transformers",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMUZGX0FFZ3A1UGxXNGtMZzNXWGY1NHlMQll0Q0xzZjFjVDJhSjdFZEVpMGJJZDEzeTRhYTN0RFZuOTZpMHJNMkFOeHNDQUFVTFZtNlJrUVdPNE5NVzJKbTNPNW80engwa0QybkVRY1p6MUJ2VnRuWlFtS0JWOXptUXI3SHNwVEpaQ2Q0QndBdW96UElGMWg1OUdvYmVhbzNHdU9hazJueHgySEJOX3RtRE56UVozOVN1RlkxbG53ZGk0c21UQnlBUElTQlFVenZUa2JSYXd4cDE5Mzd6MXJTVUpfT3RFUdIB6wFBVV95cUxNT1JQUVRaLUZtemlRN1hfdXF0S1dQR01EMzlHaEhEOC1wVHhJUmh1OUpQWDBhcFZVZURHa29nZ2lWQURQRzNlRHNZN0djRU1JX2JyYmotWkQzbU5mQS10N0tSRjlqa0JmVDdZOThOb215M2trV3NPR1cwSWY3eVFxdXhLTnc1WGNMRTZoZWlmR0ZLRUFJbTJBOWhuTElOM1kyOUtFa1RLT0xHZm5nU1FFWXU5ZTZ1STBIOXpQVEtHclRjbTA3bGhrdVo4R1hEck9nNkRXdE9Hcm5GZndfTE9jSkxYOTZVODczMnZB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-22T11:23:48Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 297.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uakFRNF9EXzByWU9adHFnR2xJQkhFcDB0bkRTY2NFYmlQeHd1SDFTMV9iZHFOdEhaX01wNDlhdHp2RTBtMExHM2lmMVg0UUJGbDZPdmVoVmNkQlNRdmtDQUNGQVBIY29ianhaaUNETGNFSnNnMURzMzM4aw?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "83ec3e5131c7a7",
+  "title": "Indo Tech Transformers Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/INDOTECH_22122026163457_Upload.pdf",
+  "summary": "Name of the entity awarding the orders or contracts: Andhra Pradesh Transmission Corporation Limited; Leior cinor registration number of the counterparty: U31909AP1998SGC107226; Name of the country in which counterparty is exists: India; Amount of the orders or contracts: 2965410000; Significant terms and conditions of orders or contracts is awarded: Supply of 21 number of 160 MVA, 220/132kV Auto-",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:18:01Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_2373_WebXMLFile_20261222_164800624.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Andhra Pradesh Transmission Corporation Limited"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "U31909AP1998SGC107226"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "2965410000"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "Supply of 21 number of 160 MVA, 220/132kV Auto-Transformers"
+   ],
+   [
+    "Nature of orders or contracts",
+    "Manufacture and supply of 21 number of Auto-Transformers"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "2965410000.00"
+   ]
+  ]
+ },
+ {
+  "id": "5590961effcec2",
+  "title": "Indo Tech Transformers Limited – Bagging of orders",
+  "url": "https://nsearchives.nseindia.in/corporate/INDOTECH_22122026163457_Upload.pdf",
+  "summary": "Bagging of orders",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:12:37Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "03006d88830001",
+  "title": "Indo Tech receives ₹296.54 crore AP TRANSCO transformer LoI",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUm14c0xSSWJwNndDdFMwb3IzSHdZSFg5aFg2b2VCX1RRUWpjQWJrc3pRa05CQkNlUXU4dVdrVFg3aHlCenZSNzZYN0szYzVicFFZSzhkeXhFT1dna1hfQ2pGS2tGYkxWVUhjOEhZQzgyMnlCdGlsSFI0YVN6LTZYcE1zeV9jX0k1NzQzRFRfeERPaDVC?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-22T11:12:01Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 296.54,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0pIcTN0R3h5cW1HdnFmdjA1dzIxMTVaSXJjclFkcDhLUzJyN2R4bkFsUUVoUzd4Q3luWk1rUHl0WnRRVGZmTHd1bXJUSmNCaTY3dExfNjdCeWZ3YTdtMEJwY21PTEFkX05XYktuaVhYbEFZeHFDSkY0Q3JrcG9HUnc3TVlpSUFaVTNzcjJNTlVESTdZYzRHLUF3MGtrdzZSLVVz?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWg4TWt6N2w0bEh6T1dUYVdNQWs2V0pTaHBLRVM3VkV4RUw3M24xeHJyb0JiREtIeVdRMkxSTTR0cDBESXg0bUNzRDh2ejJONGNYaG9Jd0ktOWV6TjlGQXBkNmcxOHhMVGNzcXFkNTh3SVBkbk9nb2ZzMzB6eUlDdHFROGktTEhabmhrdmNheS1lOFI1UC02RUFabUU4dw?oc=5"
+   },
+   {
+    "publisher": "Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UN1VLNWVOM3B4aVJHREdsalZPVGVyTXBNNDloRmhOcXVrQXAyVEdIMTc1YTJtWTAwbUZj?oc=5"
+   },
+   {
+    "publisher": "TipRanks",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnVhWUhTN2xaWUY4NmtoaWF3M050c0dDWTdsVHR1RTI3M1hnUWJvbXVyYjlFU2tDTGlUYkkwNDlBR2ZPcW9TRXdsVzV0dWxaT0xwNXlEN1ZtT1JNRWdrTVVRMFU2cXNPR3BROENINlpybGZ5QjU2NGw1Z3ZwZGpJVk5lcjBPQ2oyOFhMalJsa1BpVVlRaHNkUktiQUhlX2IyVGk3MmpSdUlLaHhlc0pDb0Rpdm9PcVBaa0l2WUxIRlYyQQ?oc=5"
+   },
+   {
+    "publisher": "Dalal Street Investment Journal",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmVFWlc4ZjRHUXF2cC01RXNUemtTa2l1ZXVFVnlrQ1o3Q3ZrbnpNUkYzS1hteVM5YWVGTUNTLTRuTDFPSTlwUDJXd2Myd0VpdHg4X0lJX01kbHVaQWR1a2ZmTW9lS0FoUVBsd1VSTGFoaEhwcVRRb0dTVFozQzZJX2VPdGhGVU5oNkppLV91WkZlYlIyT2lid053Y2pyOXM4ZTUyVDJuUDFQeEw1SXZLRXV4VDU?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFR1RElYZFY1eXR5MzhfcHhqbXBuT0ctT2xyTU4zdlZ2X1NlT1poRll5OGV4cHJpdTl5VGs4RkpjNTlnQm5jSC1DeU45TncyblA5NHd1bTk0RXdDdXJINEx0OEZOdjJqTVhVcE9sb0liak9WNThycElPRU9fRmpBTGR5Q01BZXVGdkZGdUEtTDNnakhObFF3TFVKN3lsQlRTcmJVeUZ3?oc=5"
+   },
+   {
+    "publisher": "Udaipur Kiran",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGtxZXdnM3BITmI2b2ZCTEhCb21zUVc1VVEtUGp0VDU5Q1J5V3JQZE8xQnVjSGUwQkI3WjU1d29iMXExSlVnZnhEUTVYckk0Y3pOd2YxZGF4RjZBZkhnM1RvOFptWnBEejFnWFp0dWtBdDBZRF9qZjk1OE9nUW85eTdYc0VHa3g1anpNQUttYU92eElBWXRPLXdLZEFnbE5BZmc?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/atlanta-electricals-secures-loi-from-aptransco-for-296-54-crore-transformer-order/136948386"
+   }
+  ]
+ },
+ {
+  "id": "03f415719de7ce",
+  "title": "H.G. Infra receives LoI for Part D of Bikaner-V transmission scheme",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HaUtQZnpLSVFobFItNW5NUTBqZ3NVMzkzR3dWQVJna0pUb0tnelJOVVp1a0o3U2VlNHZWemhadHYtSDI0a3dzdUVjQWI3VFAxdnE2ZGpISElISUZ0aGo4aXY2OTV6X0k2c2U5dGpWVU0zcVhLd1BZZzI4Znk?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-22T11:06:05Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f49631526dd8d8",
+  "title": "Government Undertakes Measures to Facilitate Grid Integration of Renewable Energy",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUTBMbncwb3NDMkpnSm93OHNmY1RCSnVYQUlJYUFYRXNIZ0hQbmo1cDd4WjRRckZjVHZQeTBJQm90UzhKN2FpZjVZY29PV213N01iWEVWVlJqYlN3OEJzd09lel9KcnFIcHRB?oc=5",
+  "summary": "",
+  "source": "pib-power",
+  "publisher": "Press Information Bureau",
+  "published": "2026-12-22T10:49:00Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -480,6 +776,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "244704eb48243a",
+  "title": "Apar Industries opens e-voting for ₹2,500 crore fund raising EGM",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR3RJc2RVR1dUQTNFazBmUFZwYW9iZ0JUNWFneExQN2QtR18wRTRpS0lIYXYyTTVWNDBsVEEzVi15TWQ0YzdPZEJhUlE5NUMyV0R0NGVHN3ZDc0lFS0RiVl8xTFhSbF82bXpVZWdkTUZxdXJ4REppYXlHMk9Mc2wzZXJRZGZoZjc2TnJ0MDgzRlJOeFhJWnBlTVkxdWpKQlJYZW1IaFdQN3FlcHFyLURnZTdRRzlBM0FhU21OQ0x3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-21T18:07:23Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2500.0,
   "category": ""
  },
  {
@@ -2597,6 +2918,71 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "1cf5d8bd773d15",
+  "title": "Voltamp Transformers Secures ₹341.46 Crore GETCO LOI For Power Transformers",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXFuOS1PQTY4UElua1JDcTZaS240SFgydVVCZWhqUExxR0tMSHgyWWtxcUMwYXYxMkhtSVh6UFlhajhqZ3BaZFduZl9OaHNxOFZfZEJaTXhpdWE3aGUwM1BFSzRETnMxdzJFUmdjQXEyN0F1czBvZXJpbXBtcFFmWkduTnB0QXI3RGtKY0tqaEptUGR1TkluN0pDTVNsSl9yeHc?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Sahi",
+  "published": "2026-12-18T10:53:28Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco",
+   "voltamp"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 341.46,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3VnaW5GWGk4cHJVeS1WQnlnM2FsUFZCQ2hTRjFLSW9QY19DaXNxYVhPQ3lnYzFrV0N0QmlrVVE1amw1Z3VnYjBuWmV0LXFZeTFCXzFfWVQ3Y25iSk90SnB4a1hUNndSVEgxS1pjdTMxYVVVUEVMTUU5ZWxSVThWZGc1enVFdUhBbmo4dEEtVklYdWhsOFpYT3ExNVAtNndIMzJ5RVRaeko?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3pVZzVyc0FtVnY1T3VveTFIZW5jMFFTazdSRVFETEJ2Mko2ZDRacFo5MFJqeHR5TWlNYzBCQXc0RHVGQmhlZy0teGZ2T19seFRhTm03NWd2YTV2eDNJZDFsV28ySTZFT05jRGtOSldjRVpnY3RfZ2lCOFpkem9ScWtLSlhITzlPMmJDd0JidTNiRWlzNGUyZnZBeDcwczRDXzhlSldvMVZ5emg2eF9rR2FMWkVHRjA5YkZMZGdEeE1WWTlhQXRvN3VKS3RCYmZOcGp5ODk5YlNKZ2_SAeABQVVfeXFMTlpneHUxbS1Sc1BHUUw1X0NaSkxoN0xUaThneDViZHRwUGctUkN3LWlaeXFZSlRnN0w1el9OUnNyOS1uUFB1cjNGUDFVM3BzNG1Zd2U4TUs3U3M5WjlYdGliTlVKWWxON0lvRVFMZzF6YzVSdFFXb0VlMVNsVzJUUnJTb3ItdXZXb1J0a19zZERYVk9pdlJpUTFybGprMVFfdjVaZkdtbnZuWUJIQ2t0TkFfQjEzQjFmbEFzTW5HTXhLcmlfTFF0d1pfdDFFVjdrOWExMGpDRExBV0x6TFlGWnU?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejYySWotODMwVmJlV21fR2hWeVR3NFlKS0Jhemh0dWhGeWFfaE4zRmtIMnZrRWQxWXpjVTBJLXo1Zng5T3AzdlpUWXNKem9BNXlncUJBT2llV3E2Q3RaS2dOSl94VHAxWVdXWjZnTktrNGhfaHlKUEdkMi1PZGs4SmdzSGJ3WFlaS19jaWN1QmlMaWozVXNXNE01aERhaEU1N0JpZ2tKQWFYT2VhYllXT0trTWItN3NtdHpDOFhR?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaWFNWGZFN253VkRydW9YaTcybkNpM3JROFpVREFjVkpUTTJLb0lERE5aMkJmWG9mVjVVY1p4VkdQTHJaaHRUVElHQXRkLUF2WTdqdlhzNXE5WUl4MndFTDNGZjVWbVluTFhVTk1HbWxudm9iUm9qS3hpOVl4SmM1QjVIZFRXOHJZczZiNA?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmQ1bVVUWE1yaUdnMkxwYzFneDdiOUtERDc4d2ZoV1d4QjRmZ2RPdjJKTDRGdFUtZFhrMGNndUhpNmtKTldFOGo2bmNtdDVmOWJISmpZQjEyOHN0ZzNwUG85NWlNbGJZU25Zek5tbnpDQUZrUzFBN0NxM2VqTEI3SWduSk9qaFF0bjZNeWlfd0VxTFlhTEFIbEQwdzFOLXBfcVNwWTN3eDB6Qk9BWXdXU3VTMEZpczNrdUN2QmFkVUI5SjBZN0hTWmEyU1VyVzJTYnpnQmx4X3JqbEswbDZVRDhYd1ZPdVU?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNN1hxdXVrNGctdzJvWkVHdU1jN21fRld0aU81Y2FRTGtzcnRfSXFlcm1oOFZBMmdqSktUNkNEUHpSZzRLbWUwMzczalVFd1p5ZkdhNUdxbjhCak9tc3h0MlBtX0Z5ZjhVQ0Y2WFMzVFYzdzRtSXcwSkRwczNXMDhwMFRFNzFSTmJxX1F3elB6Tk0xSFdxWjlsdkxxWEpfSUVHRHd1YlF0anlVazdScTZhN2kwVkZXYjlNaHR6eEZEZHE2U2FWcFpNZktXZjV4NlJuTUxfWlMxVGFSYmp4OUMxX0VscF9HbXZV0gHuAUFVX3lxTE5uU3dUazNHZ1dfWmMxQzVPaFd4dzV6bmgzdjNXUmw3eU9od0p2WkxPVVY2NHNlY1VOQ2sxWUZDOWUtcGdjUlplVS1ya2dDakkwbFRHcUVkXzZCQWRYZ1BHVHZRSXZ4WmFDTHQxa2d2NkdEZ2xVM3RjWlpVUzQ3T1lsNE1oQUg5dkJqVUJhTm5qTkg1V0RKdGp5S1oxSjRTdWlMZHlqa0NXd2d4Si1iQnFaVWVtRGN5YXlIUjdZQ1V2VHI5Tkw3bVBhR3hXTno2TkpDX1hoV0xkMGU5ZW9FdXJTTC1jOUxYNVhnSjJ5WWc?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFhrT3NZOXNxdi1sUGxTZ1pKeGMwa0REU3EwN2F5aHI5Q0MwX0NBMUpPOE82QktXNS1iV29mVENMOWFieWJOaFNhUWVUTTZxSEk0cjdqYVR4NDJJTHM4OUplQmdIOFV1YkZzVE5EdzFacXdVNkRvaUF1VkFQeUNCc0JTT0xKOXVQZXlJaDJxci1qbHRhS19wbjBaOGl5SlhrN0ZsNUtyMWZwaTduV0JHSjk5Q2JNZ3MwTGczQm5OUDDSAcYBQVVfeXFMTUhQOTREVlhidlEzUlVJRTJHT3h0c1BtSlVLZ0gyTEpiRHhPNFp2MjhyUklpMnFsbkZOZHA4ZE55Z19fMVBtWnBzSFNoV0JVamM4akZwYnF6UE1FajJsUEpmLTR3RndCMGZDQjVOeDc0amd5SE5nR2JoSzBCNVdPbmRfeDBsZEs2akhUNTdnU09fRDlqUlhOZThZTXdMY0VGNklvaGJvVXlrVmR3TzhwYzRuV2dWbFR6NUlsYW1SY1IyZjhlWnBB?oc=5"
+   },
+   {
+    "publisher": "Udaipur Kiran",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXVWVnBxYlphQUJFN0hfUnRrTkU1YzhIX2R3cm1SWkJqVkxiRWNhbHBhYV9UWWRHM240WEFXbE04V19FYWtlSHJValRBWXdSRXFTdXM1QVBpTmxpLTVTcVB4Z0FQcTdkSERlZEZoZS15RjN6blRrMzlDSVBxU3Z0UkNWRlRlVldrZ0xUdzNJbGRSS2M?oc=5"
+   }
+  ]
  },
  {
   "id": "dc06903b224f7a",
@@ -10766,6 +11152,47 @@
   ],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "77085278ec47bc",
+  "title": "Rs 10,049 crore BHEL contract for IB Thermal expansion gets Odisha Cabinet nod",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSVV0NExGX09HUU05S1lOU1RrUlBrREJ3akZ2c25VbGNWaXo1NFltTDNoZkNNZ050akJKZ0VwQ3ItcWVrc0lYLXhva2NOR0tvTDJoZW1nYUZkSTluTHYzaFl3Z2Y5VE9EeFVrLWtkX1VxTUx5eWN4RzNkOHc1NmpudUFaU3ZROVVlWVJPd1c1T1J4ekdtNWUyczZPNXBLaVpoeFRSeGlmNmFOam92S3QwbUNnVU0zUVI4S3ZnampZSkR6ZFkteG13TW53dTl1bEHSAdQBQVVfeXFMUFpoR3NRYUljRnY1enJFMDJGNEJsdUJWT1ppV05XYXA3dlNZRDBESHRpNDgxNUFlLXB2Yy03MkpNbUozdzUwQ18ydXVhU2ppOVREVTc3bWVQR01VdG1fT1BZa2xzTGdHeE1sQnQ3aEN0V09PNHpFT0VUWGd6dG5pUkFQMzB2dmVzMFlNSERtVGZ2T24zZERrVDlEb2RrV1o0ejJickV2WEhLZE5LUXptZmpGY3JnWjNyQVlUMGRPN0g3QU9DMGxHeVl4WE9BdFkyTjNUaDM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Statesman",
+  "published": "2026-12-12T08:00:00Z",
+  "first_seen": "2026-12-22T11:54:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": 10049.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMzktdkZaaU12Tkg1Zk9QaEUzS1NETkp2QWx4ZWRYYm1pa3V5azNjX1pqYnJUVUFDVWlCZmVraXhUbHRHclAxT1o2bWNxeFd5WGd6SzRSUWNzQjJHU2xWZ1pmRTBwRW04MGk3eE5TMkNVXzJITDZnZGJWQXJKQU9XelNmSmNNVTBmdkhjeFd3bXh3QU1IRkxhZjB0TnFXc0x6czJFeUtfM05uYUhwbzUzLUJEN3BwMFRSZHJWMnJxU3FKcmJXWXpFV0YyYnA4Z1NTWVE?oc=5"
+   },
+   {
+    "publisher": "Hindusthan Samachar English",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTM2SmJZTEk3SGNNWmwxcHUxM1k5emE0N2I3OVdPYzItb2RLNlY0YVRyeHprZ2VZYmdrQWhlUmhnUVB1TUlQSWRBa0wyMjYyQ2ZQWG1zMGVIU29nbDRDUThBZXQ4ZklOX1MwcVVKa3dWaXdYeG42bzBDaGdCMV9PVkFZblNRRHhjOXpGcQ?oc=5"
+   },
+   {
+    "publisher": "Industry Odisha",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXFjT0w1dVZxSFZkdWJpMUhVS0ZMYlhRZkV5N2lRU2RqZUJLODNVZW0ySWtydmdyNUY4VE5sX0NBaFotb29hZmprRVcyZUt0dExmX0lSY0FxakdBLTl1LWV6ZGp2RjQzZXg3eVRKRjBQRnlnR2htamdnSENQaTU3ZTRCU08wZERreG9Jc20tMXNyb0hCckdtTGZCdXJTLVM5Z0tRUHNQY1VIV2JHRS1UbVZRN1Q?oc=5"
+   }
+  ]
  },
  {
   "id": "ef4e7d602ccf3f",
