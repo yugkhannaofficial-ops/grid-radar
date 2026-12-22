@@ -119,7 +119,13 @@
   "states": [],
   "kv": [],
   "value_cr": 0.55,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Connect",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFNleUNGZTgzcGxPcjFHdU1kdjJudTc1dVlQSHlHWU9IUEZZeW12eUVwbElLSDhmVWtDN2RWXzNRMVItQjNRVy1UV0p5NWhWM1JIaGM1Z2ZIQ3dZTjk2VmpjU1RQa08tQkk1QThwcGFDbWQ0VHlMbnRUbnJNdHNUYlN1NXFNZnlKM1I3S1FoSW14OWtfQmRSQUpB?oc=5"
+   }
+  ]
  },
  {
   "id": "1c23a879436e81",
@@ -276,6 +282,27 @@
   "states": [
    "Odisha"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "5b223bf2f6d57e",
+  "title": "Government Undertakes Measures to Facilitate Grid Integration of Renewable Energy - Nicobar Times",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajYwc1A4WWVYd2ZQTjNaX1dTMndtZ0xXd0V0WV9CWUZOWEJTMjhYTFdwSHpyektHV1ZIVWptUExVZjVUWFhFVmJmM19yeTZqa2l3YVd2MVl0anoxRzgtUjlQVTVtR0ZsbF9IZWNEUnlfWnUtNHNkMENqMzk4eElOVGhyZUNfRnpwVEhXUlNjWjVnRVQ3bUxDWHNuZXpvNmZCSkIxVFppZERwUjZkS1BiU2Faa3RfZjJkbHVRWnNn0gG-AUFVX3lxTFBqNjBzUDhZZVh3ZlBOM1pfV1Myd21nTFd3RXRZX0JZRk5YQlMyOFhMV3BIenJ6S0dXVkhVam1QTFVmNVRYWEVWYmYzX3J5NmpraXdhV3YxWXRqejFHOC1SOVBVNW1HRmxsX0hlY0RSeV9adS00c2QwQ2ozOTh4SU5UaHJlQ19GenBUSFdSU2NaNWdFVDdtTENYc25lem82ZkJKQjFUWmlkRHBSNmRLUGJTYVprdF9mMmRsdVFac2c?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Nicobar Times",
+  "published": "2026-12-22T11:45:19Z",
+  "first_seen": "2026-12-22T17:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -529,6 +556,10 @@
    {
     "publisher": "Press Information Bureau",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWY09Qd0d0Z2ZZSlFVQnpJZWZrOXB6Vjh6THhPLXpBYTh0RnRjejJzc3BKbHJrUUlEbDRaV0NjbVA2VVpaRU5hSkQyT0JOdzJIU1hSOUQ4ZTQ2UlgzNGR1RVFrd1pwcnZo?oc=5"
+   },
+   {
+    "publisher": "Nicobar Times",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQajYwc1A4WWVYd2ZQTjNaX1dTMndtZ0xXd0V0WV9CWUZOWEJTMjhYTFdwSHpyektHV1ZIVWptUExVZjVUWFhFVmJmM19yeTZqa2l3YVd2MVl0anoxRzgtUjlQVTVtR0ZsbF9IZWNEUnlfWnUtNHNkMENqMzk4eElOVGhyZUNfRnpwVEhXUlNjWjVnRVQ3bUxDWHNuZXpvNmZCSkIxVFppZERwUjZkS1BiU2Faa3RfZjJkbHVRWnNn0gG-AUFVX3lxTFBqNjBzUDhZZVh3ZlBOM1pfV1Myd21nTFd3RXRZX0JZRk5YQlMyOFhMV3BIenJ6S0dXVkhVam1QTFVmNVRYWEVWYmYzX3J5NmpraXdhV3YxWXRqejFHOC1SOVBVNW1HRmxsX0hlY0RSeV9adS00c2QwQ2ozOTh4SU5UaHJlQ19GenBUSFdSU2NaNWdFVDdtTENYc25lem82ZkJKQjFUWmlkRHBSNmRLUGJTYVprdF9mMmRsdVFac2c?oc=5"
    }
   ]
  },
@@ -973,6 +1004,33 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a953e81ed8c1f3",
+  "title": "Kec International wins ₹1,445 Cr mega order from PGCIL for T&D projects",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcG9MWExTN1dzaXE5MWU0Wm93NHl2QjlOTWlBaXJsbVdvUGoyY2pyTmFwMzdnRXVUb081TzBfWDNsNXhWTS1WNVpmeEtseTRLRFF2cXpzOXZqUGVjZDJublI5aDBMbUUxVEoyMHFJLWdrLWVLRXFvNFBCa0dWd2dKSzZiTjVZTHBveFoxbnVIN2tRc0lSemc2VzFiUU9aSkR6LTBnNkRlVEFqdXRrUVJPMVRlazlfYnFVU2FfM1VaeDRYSE56?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-22T00:19:33Z",
+  "first_seen": "2026-12-22T17:00:19Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid",
+   "kec"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1445.0,
   "category": ""
  },
  {
@@ -1549,6 +1607,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3pVZzVyc0FtVnY1T3VveTFIZW5jMFFTazdSRVFETEJ2Mko2ZDRacFo5MFJqeHR5TWlNYzBCQXc0RHVGQmhlZy0teGZ2T19seFRhTm03NWd2YTV2eDNJZDFsV28ySTZFT05jRGtOSldjRVpnY3RfZ2lCOFpkem9ScWtLSlhITzlPMmJDd0JidTNiRWlzNGUyZnZBeDcwczRDXzhlSldvMVZ5emg2eF9rR2FMWkVHRjA5YkZMZGdEeE1WWTlhQXRvN3VKS3RCYmZOcGp5ODk5YlNKZ2_SAeABQVVfeXFMTlpneHUxbS1Sc1BHUUw1X0NaSkxoN0xUaThneDViZHRwUGctUkN3LWlaeXFZSlRnN0w1el9OUnNyOS1uUFB1cjNGUDFVM3BzNG1Zd2U4TUs3U3M5WjlYdGliTlVKWWxON0lvRVFMZzF6YzVSdFFXb0VlMVNsVzJUUnJTb3ItdXZXb1J0a19zZERYVk9pdlJpUTFybGprMVFfdjVaZkdtbnZuWUJIQ2t0TkFfQjEzQjFmbEFzTW5HTXhLcmlfTFF0d1pfdDFFVjdrOWExMGpDRExBV0x6TFlGWnU?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE51emlyVVFWMzAzV0VFa2dheDZ4NkdsNExrTmdhMVVwSXJUeHlGdVE1blZoLVRydnJXbkJOYklmRkhuU0VlR2w1cHZLT1FJZW0wazdMWGoyY2NMX08xVDd0WUx2bGFOUVlCOFhkeVkxWDUyTGU0MjhVRVFoNGo?oc=5"
    }
   ]
  },
@@ -1990,6 +2052,10 @@
    {
     "publisher": "Howl.link",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB6Y0VDekFDRGZJckVhZmdBLVlMUWs4NkNEMTBSNjNhWGk4b2FrQXZ3WTdXRWNwTEYzSkJn?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDN2ZnA5WFV1RGJENjdMcE1Td29DUGFmdHhjWS1SNWs5U2FRRFBwNFJDVGd2SE42c3ZjWkt5TmRiUzI1RWlpMllZVVZjQUVmcE15Tkp1QnI2N2ExUUVkYmpvYnY2cmhPUjNOMC1vbVp2bUFXTUZ3Z25odGtPMDFfRXk0MWJUUnNEc1FsOTdOX3Y4Z1lSS2tRY25DN2FVOVE0aTBKMkRfT0R5QVg1WjB0MW81R0xPUU5h0gG-AUFVX3lxTE1ic3FXZlpham5maUdZeFZXelN3V0p1a1VOREgtVVBNblJ4SGRXY3J0VjhWYzU0QnFuODB2cEdBRWtuekFFZVIybUdrNXFnQ3RscTRXWE9mNllSQXZXY1UxX3pIc3J2QzhybmFpUUtwQkN2aWpLSmdMSnpzRkZmN0hWNDdzUkNiTGx3TUxJU0hQd2pvWWlrQ1BkNlNCdloyTUtJV0swNkFNOVNNNVUyREx2U2F0N1A0aWtuTmExdHc?oc=5"
    }
   ]
  },
@@ -4259,6 +4325,56 @@
   ]
  },
  {
+  "id": "8bebd977ea7b51",
+  "title": "KEC International Secures Overseas Transmission & Distribution Orders Across Three Regions",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0zaGtyTjBNMGJtRHI5ZmtuRTZHODZZNWhvWXRGeGpRZ1hPTl83QmFyTVRlcWtOOXJaakRGOHgxVDh4c09FMU9DNnlGWkdVWmpkaEdtY1ZGTGZQc09DNDY0aVRVRQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-18T05:20:04Z",
+  "first_seen": "2026-12-22T17:00:19Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kec"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "cac6996e433dce",
+  "title": "KEC International shares rally 3% after securing orders worth Rs 2,135 crore across multiple segments",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSzdidzdUdnBYYUcxMWR2TG5FOXR4MUFPRzFCSlBpUHRRXzRqQ0NoYzF5QnJhS3owcTdwb2M2bGZwSUNJTnRIb200Y29yS3BMU1lKR2x1TEN1a0IwNU4zcUQ4SmhNdHQwbXpLc0tfdjNKTUxxeWNhUmZyZWJyUTlYX3ZGVWFoNy1LQUt3dTgzeWh6WlBOWHBCa2tpeXNYdDJ2WmVFNWFYSXJKdC1fdk83LUlLa28tRkZEdWxNUTIxZTl2eHNoNkhwcmhPN2oxa0dUQlV1Z1ZPeGZJcE81TldlZjZmdVNmVXloYWdJUUlvbVowYzNER2FCZ0VPTWp2WDl0dHVV0gGIAkFVX3lxTE9pamJ0a2MzZmNkeXZOR2F4bDdwZjhqQTNqUzYwTFRmWlplNmJ0ZzNKaExNcnRrWWpOWGs3cUVvZUlVS3M2cmNMWjUwdHRMQWhfMkdsNjFBenJsekpqS09nbE5nUlRMSUJXQnhCZjY4VDlCLTBNVF9LY2VzZHhNMWpWeWFHUG14OWlRR0JPdFBSeHpUTkI4cFN2Z3JuQ1F5MlBzSE8wcEdPSGk3aEhDeDE0UVZPd01PRFF3VXpEQXRhVmE3OE1fbEZZenZjZ0VtbDEzX01FUk9nT3NQZmM2bzlkNll1XzJMbXdudUplVEhadG04cFhBTmJTZnpZUGxwTXR5VVRIcjRhdw?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "The Economic Times",
+  "published": "2026-12-18T05:05:30Z",
+  "first_seen": "2026-12-22T17:00:19Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kec"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2135.0,
+  "category": ""
+ },
+ {
   "id": "a34cdcb17ed98d",
   "title": "Karnataka High Court Hears Writ Petition by State Transmission Utility and Load Dispatch Centre Against Central Electricity Regulatory Commission's Order Striking Down a Condition in Open Access Clearance. Central Electricity Regulatory Commission held",
   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUEIwZFA4Tk43RDMyODliODJwenE1ek1kZFQ0NHFzZC1iN3p0T0U3MGIzeTRqOElYSGhweHV5T0VSNGFNOGJ3UWlMTEhBYTc3ekpRMVZrc0huQXU0c2dxN0pZYmg4dw?oc=5",
@@ -4531,6 +4647,31 @@
   "tab": "policy",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "077df95082e743",
+  "title": "Tata Power-DDL signs five-year Bhutan grid pact",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBOWHgwa1F3QVBad0NEazQxTUxHT2J5VUNRUkRqVlZaR3BINGVuNzlBNzUzbVEtQmhfRXlOR1JWS0k2T0RoVHhhWlNvTUZkNm9odjFMVW1jWWQza2ZsMUpYTWU4RVRzYVNxN2pqaEJrWnVaWFhOd3NRTnVn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Urban Acres",
+  "published": "2026-12-17T19:38:16Z",
+  "first_seen": "2026-12-22T17:00:19Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
@@ -17066,7 +17207,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Saur Energy",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjM3YnlwUnd6Qm9GdDNXUGdydFFMbnkwTk5vZUZxdVQ2S0V1bUhCTUFnYkQ5THhaa05VcWp5V01TSHd3MzFXNzZWRVVBSFAycm5DZWtocnJ4aUxrcWhlcnpneXFXT0dzSG5CQ3g4WGoyeDBidl9KRk9CZkhSdW1CZ2pKYnZEajQ0elN2Y0x3V0pFZWFfY1pmaHM1bU8xZ3RmcmtTcXBOWjN2SVhBSFBuOVo1RzNZMXoxQ2hrZUVUak9hZFpVVmpoYnJoMnJ3SkE0T0pnRg?oc=5"
+   }
+  ]
  },
  {
   "id": "5d1c7fbdf99c49",
@@ -29196,6 +29343,10 @@
    {
     "publisher": "Business Standard",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFV6QXlwYVQ1MGRiZG5Xc0t3UHpQaXpWS1czRUdPUE1YSkc0dlp5Si1XWFF5dnpBV2JraHZJYWM0LXFEMkl1MThiMXpVenNuQzZkS19jSVVLb3VYZTMxU3ZyZUZzNVg4TUlYcHlsdGxzNHhJQnF5elpFVTJvdXJIYkZBVjM1N1VEZ2FaWHdEb0ZvTi1SaTNFdFhMdjY2dzRuWDRUN01xWXA3cGhZdTdhcUFoY2xSREpIXzNlVTBJdldRUlhsbFHSAcsBQVVfeXFMTklNdmUxTzlGWlpDdUdzbE53VDRlLW5VOGU4SzZVQ0dDUVVQdTlQQ2FhbXdVbzhDQ2EzUXdEdG1mZEltd1o1dlI3R2lPVmRWdjR1X19CTWl4R1A3anRaV0pBbGxuLUQxTU04THhxUDZsdEZheUFPNE5FaEJSaGlKV3ZqRmlJVGxQcUprRl8tU3A4SS0wbU9vVEtTR0Vnams3SE84UEJhb25yeUtkOFROQllPVUlXNDhTdXRSUXRDY3BnUVplcXB2TVdYU1U?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUVJNlgxdmVvTU1xTFFJSm1pZFZQVEM0VjhiMDRua1VDeVcwM19OaTJ6ZVRGRHY5c3JfSDZtWGotNm9DSEpZM2pnSzh4RU1HRHdDT2twSklmbkNYandpbS0xcnBOMVJHSWQ3MnNyZC1UWTY5X0U0Zm5UUVROSHdGOHNRWUtuTXJCRllfLUdVejBFUlRhb1UyYjVxajhqSWdpazZ6eDc2ekZ6SVBaUmYweEdhLWp3aWdoeFFpMFFmYXp5VGEwenF5QTE3aVY1cmItV3VGdk0yTFZKRTR5?oc=5"
    }
   ]
  },
