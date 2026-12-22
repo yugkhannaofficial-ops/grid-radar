@@ -162,7 +162,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "BikeWale",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUW1YUTd4YWpERVU1cWpXQlJUSG4xVkU1QS1WY19ZWmgyTGhVb2FOd2FWM0MwX2RUeEtMaWduZFcwem54R29vNi1YdjRLTkxabEMtb1BMQTZpb0JDdkdQTjRhanp2SEwzYlFFcDhtb3R5U2xuNXI1R0NPcVIwOWRGZ2g4UXRWQmRZb3p0Sw?oc=5"
+   }
+  ]
  },
  {
   "id": "d58415fbbce7a3",
@@ -2517,6 +2523,31 @@
   "scope": [],
   "states": [],
   "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d018c2b18491c8",
+  "title": "HVDC Transmission Market Size, Share & Growth 2030",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVV9STVJUQUZyTVpFTjZmVmw1TmRsMmgyN0pWX3JBZy1IQnQ3WG9qOVBTZHNINF8tT0hRWkVaUzJYT3ZEQTYySHltbVdXTGxfeUVWMmNLVFQtU1U0RW5fclF2QURXOXRQS3hfQmlnc2VZc1NvMHJZMXRVdndXeU5iZA?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "MarketsandMarkets",
+  "published": "2026-12-18T08:00:00Z",
+  "first_seen": "2026-12-22T01:15:39Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
   "value_cr": null,
   "category": ""
  },
