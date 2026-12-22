@@ -1,5 +1,53 @@
 [
  {
+  "id": "29d70a7d062a41",
+  "title": "CMPDI Floats EPC Tender for Solar Projects in Odisha",
+  "url": "https://www.mercomindia.com/cmpdi-floats-epc-tender-for-solar-projects-in-odisha",
+  "summary": "The Central Mine Planning and Design Institute (CMPDI), a subsidiary of Coal India, has invited bids for the engineering, procurement, and construction (EPC) of grid-connected, ground-mounted solar power projects for Mahanadi Coalfields in Odisha.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-22T11:45:38Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9e4c178ffa698b",
+  "title": "Static/Dynamic compensation requirement in the Northern Region Grid",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2434",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Static/Dynamic compensation requirement in the Northern Region Grid\" Amendment No. 1; RFP STATCOM; TSA STATCOM; SPA STATCOM; NIT English; NIT Hindi; SLD & GA (Zip file)",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "STATCOM/Condenser"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f3ca71b34fbbfd",
   "title": "Skipper secures Rs 15.2 billion T&D orders across domestic and overseas markets",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZHFDZWozTzRqc0hqTUtjRkNDWGxST3gzb3BUdnZLSHJyNm12ZEJvXzJ4bjBzakREb2FnaVM5X1RKRVBjTGpDVl84S3V1dmpjeW1xVk8wQjBNRE1jal82UEFWYXdRZ2huc18tVUdXaVpabG1SRjNKX2dZY2RsaXd6S2F6aHJ2RmRPelk0Y2NYMVh0WFd3b2JpMDliMTZXM185YUI2STFGNmF1VDNXRUlOSzdpU1JGOTQ?oc=5",
@@ -27,6 +75,29 @@
   ]
  },
  {
+  "id": "6d00044119adc0",
+  "title": "Oswal Cables to launch ₹435-cr IPO on Dec 28; price band fixed at ₹100-106/share",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/oswal-cables-to-launch-435-cr-ipo-on-dec-28-price-band-fixed-at-100-106/share/136940117",
+  "summary": "The company caters to sectors such as power transmission and distribution, renewable energy, railways and industrial applications, with a presence in over 40 countries.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-22T05:20:43Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 435.0,
+  "category": ""
+ },
+ {
   "id": "ed415e5d4c7e04",
   "title": "Odisha awards Rs 10,049 cr contract to BHEL (Odisha Business Series-3) – DBT Bureau",
   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBOWE16N0hoTVpWV25zNFVMZjJ4aTJ5a2FiRUlpSTAtSlB0bkxGV3o0VUtqTG1yYm1KMlk4?oc=5",
@@ -51,6 +122,31 @@
   ],
   "kv": [],
   "value_cr": 10049.0,
+  "category": ""
+ },
+ {
+  "id": "bcde2973735a5b",
+  "title": "DEE Development Engineers receives ₹50 crore order from BHEL",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUNRc2ZlRDh4cWpHdEZoREZ3d3pHeG9pRmRwRlUxdE9lbzV5RndNUEVmRDIxSlJfMTdYcTlwUnFfaGtDX2Nzal9JZkZmMnJ4NjFTamNSdmRzUmFYT2FFZXJMc0diSGdOeVpHcUw0cFd5NExWQkVkdlA1dVRQNXM0NWZ5SGk4c3l0dk9DS1RIME9paW1nRVV0QnliWTRvaWs?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-22T04:52:30Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 50.0,
   "category": ""
  },
  {
@@ -187,7 +283,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU3EwVnhQeVA4Y3lrUDZzOXN0ZExvQ0FLQ054VnFBTExSTXFlS3Y2Y3ZzWFhDZ3VtRWczNXNJWmliRlg0RmMwNHMtQjBTakxKZXdRV2R4SUhnOE85TE1XWGM0dml6Mmh2eUgxNmhaMm4zaXNyakx0S1lRaEVYd3hBVw?oc=5"
+   }
+  ]
  },
  {
   "id": "7e36167dea6714",
@@ -585,6 +687,55 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "da139857a57c4a",
+  "title": "Om Power Transmission Wins Rs. 2.3 bn GETCO Project",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSktxQzZ6NDVuOTlLOU5WbkgxWlZtajF1QTR6N2RrR0JqMVBMWTdYS3lmOTd3R2FqMnNiS0JkZlJxT21qQnItVUtRRkVWX3F6alRDTUJvMG5lSEFnam0zRGJEYThQdFZXT3VtNl9UUzZ6VGtLb0wtQTBSeFZaLXJwQ2lNNlZCNkVtcGVvRmhMSWMwSWFRYk5nRGF5a3owSnZZa0hBdGh2b2p6OEh3SEVZdE5QWEsxQkhzY0tqVTl3U0ZmWS15bXlZNm5JQlo0cS04c09UZERHbw?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Construction World",
+  "published": "2026-12-21T11:40:36Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 230.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGhXWkxpQ1F6LXJ6WjBpVHc3VDMzUlUwbmIySjlyMTluMUpwTGlIc0M1VkE1aWZKS0kzTGFJOWtzTTVoaTZfUWJoUGpmc29nUTY3QW5YYk4yalBNUTJqcXRpTmVjMlFCV0IyanB6OHV2UFlhVDJ5Sm1ZZWFQeVlyazNLLUpFOWVveW45dVhKdW02SUhzWTItVHJrODBxRHc?oc=5"
+   },
+   {
+    "publisher": "HDFC Sky",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcnhiVjVhQ3FURFJXOWx4R242TjlIa1lTdUxPcl9LQTI0T3dyN1l0aUZnZ1FXNndmU1R0cjdjeG5EalM5RTZNVFFVX3JpVEFLR1pHQ0gxV2NSQzg2ako3V2JQQVpaMFZBcTRvUDNQdzRoR2I2dW9adzRVVGNnV3F5aDFXUmRNcVR5RUpv?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTnZaWkktV0RDd1JZaVhuSVJzaVo2U3NoZWgtVjh0eTBfR0tZQ0o0UTl1c181VWlCcGl5OGFsdXl0R0FlNlM1UTlaOVpTRllIdFJldmdDaC1rc1VOYl94UkY5d1BIZkN0TlNoTS1VY1ZnUVUxUlg5bnV1cktrVmVmTGt6dGo1Rzk5enlPV2swVUQxNmhvMWVaWWtWZ29VRnMtT3NINUxaQmZULWlqSk1qQmh3?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3luUGpYekZ4ODJKclJwa0FKLWNrS2l3Mk1uQU8xZGpxaThzWUJhbGpsT3l2cmJyVzBfdFFlRWR0SU05azh4SzkwMDFnN25NSG9jTk5oQklnamc5NXBXQjkxbXphVUtlc18yVHctc05uNTQ2OWtGb1o3TWNWRkNkOXVIQXJ2OTlZSmdHMDhvbmNuR2VYMGctSkhCd1BfakkyRjBXbFExQjhnVUZZUkxtWFd4T0JaRVBFRFU1RlJDSVEzUm1WWTQ0X1BFNWtYcFJWUnBVMC1DMNIB3AFBVV95cUxPWTFkcC1MMWNMNzRmbWFPZVFoSTNGY3dvbkljUU5WR3Z2ODVMOTBKMzlHU252bUJGZXA4LVpjWGQ1bk4ybnQ2MWdYVVlNR0VGZXB1OXg1d01GeVNTYmhZR1RVX0ppNU0yNzdyLVpZSnlJZGZZSy1UU2syUl9KVWJTaGI2Y2lFWFJWNDFKSi1RZnZUbWJ4SjZBQ05ZYXA4Umdrb3RiamRoeDRYOHozWmhYTEl2eWxEM0VtYzRGbVg0OG4xLUxVZUpORTJOeUNtOXRKSXNBMFhZZzVtbGNM?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPX3pVZzVyc0FtVnY1T3VveTFIZW5jMFFTazdSRVFETEJ2Mko2ZDRacFo5MFJqeHR5TWlNYzBCQXc0RHVGQmhlZy0teGZ2T19seFRhTm03NWd2YTV2eDNJZDFsV28ySTZFT05jRGtOSldjRVpnY3RfZ2lCOFpkem9ScWtLSlhITzlPMmJDd0JidTNiRWlzNGUyZnZBeDcwczRDXzhlSldvMVZ5emg2eF9rR2FMWkVHRjA5YkZMZGdEeE1WWTlhQXRvN3VKS3RCYmZOcGp5ODk5YlNKZ2_SAeABQVVfeXFMTlpneHUxbS1Sc1BHUUw1X0NaSkxoN0xUaThneDViZHRwUGctUkN3LWlaeXFZSlRnN0w1el9OUnNyOS1uUFB1cjNGUDFVM3BzNG1Zd2U4TUs3U3M5WjlYdGliTlVKWWxON0lvRVFMZzF6YzVSdFFXb0VlMVNsVzJUUnJTb3ItdXZXb1J0a19zZERYVk9pdlJpUTFybGprMVFfdjVaZkdtbnZuWUJIQ2t0TkFfQjEzQjFmbEFzTW5HTXhLcmlfTFF0d1pfdDFFVjdrOWExMGpDRExBV0x6TFlGWnU?oc=5"
+   }
+  ]
  },
  {
   "id": "582c8336460832",
@@ -1262,6 +1413,31 @@
   "states": [],
   "kv": [],
   "value_cr": 810.0,
+  "category": ""
+ },
+ {
+  "id": "7fa6f944fd242f",
+  "title": "POWERGRID Board Approves Rs 4,000 Crore Loan from State Bank of India",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0pFc1ViY0hjLUZQeXZzZnoxd19XZ0pEMEtuQVFpMDBCS1pjOWN2U1hiNHgyT05XS0dXN3hRdWh3YnNrdHhOam5rUzZJRGZHRkdrZlBDM3ZBN3dpYXNtOXVJUUFkUmIzcUFiLXBTYVZCUnpuQi1zeDg0M3BDN292WUM2WUI5ems1RVQ1M25aMmdQRF9VaUoxZ0RMdXQ3Z0NzeTU2cGNwSTNCb0lOVEFlSGdiOUhNSTFXWVE5cENuZjRabmVhRWpyMg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-19T13:47:04Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4000.0,
   "category": ""
  },
  {
@@ -4624,6 +4800,31 @@
   "category": ""
  },
  {
+  "id": "f4846d66f0dca2",
+  "title": "Why is GE Vernova T&D India shares up 2% today? Explained",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkU2SnNZSlZ5VHNCXzhlQUIwTVBWWnBQcF9fc0VhbEFMWkw4M2drSTRobm1KdzREcE9sRk4zdEM2cnZFU29BSXFxdy1DX0NfR0pOcmFXMmZVMWY5NEdOeXlZMFVMOHRPNEZ6UHpKMC1kZmJidTFkekNRcWZXNmpVTjREMDVYRnRTS3NQMkdMTFZsSXJZeW9nd0UxblduZXRpSU0zTEdkMA?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Business Upturn",
+  "published": "2026-12-17T04:35:28Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "6acc4117650cb3",
   "title": "APAR Industries to Acquire 50% Stake in Belgium-Based Lessius NV, Strengthens European Presence",
   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMb0h1M05hWkoxbkpkNzVkeC1wakFoZXU3MVV0T0ZyQmJlMHBSQW1NZHNfYl9vR0ZZdE5LTlB1d2Q1N24xem43RV84MmIxZjN2Ym96Qm0yV2RtRkxQYk1aOXlR?oc=5",
@@ -5962,6 +6163,31 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEVCUktxRXNCdWUxUXBCOGN2QlFhZU5SZVNSRl9jNzZfc05MZDdWWDJfcjkzbGpZamlzX1JrOTZSSUtlZkkzdWxDdm9Ra0ZwTGUzenFfT05EdThNWU1WYlV1QVhkY1cybURzU0JzVlh2M0U3WldTQ2RMNWplNHNwUXpBT1F1NjJabC05RENvU0RjZGJidTVLOUVNazRpMTBMNWRlUGVDbnNRNnoyUDlaOFV6a1BXQkpoSzZIYlItWjB6eDAxcWZkeWwxaXZEM0tqZ1NnRnh4bE9IVkxVSU96R3lzejFYamp4RVk5QndneVV2Zw?oc=5"
    }
   ]
+ },
+ {
+  "id": "c3a2133513ecb9",
+  "title": "Modern Denim board approves amended scheme for amalgamation with Modern Insulators",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzFYejNqeDhEM0JDc3NSR2FHaTNQZ1BoY21DajdMdEpTR0FzdWk1Y0JPOXY5OGpjNkhKOHcxWkFkVEpITEphVTI0UHd6Tk1ITGhGZGZUWHVQbk13N2JMZDdYWTdfcFdCNXdrT0xIXzQ1aVVNS2NiSUpHbXUwMDhwcFVpY0lMWlFNNmI4LWltSUh1ZUNFLVlMMTJjN19randSV3NHd1NzV21KNTFPTk9yM2NURy1GbGdnX2pB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-16T06:40:17Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "modern-insulators"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "35f32ef6aec905",
@@ -10235,6 +10461,31 @@
   ]
  },
  {
+  "id": "db51cdccb6f8f7",
+  "title": "Saxena visits Zojila Tunnel site, witnesses charging of 66/11 kV east portal substation | Hindustan Times",
+  "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON1FXMHBzVEdjbllHNVFfWEhtY2ZNd2hHa3cwcXh4R2lpbWh3alc5TUdvOVV5Ty1xTl92T25jZFFaRXJ5RlJSWFVhVE1lX25QWnA1VWQwT1kwLVVSTWlwZnRNbkRBMzB0XzB2N3RNV1I5RzlFRUxyTEVnWW9MRWl4MWQ2c05XNFJJZ2dMb19ERHl1bVhQclgwYWN4ckxkcHptWGd2Yndmc3FvR3UwcHJRb0pOMlJWbjRDVzM0ejFCQU5UWU4wa1RDYlk0TldSNmlfUzNDTDZnejhyWEVRSktZaFhoUGlGZkV5MjFySWRMYUlCbGPSAfgBQVVfeXFMTk4zdUdSQ3Rib1JpWk1VZ0h2WEF4VkZ1VUVJS19KRDIzb0dqZElPRWFycy1zWDR0NHhOZURId0ZGMDVBQkdIMlhCM2U1VjJlLTFDcGQwQXlraExSSFRDajBkR0doc2pTTTB4WlNHU1RPNlk1MTdzR2RNdnVMVU5WaXVPTGdSZXltbDVLeWF0TjBOamhVekVTUEhUbkV5R3hna1VBaTZCYm84NEx0cnREdTFIMnFvZC1ZT2EycE5Sc2VMcjNCQVdrbWJ2eGpKYkM1VFAwUUNyb1FMSGVGRWxMY19qb0JHUlhXRldMQkhwdWZNNHRiQ3ZrWXQ?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Hindustan Times",
+  "published": "2026-12-12T08:00:00Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "ef4e7d602ccf3f",
   "title": "GQG Partners pares 1% stake in JSW Energy for ₹713 crore",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORFJENUtFS2F4ZEdaMXlLRzFmQ2FjYk5fa2lkYXhFMVdYUGlPbkxsc2xYeGRWVEl2Y1RzNVhsc0RjRFZNUERtTkhIcktrcFVmeVh5Mk1NaWVtMXVlcUxxSTVMbTA3QTVhMi1VSFhmWVk3alV3cTdEWkJneXNoZWN0Wk1CcDNZb3d6dHlTQ213Wnc1SmF0OHVNVEtYR2pSY0RNMm9aeWJwdi0wcTJ2bm8xNzBKZXZ4NHNETTRN0gHAAUFVX3lxTE9WS2t6b2xtdEgxRzJjQWl3Z050WjJqY1ExMHM3UXJTcV9jWUtOdDZFQkRNUk93VlBabzFCUURJQkNMY29HUWV0RXlUUEV2a0pIOUdsbnNQZ29GeFd5MWZ0OWxocUItQUVKZVpnQTloVzJsZk9iUUQ3LS1KbWROc3EzNmJ0Q3pCdXZMNzdOQ1lqTkdqeHJGdHdrOFBjQ2ZiSFlrbUo5aWZUS2ZXZUhETUdUd0w1cWFCWU5PMDk0MHMzSw?oc=5",
@@ -10698,6 +10949,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtNFEzNzlqdmx3MmRlc1VpYUJ1NV9mdTRRWVpsc1B2aXhqczFMeGg1U05rbjdlZDItdEZzTm5YYVM5RWlDekM4ejI1RHZOUUhlNzBKdkYyQUp2U1Z2a2xiSGFVR1JxeThra2tFbm5PT1RfM05kellfMDdVM0htWXM?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXhmWFBUOXFOUy1yTERQOHhua080MzdnTnJtSFluLVl3N1hfcHByVGoxSW1rc0hGdUpWdUFqeUpXcExYaUVKQnFrQVNTd3JKVWkzdW4tWUtteFdjSXR6TGhCQ3hJNlVhaklsTC02MUphWHBZTnVBcVFZVENGVWIzMUtZbmdUMEJCVGtGNF9iSjloQVJ1X3VmeXR6SjJhMEtlb3AwdW4yQkhuM3Zydk8teEx0RkE3V0VoYm1vV05yVG8zOFRESndIYURoSnI3QTZRd3V1RmdnR0Ftbk1hVFprdFd3?oc=5"
    }
   ]
  },
@@ -11890,6 +12145,31 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa2MzcnZXbmJneS1rOE5DZnRiUnlRZldMVjFvbWFOa3FvM0lxZ2QycU1uOW00a2hiU1FEeUtYWDZSYzNjaE40S3ViSG5sVUliM3N2TWMyT1lYVng3VDRhZXNlbjBSWl9saUNEeTBCRFNkb21rbXNUbXlCZnBwVVJxZ1dzSGhwTnRzY0dYd3NWVEM2bm91U2ZfTnhNMEc2V21kV19jX0Fra0dad1JqYWhvMzlKOWE0UzR5dnJTT2p6bnE1bVEw?oc=5"
    }
   ]
+ },
+ {
+  "id": "00ed23f18f8bc4",
+  "title": "GE Vernova T&D India Ltd Sees Sharp Open Interest Surge Amid Price Decline",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWDdhZVh6anM5U2hRTktSTGN5QTRBdEljM1FSaHotX0R6aVYtVWNNajdCV1psNVl2S0pMeU1KUU9UcG80N3R1WEd4cWhIbWREdTdUeHlCRkVKalBaYkcxaHh0MVYzbHQwLTlMQ0hyZFZUa2FGdXZkN3ZYYng0TjhOS0h0dTZ2WEZTYVA0MEFuSDc1N3FTNHlLRHJ1SVRobWpUeGRnRVNDUnp0djYxWnR2OHZFdThDVFMyYXNwMWh5SXE2VXNncHgxcjNnSQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-11T08:00:00Z",
+  "first_seen": "2026-12-22T07:21:25Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "a6f58f172b3424",
