@@ -839,6 +839,33 @@
   "category": ""
  },
  {
+  "id": "b582a10ce76499",
+  "title": "Marsons Limited Receives PGCIL Vendor Approval for Supply of Power Transformers",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcjZWVF9KcnhDTDQwNDJlNUhFdThzc2hBci00ZURUNXdkVEU5OFFybE56SHkzZHdHbGFRZmEyMTd0NDRkdjNER0p5N2ZsRUNtUTc2MU8zLVh1NTJCRl91czVNbzVmSDhyWkFmWHBwS0VwRkhPR29VRU1CUmE2X0VhX19MRDZFMUowaUc5MDFlNFllRmI4U2VnUE56d0VUVXRJRmQ2anEtZFNCTE14SHNGd2h6SHI5MGdWVzJ2SzBFSlQtQ3hNUlFsWXVHWXZGMmI2VGZkS2QyS0xjekxjM3YyMTZnanFNMTlhZEFVN2dB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-22T07:49:39Z",
+  "first_seen": "2026-12-22T22:49:07Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "9c5b85ee0a5105",
   "title": "India needs nearly double annual grid additions by FY2032",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2tmdGVxaFdOYmY0U1NpdV9lUW5UU1BHcXUzdTBBUE5GQk8tZTlfbmZweGpoM0xGcVFySDB5SXVFNldrT3F1VFFrUmVWbWRVQUVVcFg4NXJMeUw1NmVMWmpBeXR5SlYxV2NTRm9UaW1xaVJKR2E0MlZ4S1ZMaG0ybExjcjlBbXhtY2gwX1FMd2h2MHZfQUVrbXQwUzlPZw?oc=5",
@@ -4536,6 +4563,31 @@
   ],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e2d57679b17904",
+  "title": "Rpp Infra Projects wins Rs 1125.94 crore work order from BHEL for Fabrication Shop",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0UtX0ZORG5NbzBMdnM1YV9MTnJXcm55SUl1VDNZLTgtSGxoWkVOZWhPVFcxTG1kV05qbktBbU4tWU92c3NUekU1NWdVZXNXaWdLY1Y0ZEFHNzl5aHZXcFMzUFcxRlMydHI3ZEg3bmNKNnRGeEQzQ1B5N3NXY2hnZVJiNHlsTXhUSzBGcUhlaUNvbzdteE9SdXhrM0JJWnA2Z3ZKRzZpaVFETE50c0RDUUROZm9oYTFGQ3N6bWxVb1R5M1E?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-18T04:07:36Z",
+  "first_seen": "2026-12-22T22:49:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1125.94,
   "category": ""
  },
  {
@@ -17432,6 +17484,31 @@
   "category": ""
  },
  {
+  "id": "1ae7d35de8406b",
+  "title": "Hitachi Energy wins $108m grid upgrade contract in Finland",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RS1RIVGE4Q1JqRkFBVmtFbkZZTlJpTVhHM3V6Y0FOSG9EZTVvejlTSTB3RmIxM3c4alFBZHR2Y3l6aEI3aU40VGkyc002WUk1VENuWGJRU2tSb3BHN0R3MXJ6dEhXS2E2VGxueDFfSlV6cl92?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Power Technology",
+  "published": "2026-12-09T07:06:56Z",
+  "first_seen": "2026-12-22T22:49:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 950,
+  "category": ""
+ },
+ {
   "id": "7c3765051efe94",
   "title": "Augmentation of Transformation Capacity at 765/400 kV Dharamjaigarh Substation by 765/400 kV 3x1500 MVA ICTs on Bus Section-B (Inter-state TBCB) · RFP Document",
   "url": "https://www.recpdcl.in/assets/data/pdf/RFP_Dharamjaigarh_Augmentation_09122026.pdf",
@@ -19166,6 +19243,10 @@
    {
     "publisher": "Powerline Magazine",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVVuSU1JNnpFclpaRjNCaVRpVDJSWmRtdS1NRzRVR1lCRndrM3RJczB0RkJrY1ptT0lOam1PY3R3Rk5OMFNLMVhhOFdiNUhiYUxNZnVmZnR4TFJmampvVkdLcVlhOXAzd0Jmbnc1WEUtcGswVkI1aWxDYWZnVjhUWkEwSVhJUlNPdGJ1aGR5RVdabWRpME5rNE5FYzhtNkdPd21aQVVGYTY0eWdOVlU1UkY0RQ?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVFlGTk1HdzJVN0NXSGRvbndyQlBWOVoyTjZOS1p0NkFsOXYyQmotU3FUMU9CRXFNcm9OUHl1ZGRmZXE2ZjV5d2hVWjN6bjMwUW9kVVJqM2tZQ2NfNkY5Q215MG1WdmhjeVhka1hrWU9vSHg0dkJlV0N6SEI?oc=5"
    }
   ]
  },
@@ -27967,6 +28048,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGNqc2l3LVd6bXJoY2F3YjBrTmZBNHBBZ25QUkxjQkptNGVrZTZOMjhDZkYwUm4zZzBndVBRMTdsVjVPZVp2aG1ZdFNMd2xtZGJQRFkyNmRxWXlRUzZ0NFhtMGdHZ3NTUEwtc01wS2RRMFN1azVOZEVOTk1FaVROMA?oc=5"
+   },
+   {
+    "publisher": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGJ4QWxjWE9qM3gwRkZGSExLRjdrSUljRlltVVNxN3hQY21wb1lSMlZVVTBIajNwTjB1X2gyNHVKU2J2SlVHQnBFdjhoNElYaHdqTkJLem1FLU9lNjdaemplbmpLR0tONk9MVXNfd2M0LVM2RC1DTGtkTjNzYkxvSHBNVFBGZ3d4aXNhMUhIWTZBMGRNdWtoLW9tQlhyWXgybFFwaklYSmxwaDNWRjFBVlRIVFUzMXJm?oc=5"
    }
   ]
  },
