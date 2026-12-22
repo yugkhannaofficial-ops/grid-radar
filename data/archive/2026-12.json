@@ -2873,7 +2873,13 @@
   "states": [],
   "kv": [],
   "value_cr": 450.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYl9FNUpMY0tpNDFvZ2RzeVJMWW8tVUhxTU9fV0VUcExCYnVPVFpGQmVMR3p6MUdqQ2hfTG14SGpnVXJuaFF3U1k1NUp2OVVQX3VpNS00UXFvZ2JNaTNHYmk1YWRnQmFkQU1ncUJxUUx1VVF0N2k0UWhlaEp0TGRRNzVqNGhBQkZxb1hCek1EcWtyQzNzNXUzM1BPTlZKX1o3ZUZXSjNRUDhuenltaDlMSw?oc=5"
+   }
+  ]
  },
  {
   "id": "ce1f5abe86ff83",
