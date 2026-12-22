@@ -23,6 +23,163 @@
   "category": ""
  },
  {
+  "id": "be6f749e485cf3",
+  "title": "Atlanta Electricals Receives Letter Of Intent From APTRANSCO For 2.97 Billion Rupees Order",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPX0lHWjZOTUExdW0xZzNhbkFwRUdHU2FxalktUTh2VENucVgxamdiX09WTDItdVN3TlBVRVFDdnI4Rndldy1EVUt5QVJCSjV1eUxNRHlNS3JPN192N3habThaTEdzWUdibFBZckpPZ3VYbWZ2ZTNUUmlQRXdGVTliNTNkOUh5TmEwd1lrRk1kalY1UDJFVHVXRUd6RjBzYUNGdEJBaFVyN0laa3NvVzk1cmp5ZjE4OTl1eHlZLWVMVFEyUGM0TW1ielFiT1czbXpZaEl1MjFMR09DZVplaE1CVGlRUXFlX1BIZzZucmdxQ0dQdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-22T08:34:11Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "aptransco",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UN1VLNWVOM3B4aVJHREdsalZPVGVyTXBNNDloRmhOcXVrQXAyVEdIMTc1YTJtWTAwbUZj?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM1J1U3NuZGlKNmxrUlkwdklnWUpTcVhkTjJnMEJDOXFsVXZjc0lRZE1od0l3QlhiYXRNNWdfRXFoMkJvOVdYTWtVNDhQRkxmQ0pnLUwyNmVnZ2dHcFpaRTg0NFctUWJqT3lDNnVIaDdSWEhzYmNEc211SXBPV0trLU5EbVlRZkotLTNhMVBvUFRYUDhFVUltM3VmdWxWZ01HM09pU010T05iUQ?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTlVqZ3JxYzB5eEwwNFRHOE9reFFudkxnWFJud2FjX3lqY1lHUml3d1kxYzRqR0JwMzBfeU44a0V2b1hsQ2JTcTBiTTFSYlJiZzl1TTVoaVFOZnJjbWJJc2J2anAxZEJ5RHhVQ3FOeWUxQThVYjJ5N3ZTM1BpY2RIYlJKSUlvaFphemdYMWpsVVZxU21kT1pUcFNYUno1UFBtRUNyZEdCVHRBRHhMZDdaRmNKWGpPNWg4X05UWW5YRDV3SFlhckxiUkNaejk?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/atlanta-electricals-secures-rs-305-billion-getco-order-for-127-power-transformers-12920594"
+   }
+  ]
+ },
+ {
+  "id": "fdddb537a3ae9c",
+  "title": "Atlanta Electricals Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+  "summary": "Name of the entity awarding the orders or contracts: TRANSMISSION CORPORATION OF ANDHRA PRADESH LIMITED; Leior cinor registration number of the counterparty: U31909AP1998SGC107226; Name of the country in which counterparty is exists: INDIA; Amount of the orders or contracts: 2965410000; Significant terms and conditions of orders or contracts is awarded: The order involves the design, manufacture, ",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T08:24:03Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_25360_WebXMLFile_20261222_135402611.xml",
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "TRANSMISSION CORPORATION OF ANDHRA PRADESH LIMITED"
+   ],
+   [
+    "Leior cinor registration number of the counterparty",
+    "U31909AP1998SGC107226"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "INDIA"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "2965410000"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "The order involves the design, manufacture, testing and supply of 21 Nos. of 160 MVA, 220/132 kV Auto Transformers, including first fill of oil, freight and other details as mentioned in the Letter of Intent."
+   ],
+   [
+    "Nature of orders or contracts",
+    "Design, manufacture, testing and supply of 21 Nos. of 160 MVA, 220/132 kV Auto Transformers"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "2965410000"
+   ]
+  ]
+ },
+ {
+  "id": "dfbc6a62c08c47",
+  "title": "Atlanta Electricals Limited – Bagging/Receiving of orders/contracts",
+  "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_22122026133232_Intimation_Order_win_22122026.pdf",
+  "summary": "Bagging/Receiving of orders/contracts",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T08:02:42Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "256b33c6885f06",
+  "title": "Astral, Hitachi Energy to Polycab: JPMorgan sees 8% to 33% upside in 7 industrial stocks",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHNhS25GR1N1X0QwY1R0NHZhcnhTWGFuMnM1R0ZlZFRGSC1hVzFudjdpTDE5Qk9yU0xnYkhGRTJVeGdZNW9fRzBZZUx2OGNUVHAyVEhPeVdiSzR3anNOQkxIVGRxb2xCdG1QT1poTnc1MEZ5aHJYT3NjVURsSVBseHhuQWtSSWJLSWExZXJjRjBCMVl0MUE3MU9fNjh3aW94N3Z3VnNBVzlaQjhCZXA0YmZDaVg2anZHVU11NFl1aFVSNGJ0VGM4Nk01Z0xjUdIB1AFBVV95cUxPM0h3eWVUeGNVLUdfTE41Z19zMjdZNk14TkljVHV0ZFJ3TjhIOUQ4YkhEUFhTUll3V3FsNWcyemg1Q1lYbjRSRGYzbVU1UGJqRG9rdld1RnlMQUZZZWwwN2p6YVVyalA5bXd1bFZud21ZSXpENjYzb1VydGV0RFNpbGZVR01wWlRvekJpNUpoQVU2UTBmeHhPTTdOY1M5NTdQbTJtTFRGX01HMmJFd2lUalBsemtuU2pveGNNZ2xEb2ozOVV0a1I0Nm5qRzJCNFNpdFp3Tw?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "The Financial Express",
+  "published": "2026-12-22T07:21:26Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy",
+   "polycab"
+  ],
+  "segments": [
+   "conductor",
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "9e4c178ffa698b",
   "title": "Static/Dynamic compensation requirement in the Northern Region Grid",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2434",
@@ -45,7 +202,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "f3ca71b34fbbfd",
@@ -3207,7 +3365,13 @@
   ],
   "value_cr": null,
   "category": "",
-  "detail_checked": true
+  "detail_checked": true,
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2435"
+   }
+  ]
  },
  {
   "id": "477f4797684f7d",
@@ -6165,6 +6329,27 @@
   ]
  },
  {
+  "id": "36cf73d94bf100",
+  "title": "Manoj Kumar Agrawal : Executive Director, Grid Controller of India Limited",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaHBwYjJyM1gxcEc4Q2Z2SEpITFlHWXlxd0lRVjR4YWQ5dUhEU0JTU1FaTWxVVGExT19qOVJ3am5GYWlWMVllZjdETnZ6MVcwRk9hNENyOEg5WWJYVGNUM0FXYXpzMnpuXzlWQ1JaVFh0bGtiMmRsQmhtbGRPcGN5N2NTOVhuSFBtcE5EelRYS2l6dmlBemtIcXNIazEyS0hzYjl0VHBVR2V2WWRuQVMzb19R?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-16T06:50:53Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "c3a2133513ecb9",
   "title": "Modern Denim board approves amended scheme for amalgamation with Modern Insulators",
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzFYejNqeDhEM0JDc3NSR2FHaTNQZ1BoY21DajdMdEpTR0FzdWk1Y0JPOXY5OGpjNkhKOHcxWkFkVEpITEphVTI0UHd6Tk1ITGhGZGZUWHVQbk13N2JMZDdYWTdfcFdCNXdrT0xIXzQ1aVVNS2NiSUpHbXUwMDhwcFVpY0lMWlFNNmI4LWltSUh1ZUNFLVlMMTJjN19randSV3NHd1NzV21KNTFPTk9yM2NURy1GbGdnX2pB?oc=5",
@@ -8782,7 +8967,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEZvOGdhVVVRZUI2NlpJbHJlbVlLRlktQ0l4U3VZcXljb2w4M1JsUXpCY0tscEM0c2NjaWZOUnFZY0VIMUlYQnpHRGVhZC1Bdkd0SEI3TFpGZ1lDb0Rsb0k1VlBZRUpBRWkwUFV4V0RYM3pKVFI5QVZqdlVxQjJ4QUh6WWxvT3FDc2xzZVltQ3FpLVdjaHNwNXpuYk5vejl1ejdBY3BOTGdCVFN2MzZCMUQyRmU0MmhnZl9GNC1KMl83RWRES0RtdlJhWE9MMHhIclRrUlZKQXA3QlB3Nzc4cg?oc=5"
+   }
+  ]
  },
  {
   "id": "8c265aeacd9e83",
@@ -12543,6 +12734,31 @@
   "category": ""
  },
  {
+  "id": "9837b9d1fec4d3",
+  "title": "Buy Adani Energy Solutions Ltd For Target Rs.1,750 by Motilal Oswal Financial Services Ltd",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRmVodDBXZnFlSFlJYWdsMGJBcTVwaVJ6c1RkMmhicFU5Yk45WlZWa3EzYkZkUGU1bUZXSGNaSmFvaHREUWdyVjZNQ1NtVmEySjRpZEo3V0ZZczRpaWJDUmZ6NnhueDY0WXB6VmZ6eGVFRVB4UUplZlU1S3FYZHp6Uy1YWE9BU2NIcDhKY0M4S3NiN1NRWkRXTV96dTlLNWdubHNiZnIyVXY2Mi03TmN1NU5ZdEwzMWk0eFZQUi0zcTE5M3IxSWd3Wm44d3gwY3RtNV9WOFlR?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Investment Guru India",
+  "published": "2026-12-11T05:02:32Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "0cc94475ca3a32",
   "title": "Diamond Power Infrastructure 52 Week High Streak: 2nd Run",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT1ctUjMwX2lpUHp2bTZ1c01UX0c0d2oyN3hLbEVLcTFaYVNuN2F4SGcwRXU2Y2V4aUs3OXY0MmR6R3YwTkM3QUtzc0R4WnJuVjVjbnVfYzIxdDF4cXlkd2NGc2JzdWx0TjRYX25sYnZTM2NRbER2WW1lMFJsalhITGVxOEwxaEltN2JVNGFVTUd5ZVJad1VSS2ppcFA3Zw?oc=5",
@@ -15924,6 +16140,27 @@
    "HVDC"
   ],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "14ddf69fe338d1",
+  "title": "Om Power Transmission Ltd receives LOA worth Rs. 73.18 crores",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjRwYkJtNHByakl2OTdLbEMzUGdmUDZKbEtPUE84OGhMb1NHMVBablNsUm5YS3JVTllWYmc2X0oxdXUzYXJGdzdGVFo5SzBGMncwRWZYS0dKX3I5aW1XdFNtQzliOFBNbFdMWHdqYUozOUlDRlVFRm5odUNhMmFXRldqRGpxQnVaQVhrNURsNFU?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "EquityBulls",
+  "published": "2026-12-09T08:00:00Z",
+  "first_seen": "2026-12-22T08:59:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 73.18,
   "category": ""
  },
  {
