@@ -1,5 +1,26 @@
 [
  {
+  "id": "249813d4de355f",
+  "title": "Mahan Energen must pay 24% transmission charges after resolution",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DODdQNzFrT2FRYmpDQlFsV3Fkcm9BekNnT1pfLWwxRFkzOVc1TzNwWnRmTU1rQmsyQmZ4OTdWVGF2LTFtc1Q4Zkpwejd6MFFRcHRDcHBjbTNrWGJiMEpRajFpLXRCMFAzQ0RpTnMzdVgyRTlIVEVpRkg4aWxXNTA?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-22T18:50:42Z",
+  "first_seen": "2026-12-22T19:03:49Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "efd0d332da0cff",
   "title": "Transmission+corporation+of+andhra+pradesh+ltd+(aptransco) | Tag | energy",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHo3VXNON3o2RXZCMVRWcnZXcW1pMHNuZU5nWnpxb3VDM0JSTUdUSTBNZFlMYlFnUzhHZ3pZckctLWJ4T2duUE9sZXl2X0hKUk5pZ2l5bnI4enpmbjJfOG5tMFdFTUg5bmRGeUpNYUFUb0ZZYUo4WDNIaUlyWkgzRVY1QTBZcXVnTnlPYThWUGRfMU41QmdiTU9vVzFCT0huVUY0cElENTMzcks1Qm93?oc=5",
@@ -10485,6 +10506,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "16189dec81cc9e",
+  "title": "India's Dynacons rises after winning $13 million order from BHEL",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkpwNFpkbFlUNFRLWTZVbzlLQkFOSkg0TWJ4bFZlbTRzUFpkTFY0MzBlNFZtMi1CWnJvMWtmZFRZY2szVWVtWG5MYkZ2bzh3SzVaZXdmZ3ZtTmFVZzZXWm51Z0hBaURrRDRaNU01TVpOOTRwLXp4V2ZvM1hlTElFQy1OYmwxUS1wZjB2bExva2txN01vOHljWm1sNWljSnUzbEtMbEN3N08wdWtkV3VCRXU2Wjc4Wm1PU2FwYzRzYW1nbHEtOV9BTm1tTWE2UQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-14T08:00:00Z",
+  "first_seen": "2026-12-22T19:03:49Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 114,
   "category": ""
  },
  {
