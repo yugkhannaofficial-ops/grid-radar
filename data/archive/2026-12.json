@@ -1,5 +1,33 @@
 [
  {
+  "id": "9f9aafc08b4821",
+  "title": "POWERGRID tender: Transmission line Tower package TW01",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=c008393e-e1bf-4937-881a-274d1cd9ce9e",
+  "summary": "POWERGRID tender CC/NT/W-TW/DOM/A06/26/16893. Location: INDIA. Bids due 18 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-22T14:09:00Z",
+  "first_seen": "2026-12-22T15:00:04Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Tower"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "256ba65d312f57",
   "title": "IPGCL Invites Bids for Rooftop Solar Projects Under PM Surya Ghar in Delhi",
   "url": "https://www.mercomindia.com/ipgcl-invites-bids-for-rooftop-solar-projects-under-pm-surya-ghar-in-delhi",
@@ -667,6 +695,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9c5b85ee0a5105",
+  "title": "India needs nearly double annual grid additions by FY2032",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2tmdGVxaFdOYmY0U1NpdV9lUW5UU1BHcXUzdTBBUE5GQk8tZTlfbmZweGpoM0xGcVFySDB5SXVFNldrT3F1VFFrUmVWbWRVQUVVcFg4NXJMeUw1NmVMWmpBeXR5SlYxV2NTRm9UaW1xaVJKR2E0MlZ4S1ZMaG0ybExjcjlBbXhtY2gwX1FMd2h2MHZfQUVrbXQwUzlPZw?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-22T07:38:08Z",
+  "first_seen": "2026-12-22T15:00:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
