@@ -1972,6 +1972,10 @@
    {
     "publisher": "Wire & Cable India",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZmJ2eW1FLVBlU2l1aHNVTUozaVU2Z0wxTnNDRXBGZFQzeFZWcFktVE1VWDBMZDZSTWxLWXloM2xmZnJST2wtS19Bbk9WdXIzQW11aWxvSUhiNXE0Znc?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDJmMUswYktZbDlmSmg0SW83aHQ1d3FwSHhQRGNHQlV5OGNCY1lCcVhfUEQyb0RlQ1N2Z0VsbFgzeEZJR3ZQbjJWRkc5RmItc0w0c1dNWE5DZ2Z2bS1sODJLZXN5VUxyOUs2enVpeU1Xa2wwVzRuSF9OT3Jqd0puNFJCTmw3WnkyMnJnRFRLQjVHOTQ3ZnlLSDZvZHRnVWpkeGdoZ3c2YjlkN2w5T2MxbnVESnJqVDQtaGtRSk0tZ19kZw?oc=5"
    }
   ]
  },
@@ -15491,6 +15495,35 @@
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZsb05iUFJER290bkZSaGJ0Sm90MmtiY1FnQVNzeklVQ2pvRmV0Nl90SThlRGtRS19EbXJlVUd1SXRuNFAtVXBhY3hWUWJiOHg1LVFFVldOWEZMRlZVM3h2czhYdk1UdXFPTTNkbTdPYXVoVWs5S1FSRndGNHFMUkRPVmFLc3FLS1E?oc=5"
    }
   ]
+ },
+ {
+  "id": "4b6622e973ce10",
+  "title": "Saudi Energy awards 3,000 MW HVDC link contract to Hitachi Energy and Nesma",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUVdRUkhKaGRqa050bFNJX0VWN0pHQkJpSlE3bXBrUEIwcWg0RXRPWTlTYlp1VGN3NTF3elVTUXplQTRETzViMmtkODNHSEVxcHhodW9XdjBIQ1ROa0l3N2otdUFTM3NFWkx2RFJzTGtlTXZwVlk1NW9tekxLTURYSEZRNDBLSUNWelNGeVI5aFh5bV9iSnF3VzNuWVo0TEtuUFVvMWlDcWo3Y054N0tTMHhvNA?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-09T08:00:00Z",
+  "first_seen": "2026-12-22T02:14:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "HVDC"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "5d1c7fbdf99c49",
