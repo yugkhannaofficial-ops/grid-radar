@@ -23,6 +23,138 @@
   "category": ""
  },
  {
+  "id": "b60b4ab497bba1",
+  "title": "Skipper Limited – 'Intimation under SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 - Notice of Board Meeting'.",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_22122026180449_PriorIntimationofBM.pdf",
+  "summary": "'Intimation under SEBI (Listing Obligations and Disclosure Requirements), Regulations, 2015 - Notice of Board Meeting'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T12:35:04Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "72e7fa54d9b624",
+  "title": "India and Bhutan discuss joint power transmission plan extending to 2040",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXRRSnY4RllUSm45MWVzTHVqWmg5d3o3dVhNbFlLejljNWNQbnhodTFxc0RJOTRja0pYelJQOHQzbnBhSW5TWkYtQ3N0aXAxOWd4YkhrV0FtLTc5SDRjQ29EM3p4ODNjOU9wQmVyVjV1cWxtOUx0eEpLSzQ3NlB4WHl5U1RSQnlPUjJBVFp4eHVlenlLZHZjeHJRTnNTWXpxQXgwSTM3dURsZy1rSHhkSzJuMXpHYW90YUEwZHhWSVMtN1U3VDdRUUJ5TGcwS0cweU9wekhR0gHbAUFVX3lxTE00azNLemw0RVFNZmRBaGV3Y3pXbDV5T3E0NDFfNTRoZkNTSWd5UFNib25jank5bHRpS0QwSUFHZWd6ekdnYjR1WllYTmRIZnN4dXk5Snp2U3ZEcHJsbHU4aDNuczktbkJHUHI2UFl2VW81NUd3THJwc0NhYXVRSWFmOGZlNzVGU1I3SVRUenFYbTZOQlhqZHdJUE5MaWxBWW8ycG0xM0FzV2xPWnJDaFV2YlN3Z1FMRC1talpmVmhDWWEtX0tnY1R2NWxGRjlxekZxNGxaTjUzTjhkSQ?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Business Standard",
+  "published": "2026-12-22T12:17:51Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a5d6204b9b595a",
+  "title": "BHEL Gets GST Demand of ₹55.27 Lakh for FY 2022-23; No Material Impact",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2JrOG9Oa2cwcFF1YmhCdHlLRmtwY3gyb0Q1bnFxRHJEcmx1clk0b3V5c1VUTmJISkVqdFNKTTBDT0U5WVBodlRYX3VWLTBsUFRuclIwQXFlOFB5dkZVWExGTEl6X01jYUNEV2lEc2FQMHNScUxjZWZHeU9McmVnMkEwaFAwb3B0T3BZMmRrSm50Y1RlRHpVRk9DQ1ZpQmN0Z1E?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "PSU Connect",
+  "published": "2026-12-22T12:11:00Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.55,
+  "category": ""
+ },
+ {
+  "id": "1c23a879436e81",
+  "title": "Bharat Heavy Electricals Limited – Action(s) taken or orders passed (sub-para 20)",
+  "url": "https://nsearchives.nseindia.in/corporate/BHEL_22122026171811_TBGfine22122026.pdf",
+  "summary": "Actions taken or orders passed domain: ActionsTakenOrOrdersPassedDomain1; Persons against whom actions taken or orders passed domain: PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1; Type of actions taken or orders passed: Imposition of fine or penalty; Actions taken or orders passed by: Statutory Authority; Name of authority from whom actions taken or orders passed: Assistant Commissioner, De",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-22T11:57:00Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_1252_WebXMLFile_20261222_172658829.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Actions taken or orders passed domain",
+    "ActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Persons against whom actions taken or orders passed domain",
+    "PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Type of actions taken or orders passed",
+    "Imposition of fine or penalty"
+   ],
+   [
+    "Actions taken or orders passed by",
+    "Statutory Authority"
+   ],
+   [
+    "Name of authority from whom actions taken or orders passed",
+    "Assistant Commissioner, Department of Trade & Taxes, Government of NCT of Delhi"
+   ],
+   [
+    "Number of persons against whom actions taken or orders passed",
+    "1"
+   ],
+   [
+    "Actions taken or orders passed against",
+    "Listed Entity (Self)"
+   ],
+   [
+    "Name of person against whom actions taken or orders passed",
+    "Bharat Heavy Electricals Limited"
+   ]
+  ]
+ },
+ {
   "id": "a4f0fdccf46d68",
   "title": "Bharat Heavy Electricals Limited – Action(s) taken or orders passed",
   "url": "https://nsearchives.nseindia.in/corporate/BHEL_22122026171811_TBGfine22122026.pdf",
@@ -339,7 +471,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWY09Qd0d0Z2ZZSlFVQnpJZWZrOXB6Vjh6THhPLXpBYTh0RnRjejJzc3BKbHJrUUlEbDRaV0NjbVA2VVpaRU5hSkQyT0JOdzJIU1hSOUQ4ZTQ2UlgzNGR1RVFrd1pwcnZo?oc=5"
+   }
+  ]
  },
  {
   "id": "e58b73e5466811",
@@ -643,6 +781,33 @@
   "category": ""
  },
  {
+  "id": "187da074e44167",
+  "title": "Voltamp Transformers VOLTAMP Trading Window Closure Q3 FY27",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNk1LblFHSGp1LXFQWmxjc2tZUjJZZExJa0JTNjYtZUJickltUE5sVlB5dFJ5V2NFQk5fd2x2eGhfdUw0STRCMTV4U0hrVHZKR1ZwdDlKWkhPT05XQ3NmY0V1aXljVElDNHdYZkhxN1BXelpVeHIzdEkzVTl5SU5za0FIOVVsV1ZxT21BSnJoMm1ZRGpxLVdDZlFuSHZlOTBpQTBGUG5pS2NXLXRhQnVpQ1N6LXBGTVk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-22T05:09:00Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "bcde2973735a5b",
   "title": "DEE Development Engineers receives ₹50 crore order from BHEL",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUNRc2ZlRDh4cWpHdEZoREZ3d3pHeG9pRmRwRlUxdE9lbzV5RndNUEVmRDIxSlJfMTdYcTlwUnFfaGtDX2Nzal9JZkZmMnJ4NjFTamNSdmRzUmFYT2FFZXJMc0diSGdOeVpHcUw0cFd5NExWQkVkdlA1dVRQNXM0NWZ5SGk4c3l0dk9DS1RIME9paW1nRVV0QnliWTRvaWs?oc=5",
@@ -665,7 +830,13 @@
   "states": [],
   "kv": [],
   "value_cr": 50.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "HDFC Sky",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdzc2SjFaZzFOY2J4WW9BdTMyanRGQkZrWHh4NVQ0R05zbDA2R3JtZml2eTdYb1JpcXRHb3hFcjVLQnBHUXhYNW1lalp6WFBkUFVaVGI1N0Z5RVZRTS1LOGc4aHpjWmFXeXVGRTVycThaNG5tblIydlFHb3ZqbjF6dUJPZ3pYek9JTUhqUFBwWkZ1OHc?oc=5"
+   }
+  ]
  },
  {
   "id": "bd7a1af44357ff",
@@ -3740,6 +3911,27 @@
   ]
  },
  {
+  "id": "f09f97f8376305",
+  "title": "MNRE proposes ALMM framework for solar inverters",
+  "url": "https://powerline.net.in/news/mnre-proposes-almm-framework-for-solar-inverters-12920622",
+  "summary": "The Ministry of New and Renewable Energy (MNRE) has issued a draft Approved List of Models and Manufacturers (ALMM) for Solar Inverters Order, 2026, proposing mandatory enlistment of solar inverter models and manufacturers for specified grid-connected projects. The proposed framework will cover government-supported renewable energy projects, projects selling power to discoms, net-metering installa",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-18T06:17:27Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "7369225e1776e2",
   "title": "Armenia to Build Its First High-Voltage Direct Current (HVDC) Converter Station",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0pCMmdiWmIzUDJLd1VvNTRVSlJzanpITGRnWU5IYU83ZVdraVRmS3Q5R25CREtOMWpNVnRqU3RMcVAzS3FzOUVtYVR5Tk9MZ1cxb1Z4M2o0WWgydGxITGJfYnJCZlZ5U0FKSzRQbmZuYW96UXhMZlpmQ2FFNVBvSVZuUmxEcm9tcFFRTHRuWXJ1SlRRNG12cVlmaUd1dnFGNWEtQUF3UWxvUjBQcUdN?oc=5",
@@ -4528,6 +4720,69 @@
    {
     "publisher": "Howl.Link",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9hMjM0dUY4RXZkNmtpMDl1aVNGdkdsY0FGTU12NEZMTkE0OTl0bzY1MTJrQWhsX2ZaTTRZ?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "751283149102eb",
+  "title": "TMC Transformers bags ₹106 crore order from GETCO for 44 power transformers",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTVZxWDlqZUdtbG5vb09aSnRCMEUwYWxvb1dQRlVDbS04NVJSWFpPdGFDMTB4Y282ZVNXMF9xOFJ0eWNUYWplUGRwdTFUS3pveXoxc01fS1dmS0JJczctWTJXdmFxRC1oTEVPRVlxOEQ4M0ZhekNsd0dIWURlSmdiOTZZaGctbnNtWXEzMnM2TzlPY2ZkbG02Ymw4bkFhaWdpQ0JVTm1ldmJmQUt0VU5DM0pRYlFkTE5oUnN4TktpbDhLd05pSnFXd0RNanJ1bkZmMWd3Y0ttVdIB3AFBVV95cUxNS3V2VkMwdkxLMVdXMGpFandicWY5SEI4ckhmVFpNaTRRUU1MRUFib09jd2dIOEFENXdTVmkwcWxaY1NqZzNHNFE2dExKZWFsNGlJdnkwLU1WVnRPSlpjMlhPZldfbFdYZ2UwdS01S1RkSl84RVg5ODMwMXROZWtSTkJZU3NkalZlbFhZSUh1UjByT1UzWU5vbzlJQWxybEs3d1ZqM0pTdVVRN0dDXzM0MHdxQ3Z1Rk10cWdRZkVhdEFqX0lQRVh1TDV0TkI2VjVxNlV4QlNiSFRIS3M4?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-17T12:49:19Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 106.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0ZCbkRNbTVYRWk0T2pITEdKRE0tVjIzVHFwVWhwMVhmWU5Mc1B3a3d4STRtWmtNWGtXS19FVFFDZnBwMWRHN2t6c2FpTUFBZXluaTR2c1RVS3JSWFZ6ZDhHZzBKVDM0Q1A2dkVESk0tMDVWd191SDBMLWpXbG9jUWdmOGhJVGgwbHAxYVlNR2kyT0dnMHoyS09obEI4R3dWY2VOUkVlTzhfRkw1RHdFWG9jWlZQRmRwamRSXzRQWjd6bmJocDc4T1M2T2JVOXd3c053?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3VnaW5GWGk4cHJVeS1WQnlnM2FsUFZCQ2hTRjFLSW9QY19DaXNxYVhPQ3lnYzFrV0N0QmlrVVE1amw1Z3VnYjBuWmV0LXFZeTFCXzFfWVQ3Y25iSk90SnB4a1hUNndSVEgxS1pjdTMxYVVVUEVMTUU5ZWxSVThWZGc1enVFdUhBbmo4dEEtVklYdWhsOFpYT3ExNVAtNndIMzJ5RVRaeko?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdS1zWDRpTWF3S3M2RUpqRWNIQjhleUk1OWszcnRBSXVqZlZJOHhpREd0eGdSaWU3OVItWHdkVlV0eGEzWU5XVk9FLUdOa04yRWpncjhKQ3NZWTZvUXFWQl9QRXJ4bG00TEg1YnNYOU5MdklSa0ZJbUMwMUVfZ205cHc5SmlTZFFfcjJZLUtvZmZSMlVvQ2xNRElMMTN2XzJfdVRMem9ZTkdVRVdFVG1LMHFn?oc=5"
+   },
+   {
+    "publisher": "EquityBulls",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNakl3Sl9JcmFhNGhtZENrc0RqdDBNLVdocE5wVnlxZ2QxeUo4dUhjQm1zMWZvdmxBUGI0VGkyZXJZWm5lUWFBUjJ6a2NHOUtJQUFTMjdPOGgxNFBTQmk5d2owbGttc2U3dTR6ZzBGdTFsb0hZR1dhX3Rfb2p0VzVleFpkdnpPU1VFaXpaLS1B?oc=5"
+   },
+   {
+    "publisher": "scanx.trade",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNejYySWotODMwVmJlV21fR2hWeVR3NFlKS0Jhemh0dWhGeWFfaE4zRmtIMnZrRWQxWXpjVTBJLXo1Zng5T3AzdlpUWXNKem9BNXlncUJBT2llV3E2Q3RaS2dOSl94VHAxWVdXWjZnTktrNGhfaHlKUEdkMi1PZGs4SmdzSGJ3WFlaS19jaWN1QmlMaWozVXNXNE01aERhaEU1N0JpZ2tKQWFYT2VhYllXT0trTWItN3NtdHpDOFhR?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNFhrT3NZOXNxdi1sUGxTZ1pKeGMwa0REU3EwN2F5aHI5Q0MwX0NBMUpPOE82QktXNS1iV29mVENMOWFieWJOaFNhUWVUTTZxSEk0cjdqYVR4NDJJTHM4OUplQmdIOFV1YkZzVE5EdzFacXdVNkRvaUF1VkFQeUNCc0JTT0xKOXVQZXlJaDJxci1qbHRhS19wbjBaOGl5SlhrN0ZsNUtyMWZwaTduV0JHSjk5Q2JNZ3MwTGczQm5OUDDSAcYBQVVfeXFMTUhQOTREVlhidlEzUlVJRTJHT3h0c1BtSlVLZ0gyTEpiRHhPNFp2MjhyUklpMnFsbkZOZHA4ZE55Z19fMVBtWnBzSFNoV0JVamM4akZwYnF6UE1FajJsUEpmLTR3RndCMGZDQjVOeDc0amd5SE5nR2JoSzBCNVdPbmRfeDBsZEs2akhUNTdnU09fRDlqUlhOZThZTXdMY0VGNklvaGJvVXlrVmR3TzhwYzRuV2dWbFR6NUlsYW1SY1IyZjhlWnBB?oc=5"
+   },
+   {
+    "publisher": "BusinessLine",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVlc2SHFkRC1jTHNOWDZsRTRtaTc2NEdQMkNPbDNubEhJbWlPRjhqSXNwRGhGcmJVdm1scmNrTzJiTlVKTHBGcUhFWkRKdW03NjY1LTVwcVFwcE1WQmtDeDNRdDlROU51Tk1NN0lmTEdkVkpqVks4ZGEtbUdxX0F6WXZFakJVdEswT2d2QnVGSkZiMW1DSk1jSnJGWGVnUW5MUDl4NzJ2ZFlPQUgzaVdMYjRBRXNqT2Z0N0lqdk91eEVGTWZQOEljNmVfWUdUVDcxTHZv0gHaAUFVX3lxTFBNX1QtaUtfYUZnX2hDcmk1U2ZkOE91RTROZ3JXU0FrOURad193d2FvU2VhSXdManRQb0ZmZTR0b3dIQTUwdTM1MmM5SzFacDVFeE1sellfeWRYS1M3MDJrOE5YcFo0bGtwY0FIenU1TzJhYmRIeDRiTG9najN6MkJXeEh4VjRFcThEcU5PWDFTbDVzakNEa1BLUHlpMFJheTlLdjltc1h5VWRFa21sSVRUMkpGcnM3cl9XT0xKZjJuVldsTEF4NU94dTlhNlBvX3A3a1ZzVDlsMEhB?oc=5"
+   },
+   {
+    "publisher": "Indian Infrastructure Magazine",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa09RNUlTMjVFUWxINGc2SURKRDdCLW03LXpZTUphWmF3ZGJQcjFURUhxdkNtazlJTjhPRmRPbWpRWmFmZGhHSVJEazJsU3BPSThuLUZUWmJuTVdFSFVVeXVnTDJyenlEaTlNT0QxZTVhdmU2N1ZEWURMdUJoc0dheVlKQjdFQ0d2RjJqQWFPenYwNlFPS3RzaDRmc0JJajJNUXJGTG05bVl0NXN0a3lRQWpLQ19GRmRaWUZTclEtTUkzOFRvbFVJ?oc=5"
    }
   ]
  },
@@ -6804,6 +7059,33 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZEVCUktxRXNCdWUxUXBCOGN2QlFhZU5SZVNSRl9jNzZfc05MZDdWWDJfcjkzbGpZamlzX1JrOTZSSUtlZkkzdWxDdm9Ra0ZwTGUzenFfT05EdThNWU1WYlV1QVhkY1cybURzU0JzVlh2M0U3WldTQ2RMNWplNHNwUXpBT1F1NjJabC05RENvU0RjZGJidTVLOUVNazRpMTBMNWRlUGVDbnNRNnoyUDlaOFV6a1BXQkpoSzZIYlItWjB6eDAxcWZkeWwxaXZEM0tqZ1NnRnh4bE9IVkxVSU96R3lzejFYamp4RVk5QndneVV2Zw?oc=5"
    }
   ]
+ },
+ {
+  "id": "1991548d3e0f12",
+  "title": "Hitachi Energy transformers advance greener electricity grids in the Greater Bay Area",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2lvNTRKVW9jRnd1ZHhjeG8xbm5fdWpTYlk4SHU0MDhwa29TNldFTTU0aU5YTFQ0TGpQRFh0bzY1QVRiWXVfT2s1bFhMX2FIUHpIU2lTWnFsSFFnTkZ1OXRIRWI2Tzc4SGxmcXd6Q1BTUEpSdVdxMzlDZllzYkU1QjZ4d1phWVRvc25aaFdBSWpmSFhJZzFkZ1dJeG05c1NGTkRvOEZzUmE1QmJPQkh5bzcxeWI4d1BuMTE4cmFLM1g5RWNJY0N1UkxCc2FEb29IaTJjVFpjZUNodzNmaVVuRXBWaENlUmF0M2c?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Hitachi Energy",
+  "published": "2026-12-16T06:55:42Z",
+  "first_seen": "2026-12-22T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "36cf73d94bf100",
@@ -16628,6 +16910,10 @@
    {
     "publisher": "Transformer Magazine",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTzZsb05iUFJER290bkZSaGJ0Sm90MmtiY1FnQVNzeklVQ2pvRmV0Nl90SThlRGtRS19EbXJlVUd1SXRuNFAtVXBhY3hWUWJiOHg1LVFFVldOWEZMRlZVM3h2czhYdk1UdXFPTTNkbTdPYXVoVWs5S1FSRndGNHFMUkRPVmFLc3FLS1E?oc=5"
+   },
+   {
+    "publisher": "constructconnect.com",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWTF4dDdYRzNoZUxCNEVMbTRBaEszVDFNeUJjd1hkQndtX1RuQkFqUjhxRF9GcExmejNxdkducmppQkM1eTJ0NGwtenlXYTBGWjFvek5OcHhRMlpvRXJjSERWRFpPa2JEMkU3a19NcGNLeWd1MWZDVjRJMkQxaXAtTUlOY3ItZzJCaUYxZXRtMEtlT01jYmhPZTZyVHpSdlNTRHJVdVgyUFZQZTVIV3VwR2U5dUdUZUpzM25KUl9Hd0lSQQ?oc=5"
    }
   ]
  },
