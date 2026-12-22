@@ -1,5 +1,26 @@
 [
  {
+  "id": "bd7a1af44357ff",
+  "title": "Skipper Secures INR 1,520 Crore T&D Orders",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85QzdWTGxoMWJFU3J3cnlFdDlDX1RnS3laVV9RZ3o1dEpXMS1CcjF5ODBNRWJkWlFzVTJmUDBhY3VfdFFJaUxXandfVXJKeEFTX3lVRnd3?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-22T04:16:47Z",
+  "first_seen": "2026-12-22T05:00:10Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1520.0,
+  "category": ""
+ },
+ {
   "id": "d0f5813789947d",
   "title": "Skipper Targets Capacity Expansion In Western India And Overseas Grid Growth",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSDMwTWtFSGZCUHRkRlJfZGlHMzVxQ2RaeFVUcS13bTEzdEw5ZVg5bFBkWlVwaTlWLXUyekEtbHgwbGlnSkVVSlg2UzVpUEEzeU5mVDJjTEJ2SlY3M0NIZzBneHZhUUxvTUVrOEFsdWpVdEt0Zno4Y1VfOEdhTEZFUHhwNnMxczRMeUJueVNmYU5HdkJBeThNbW8wbjdkaDJuOUJCSQ?oc=5",
@@ -8,6 +29,27 @@
   "publisher": "Sahi",
   "published": "2026-12-22T04:00:11Z",
   "first_seen": "2026-12-22T03:59:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bcfaa1b6edb06f",
+  "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
+  "summary": "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-22T03:37:40Z",
+  "first_seen": "2026-12-22T05:00:10Z",
   "dated_by": "source",
   "tab": "news",
   "companies": [],
@@ -15547,6 +15589,33 @@
   "kv": [
    "HVDC"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7b9da8bb6c7c01",
+  "title": "CERC Relief For Serentica Wind Project In Maharashtra",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaU1UUFVYS21HVnVXdWVtcThLN0psaGdoV1Rzd3hzSHlLZmZMWFZ0Ry14QVllWDBEZWhmVlpGNWpja3N2Q0NZVXV5M0hOS3JtM0Y5OWJMSnAxVnZsTUpLMDc4Vm1YWFFyNE9nQ1d6ZU1GZmZYaWlfX2NPRTNzNWgwZHc4bjF5QQ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "https://www.mvapulse.com/",
+  "published": "2026-12-09T07:36:31Z",
+  "first_seen": "2026-12-22T05:00:10Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
