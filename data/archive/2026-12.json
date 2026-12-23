@@ -33,6 +33,37 @@
   "category": "Tender"
  },
  {
+  "id": "bc0fdb57a17ffa",
+  "title": "Diamond Power Infrastructure wins ₹16.61 lakh order from Echo Del Tech",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDJmMUswYktZbDlmSmg0SW83aHQ1d3FwSHhQRGNHQlV5OGNCY1lCcVhfUEQyb0RlQ1N2Z0VsbFgzeEZJR3ZQbjJWRkc5RmItc0w0c1dNWE5DZ2Z2bS1sODJLZXN5VUxyOUs2enVpeU1Xa2wwVzRuSF9OT3Jqd0puNFJCTmw3WnkyMnJnRFRLQjVHOTQ3ZnlLSDZvZHRnVWpkeGdoZ3c2YjlkN2w5T2MxbnVESnJqVDQtaGtRSk0tZ19kZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-23T20:33:19Z",
+  "first_seen": "2026-12-23T22:50:18Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.17,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGo4SGJCNmJyOENYRmc1aVJ5dUtsVGtRU0xDMXZKRW5CeUxoWDNKRHpwUWNQOFkyVWdCRE1BejdCd2NSeTlRa1VGX3RwblBSSTVpN3hnNXJVWmhqOHM1SFkzU3Bsbjc1ZHBmR2NrUEdZS3NJNVV4RlRkcGlaQU1iMXBsa3NxY1B0MS1PbHduN3JaQV9EMVdMNVJJZFZYNDlvXzdxa1VaOGFMY0VjMWJ5cDYwSk5jd0dvN2tSVFktSzFERkFM?oc=5"
+   }
+  ]
+ },
+ {
   "id": "c44a508f6a8388",
   "title": "BESCOM Invites Bids for Solarizing Substations Under Irrigation Feeder Program",
   "url": "https://www.mercomindia.com/bescom-invites-bids-for-solarizing-substations-under-irrigation-feeder-program",
@@ -1967,6 +1998,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/skipper-secures-rs-152-billion-td-orders-across-domestic-and-overseas-markets-12935571"
+   },
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPempWLXo3UFZNMDM1YlRWTTVWZnNXZHR0T1RIbGhfWC1yTWhXRkpUQWNFS2VtTkdtSFMxenZ6Q2xLV2dQcGNrU3RsdEZfYWZsaDgxUEFuOFc5ZUI1QkZsWG5yLWY5UGpXTDhjMDNteTZnQldCV1BlYkhCS2xpMWcteEdlNC1tUDJkRlM4TUZrSzExdjMzTjFQU1M5UkZ6NDVHWWRXc29wN3N3NEND?oc=5"
    }
   ]
  },
