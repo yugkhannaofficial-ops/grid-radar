@@ -33,6 +33,29 @@
   "category": "Tender"
  },
  {
+  "id": "c44a508f6a8388",
+  "title": "BESCOM Invites Bids for Solarizing Substations Under Irrigation Feeder Program",
+  "url": "https://www.mercomindia.com/bescom-invites-bids-for-solarizing-substations-under-irrigation-feeder-program",
+  "summary": "Listen to this article Bangalore Electricity Supply Company (BESCOM) has invited bids to set up grid-connected distributed solar projects to solarize substations under the Mukhya Mantri",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-23T18:28:12Z",
+  "first_seen": "2026-12-23T14:11:38Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "0cfe2742ffb246",
   "title": "Gujarat Grants 122-Day Extension for Solar-Wind Project’s Evacuation System",
   "url": "https://www.mercomindia.com/gujarat-grants-122-day-extension-for-solar-wind-projects-evacuation-system",
@@ -259,6 +282,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/resonia-commissions-1000-mw-udupi-kasargod-transmission-project/136983870"
+   },
+   {
+    "publisher": "Rediff MoneyWiz",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeENybmFoWE9JZ1lHSmdUckJvbUN2a212WVJKWFZkUEpkeW11T092eUhFSWo3NkRtR2JQUlB1Q3JiOG5aQXdTR2JnTEJQd2g0LUV1UzZGODF0YVJHTlpRV1czTy1yaEt2VmJjb2dNT2d2dEVCYXRIdEhUS3U3NFZaUmQxVVROdW56aUxDdTZrUERBYVdsTzFwd1BBQWlwbEdESjlMaVlUTE1jRXBWNEdBUXQyU2tOZw?oc=5"
    }
   ]
  },
@@ -2016,6 +2043,31 @@
   "tab": "news",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "943b163607307a",
+  "title": "Hyosung Heavy Industries Earns ISO 37001 Anti-Bribery Certification",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05OHdUejBkX2tYR0UzSE16Sk43UUVrYzlBOXNsc05Cck53em9qYlRfWjB4T1JfSFJGTVduXzdzNkhWTjdvNzFpNG1mV3BJUTN5QTFRelJHeGk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "파이낸셜뉴스",
+  "published": "2026-12-22T01:44:48Z",
+  "first_seen": "2026-12-23T14:11:38Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
@@ -4141,6 +4193,31 @@
   "topics": [
    "Results"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6e191962da628d",
+  "title": "GE Vernova T&D India (NSE:GVT&D): Who Has Been Appointed as Senior Management Personnel?",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjFKZU51RFM4T1FySm5CTU5hT1lrRVpXX3JpU0ZLSVozX2ljbEVmWEo4V0ZtMVFqTzdYczBYa0VmS2lKNk9Cai0xcFZ1ZUFzWWR2dnpFWnF6SkZ6SnNaaG5pdDFLcnVBZ1lHNGZpdENzTlJzZTZQakNpU2xRdFpMRU8wN002TEI4SGV4V3VTQ2pPMU1YeVZsZmgwaHFXSVR4Z3FySVNiRFktY3pQeXVBV2E3RXMxb1h2TlM2SXdLR1FpRWN5cWhFUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-18T13:17:00Z",
+  "first_seen": "2026-12-23T14:11:38Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
@@ -8349,6 +8426,10 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/hg-infra-bags-bikaner-v-part-d-transmission-project-in-rajasthan-under-tbcb-12913530"
+   },
+   {
+    "publisher": "Indian Infrastructure Magazine",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSHp5N3JEVE1GR3FwU2ZZRnl2Z09KbGxodllXcER5YWJRUlRJczFWX2djbVlUby1IcFBsU3ZKaVFHenc4NWhJY08wQnVBUkVwb2d2WUt5YmlPSmVIbmlBSmZrajJuLTRoRUlpaHhhZ2JxamV2elFySUhnNWkxNmtuOXA4T3hIX3YtUFc0elQxZG1FRlRJNTFJTzIzc2NCc3h2YVF5SG5zQ1pBcVNoYW9XbTcyNWdCTHpzNFBOZkVVRQ?oc=5"
    }
   ]
  },
