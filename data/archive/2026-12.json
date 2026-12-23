@@ -1,5 +1,34 @@
 [
  {
+  "id": "537b10a5c641ae",
+  "title": "POWERGRID tender: 220 kV Transformer Package TR54T",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=0e7da979-f91d-45f9-98aa-54b2b71738a0",
+  "summary": "POWERGRID tender CC/T/W-TR/DOM/A00/26/17015. Location: Aurangabad. Bids due 30 Dec 2026.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-23T04:25:00Z",
+  "first_seen": "2026-12-23T05:01:34Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "fa313148a27749",
   "title": "Kalpataru Projects International wins Rs 2995 crore order for T&D and Water projects",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUlZTkZTcHVEd0g4ZkkxRkxtUzQ2TjZjM0hTTnFTSE5xMkRfTUpyYW9JV1VJOWVKTFFSaEF3enE3d1hLR282anZlTVZaa1hQMlJoTWJJY21oZkstOUNkVTVfVEIzVTduWXlOSGxCUUtIV3ZDWTFvU19VRmFobFVyWm9QajhtTjJESER0eG1WZE5YQ2Fscm41ODVmOHRxNUptaWZxblV2Qk5XOGdLbnBpSkxHY3JNbXlmMGNCc21BTGZwZw?oc=5",
@@ -3294,7 +3323,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW5rZWJFd2VYc21SQ0NhZlQ5Zjd1ODZLRzlkTC1KUXB1VlItN2ctalFJVEM4ZGM3Vkd4ejVyQ3RiMVRBOGVlS1lWU2pFUkZjSUFnWERlaUxWTmVhUjNvNXBOdm5PV181RXJlWldKeXE2TElEbmZhVEdreXZHUHZHeHZ1MlQ?oc=5"
+   }
+  ]
  },
  {
   "id": "e42f8ccb4578db",
