@@ -113,6 +113,58 @@
   "category": ""
  },
  {
+  "id": "769a347e99259c",
+  "title": "Adani Energy Solutions Limited – Credit Rating",
+  "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_23122026181850_AESL_-_Credit_Rating_Intimation.pdf",
+  "summary": "Credit Rating",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-23T12:49:08Z",
+  "first_seen": "2026-12-23T13:12:43Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "5567d4a4674ebf",
+  "title": "TATA PROJECTS LIMITED – Disclosure Under Regulation 51",
+  "url": "https://nsearchives.nseindia.in/content/debt/WDM/TATAPROJECTS_23122026172605_NCD_Call_option_intimation_series_V_final.pdf",
+  "summary": "Disclosure Under Regulation 51",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-23T11:56:34Z",
+  "first_seen": "2026-12-23T13:12:43Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "tata-projects"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "cec7209cf771da",
   "title": "Indo-Tech, Atlanta Electricals Secure Transformers Orders from APTRANSCO",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTJvU096ZXhoMHVRcExHR1JGbVBvekRmR2tZVC1YWXVPRFg2cmNYUkdueHpuSUlTX3g2a2M3MmMxdHJ0azR6MVJkYTVucHNvam10SkJkZGtaU2NUZHNScmcwYnkwOElaX1NkcU93aDdXS0wyUDB0WURwd2I4aUEwOU0yM2pwQ2prb0R6cE9IbllKV1dEVGh6aWNPUU1IQnlX?oc=5",
@@ -154,6 +206,18 @@
    {
     "publisher": "Mercom India",
     "url": "https://www.mercomindia.com/indo-tech-atlanta-electricals-secure-transformers-orders-from-aptransco"
+   },
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGJZX3dXalRSNGdPRzQzLTNzVVJPR2lqOWc5cUs0UVYyenV5S1BneGZuQzJ4NWJOTjBlSHNqVWhSZWMtUmE0ZzNyVC1TaGFvcG1qcVNXd2hGcWdselhMcEZyTDA2V0RLZTBFcTRlNGs5S2pBOHdmWmpwNm9Kcmx3bGlZaHc2NTlVVzRLZzctZzVrRVBMdU4zMlNxXzg?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42bmE3VVo1MUIyZ2pjYVF2X0JyZ3I5UWpTZmpFU0tVRW9QNUU1eUkzTmwzSHYweGxibkFmcktJSTYzZGtkaDVOZkk1Vm1rRG1aZ2xYVmlKTjNwNTJuTDJPb2Y3bksycmllMnRKa3dITGZvaHk3aWRYV3habV9tQjA?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1F2NVJZX2NTWVg4WEVwYkRBQU92WTR2OWtpWVlUcWRGdm5RZE1sQy1QaWs1bWdXblVtdnhkWmc1b2lrY01JMmw0TlJ2Q0VCa1R4YThxZmJSWkxEN0dpdjRJMC1MVzFZZllOMkpfaUtqTHZxVmhicXprZVNmM0VzTnNYSk44WTd4Qm1UeVNVZkhTX0twS2RnNk13?oc=5"
    }
   ]
  },
@@ -191,6 +255,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzR3dIZU5zN1ZSWUtkWWpMT3F3LU12NWNzZ0E2VlNGQjJIdkY2TGJwazVlM0d4SnowclhIRnd2LWtQRFpfWm5iX05WZ0pNNHRKalNrRnBIN1dVc0xBTnh1eE9tdWxxRnpEdmN5Z3FuN3NBb0g1U3BRVDhB?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://energy.economictimes.indiatimes.com/news/power/resonia-commissions-1000-mw-udupi-kasargod-transmission-project/136983870"
    }
   ]
  },
@@ -334,6 +402,33 @@
   ],
   "value_cr": null,
   "category": "Tender"
+ },
+ {
+  "id": "312c078230f389",
+  "title": "Dynamic compensation requirement in the Northern Region Grid - Implementation of Synchronous condensers at Ramgarh and Bhadla-III S/s (Inter-state TBCB) · Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_Ramgarh_PS_and_Bhadla-III_PS_23122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-23T06:30:00Z",
+  "first_seen": "2026-12-23T13:12:43Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "STATCOM/Condenser"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "717e20e8304085",
