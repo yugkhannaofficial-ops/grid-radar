@@ -84,6 +84,27 @@
   "category": ""
  },
  {
+  "id": "82dd876e5b8ac2",
+  "title": "Beyond 300 GW: India's renewable energy boom faces its biggest grid and storage test",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZDlSS2NtaklPV1VPVmU4cDFWMWxxNmpLTDNMX25aOFU5X0ctU1VJVWp0OFlzeks2V21pMnB3LXRGU2RPbi1MOThPcExjUC1SSnVnVnlmMXdtN3VNdzdFdTNaWFA0NkdKaTVKbFBzVW4tQk4tak05NXRDTHlTRTloVFJsVzJfUFBsM1JYemtlcXhWeWoxaFlfYlRaS0pCel9JRTNBNlZSUU16Sm9tNGRVTTBBRUk0TG9UMjREeUV3?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Business Upturn",
+  "published": "2026-12-23T15:48:12Z",
+  "first_seen": "2026-12-23T15:57:59Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "edca8b25c8de19",
   "title": "Rajasthan Auto Parts Manufacturer Goes Solar, Expects ₹4 Million Savings",
   "url": "https://www.mercomindia.com/rajasthan-auto-parts-manufacturer-goes-solar-expects-₹4-million-savings",
@@ -134,6 +155,35 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "b585f325aa132c",
+  "title": "POWERGRID tender: SynCon Package SC06T for 2 Nos. of Synchronous Condenser units at 400kV level of 765/400/220kV Ramgarh PS along with 2 nos. of 400kV Syncon bays",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=1d043ebc-bd7e-4075-bd9b-a7f93ed0112a",
+  "summary": "POWERGRID tender CC/T/W-SYNCON/DOM/A02/26/16600. Location: India. Bids due 18 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-23T15:01:00Z",
+  "first_seen": "2026-12-23T15:57:59Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "STATCOM/Condenser"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "769a347e99259c",
@@ -1839,7 +1889,7 @@
   "published": "2026-12-22T05:25:58Z",
   "first_seen": "2026-12-23T01:18:50Z",
   "dated_by": "source",
-  "tab": "news",
+  "tab": "policy",
   "companies": [
    "hitachi-energy"
   ],
