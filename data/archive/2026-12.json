@@ -1,5 +1,59 @@
 [
  {
+  "id": "b36975a4426e0f",
+  "title": "POWERGRID tender: Work of 32 nos. of additional earthing for LA and CVT of 220KV S/Y at POWERGRID Dalkhola Substation",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=969b15fe-f9b3-4df2-9c7f-fdc99f15ec5f",
+  "summary": "POWERGRID tender ER2/NT/W-MISC/DOM/E00/26/16654. Location: Dalkhola Substation. Bids due 18 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-23T06:30:00Z",
+  "first_seen": "2026-12-23T07:20:50Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "c34a6395564444",
+  "title": "L&T to acquire remaining stakes in power equipment joint ventures from MHI and MELCO",
+  "url": "https://powerline.net.in/news/lt-to-acquire-remaining-stakes-in-power-equipment-joint-ventures-from-mhi-and-melco-12938922",
+  "summary": "Larsen & Toubro Limited (L&T) has signed share purchase agreements to acquire the remaining 49 per cent equity stakes in its two power equipment joint ventures, L&T-MHI Power Boilers Private Limited (LMB) and L&T-MHI Power Turbine Generators Private Limited (LMTG). The acquisitions will make both companies wholly owned subsidiaries of L&T, which currently holds 51 per cent in each. The transaction",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-23T06:01:55Z",
+  "first_seen": "2026-12-23T07:20:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "eb53ad454d1eb3",
   "title": "Larsen & Toubro Limited – Acquisition (including agreement to acquire)",
   "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf",
@@ -298,6 +352,31 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "703bc68fd06a8d",
+  "title": "POWERGRID tender: SynCon Package SC05T for Bhadhla-III PS",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=ba177a4e-c687-4a32-a6b7-d6ea814b37ef",
+  "summary": "POWERGRID tender CC/T/W-SYNCON/DOM/A10/26/16728. Location: All over India. Bids due 17 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-22T13:30:00Z",
+  "first_seen": "2026-12-23T07:20:50Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
  },
  {
   "id": "27a8bf77fff33f",
@@ -1307,6 +1386,10 @@
    {
     "publisher": "Tube & Pipe India",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yeVFuU0JRRGRHVURyMllXa1psRVVENHQzdS11MHR5WWFNQXFsQXpiRUpWb0xYYXRiSk80V1V0SWdlNXNiaHFzV094MWRacXZRZF9hVmlPY1QwclE4VXhxVDZmR0c2ZlBKSDY4?oc=5"
+   },
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTl1cWlpOWk4SmpWa0ZDMjc1VlR4SWxWR3NXLVBWMTFNVzN3UmdqaldiZEoxVHFYbFhvaGN5QjZjcjVvQ2FpM2lwbHg4RnBfZVVlVDhFMEZzWVNESUxKVkdLS3JUSVRpZmFzRWo4VlItaVk3ZTdSNG55STZlVWhYZDYya183SnFXV1pZSXVSOW5rSllBWlpaaExhZXktd3NFZjNEaEFCajRhcjJ0ZEF5ZDViVnVpc1lJT2c0SW1Cdw?oc=5"
    }
   ]
  },
@@ -29220,7 +29303,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "4ccd48a7ea4d9a",
