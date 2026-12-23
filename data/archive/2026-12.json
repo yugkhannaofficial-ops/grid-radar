@@ -468,7 +468,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnoxRVZpSnJ6ZTFVeUVjNi1jV0FURGZxX0RvNnM3aGpkQ3pEdGwwNXZFb01aMjRMbnpqOUVHZ0swSnNzTFhhbGlFLWxHQ051RXg5SkUtdlBMVTFMNW9hR0tEZ200Z0QxLVBSeHFsWEJfOUhaY3Q0UlBZWlFyRHp3bWduczRVVVlZNGZaZGpZZGw1d1pIdkF4eQ?oc=5"
+   }
+  ]
  },
  {
   "id": "d21402d1159c52",
@@ -1121,6 +1127,31 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFNleUNGZTgzcGxPcjFHdU1kdjJudTc1dVlQSHlHWU9IUEZZeW12eUVwbElLSDhmVWtDN2RWXzNRMVItQjNRVy1UV0p5NWhWM1JIaGM1Z2ZIQ3dZTjk2VmpjU1RQa08tQkk1QThwcGFDbWQ0VHlMbnRUbnJNdHNUYlN1NXFNZnlKM1I3S1FoSW14OWtfQmRSQUpB?oc=5"
    }
   ]
+ },
+ {
+  "id": "a154f1d66e4594",
+  "title": "APAR Industries Commissions Automated Lubricants Blending Facility in Uganda",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tZk9PSTBqOTJjOTAzRHB3Qlo4bEpNUzlROXVTdGFwa3FVcW5GM0NrcURqMXdpSEVXUkdCenE2Q09BRERyQXNiZnJ2aVdWbmE2ZjJHM1RxblBYdGM1c3Zja3k3cw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-22T12:00:20Z",
+  "first_seen": "2026-12-23T17:54:39Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "1c23a879436e81",
