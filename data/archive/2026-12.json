@@ -33,6 +33,110 @@
   "category": "Tender"
  },
  {
+  "id": "edca8b25c8de19",
+  "title": "Rajasthan Auto Parts Manufacturer Goes Solar, Expects ₹4 Million Savings",
+  "url": "https://www.mercomindia.com/rajasthan-auto-parts-manufacturer-goes-solar-expects-₹4-million-savings",
+  "summary": "Rising electricity costs and the need to optimize operational expenses are driving manufacturing companies to adopt rooftop solar. For industrial consumers with substantial daytime electricity demand, rooftop solar offers an opportunity to reduce dependence on grid power and improve profitability using the available rooftop space.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-23T15:30:46Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": 0.4,
+  "category": ""
+ },
+ {
+  "id": "406fe6c190c52b",
+  "title": "Gujarat Regulator Directs GETCO to Accept Bank Guarantees for Open Access",
+  "url": "https://www.mercomindia.com/gujarat-regulator-directs-getco-to-accept-bank-guarantees-for-open-access",
+  "summary": "The Gujarat Electricity Regulatory Commission (GERC) has directed Gujarat Energy Transmission Corporation (GETCO) to accept bank guarantees as an alternative to revolving letters of credit as a payment security mechanism for green energy open access.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-23T15:20:23Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "04351eb5b2cf51",
+  "title": "Resonia Brings 1,000 MW Karnataka-Keralam Transmission Project Online",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUhHRTl1aVJMWG0zNDdHTkhCWVVtRUJnVl8yQjZOTDFWVlBfUHZTY2piN0pGZDd6UGlSekNEZTJyNUpuX0RWZ0ltMU9IRndwNTZWYndWRzJRYm1UdXpfYUNQSy1qNnpJZ0dWeThDaWpVek9OeXZ2dXVoeXlmUTYzbG1SVnItT2dJREFVM3dnUWFudUoxOGhIa3dOcWtaWHV2bnRrQko2ZHZZUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-23T10:40:29Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "156ece30c4a94b",
+  "title": "South Korea's Hyosung Heavy Industries Launches Sale of 48.2% Stake in Jinheung Enterprise, KB Securities as Lead Manager",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZazVYQTJfalRsa3F0UzhmQVoxZnRkYUNFa0dMczMtMFBGWFBpNGFiTHladW1FU0w1TEVkX3FFV2VRdU1qZWplcm1aem9yeHVfY3BJMHlOdGYxOXU4eEY4OHVTbUphMlFPZnNzY1VjWDFYeTk0Y0E?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BigGo Finance",
+  "published": "2026-12-23T09:25:00Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "e9cdc83e5b481e",
   "title": "Hyosung Unit Chinhung Jumps Over 10% After Hours on Stake Sale",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONHNlYmpTVm02c3BBVDQ2bldzc1pLVUZkd3FiWkYzMklKVHpJU05mYi1GaC14emR3VEg0X0RLQVJfa1dET1NpQ01kcjAwTGdxZUhMRWpBc2x6eU00Vm82bWxSMEx4cjZ0Yk1IcmNsZ254anU1S3RHNmVYd2lwTVFCQUpiLTdkNzE3YzlNelhxSzhUS05UYzRySElEV2piUQ?oc=5",
@@ -105,7 +209,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdnoxRVZpSnJ6ZTFVeUVjNi1jV0FURGZxX0RvNnM3aGpkQ3pEdGwwNXZFb01aMjRMbnpqOUVHZ0swSnNzTFhhbGlFLWxHQ051RXg5SkUtdlBMVTFMNW9hR0tEZ200Z0QxLVBSeHFsWEJfOUhaY3Q0UlBZWlFyRHp3bWduczRVVVlZNGZaZGpZZGw1d1pIdkF4eQ?oc=5"
+   }
+  ]
  },
  {
   "id": "b36975a4426e0f",
@@ -135,6 +245,33 @@
   ],
   "value_cr": null,
   "category": "Tender"
+ },
+ {
+  "id": "717e20e8304085",
+  "title": "JBM Auto and Indo Tech Transformers locked at upper circuits on December 23, while Ratnaveer Precision and Hubtown hit lower limits.",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOYkhWV2hieVRaTGVQSnJNWGc2anlidy1UVXMyczZwUVlBbzJSMmRPV0dVT0htVTZHeFQxWEJEYVdKNXpnV003QjZqYkRIa1kzbW5rMU5XaDE5eWRULVBJSmpNSXpsWkUyMDg1bUktb0JOME1sUWJVYVZVTllXb2xNLXB5aDJIcXVfWjR6VzF0WmpwTW9vR1BTWWtTelJtb0F3bWI2VzJIVHpqUXlrcnQzaVM2RlZpendYRllydTluY2xfblp4NE1ZbkQybmc2SmNjQmgxWkg0LUhQcWlhRnltcUVCVVJIQXViUkE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-23T06:11:40Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "c34a6395564444",
@@ -783,7 +920,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObkpOM2FZNlFmZ2J2ZlFEV1BGQ3VadXNhaV9KS3FhYkpMSmdvc0lTQTgzMEdwc0RNWmxxLTI5T1VVcVRXUUtPSExnd0h4cVc0ZHE1c1BEOXlEN0JUVW5Vdjl5V01hUndab2ozeXdCSXdYSzZHNzYzUkFlNGpOaXZZNHJOODRyYV9ZeFRhZ2hOWVFHTEV0OWp5dDRMalFLYzBkYUxMaTl2SGlyeHlUNnFkN1hWRUVDTVFuTVNyS251VTREeW9DLWlXNDRLY3VhUW5jMEo1ejYtSXZTbmN4R2JGTFdha1Z0MkNfdWhta1h3MA?oc=5"
+   }
+  ]
  },
  {
   "id": "afaaf5a148f879",
@@ -920,6 +1063,10 @@
    {
     "publisher": "Kalkine Media",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTHd5SW5ReDNZNElWNkcwVjc3RkNhM0F2ckFrSWExWFFBSmRMVUR2dWJaRkFLam9HR29xbm5IZWZ5djlDVjU0am9pc0g0Mkd1UVh3SmxyXzU1U045ZHgwSlFrWEdFS2lDM2tlaUFiUkprbkNqbzlTRlhxMXhZMEI3cU5QUkJVX2g4SWlua29pd2dHenRYdng3a2Y2N0w0UzRZeTd5V0xGMnpod1NTUXcwN1ZzOFJtLUF6WDdaR2Q5Z0pucTUtR2JrQVJNbnZaTVJ6UVFqaXdaTnJkSHVpM1c4VWtjR182MHY2?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcTN0Z3JJaUY1b0VTZW8yRnVvdnVYLVJubVp0eV9OeHhxbDktbGdQbHpWNmg1RmJJTEx6aUtlMVM0cWNoQ1lFM1NNVHdyNDQ4eV9IZjMxNVBUN0h5M2dYb1ctTEgza255c0ZZSFFKZGVIYU14bnI1SEN4d051UnROWld4V2J6VWFoNmxydEJ0NE1zcU1XWmFQZHhFeVAxUWRraEJ5NnlWRVlBZzZRNEI5UXFMeG5oYkJqdFF2ZE5QR2wybXVDQzd3VWhhRHE4NjZoYW4yTXlpSmtTdw?oc=5"
    }
   ]
  },
@@ -1123,6 +1270,33 @@
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13ZVB6azgxS2hfSTJKXzNURENsRGoxcUxIMmZuQ3RnRWY2U1RkcjN4Y0R4Z1k4R1cyZHhQR2RlWWJudHd2ckhGVTZHSzBIX0w5OXRfRkhlSzFqTVJVMzJZaDZjU1Q0d1AteERneW4wWjI?oc=5"
    }
   ]
+ },
+ {
+  "id": "3ff17ece8ca4ed",
+  "title": "Voltamp Transformers posts ₹912M profit in Q1FY27, updates capex plan",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRTM2S05qb3dYdzNOcFptM0JwTHYwY05qTXNOQndfTHIzQU9Na2ZFNTBtQlJidEJlTmZfYnhYbzRnWTIwWktQaXZlX2txanhoNG5tWGdHd21XYUh5S3l2TDhmLTVZekpfNmxvTTQwM1JPc3l2WWt5czR2TTRWeXFsdE14VmdsUGQ2MURVbTZmMFpldnVBcE84Xzc2M2E4Z3lkdGNnanRZWHpKYzJrcm1WQUd1SlJkdy1tOE1zWlBHRXZnMDh4cjN1dGEtcmhJdy1ZeHc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-22T10:10:14Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "e58b73e5466811",
@@ -3056,6 +3230,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8bc88d6441b297",
+  "title": "Resonia bets on drones, mechanisation to cut transmission project costs, targets ₹1 lakh crore AUM by FY32",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmd0b19kWDQwVU9sODFXeS1oMjRIbzlOTzFjWXFiWHAzWFNkZ3FfaEgxTVdJQUZ3VURIbjFVc0VLRi1oZUxhbE5pMVRpQ3o3QlNFQkpWelhfWkd5RFpvOW91M3ZlZzM3YzZfcVZiZUdWSUJOQWhPZHNiTk5kYnNYeWMzUXJ3MEJ3OWhzemRYdHRxUFYtVUVaal9SR2hxN29YcFFzY1VxNW1oZmhCRDdfZVktNVVIRUdDdTROd0dBNnMyZldtaUdxQ1NtR2JvRVpockdjT21zOGpBNHUzZC1IaWM5ZUNrc194NUVSM1l1V0RaSi1WcHE2UVdPQWFtYnlMaUlzSzdNOA?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "ET Manufacturing",
+  "published": "2026-12-19T11:26:15Z",
+  "first_seen": "2026-12-23T10:56:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.01,
   "category": ""
  },
  {
@@ -9108,7 +9307,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLTFFOWhmUzhDQnM3UkIzOVF1eXgtWXlVb21NejZGNXY3STBkTXh6ckplNFQ3VlZrT21YeHNFRUZZT3FLVHdacUlNd21zLUs2ekZ5cXVYVWV3Uks3YVgwS2kxRHZleXhsX1NERE1wUlgzX1ROaHNmME9KQnMzLURrR1k1N2JWYUpuS2RtYTFoVnRMUWNiallJenRXUXA1aTNGVE1XdV82ejQtTE1FUkxmXy0wUDl3WDM3d3JtcGt2V3FkQjJobUpxZGhETjB2QkJrVnRQa1FHN2ItdXhGMjU5QXBnSWs?oc=5"
+   }
+  ]
  },
  {
   "id": "bf5596638baf98",
