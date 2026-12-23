@@ -1,5 +1,127 @@
 [
  {
+  "id": "eb53ad454d1eb3",
+  "title": "Larsen & Toubro Limited – Acquisition (including agreement to acquire)",
+  "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf",
+  "summary": "Relationship of acquirer with the listed entity: Listed Entity (self); Name of the target entity: L&T-MHI Power Boilers Private Limited (\"LMB\"); Turnover of target entity: 13584000000; Profit after tax of target entity: -3381500000; Net worth of target entity: 11838000000; Nature of interest and details thereof for acquisition event: LMB is Company's Subsidiary. The transaction is being done on an",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-23T05:39:01Z",
+  "first_seen": "2026-12-23T05:57:42Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2203_WebXMLFile_20261223_110900413.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the target entity",
+    "L&T-MHI Power Boilers Private Limited (\"LMB\")"
+   ],
+   [
+    "Turnover of target entity",
+    "13584000000"
+   ],
+   [
+    "Profit after tax of target entity",
+    "-3381500000"
+   ],
+   [
+    "Net worth of target entity",
+    "11838000000"
+   ],
+   [
+    "Nature of interest and details thereof for acquisition event",
+    "LMB is Company's Subsidiary. The transaction is being done on an arm’s length basis"
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Design, Manufacturing, Erection and Commissioning of Ultra-Supercritical / Supercritical Boilers."
+   ],
+   [
+    "Nature of consideration for acquisition event",
+    "Cash"
+   ]
+  ]
+ },
+ {
+  "id": "3ad3716fc5f9bb",
+  "title": "Larsen & Toubro Limited – Acquisition (including agreement to acquire)",
+  "url": "https://nsearchives.nseindia.in/corporate/AB_22122026171520_Reg30IntimationSPA.pdf",
+  "summary": "Relationship of acquirer with the listed entity: Listed Entity (self); Name of the target entity: L&T - MHI Power Turbine Generators Private Limited (\"LMTG\"); Turnover of target entity: 6020000000; Profit after tax of target entity: -540000000; Net worth of target entity: 2590000000; Nature of interest and details thereof for acquisition event: LMTG is Company's Subsidiary. The transaction is bein",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-23T05:34:00Z",
+  "first_seen": "2026-12-23T05:57:42Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2203_WebXMLFile_20261223_110359205.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the target entity",
+    "L&T - MHI Power Turbine Generators Private Limited (\"LMTG\")"
+   ],
+   [
+    "Turnover of target entity",
+    "6020000000"
+   ],
+   [
+    "Profit after tax of target entity",
+    "-540000000"
+   ],
+   [
+    "Net worth of target entity",
+    "2590000000"
+   ],
+   [
+    "Nature of interest and details thereof for acquisition event",
+    "LMTG is Company's Subsidiary. The transaction is being done on an arm’s length basis."
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Design, manufacture, erection and commissioning of Ultra-Supercritical/ Supercritical turbines and generators."
+   ],
+   [
+    "Nature of consideration for acquisition event",
+    "Cash"
+   ]
+  ]
+ },
+ {
   "id": "537b10a5c641ae",
   "title": "POWERGRID tender: 220 kV Transformer Package TR54T",
   "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=0e7da979-f91d-45f9-98aa-54b2b71738a0",
@@ -1068,7 +1190,13 @@
   "states": [],
   "kv": [],
   "value_cr": 4000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV095QXQzbkJlc295M0s1eEdDdTdfcGpGUURRUFYza1ZYdTVQejJYbXdQaXJ0ZFdhakNiaVJMZGVoUHZwdHBpZVp2Ui1hSldiTzE3N0JkNTljYXdxR183Mm13TzFEa3R4SWhiOFRaM1hlbDFRMHZrWkd2VEtvcHlqdjBPZjd6bDNVSzJWMEtsQ0xBZXZIRDlsM3hyc245TThfZnhMLTdralhhbVl5Ym1YZy1walJzbEZMOEhuTGNpTUk1YllILXV5VHlwQWxmam16S3N4OHVEbXJjWUxwVzZfQzdLRzZGb1JLRkJ5Zmdn0gHuAUFVX3lxTE9XT3lBdDNuQmVzb3kzSzV4R0N1N19wakZRRFFQVjNrVlh1NVB6Mlhtd1BpcnRkV2FqQ2JpUkxkZWhQdnB0cGllWnZSLWFKV2JPMTc3QmQ1OWNhd3FHXzcybXdPMURrdHhJaGI4VFozWGVsMVEwdmtaR3ZUS29weWp2ME9mN3psM1VLMlYwS2xDTEFldkhEOWwzeHJzbjlNOF9meEwtN2tqWGFtWXlibVhnLXBqUnNsRkw4SG5MY2lNSTViWUgtdXlUeXBBbGZqbXpLc3g4dURtcmNZTHBXNl9DN0tHNkZvUktGQnlmZ2c?oc=5"
+   }
+  ]
  },
  {
   "id": "6d00044119adc0",
@@ -1175,6 +1303,10 @@
    {
     "publisher": "HDFC Sky",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdzc2SjFaZzFOY2J4WW9BdTMyanRGQkZrWHh4NVQ0R05zbDA2R3JtZml2eTdYb1JpcXRHb3hFcjVLQnBHUXhYNW1lalp6WFBkUFVaVGI1N0Z5RVZRTS1LOGc4aHpjWmFXeXVGRTVycThaNG5tblIydlFHb3ZqbjF6dUJPZ3pYek9JTUhqUFBwWkZ1OHc?oc=5"
+   },
+   {
+    "publisher": "Tube & Pipe India",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yeVFuU0JRRGRHVURyMllXa1psRVVENHQzdS11MHR5WWFNQXFsQXpiRUpWb0xYYXRiSk80V1V0SWdlNXNiaHFzV094MWRacXZRZF9hVmlPY1QwclE4VXhxVDZmR0c2ZlBKSDY4?oc=5"
    }
   ]
  },
@@ -4595,6 +4727,31 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVQ3SE1VNGppV1AtNjdsUTBGaXZtbTZvZnVqZEFtS0FYSDNoOTlpLXplOEdoVkRLV2FSbjRHWWFaVXVsWDBnS0h6RmZzRUt4bmlyLUppU2hpOWlhOGxQQ21UQm5oZVl5aEhGMlhIT0VCS0g2U1BwQmpNN29WbXdBTUZRSmZmSFYwbTVVZUR4dmtDY2JmOWVUZ0F0aVNabXBacG91Z3hGRU1PNTdEVjlGSHZSQjJidy1MNXpDNUdYTkp1LXFHWnZRNw?oc=5"
    }
   ]
+ },
+ {
+  "id": "18bfe7eb22d6cc",
+  "title": "Accumulate Apar Industries; target of Rs 17,818: Prabhudas Lilladher",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVQ3SE1VNGppV1AtNjdsUTBGaXZtbTZvZnVqZEFtS0FYSDNoOTlpLXplOEdoVkRLV2FSbjRHWWFaVXVsWDBnS0h6RmZzRUt4bmlyLUppU2hpOWlhOGxQQ21UQm5oZVl5aEhGMlhIT0VCS0g2U1BwQmpNN29WbXdBTUZRSmZmSFYwbTVVZUR4dmtDY2JmOWVUZ0F0aVNabXBacG91Z3hGRU1PNTdEVjlGSHZSQjJidy1MNXpDNUdYTkp1LXFHWnZRNw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-18T05:25:00Z",
+  "first_seen": "2026-12-23T05:57:42Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "8bebd977ea7b51",
@@ -14871,6 +15028,10 @@
    {
     "publisher": "PropNewsTime",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZHYteFhZSzJjbms0TVhueTdRVVM1TnNnc3JjZGhLX0psNjAtSlowZENZeENqbFB5REZ5QnFlSlVFc0t1OVEtUkZVOGF6MU5UYTk1amJrNDNjbmJxOFVMYS1jSlR4OXVQWHVsRW1oN3J6T3pfX2pTQjN5RHVYU2Q4RnRqa2RjdzhYSnp5YUpZamZlUEE5UHBYZ2tiV3FnUkJxRzJqYVNGYUMxUnRxYmxteUlwRXZQS2NSMUZ6UWxFYVRQOHRFQkNON3VnOEozZ3Q0eW1Mb1JBb3MyZmtjdnprYkFneHNuUHUybkFKT3dB?oc=5"
+   },
+   {
+    "publisher": "https://megaproject.com/",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBUOGF5emw5eG5PWW8taUJpNnhydXJvOS0zWGtSYmdkei1JcTZaUmc3cVpNaXFSTjRDUTMtc0tVYW5iNm1iekNKY1l2dloyQUNNMFdQWEhpanh6cWpCOWxDS3FxWXBXMFVYS0JGOTd4Um50ZzhNb2JoeDZhMUw1VXJScVdJXzBxU0pWTWRfZWlZeTgzUThsblFScS0wVExVZUd5UGJ4QXJ4blpCaHRNT3FzZw?oc=5"
    }
   ]
  },
@@ -29035,6 +29196,29 @@
   "kv": [
    "400 kV"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7de30c79053d7d",
+  "title": "Transmission System Strengthening at Karur PS for Integration of RE Generation Capacity",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2436",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission System Strengthening at Karur PS for Integration of RE Generation Capacity\" Qualification Status of RFP (Technical) Bids and Opening of Initial Offer; Amendment No. 3; Amendment No. 2; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Amendment No. 1; 20260922 RFP Karur; 20260922 TSA Karur; 20260922 SPA Karur; NIT English & Hindi; SLD & Layout",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": "2026-09-22T06:30:00Z",
+  "first_seen": "2026-12-23T05:57:42Z",
+  "dated_by": "notice",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
