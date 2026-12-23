@@ -6,7 +6,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 1.2
   },
@@ -16,9 +16,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 4.5,
    "last_error": "2026-12-22T15:58:00Z"
   },
   "ctuil-home": {
@@ -27,7 +27,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 2.6
   },
@@ -48,7 +48,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 0.5,
    "last_error": "2026-12-19T17:40:48Z"
@@ -57,22 +57,22 @@
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 1520,
+   "fetched": 1563,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.9,
    "last_error": "2026-12-18T22:45:24Z"
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 28,
+   "fetched": 29,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 0.3,
+   "seconds": 1.0,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-tenders": {
@@ -81,18 +81,18 @@
    "status": "ok",
    "fetched": 18,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 33.9,
+   "seconds": 2.8,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-orders": {
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 68,
+   "fetched": 67,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-19T17:40:48Z"
@@ -101,33 +101,33 @@
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
-   "fetched": 28,
+   "fetched": 29,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.3,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-policy": {
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.5,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-state": {
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 49,
+   "fetched": 47,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.7,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-trade": {
@@ -135,29 +135,29 @@
    "tab": "news",
    "status": "ok",
    "fetched": 100,
-   "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "new": 1,
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "last_error": "2026-12-19T17:40:48Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 524,
-   "new": 2,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "fetched": 516,
+   "new": 1,
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 66.0
+   "seconds": 35.5
   },
   "mercom": {
    "name": "Mercom India",
    "tab": "news",
    "status": "ok",
    "fetched": 10,
-   "new": 1,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "new": 0,
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 0.2
   },
@@ -167,9 +167,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 0.7
+   "seconds": 0.1
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
@@ -177,7 +177,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-19T17:40:48Z"
@@ -189,9 +189,9 @@
    "error": null,
    "last_error": "2026-12-19T17:40:48Z",
    "seconds": 3.3,
-   "fetched": 41,
+   "fetched": 40,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z"
+   "last_ok": "2026-12-23T15:03:18Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -199,7 +199,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-19T17:40:48Z"
@@ -210,9 +210,9 @@
    "status": "ok",
    "fetched": 33,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 47.4,
+   "seconds": 43.5,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -221,7 +221,7 @@
    "status": "ok",
    "fetched": 6,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 4.0
   },
@@ -231,9 +231,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 6.0
+   "seconds": 6.2
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -241,9 +241,9 @@
    "status": "ok",
    "fetched": 78,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 2.3
+   "seconds": 2.4
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -251,7 +251,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
    "seconds": 2.0
   },
@@ -261,9 +261,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-23T14:11:38Z",
+   "last_ok": "2026-12-23T15:03:18Z",
    "error": null,
-   "seconds": 0.4
+   "seconds": 0.1
   }
  },
  "page_links": {
@@ -1872,7 +1872,7 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=2437": "2026-12-23T08:59:39Z"
   }
  },
- "last_run": "2026-12-23T14:11:38Z",
+ "last_run": "2026-12-23T15:03:18Z",
  "rules_version": 3,
  "pg_aoc_seen": [
   "22301",

@@ -290,6 +290,27 @@
   ]
  },
  {
+  "id": "f32b094e8f77ab",
+  "title": "India+power+sector+transmission+investment | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkw1am9FNXdMdF9QVzZJSG9VY1lGNHpoaTAta2lud1l6cGFXa25fU2ZMU0dmYW5JOE9xbU45dzNjSk40SUtFQ0tUOUplRUxGWk1FN05FZ0k0eUtQb0dfS1o2aTI3OFVSQkNwX2VYblJSeVJGaDZ4WHdXekpZZG5mTmZ3S1FzR0NCekdpWVktZi16Q2Ix?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-23T09:52:48Z",
+  "first_seen": "2026-12-23T15:03:18Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "156ece30c4a94b",
   "title": "South Korea's Hyosung Heavy Industries Launches Sale of 48.2% Stake in Jinheung Enterprise, KB Securities as Lead Manager",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZazVYQTJfalRsa3F0UzhmQVoxZnRkYUNFa0dMczMtMFBGWFBpNGFiTHladW1FU0w1TEVkX3FFV2VRdU1qZWplcm1aem9yeHVfY3BJMHlOdGYxOXU4eEY4OHVTbUphMlFPZnNzY1VjWDFYeTk0Y0E?oc=5",
@@ -3990,6 +4011,33 @@
   "segments": [],
   "topics": [
    "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7bdc288b726cbb",
+  "title": "Siemens Energy India's Transformer Expansion Aims to Lift Revenue by 86%",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXJwSUgyLXNLN3c2U1g2Vzk0dXIwc0ZwaVlsUmZsdktldjYzVmgzWXZOX05IZG1jaW82WVktcHg0WDdzN2k1YnFDYVVtYm0wd2Y3c2x2VWxCZzZOTGlCVkNqczFJdkdySU5DcVVzQWthMlVRTzd0T2ozUjJVMUNXNDZ3dVN3dTNTQjNMbEJ4MmFqZUJfMXlxaHNXQTA5Zw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "FlipItMoney",
+  "published": "2026-12-18T16:11:32Z",
+  "first_seen": "2026-12-23T15:03:18Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
   ],
   "route": [],
   "scope": [],
