@@ -33,6 +33,34 @@
   "category": "Tender"
  },
  {
+  "id": "0cfe2742ffb246",
+  "title": "Gujarat Grants 122-Day Extension for Solar-Wind Project’s Evacuation System",
+  "url": "https://www.mercomindia.com/gujarat-grants-122-day-extension-for-solar-wind-projects-evacuation-system",
+  "summary": "The Gujarat Electricity Regulatory Commission (GERC) has granted a developer a 122-day extension to complete the 66 kV power evacuation infrastructure for its 20 MW wind-solar hybrid power project connected to the Kharakdi substation in Bhavnagar district.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-23T16:06:17Z",
+  "first_seen": "2026-12-23T11:53:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation",
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [
+   "≤132 kV"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "edca8b25c8de19",
   "title": "Rajasthan Auto Parts Manufacturer Goes Solar, Expects ₹4 Million Savings",
   "url": "https://www.mercomindia.com/rajasthan-auto-parts-manufacturer-goes-solar-expects-₹4-million-savings",
@@ -85,6 +113,51 @@
   "category": ""
  },
  {
+  "id": "cec7209cf771da",
+  "title": "Indo-Tech, Atlanta Electricals Secure Transformers Orders from APTRANSCO",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTJvU096ZXhoMHVRcExHR1JGbVBvekRmR2tZVC1YWXVPRFg2cmNYUkdueHpuSUlTX3g2a2M3MmMxdHJ0azR6MVJkYTVucHNvam10SkJkZGtaU2NUZHNScmcwYnkwOElaX1NkcU93aDdXS0wyUDB0WURwd2I4aUEwOU0yM2pwQ2prb0R6cE9IbllKV1dEVGh6aWNPUU1IQnlX?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-23T10:53:39Z",
+  "first_seen": "2026-12-23T11:53:08Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "aptransco",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGdKbmJ3MV9pZHhsR1RIT2hSbEs2a3Uwa3BFdk1udFQ1ZTJ5T3J6YlJxQXR4d25HVjVVX2RRRkhyVTZmTWZONjV3NVZ6VmRCZmxud2RubFFFQTVVbF9WV0pEbGhHNGN1NGU0TFpTNVpSX2paV3FEQ2lyWDRFWXVQamxab3ZGOFZldGM5Z1NFX015bElwc1oyZ242TWNMZ05jYXJRXzN2Mjgta0w3dVI3UElxUWF5WFBsUGJ2bkFWYzFOakJLTmpMT253aS1QbEJScm1QNE1RaklVcGtzZ3VRLXpRSQ?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTlVqZ3JxYzB5eEwwNFRHOE9reFFudkxnWFJud2FjX3lqY1lHUml3d1kxYzRqR0JwMzBfeU44a0V2b1hsQ2JTcTBiTTFSYlJiZzl1TTVoaVFOZnJjbWJJc2J2anAxZEJ5RHhVQ3FOeWUxQThVYjJ5N3ZTM1BpY2RIYlJKSUlvaFphemdYMWpsVVZxU21kT1pUcFNYUno1UFBtRUNyZEdCVHRBRHhMZDdaRmNKWGpPNWg4X05UWW5YRDV3SFlhckxiUkNaejk?oc=5"
+   },
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/indo-tech-atlanta-electricals-secure-transformers-orders-from-aptransco"
+   }
+  ]
+ },
+ {
   "id": "04351eb5b2cf51",
   "title": "Resonia Brings 1,000 MW Karnataka-Keralam Transmission Project Online",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUhHRTl1aVJMWG0zNDdHTkhCWVVtRUJnVl8yQjZOTDFWVlBfUHZTY2piN0pGZDd6UGlSekNEZTJyNUpuX0RWZ0ltMU9IRndwNTZWYndWRzJRYm1UdXpfYUNQSy1qNnpJZ0dWeThDaWpVek9OeXZ2dXVoeXlmUTYzbG1SVnItT2dJREFVM3dnUWFudUoxOGhIa3dOcWtaWHV2bnRrQko2ZHZZUQ?oc=5",
@@ -109,7 +182,17 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPanRQR3VRWW1XTlZILVJGdDNTajNMcjM1VjFTa1NGNXZfS3c1eTNETmZOdEFPSFF3clVQdUtJUnZyc1BWUmdGLXRmZGQxQzhCaHFJQVEybkNxN3VSQWxMaEt2eDJsTG9haUdiS1ZpQjZudUhhRldkNEVXQ0lfYjRsY2o0aC1ibGFuUk43dkdERk9sVnlOanlpSGN1Nk94dzd3MnRaNg?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzR3dIZU5zN1ZSWUtkWWpMT3F3LU12NWNzZ0E2VlNGQjJIdkY2TGJwazVlM0d4SnowclhIRnd2LWtQRFpfWm5iX05WZ0pNNHRKalNrRnBIN1dVc0xBTnh1eE9tdWxxRnpEdmN5Z3FuN3NBb0g1U3BRVDhB?oc=5"
+   }
+  ]
  },
  {
   "id": "156ece30c4a94b",
@@ -159,7 +242,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX21FeDI0UDFFQUp6czlPYTRFOVRSejFITTd2bXJaZjZMbHdYR0RxVmRycExJSlRJaTh0b3FEeWRabE1ONkc3ckFvTW1heVJBWEhWMHFncmZ5amxJbjdETHlZOHFJSGdrSlktVUhwYkNpTUZicmdVWUFzM3dQNFVyejR4ZTNwZS16S1lPR3hfaXlQcG45MTY4bHFKSF8?oc=5"
+   }
+  ]
  },
  {
   "id": "b39f5144fea5ae",
@@ -2791,6 +2880,55 @@
   ]
  },
  {
+  "id": "26fb6cc38b1312",
+  "title": "Diamond Power Secures INR 570.55 Crore Cable Order for Navi Mumbai Data Centre Projects",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZmJ2eW1FLVBlU2l1aHNVTUozaVU2Z0wxTnNDRXBGZFQzeFZWcFktVE1VWDBMZDZSTWxLWXloM2xmZnJST2wtS19Bbk9WdXIzQW11aWxvSUhiNXE0Znc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-21T05:15:52Z",
+  "first_seen": "2026-12-23T11:53:08Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 570.55,
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUjhaeW1PQm1sTFMyLUVLUDBxN3Rkei1xZ3FmbTFyNHZXQXVXOTJkVUQ3QTdBb0M2SlF0VE5tdEVBVzg1MTlvNU12NGdfZmNtdy1ZbFpzVUQwZ2VXa2pfRjZKTE9Nb3NVaENxRUZVbWhNemVQSEVTZU9vNVlHWlpramhoZ1lRbGlLa01PdU84NEItNDkzcjM3TmloSzRvZ0ZTbWJraWRpOTN5SFlyZXhwWWp5SWQ5UjM1eUsteXhpVTVYOXA5SmtCYnZHWlNVNUxpNk9DeXE0V3F4V3ZxNzJwWWxrRXI3YnFFczFSaTFtZ9IB9AFBVV95cUxQTjVPVEtRYjc2dFBjanJNQXladGJXdzRhUXFSR0JSeXRKZ3dOY2hBZzg4ZXkteTFTUXFSbVM0VmYwZ2lWam1WQ2FRTEo4dzM2TFlWdGVYYk5yQWduTEFycEVwN2RNMTBJbG9ZT1V1VWwwREZUZWdrX2xfdFF2X09tUEJZOEVscjZWWE9Wdkpud1N4UGVwM2RBdGZTeWszV1NpNEIzei01cWlIZWUxYjdSN243eVEzaHNHcTItOF8yWHQ4UG5WMWN6R3NSR1Q4UllvSFlPdkhIRGttanlmdG9KWXRLa0l4ZVJROERzVUFEQ0JwV29r?oc=5"
+   },
+   {
+    "publisher": "EquityBulls",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlFvSmdBaUhCNi1zZ01GcVpaX2Y0dmsxMVZZMU5DdUd3M3ZaNzdhSklDWER3V1g2V2YtWWxaYjVoYVV3bnZ1Sm5Nbl85ZTlMVUxBSndGRFhEc1Q5RUtFcUVPcHFNUWp6bTNsSnJBSDVSSzgyYjIyd3lnemRwZ1RETW9ENGU3YUdaYXRFYkh4Z3JrMlRfdy1RRVdaMA?oc=5"
+   },
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlExRDh4WVh5TWlweVFhOXVOTEgtb3NvbmdJWmdFMUpLSDhMWmlkbWxjY3FZR0ZONmNhUmhuWWZCRnI3ZWV4M2ZJaGVMTmpRRE1HWjlhdWpFUzVVdWRlMV9BdFRxckFmX2swZXJRMkFMd0Zub0NjLVdXeU04c3ZRdjJNYVFYRU52NWFPYkEya25FT1dSM0ZLdHJYRlpidFlaR3dhTkFzSWNiRzJQc0ZXNzY3WEpSWjVG?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGo4SGJCNmJyOENYRmc1aVJ5dUtsVGtRU0xDMXZKRW5CeUxoWDNKRHpwUWNQOFkyVWdCRE1BejdCd2NSeTlRa1VGX3RwblBSSTVpN3hnNXJVWmhqOHM1SFkzU3Bsbjc1ZHBmR2NrUEdZS3NJNVV4RlRkcGlaQU1iMXBsa3NxY1B0MS1PbHduN3JaQV9EMVdMNVJJZFZYNDlvXzdxa1VaOGFMY0VjMWJ5cDYwSk5jd0dvN2tSVFktSzFERkFM?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX0hsVWZuOTB5N1dlUHV0M3R6NHhCVzU3YWNmckE2ODFWcFR2WmZtZFlucWZpenhxTUZNaWNQUmNKam9XUm43em52bkxHOXZZZkhoNzJzbF9hRFFibEFUcFFiUGwyZjRkWk9yUGFSb0I4NjQtLTdud2I4SEp5aElNR0ExSEpHSG5OTVdrdFJ6MTdyaW9ZTmRqY2w5VlVjTzlfeXNMdUxycy1qQ1FMTF9HeEFwdi1jQ3BsQ09FMkV0Q2FmZzNERzk4c2JhdDR5Vzl2cGdhN3BfTWhROGRWSW53aVEybExtVlZBRHhaSNIB8gFBVV95cUxOQkJqWDFaRGhBMW16S1kxREdpdXRYRllURUFseGJndDZhcUtGSGk3UUxhUnlHc2h1UmgzeTJuaTdFcXFzMnMzWE5RZDRQM0RpZ0dKSlNaN0J0OE5WNHM5a0xmNnlJSlVaNmQ0cXl6YmVxTjNfUGtETlZURjRDdDFPdXBwZkNnWWh3TFBjd2pIODRoazFPTS1YSEo3Ty0zUVVBdDR0V3g1d3ZYMGJKcU9tTFJMQ1hqZE5PTXk5eGFMR1MxWWtlMnhwTk13a2lQLWt1TjY4YmZyQXlfYVk2N0VnN0NPQl9PSGg3YWpmTExzOVc0Zw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "7667948b3b2c0d",
   "title": "Skipper Limited – a press release dated December 21, 2026, titled \"Press Release on Announcement of a Framework Agreement between Skipper Limited and HAD-FAB Limited.\".",
   "url": "https://nsearchives.nseindia.in/corporate/skipper_21122026093926_PressReleaseFrameworkAgreement.pdf",
@@ -4189,6 +4327,29 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "2d123f26b3e4ba",
+  "title": "Power Grid inaugurates ₹440 crore data centre in Haryana, starts with 250 racks",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUVGODhDenV3Sy03TzRlQUJUWmtVaWszZFBBME9TRjdFdlEzTEFVWk15S1l0S0twcFNxaVN0RG5teDY5Zk1LdjR4QnA0cWZmVjBSVmthYVoxUTBLV0xSaWROREVoS3dTOUctS0lwQUNlZXg4ZmxIV2lHejRuZTk1ZXlhN25qU28yV1BlaE5PV01Mc3FLMlVYSFI1Tmw4RzlMVXNETVBZcEVRbUFiLVVaSzlmZUY1QUxNMEhPanBZZ1pTVURLcW53WGk0SF8wZFBMY3FvRjdZN201Z9IB3wFBVV95cUxQQVpPd2owaVRKS3NCX0xpR1NjYWE5VHpMX0ZfSTl3R1JZMk93eEhteC1xcUhzdlR3djNwQjN3QmZPekswSE9rcFRTNXRjUnBhOVRXcm1DSTI5dVFMaEpINVJSRlJ4Rkh3cmo4Mmd2MHI0UTc2SjFBamJjVXljMUEtM2QwSTVkWE1GaW0wcmlBNmw2OFFRM3N6RHc2ZDBUNjV1aTFlRUVxVHNrTDRPZjNqZTMxV3ZIRTR3M3BMVnZEV1RkNmpDSkJaX2JMMEoweFRzSnQ0eGF6TndtWFNWZGZB?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-18T11:25:00Z",
+  "first_seen": "2026-12-23T11:53:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Haryana"
+  ],
+  "kv": [],
+  "value_cr": 440.0,
   "category": ""
  },
  {
