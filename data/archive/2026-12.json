@@ -106,6 +106,27 @@
   "category": "Tender"
  },
  {
+  "id": "e63e189f6313e0",
+  "title": "Banda–chitrakoot+transmission+line | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLWpuWHk2NWdUR3czSWVueTBUbjJEVDEyaFo3di1OS0YzZW91ZFU0bmZTQXV3WG9IcEpJdERIZ0xZUHBtWmFWSW12T1FLaUxPRllMVW82UjJidzVDTU1Obl9mNXk5TWJLbUg1OXhzQzdwYjNnbmoyZmdPY2JMYXQ2WXc0MVh4emN5aFRMRTFrQ1cySUVk?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-24T16:05:22Z",
+  "first_seen": "2026-12-24T21:49:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "97649a2d57a02a",
   "title": "Common Transmission System Augmentation for Evacuation of Power from 2x800 MW Gadarwara TPS-II (NTPC) and an Additional 1500 MW RE power at Mandsaur PS - Part A",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2439",
@@ -5191,6 +5212,31 @@
   "states": [],
   "kv": [],
   "value_cr": 0.09,
+  "category": ""
+ },
+ {
+  "id": "0fcd442dc69beb",
+  "title": "Notemachine, operator of 20% of UK ATMs, acquired by Hyosung",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjLUUwM3JfRFFkU0ZnYlVCaG9COEJxcVVDVzZfb09fem5walB1YVhlbjJYelI1LVBGMWd3OHRINWRnZm5adHNoajFWTTJiYWFneG4yOXg4dGFxSzNNLUs0X2xn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "재경일보",
+  "published": "2026-12-19T01:50:06Z",
+  "first_seen": "2026-12-24T21:49:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
