@@ -6043,6 +6043,10 @@
    {
     "publisher": "Machine Maker",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMzdYNU5uTTE4eUlfaXhyZkEyTWRHUW4wd2VIS3FuZG9VNVBhMnV5b1V4T3hvNEE4a1JOaDZuSS14QktIajhwaFlJSW9YdWN0bG1zNko2U2luMTVncmZUVFg4OXV2Wkc4WU9Kcy1adnlvNnc0ZmlFVG5sZUZqYzZlUFBPS1lTZTNrN29iMmJIQVUwaE1rY3JzSTBIa3o1bjlNRXF3dVA5dHhvQlNOUEFLaFhHOE0?oc=5"
+   },
+   {
+    "publisher": "The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSzdidzdUdnBYYUcxMWR2TG5FOXR4MUFPRzFCSlBpUHRRXzRqQ0NoYzF5QnJhS3owcTdwb2M2bGZwSUNJTnRIb200Y29yS3BMU1lKR2x1TEN1a0IwNU4zcUQ4SmhNdHQwbXpLc0tfdjNKTUxxeWNhUmZyZWJyUTlYX3ZGVWFoNy1LQUt3dTgzeWh6WlBOWHBCa2tpeXNYdDJ2WmVFNWFYSXJKdC1fdk83LUlLa28tRkZEdWxNUTIxZTl2eHNoNkhwcmhPN2oxa0dUQlV1Z1ZPeGZJcE81TldlZjZmdVNmVXloYWdJUUlvbVowYzNER2FCZ0VPTWp2WDl0dHVV?oc=5"
    }
   ]
  },
@@ -16918,6 +16922,31 @@
   "states": [],
   "kv": [],
   "value_cr": 0.15,
+  "category": ""
+ },
+ {
+  "id": "2fef0cfc8170ed",
+  "title": "3,814 Call Contracts at Rs 32,000 Strike on Hitachi Energy India Ltd Signal Near-Term Directional Interest",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbVdfNU0tV3Roa3gxYnV0MFBCS3RjdzV3VXBoTEVTUmpLSG9Pc0VVaHpCNlFRN3hGaHJia2EwOUI1UVR6TzJuLVNkLXFZejRsTzRIUm1tLS1UU2NjbWowNE1NN2ZUbXZJMFE4R1VwU0o0SDFnZUM1WWpfSy00V25DNUJfbTFXYTA0ZHZLSXZrdU9vWnZ0NmpteEZhZGFEd21VMXB0ZWExZGV0OExXYTQ5MXJtSnJlaC1URHI3YUdtZ045TDZQY3BKajU4V3NTaW9udWdMWXg0TVhMSW8?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-10T08:00:00Z",
+  "first_seen": "2026-12-24T03:06:58Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
