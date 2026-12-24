@@ -1,5 +1,149 @@
 [
  {
+  "id": "8bf0fb014cc9cc",
+  "title": "Maharashtra’s Renewable Energy Goals Get Regulatory Push from MERC",
+  "url": "https://www.mercomindia.com/maharashtras-renewable-energy-goals-get-regulatory-push-from-merc",
+  "summary": "The Maharashtra Electricity Regulatory Commission (MERC) has notified seven renewable energy-related regulations covering open access, grid connectivity, rooftop solar, battery energy storage systems, grid operations, renewable purchase obligations, and forecasting and scheduling.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-24T17:46:48Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f1a5bb373ae6fe",
+  "title": "POWERGRID tender: Transmission Line Package TL08",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=f2dc5451-796a-49ff-ba9d-1a4722eb5848",
+  "summary": "POWERGRID tender CC/T/W-TW/DOM/A04/26/17060. Location: INDIA. Bids due 02 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T12:30:00Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "7e284813ea7266",
+  "title": "POWERGRID tender: Transmission Line Tower Package TW13",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=1f10bc56-a0b0-44a6-93c1-7ec2f091ec13",
+  "summary": "POWERGRID tender CC/NT/W-TW/DOM/A06/26/17048. Location: India. Bids due 08 Feb 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T12:15:00Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Tower"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "2b8cdd5727e9d7",
+  "title": "POWERGRID tender: Transmission Line Tower Package TW15 for 220 kV S/C (on D/C Tower) Pang-Leh (Phyang) (PG) line (Part-3) associated with Transmission system for evacuation of 3.75 GW RE power from Renewable Energy Parks in Leh",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=ca755fc5-b555-4920-8fee-49db9e30d5bf",
+  "summary": "POWERGRID tender CC/NT/W-TW/DOM/A06/26/17052. Location: Ladakh. Bids due 08 Feb 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T12:10:00Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Tower",
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Ladakh"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "37159dbe370dbc",
+  "title": "POWERGRID tender: Transmission Line Tower Package TW14 for 220 kV S/C (on D/C Tower) Pang- Leh (Phyang) (PG) line (Part-2) associated with Transmission system for evacuation of 3.75 GW RE power from Renewable Energy Parks in Leh",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=ee3563d1-6dca-40da-ba48-8d4c5c01750a",
+  "summary": "POWERGRID tender CC/NT/W-TW/DOM/A06/26/17050. Location: Ladakh. Bids due 08 Feb 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T12:00:00Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Tower",
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Ladakh"
+  ],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "0d5e0e430ebc25",
   "title": "US-India Trade Deal Offers Clean Energy Export Hopes Beyond Solar Modules",
   "url": "https://www.mercomindia.com/us-india-trade-deal-offers-clean-energy-export-hopes-beyond-solar-modules",
@@ -44,6 +188,27 @@
   "category": ""
  },
  {
+  "id": "21f8d6581b38b0",
+  "title": "Cabinet approves ₹1.86 lakh crore PM-DHARA scheme for green energy transmission",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVFVWV96d29MZ09FX1pXN1dsQ1QyYjZnMDgwQ0JiNHU1Rl9PWnBWNnJjd1BtZGlCbzZvLVFWdVQ5amJfRlJROHhwNGt2MTUwbmFtamJHU3o3aFJoTzBaVFN0ZTZjY0VxM1lhNTYtSDZVTlVFMmFqTHFVMktRSUkzcGU0dnhsMmNmWE1hSFFTRUVLZi1UQ2RkT0lPcXUwTVhia0lLN29hUV9QQ0E1R1B4alBBTQ?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "DD News",
+  "published": "2026-12-24T10:49:31Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.02,
+  "category": ""
+ },
+ {
   "id": "646d01dbf0b947",
   "title": "GE Vernova to Supply Over 200 SF6-Free Breakers to Poland",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDk3NjJNX0E0SUJsTm55aC1vZFkwWWxVUTRwemc0M3V5Q3pjU3NwQ3N5eDRfUnN1RWpPakZ2eXFJemhscC03UHZ2X1pqcFIxMENRUTR5VUUtamhfdG5QdFF4ZWRoalhrV1NmUFotWGlQN05Kc0R1akJ2MEc4MUpGRU1KRXlWOHluV3ZF?oc=5",
@@ -64,6 +229,33 @@
    "Switchgear"
   ],
   "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0a6f5678e573df",
+  "title": "RECPDCL, PTC India sign MoU to explore power sector business",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5sYXh0VDFMX2RkbXZTLWtVRGcwS2hhaENxeDA5WEdtbm5Eai1haHhpNFlTN3ZLc2JlM1JISzV6REc5SWNzLW56MXdpRXNxMUxkY2twNDNZVVNkZjl0dmRnUEVqdm4zRGdFS0s1ZUI0MVFSVWhqRW9vRGdXbVhWWWJDckxkbUxtcUNySFhYa1NNYlFocFVraTJ4TGhMb1hJWWx1enNJbHdjd0Y3bXVnRzg2YUlDTHczRFVxV1BxdzFXZ9IBxwFBVV95cUxOemxIZTh2R1lNemlqQXNjUGlnNXBuU0lpTkV0d2RkQk14VnNkZk5GNWk2dXE0a2k2RlVzT01HSThaLXpxSDBRMlFnN09aVmM3MGlvN29JdVpkUWwwMW1RZnZXbW5Ia0xWR0swYmdKVHpEMkkyaDBQYm51WjRwTFBtMXRYY3VyblBVeUpxRW1rZXg2SXN4OWhlTWlPVHgtZjM4MWk0VGRkRzhLbFhiQXZUMEU4R1c0eGFyczZ2b1FmeHI2MU5tdEQw?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-24T10:31:08Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "recpdcl"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
   "scope": [],
   "states": [],
   "kv": [],
@@ -1088,6 +1280,27 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakxKRktCYVZTZnhuWUR5c2dKVzNuT3kzUHFtMzZLWTIwejNHZ1QwZDVZcUpZbi1fUE53bHV0Sk1ta2ZqTEZrbEtGWUR6VDU1Wl95Vk0xWXlGaTFsTmlNS2diY1k2Ym9YMmo4dW5Sd3BiRm5HQTJOMDFremxWU0lVdlA4ZEtyMWxMUUZBWjg5b0p6bjJxRFZRTEJBenI?oc=5"
    }
   ]
+ },
+ {
+  "id": "8cf4135baf7fa6",
+  "title": "India Solar Curtailment Jumps to 463 MU Amid Grid Delays",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS08ycGRKMHhEcnEtLVpOM05EY2E1SW40N1RDS3BhTU5UbXdmZGF3SlFLeWttZ3F2ZngxNjRVMlppeDF3bWxRR3BNWFFhQ0ZjRTlERy1uUHNwNGhFSEhOU0k0YUxFZzZaMElwWWdVTTNmWU9yT25QRUVpVFF0dW45Nmg5SkNlTlVHQkE?oc=5",
+  "summary": "",
+  "source": "gn-policy",
+  "publisher": "https://www.mvapulse.com/",
+  "published": "2026-12-23T07:34:32Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "b36975a4426e0f",
@@ -15512,6 +15725,31 @@
   "category": ""
  },
  {
+  "id": "9601cfe7840554",
+  "title": "Leh renewable transmission project awarded to POWERGRID",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zRTlWT3hjRFVBRXhFcGVjaHYwLS0tMmdrd0VYenhFRWYwWXBaYUUzd2F2SS1SSkJyQWFiQ0RBZEhCbFNDMEgyWmdmalE1V3ppZW5PV1Nka0ZDelJFNVp2VHVlUFdEMXFEOHZhTDVHd3laN2pkVnpTQ013?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Urban Acres",
+  "published": "2026-12-11T08:40:18Z",
+  "first_seen": "2026-12-24T13:11:23Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "79b5a4e197bbaf",
   "title": "POLYCAB INDIA LIMITED Option Chain - Live POLYCAB INDIA LIMITED Option Chain Data, OI & Price",
   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fVzY1V2Z3SzduYU9XS0dLSWt4UjlxRWdwNWcwal9wbW5LQm5KTTdRaDZpZG5lNjk5dklXYzhIa0hSLV9nOWZPXzdTS0NLUWhXUHY2Wmpxb3lhdmFLQ2tzeHRGM2I?oc=5",
@@ -29323,6 +29561,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYllWNVFMNm5uYzNfa04yMXhSWEVUcVF2U056RVREc0NCc3AzVzBURGZ5ck1sNTc0NmF0VkgzbjhIam1KbG1YbkI1T1I5RlFnSTZJNVRfQzFlUXVCQk9xQlBsRDFkYnRaVW1BUmlDaDhudlplSXZLdVhEQndVU0JYbQ?oc=5"
+   },
+   {
+    "publisher": "Manufacturing Today India",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KZWZvY29uY1NFcFFOLVU5SEpjYTRrVWFkalNDbHI0aU1yMzFUR3NnZkQxM0NBcHBpRUlkZXFwZ2xmOUNWemdBcmZfU1M5bmFKNEhGUEhRR1FEOFZ3Y2Y4Y2Q4VnBja2k3NENha05TVlBSM0ZLNnFrTnJnV1ItZw?oc=5"
    }
   ]
  },
@@ -29599,7 +29841,13 @@
    "400 kV"
   ],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTlwXzZQTjlBcEd0bEJVenh1bzhtMkI0aVNudjhfaE43SWdNLWx4elJEUVlFdkplTHdPLUlhMlRwSTVRdW5IZDFEV25qN1F6UDVYSGItbzlIWFphVUdxM002SmgtLTYwcWgyc1EzQ2JfeHRUQmhRYjZKUTZjT05uS0gta2tGYUNPclFHWFhoZjJCeHJRLTkwanBDNjdsSGs4VDdmMEtkc01PUUdMMWQwZ1I0cXFtUGp0dnVpRkhJTkhreVBwMjIw0gHMAUFVX3lxTE1pekVXVHluWDdyZi1LYWJHRnZVSmpuZHRlamFmZjZEempmNW96RER2X2lQZVV5V0otdndEeGhqSWFtRFNTQkdSQzRZSDRlcTU2SDMyZGNvYXFqY3JsQ0N5Y2tDbkFkbi1YVWotZXp0UGxRM1ExbURldTVlbDBVVnUwYVp6Qy16eENPbncxX29UZDFhSG9fbjhiQTRCSzhBX01SdjF5czdFUnhxQUItNVVzMmNJZXpDQ2ZEMTlDenBaZVpBRkJjaU42X2NTag?oc=5"
+   }
+  ]
  },
  {
   "id": "4cbbbc4ce587f0",
