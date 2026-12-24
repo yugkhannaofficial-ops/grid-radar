@@ -45,7 +45,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "f1a5bb373ae6fe",
@@ -617,6 +618,10 @@
    {
     "publisher": "Chosunbiz",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZU9wSWQtd3NNb1VNeU1kNHp1bDJzRm0wV0JlRjJfMW5DTmdYVjRWMmJHOEdYYVlIWEIwaS1uaHhzTXBCN3l4WlhialpCZU5XYW9WelVmMVdjNTRDMl9ySTYwWW1DNXhXWFFmWTQtM2lxVGwzckJIMVJlZDdLeUk4dm1B0gGWAUFVX3lxTE9GcWE0OENSdXp1ekhqTmVrZ1dNRzVPNERWdkgwU1dUTDE0UWhpSWFlZ0o0Rjd4T0lnOHlJa1ZMNWNlNTE2NkJjZVVSeFphQ2dCSDE1cHpyUFdxQS1YdTdkV19jRGg1TGRrX3B0djhxcDY0MndIYWRuY3ZRS2hJVG0zbVhmdFdXVFhYdFM1Ri1CY2pja2NJQQ?oc=5"
+   },
+   {
+    "publisher": "국민일보",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5Y0gwVERaNUlUdG8tWjREaXV5Q2lZOXN1LWFkY0QxeW5qQ0NDb21KRXF1VzBrRi1VOTlMQnZCU1dPbTY4RGFvWnRqNWc5b0RLR05CeTZmQ2ZrMDFv?oc=5"
    }
   ]
  },
@@ -1936,6 +1941,31 @@
   "tab": "policy",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "3a87f0c1e49935",
+  "title": "One-Day Regional Conference on CEA Regulations Held in Gangtok",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92SUl1bkFzcF91MzNkZDRnd0tiejFWb2c2Q1NoRzlSZGIxWEpjVlUxeWdDWEdkTE5nV2NBaHpqRk82bmxOblNERjlOa043MHYxY0d4ZktwR3NKNmpWNTk0QzdJRXlQS0k2?oc=5",
+  "summary": "",
+  "source": "pib-power",
+  "publisher": "Press Information Bureau",
+  "published": "2026-12-22T12:17:00Z",
+  "first_seen": "2026-12-24T14:59:34Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cea"
+  ],
+  "segments": [
+   "agency"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
