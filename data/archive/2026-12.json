@@ -44,6 +44,60 @@
   "category": ""
  },
  {
+  "id": "646d01dbf0b947",
+  "title": "GE Vernova to Supply Over 200 SF6-Free Breakers to Poland",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObDk3NjJNX0E0SUJsTm55aC1vZFkwWWxVUTRwemc0M3V5Q3pjU3NwQ3N5eDRfUnN1RWpPakZ2eXFJemhscC03UHZ2X1pqcFIxMENRUTR5VUUtamhfdG5QdFF4ZWRoalhrV1NmUFotWGlQN05Kc0R1akJ2MEc4MUpGRU1KRXlWOHluV3ZF?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "JournalArta",
+  "published": "2026-12-24T10:45:00Z",
+  "first_seen": "2026-12-24T11:00:17Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Switchgear"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d6c49dc8b9be63",
+  "title": "Polycab Sees India-US Trade Deal Opening New Export Opportunities for Indian Cable Manufacturers",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJR19oWEp2eHRZYjJ5NTluOG1jelJRV24yZ3pkaGhDR1ZfWW42Nzd6dlRNTGM4b2VLcVEwYURWUXdienBHX0VvNTNxZEhEWEthWVA4eHVlWDFPdGRvTEpSZ1ktUE1HRThYUmc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-24T10:13:39Z",
+  "first_seen": "2026-12-24T11:00:17Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "4cdb72aa8a6606",
   "title": "GERC Denies Time Extension for 25 MW Wind-Solar Hybrid Project",
   "url": "https://www.mercomindia.com/gerc-denies-time-extension-for-25-mw-wind-solar-hybrid-project",
@@ -102,8 +156,37 @@
    {
     "publisher": "뉴스웍스",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UXAyTUczdG0tLUpjb0FMRWUtM0xGV0NUbHc4Ym56OXN4NHhBUGc2Q3k4b3Ftc2syeThIWnRqYlk1SVhGTXZKdG9xUU90SDFvYjB6N3BScWRoTTluaUl3MEkwanhjUDZCbHpvTA?oc=5"
+   },
+   {
+    "publisher": "국민일보",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2M1J5aGl1dkN3aFRnWnBYTWgtZ21YODV1LTJFaUhqVVNEZndhWThTckg0TUQzbTgzUkVOLThKU3ZvLXJVeDd3bm1tNHlpQWNWX3E3dWx0a1pTZV9F?oc=5"
    }
   ]
+ },
+ {
+  "id": "fb00e4d861e520",
+  "title": "Schneider Electric Infrastructure Trading Window Closure Q3 FY27",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVXZsMFJ3akVpYklmaEFzNHRBYVI5Mm1ObFJsV3d2cFBlT0ZyZDJzSVgxU3lFZUh4VjdLTVlYT2Qzd3BsRlJFSkU5aFA3OEhoYXFCclRiTzB3NmNtZWVuaDlHQ25kdHlkODYzVTFSTjdxNHA0SjBISXFOUlFpd083X044VHRlQ1FIZW5QYWJNNDlyRzgtd3BBZjhsZzg4LXUyaXZXYWtVd0xFTDg5TDZSSE0tWDhqdUZCdVZyWkc0d25YVC1GaXM0Qm9TbWRCdWhPMXZWNHZRQTg3V2h2aXZLSk1xVng2TUxi?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-24T08:29:00Z",
+  "first_seen": "2026-12-24T11:00:17Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "schneider-infra"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "23b3afc82c7113",
@@ -277,7 +360,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Yonhap News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wM2JlZDlrektoS2EtbGJmd3BtYWFYRmFwMkhqYnN2RXlpWUdpN1Fpb0VFVGZQbzVRdDdFYzlMVnIwNmxNYVBHQm5LNnRkSWFCVWFJb0lILXNVUQ?oc=5"
+   }
+  ]
  },
  {
   "id": "7f1a609bb9cdb9",
