@@ -5164,6 +5164,10 @@
    {
     "publisher": "Univest",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW5rZWJFd2VYc21SQ0NhZlQ5Zjd1ODZLRzlkTC1KUXB1VlItN2ctalFJVEM4ZGM3Vkd4ejVyQ3RiMVRBOGVlS1lWU2pFUkZjSUFnWERlaUxWTmVhUjNvNXBOdm5PV181RXJlWldKeXE2TElEbmZhVEdreXZHUHZHeHZ1MlQ?oc=5"
+   },
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW1WLVlSSnZ3VVZEQnBjTkk0aEhwOTVWb1MwTnVqejhPNWlWTm9BdlhoMWtxRlJuX2l2VnluR2lXbHF5c1Bxak15MWlWR0JiemN0bkczMExrMFJzamRHQlBTSGkwYnpvZHYxN3hOckR3cU1pZjEwS1hJRHVsbXc2S3NnZ3BKR2laRjU4RGtZWE9wY1ctcDF2b3luUDBzOXJyejFrTnln?oc=5"
    }
   ]
  },
@@ -15710,6 +15714,27 @@
   "category": ""
  },
  {
+  "id": "83aade1c0ab69f",
+  "title": "Leh Transmission System Gets ₹31,427 Crore Nod for 7.5 GW",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdjdZNGlybVB2dkJYV2pSMVUzVjVDTVhHWFJ0VTYxMlpvaXRqbk1SMjB1VDJPeEdNQ24ySUR5QXFCZU96TWdpTEh3R0xWbVA4VjNmNFBITGI3bDF0YW1HajdMUVliWEZvSXpoRkpVRWVuNVV5azN5SzhsY0MyeDQ1d3BBM2FaQWpBaXVqMmx5N0pxZlZF?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Elets Technomedia",
+  "published": "2026-12-11T08:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 31427.0,
+  "category": ""
+ },
+ {
   "id": "a6f58f172b3424",
   "title": "Apar Industries Limited – Rumour Verification - Regulation 30(11)",
   "url": "https://nsearchives.nseindia.in/corporate/APARINDS_11122026124108_SE_Disclosure_Rumour.pdf",
@@ -18207,6 +18232,41 @@
   "kv": [],
   "value_cr": 73.18,
   "category": ""
+ },
+ {
+  "id": "267ba36fedcb15",
+  "title": "Sterlite Electric wins Rs 93.34 crore MSETCL transmission project",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeTh2VUVkWUYwNy1JLVF1dGJxTVNzZUJ3Q0JZOHdLbURSWU1oTnRlTmtKdFV5SjJQSUdiTjRtVkpxOUxScGduUVBfbUxsbVZSY2g1SUdFYW1PNXppdjBXdndXZ1dleVNzZkV4c09jeEY2TTg1TjJFOTVOXzlGUlVQVw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-09T17:07:58Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "msetcl",
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc",
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 93.34,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVFlGTk1HdzJVN0NXSGRvbndyQlBWOVoyTjZOS1p0NkFsOXYyQmotU3FUMU9CRXFNcm9OUHl1ZGRmZXE2ZjV5d2hVWjN6bjMwUW9kVVJqM2tZQ2NfNkY5Q215MG1WdmhjeVhka1hrWU9vSHg0dkJlV0N6SEI?oc=5"
+   }
+  ]
  },
  {
   "id": "1eed8904549aea",
@@ -29182,6 +29242,91 @@
   ]
  },
  {
+  "id": "5188caf23e478e",
+  "title": "Bajel Projects bags record ₹1,500 crore transmission order to evacuate 14 GW of renewable power",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDVjazRLNy1NN09LalphbWN0UEktdWN3d253MkYwZjBvN1liVnlwRTRPOTlZMTFXRDZ0YkFsNHlfaV9TMnl3aTdobjllQnpTbFZXamdzQ0ZHUm0tZVduaGtFNkphVUdHeWVzQlZpTmRPTktacnozeGFsS25lbjBvT0VXU08weTc5Y0NWWkVHUTRaM3I2cG9fdWQ1VGxHSld2ZXhvbjl0UjhJdmRULXZhb1FwUXhfVXBiajZ1T0p6bkZoVjhNYVJzb2Q4eDViRjE3QXktTll3Q1FrNXPSAegBQVVfeXFMUFZqY0JUNkRKQU1DZm5KMGFjYTBlLUE2dUZTTmVLcy1Hd2luMDI1SXljaDJpd0VWZFlVSXlDc1BiVVlzeFo0b1ByTGY2NXRLdGJqbUFzdUZ0Mmh3SDEtTkZ3RmthblpVMS1jN2h5YktfLTd6djhqR1Y4R2Jkc0JNdWJScGs3MXFVTnlhcDBwQ2NxWE9kVVZjZ1hCTEY0VXNUancyNGwzQ2J5MkdyYWU1dktZWnpnU0FLaWRyaHRIalJYaDItQktLekQyMElFYms2NDY5ekRqcnhLRkE4N0VOa19iYkFESFd0bA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Fortune India",
+  "published": "2026-10-27T07:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Manufacturing Today India",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KZWZvY29uY1NFcFFOLVU5SEpjYTRrVWFkalNDbHI0aU1yMzFUR3NnZkQxM0NBcHBpRUlkZXFwZ2xmOUNWemdBcmZfU1M5bmFKNEhGUEhRR1FEOFZ3Y2Y4Y2Q4VnBja2k3NENha05TVlBSM0ZLNnFrTnJnV1ItZw?oc=5"
+   },
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnlqMEFsaVpvSTNtQjJXQThXNTZDeXZVb0dpd005dnZiTHQ3UlVYX0E3OTU0WmdnY0JwUXpPT1V2R1VvTGZJT0RKbkJIbUZGaF8yT25PLXh2Z3Bib2s4WlZwc2QwVUpvQmVoaEVEWE5CbjZhcUxXV3c5Y0RKcnRpT1huZkwyMzJWQk1HN1FQeXJHd1REUnk2cjd5SW5wV2hDdkhtemI0YXFReDBJ0gGyAUFVX3lxTFB4RG1WR2Q4ZXNyNmN6VXFBTm9aUjJPelh5NEpzdS1PRmlXYkg0aWFCclJqTkg0VllrVk95TXZrNDhrdjc4NW0tNmRDNDhEYmg5UGllRklqNThLNS1VbTVUVDBhVU5fSC0tYXExMGhmQkd2SEVkLUNSNHU4djVKUFRZNUNjcWxRWWs3LVFBZmdWOHZEMzkzaTRhbUt0OGtDTVRTMDhLbkh6TWxWLUJuU0RoLUE?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTlwXzZQTjlBcEd0bEJVenh1bzhtMkI0aVNudjhfaE43SWdNLWx4elJEUVlFdkplTHdPLUlhMlRwSTVRdW5IZDFEV25qN1F6UDVYSGItbzlIWFphVUdxM002SmgtLTYwcWgyc1EzQ2JfeHRUQmhRYjZKUTZjT05uS0gta2tGYUNPclFHWFhoZjJCeHJRLTkwanBDNjdsSGs4VDdmMEtkc01PUUdMMWQwZ1I0cXFtUGp0dnVpRkhJTkhreVBwMjIw0gHMAUFVX3lxTE1pekVXVHluWDdyZi1LYWJHRnZVSmpuZHRlamFmZjZEempmNW96RER2X2lQZVV5V0otdndEeGhqSWFtRFNTQkdSQzRZSDRlcTU2SDMyZGNvYXFqY3JsQ0N5Y2tDbkFkbi1YVWotZXp0UGxRM1ExbURldTVlbDBVVnUwYVp6Qy16eENPbncxX29UZDFhSG9fbjhiQTRCSzhBX01SdjF5czdFUnhxQUItNVVzMmNJZXpDQ2ZEMTlDenBaZVpBRkJjaU42X2NTag?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "c09eb6d2f6d62a",
+  "title": "Bajel Projects Secures Orders For Mumbai Substations And Gujarat Transmission Lines",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGlKSld6RlU0aUp0ZnZ5VEhJcUI1ZWs4UnVHV19BQjFTSEdIZ013b0hTeWpHTWpJNDJTay1ucVEyUERfNGd0Zkx4X2ZOQk1BblRrOVB3TWQ0T01GSjZ3X1Bpel9oNTBvdHM4NktpZHpxZFpFSXlBaVJKa1N3RlVxLUoxUnRlVGFMVW84THIyS2NVMXh0aGo5elJFTDI3cUVHSlBoRXYyWTcxck9XQnJWSm9hWGEyQkM4VnlEdg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "SolarQuarter",
+  "published": "2026-10-27T07:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Substation",
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVS1Ud3NrWnB2MHdzTF9YLVZ0cVlqMFdZbHEzblZDaVFaQ0VJN1NaMlZ1RTNhaGRWdEZoNWd0RmdzanBjcUh4TklOVmxzREVuR3pQMEJTeS02V0Jucm53bFdORDhOcnIxZG1LUXFvelBOd2tBZXUxS3o4T0JuSnpwY3FBUF9LSnd0X3E3ZFg3aklGaXVZcUVQeHVKdmoyU1ZSZm9kMWVRMVFjVFNSalpTczQ4c1FvTjM2djlxbGxaR3FKQWU5Z2FBLThkSmYxYTQ1ZmVwOFlpYS1yS1BVUGZULQ?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhrRkJmUk93bExaRV85SXJDeFpCWFhJeWMyMkZsZ3lCZE9TNFFKdFZ0QlNEcnBrdnNCeU1wVDhTLUU5SlExYW1PQ2NDcS1Oa2pLbXVDVmU0RjVQemxGZWNkRTJkWjdYNzZKVmVZVkZlVjRpU1RLTzlBN1RSY2ZmVDdQN0FOcUwxdWNIOTZUVjRacTlzN0U4UFY2cDBSNWR2bHVFN3pXTnJITTBXSVhyYg?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYllWNVFMNm5uYzNfa04yMXhSWEVUcVF2U056RVREc0NCc3AzVzBURGZ5ck1sNTc0NmF0VkgzbjhIam1KbG1YbkI1T1I5RlFnSTZJNVRfQzFlUXVCQk9xQlBsRDFkYnRaVW1BUmlDaDhudlplSXZLdVhEQndVU0JYbQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "6921dc4710f66b",
   "title": "Construction of 765 kV & 400 kV lines associated with 765/400 kV Mirzapur Pooling (AIS) Substation (Intra-state TBCB) · Amendment-IV",
   "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_27102026_Mirzapur.pdf",
@@ -29426,6 +29571,35 @@
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhrRkJmUk93bExaRV85SXJDeFpCWFhJeWMyMkZsZ3lCZE9TNFFKdFZ0QlNEcnBrdnNCeU1wVDhTLUU5SlExYW1PQ2NDcS1Oa2pLbXVDVmU0RjVQemxGZWNkRTJkWjdYNzZKVmVZVkZlVjRpU1RLTzlBN1RSY2ZmVDdQN0FOcUwxdWNIOTZUVjRacTlzN0U4UFY2cDBSNWR2bHVFN3pXTnJITTBXSVhyYg?oc=5"
    }
   ]
+ },
+ {
+  "id": "99d8ce8c90be3b",
+  "title": "Bajel Projects Secures Order Worth Over 2 Billion Rupees For 400 KV GIS Infrastructure In Mumbai",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZmhvUzNSUGExLVVBMUpocGYtNG9wNFppanJWd3ppZW1DVXEwMGxIcHp3NnlsZzBOVlhsYnRMMlEtM3hNOVdLdHZTUkJ2OWJSSG5RNjc5a1c0RWlKak5KbmYyY1Nzam9GYWZ5ZTRJMXFzRVNfcHhIVW9QSFV3eWo2Yjg2YmNyYk9yR3NYblQyZTJBX0JvS3VKcTdjLWYyX1NYZlRpaGdaN1lKZXVJR2tXYjdVZlZ1UU5SRDdZeHREZk4xR2lUSGFkeDV2TDY1Q0xfbzd4RXhFS2VNSmFCYUktNEY3RzZ6bW1Jcjk1VGdFdy00YW9VcU4xTVJB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-10-26T07:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "4cbbbc4ce587f0",
@@ -30252,6 +30426,45 @@
    {
     "publisher": "BW Businessworld",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3RXRk5xbW9BRFhkOVBwNm5xeG1LVTZBLV90M3RJakp5Mm5rWWJSR1E3X0tGTkJNTDdUcGxzeHY1Z3B0S20weE5TNHd3MDFjakdHTzRRaU91d3RQUWVnT2hBbVpwTVhiQVRxNmFUQnUtbnVBdWJzNGN2QUJFZUVaLWtIUlhYS3REdFkxM3hLcTRJVDIyUkRFaTVPNFZrSGQwbWpSWktNblY1b0pWMnBETFZSZXRPY0I1?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "7e1c757518c005",
+  "title": "Bajel Projects Gets Rs 200-300 Cr Tata Power Order For Mumbai Substations",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOGJ4QWxjWE9qM3gwRkZGSExLRjdrSUljRlltVVNxN3hQY21wb1lSMlZVVTBIajNwTjB1X2gyNHVKU2J2SlVHQnBFdjhoNElYaHdqTkJLem1FLU9lNjdaemplbmpLR0tONk9MVXNfd2M0LVM2RC1DTGtkTjNzYkxvSHBNVFBGZ3d4aXNhMUhIWTZBMGRNdWtoLW9tQlhyWXgybFFwaklYSmxwaDNWRjFBVlRIVFUzMXJm?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "BW Businessworld",
+  "published": "2026-10-09T07:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "tata-power",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 300.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVdwUGhicThsMDhrTHlFTE0xbE5NT2JRTXk5Mlh1VVBsTnhCT0J0U1k2WTBuYkhsRXJSZUdxM0wwdFNBV0FTV0ZadDJzcVBBME03QmVIQ1lBZ2hsNloxZVZndmJJbVg5SzNnakFCUnNpQ2xWRXE3RXpLdDVpdjFMUTV0bGRBdEtnYXlPR1NBMDgzMUlocEx2dlNEU1R1dkJkd3gw?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGNqc2l3LVd6bXJoY2F3YjBrTmZBNHBBZ25QUkxjQkptNGVrZTZOMjhDZkYwUm4zZzBndVBRMTdsVjVPZVp2aG1ZdFNMd2xtZGJQRFkyNmRxWXlRUzZ0NFhtMGdHZ3NTUEwtc01wS2RRMFN1azVOZEVOTk1FaVROMA?oc=5"
    }
   ]
  },
@@ -31885,6 +32098,31 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFV6QXlwYVQ1MGRiZG5Xc0t3UHpQaXpWS1czRUdPUE1YSkc0dlp5Si1XWFF5dnpBV2JraHZJYWM0LXFEMkl1MThiMXpVenNuQzZkS19jSVVLb3VYZTMxU3ZyZUZzNVg4TUlYcHlsdGxzNHhJQnF5elpFVTJvdXJIYkZBVjM1N1VEZ2FaWHdEb0ZvTi1SaTNFdFhMdjY2dzRuWDRUN01xWXA3cGhZdTdhcUFoY2xSREpIXzNlVTBJdldRUlhsbFHSAcsBQVVfeXFMTklNdmUxTzlGWlpDdUdzbE53VDRlLW5VOGU4SzZVQ0dDUVVQdTlQQ2FhbXdVbzhDQ2EzUXdEdG1mZEltd1o1dlI3R2lPVmRWdjR1X19CTWl4R1A3anRaV0pBbGxuLUQxTU04THhxUDZsdEZheUFPNE5FaEJSaGlKV3ZqRmlJVGxQcUprRl8tU3A4SS0wbU9vVEtTR0Vnams3SE84UEJhb25yeUtkOFROQllPVUlXNDhTdXRSUXRDY3BnUVplcXB2TVdYU1U?oc=5"
    }
   ]
+ },
+ {
+  "id": "2d73a3295aa904",
+  "title": "Bajel Projects bags two transmission projects",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWFV6QXlwYVQ1MGRiZG5Xc0t3UHpQaXpWS1czRUdPUE1YSkc0dlp5Si1XWFF5dnpBV2JraHZJYWM0LXFEMkl1MThiMXpVenNuQzZkS19jSVVLb3VYZTMxU3ZyZUZzNVg4TUlYcHlsdGxzNHhJQnF5elpFVTJvdXJIYkZBVjM1N1VEZ2FaWHdEb0ZvTi1SaTNFdFhMdjY2dzRuWDRUN01xWXA3cGhZdTdhcUFoY2xSREpIXzNlVTBJdldRUlhsbFHSAcsBQVVfeXFMTklNdmUxTzlGWlpDdUdzbE53VDRlLW5VOGU4SzZVQ0dDUVVQdTlQQ2FhbXdVbzhDQ2EzUXdEdG1mZEltd1o1dlI3R2lPVmRWdjR1X19CTWl4R1A3anRaV0pBbGxuLUQxTU04THhxUDZsdEZheUFPNE5FaEJSaGlKV3ZqRmlJVGxQcUprRl8tU3A4SS0wbU9vVEtTR0Vnams3SE84UEJhb25yeUtkOFROQllPVUlXNDhTdXRSUXRDY3BnUVplcXB2TVdYU1U?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Standard",
+  "published": "2026-08-10T07:00:00Z",
+  "first_seen": "2026-12-24T11:54:31Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "fe9b4111501be1",
