@@ -1,5 +1,49 @@
 [
  {
+  "id": "0d5e0e430ebc25",
+  "title": "US-India Trade Deal Offers Clean Energy Export Hopes Beyond Solar Modules",
+  "url": "https://www.mercomindia.com/us-india-trade-deal-offers-clean-energy-export-hopes-beyond-solar-modules",
+  "summary": "The interim trade deal between India and the U.S. has raised expectations among renewable energy stakeholders about export opportunities across solar equipment, wind components, battery storage, and power transmission infrastructure. However, the benefits for individual clean energy segments will depend on the final tariff structure, product-specific exemptions, rules of origin, and existing trade",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-24T11:28:18Z",
+  "first_seen": "2026-12-24T07:20:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ebfc20a4ea3fc1",
+  "title": "SECI Announces Winners of Peak Renewable Power Supply Auction",
+  "url": "https://www.mercomindia.com/seci-announces-winners-of-peak-renewable-power-supply-auction",
+  "summary": "The Solar Energy Corporation of India (SECI) has announced the winners of its auction to select developers for assured peak supply of 4,800 MWh (1,200 MW x 4 Hrs.) from interstate transmission system (ISTS)-connected renewable energy projects in India (SECI-FDRE-X).",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-24T11:13:06Z",
+  "first_seen": "2026-12-24T07:20:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "4cdb72aa8a6606",
   "title": "GERC Denies Time Extension for 25 MW Wind-Solar Hybrid Project",
   "url": "https://www.mercomindia.com/gerc-denies-time-extension-for-25-mw-wind-solar-hybrid-project",
@@ -23,6 +67,31 @@
   "kv": [
    "220 kV"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7f1a609bb9cdb9",
+  "title": "Hyosung honorary chairman Cho Seok-rae's death under police investigation",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMEtUYzVNMjN0Z3FTYlRzNnlaUlZnai1GU0pnODVXOWxUdVFBbGpXNThDQUVJNmRYZE5qN1k1bUIwajVDd3oxZnpMUk0wS3VkUGdLUER6aUYtTzNKN2EyU2ZZT0tDUGtQM3ZoV0JrQm4?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "머니투데이",
+  "published": "2026-12-24T07:16:12Z",
+  "first_seen": "2026-12-24T07:20:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
@@ -58,6 +127,27 @@
   ],
   "value_cr": null,
   "category": "Tender"
+ },
+ {
+  "id": "0a9b112934e684",
+  "title": "Global power grid investment may double to $600 billion annually by 2030: Bernstein",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/global-power-grid-investment-may-double-to-600-billion-annually-by-2030-bernstein/137004383",
+  "summary": "Global electricity demand is expected to increase by 68 per cent to around 54,000 terawatt-hours by 2040, while grid length is projected to grow by only 42 per cent, from around 84 million kilometres currently to 126 million kilometres.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-24T05:46:45Z",
+  "first_seen": "2026-12-24T07:20:34Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 5280000,
+  "category": ""
  },
  {
   "id": "b273f5ff534fbf",
@@ -445,6 +535,14 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1F2NVJZX2NTWVg4WEVwYkRBQU92WTR2OWtpWVlUcWRGdm5RZE1sQy1QaWs1bWdXblVtdnhkWmc1b2lrY01JMmw0TlJ2Q0VCa1R4YThxZmJSWkxEN0dpdjRJMC1MVzFZZllOMkpfaUtqTHZxVmhicXprZVNmM0VzTnNYSk44WTd4Qm1UeVNVZkhTX0twS2RnNk13?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVhZMUdjV3RtMFJManRjSW9DTVgxSzl1c3lLRzVkYnBVNzBQVml6SElMeWY3dWxGYVJwVFJ0cklNZEtaOGZUUFUyWFZEVmd6aDB4ZGYwTlJTTzhSWmYxUGt1Zko2RXc3YUFDYVBaNjRZc2xkYmFRNWgzcTV0Y25hc011ZVpwNkxpZkFqYW5mOVVMZzNrXy1JRUhQaFRjRG9tTUNOTWpERmpkMkg2TXZxcg?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/aptransco-awards-transformer-orders-to-atlanta-electricals-and-indo-tech-12943040"
    }
   ]
  },
@@ -527,6 +625,10 @@
    {
     "publisher": "SolarQuarter",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUd2RTgyZUphclliUE8zS2d5RnU3Nk1Wb1RTcTQyaUNMQWZydDEwM0FrQmN6NmJhWDJkSzh0TGJyRS15dVA2VFFaejEyU2oyVnMtVFk5UzBrblMxY2hwZDgtMWVvZlRZOFlqem84TUJEWFNzWTBSV040V3ZPS0F3UUpYMV9UZ21Yem9KSTF3ZW5UczE1ZzVmTExlbHhRVWhScm94akN4WnlPRGdhYmlXR0pBMzJaQXR3ZjNB?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWl4TnNTaE56V2F5VlZuWjNYc1Rmcm1hLUxKYjdlcG9GZk5yNnZpdURwX0EyWlJtd1VCQW43eElYX1Boc19CWF9MeG91a0MxT1JZaGhjMmVOU2NmeFp2WHNtLW0xWE5lajd4R3VHYUZ5SEtvUnctdV9MZklkbEcwbzRjSEpETURRUXZlUGJ3T2FvcUZwN1pVaXhR?oc=5"
    }
   ]
  },
@@ -2103,7 +2205,13 @@
   "kv": [],
   "value_cr": null,
   "category": "",
-  "detail_checked": true
+  "detail_checked": true,
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2438"
+   }
+  ]
  },
  {
   "id": "f3ca71b34fbbfd",

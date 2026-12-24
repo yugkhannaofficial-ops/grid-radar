@@ -365,7 +365,8 @@
   "https://www.pfcclindia.com/download/amendment-no-1-22-12-2026.pdf": " Amendment No. 01 dated 18.12.2026 to RFP Documents for selection of Bidder as Transmission Service Provider for “Static/Dynamic compensation requirement in the Northern Region Grid” S. No. Clause No. and Existing Provision Revised Provision 1. All relevant provisions of RFP & TSA Scope of Scheme S. No. A.1 1 unit of STATCOM(±300MVAr) along with MSC (1x125 MVAr) & MSR (2x125 MVAr) at 765/400kV Aligarh (PG) S/s  1 unit of STATCOM (±300MVAr) along with MSC (1x125 MVAr) & MSR (2x125 MVAr)  400 kV STATCOM (GIS) bay: 1 No. 1 unit of STATCOM(±300MVAr) along with MSC (1x125 MVAr) & MSR (2x125 MVAr) at 765/400kV Aligarh (PG) S/s  1 unit of STATCOM (±300MVAr) along with MSC (1x125 MVAr) & MSR (2x125 MVAr)  400 kV STATCOM (GIS) bay: 1 No. Deleted 2. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR SUBSTATION Clause No. B.1.2 Notes: ……. (vi) 400 kV bay configuration at Aligarh (PG) S/s shall consist of one full diameter GIS type (one diameter consists of two main bays and associated tie bays) for one unit of STATCOM bay along with MSC & MSR as per the Single Line Diagram attached with the RfP. Further, all associated interconnection work shall also be in the present scope of TSP. ……… (vi) Bay No. 413 shall be utilized for the termination of one unit of STATCOM along with MSC & MSR and shall be constructed under the scheme “Construction of 400/220 kV, 3×500 MVA GIS Substation at Sector-28, YEIDA (Gautam Buddha Nagar) with Associated Lines/Bays”. Refer Drg. No. Drg. No.: C/ENGG- SS/NR/ALIGARH/EXTN./SLD/1, Rev. 01 Further, all associated interconnection work shall be in the present scope of TSP. 3. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR SUBSTATION Clause No. B.4.0 General Facilities New clause added ……… (f) As additional land is to be acquired by the successful bidder adjacent to the existing substations at Amargarh S/s and Wagoora S/s. Accordingly, boundary wall shall be constructed under present scope of work for above mentioned land. Boundary wall shall be brick masonry wall with an RCC frame, or a stone masonry wall, or a precast RCC wall under the present scope, along the property line of the substation area, to prevent Amendment No. 01 dated 18.12.2026 to RFP Documents for selection of Bidder as Transmission Service Provider for “Static/Dynamic compensation requirement in the Northern Region Grid” S. No. Clause No. and Existing Provision Revised Provision encroachment and unauthorized access. The minimum height of the boundary wall shall be 1.8 m from the Finished Ground Level (FGL). 4. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR STATCOM Clause No. C.8.1 STATCOM Unit The main electrical data of the STATCOM Units are the following:  Rated voltage : 20 kV Minimum  Rated frequency : 50 Hz  Redundancy (Sub Module) : 2 Nos. or 5% whichever is higher  Rated Power of each STATCOM unit/Branch : ±50 MVAR Minimum  Valve Cooling : Deionized/ Demineralized water ………. The main electrical data of the STATCOM Units are the following:  Rated voltage : 20 kV Minimum  Rated frequency : 50 Hz  Redundancy (Sub Module) : 2 Nos. or 5% whichever is higher  Rated Power of each STATCOM unit/Branch : ±150 MVAR Minimum  Valve Cooling : Deionized/ Demineralized water 5. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR STATCOM Clause No. C.9 Engineering Studies …. The studies shall have to be carried out for - Peak Load - Light Load - Contingency Conditions The load flow and dynamic file available with CTU shall be provided to the TSP in PSSE version 34 format. If data is not available typical data shall be assumed by TSP. …. …. The studies shall have to be carried out for - Solar Peak - Peak Load - Light Load - Contingency Conditions The load flow and dynamic file available with CTU shall be provided to the TSP in PSSE version 36 format. If data is not available typical data shall be assumed by TSP. …. Amendment No. 01 dated 18.12.2026 to RFP Documents for selection of Bidder as Transmission Service Provider for “Static/Dynamic compensation requirement in the Northern Region Grid” S. No. Clause No. and Existing Provision Revised Provision 6. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR STATCOM C.9.6 Software Simulation Models The TSP shall provide the latest following PSCAD and PSSE simulation model(s) and parameters to CEA/CTU/GRID-INDIA along with detailed documentation for the purpose of future simulation to adequately represent and model the proposed STATCOM system in the respective software: …. The TSP shall provide the latest following PSCAD and PSSE (version 36 or higher) simulation model(s) and parameters to CEA/CTU/GRID-INDIA along with detailed documentation for the purpose of future simulation to adequately represent and model the proposed STATCOM system in the respective software: …. 7. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR STATCOM C.9.6 Software Simulation Models …. Both UDM (PSCAD and PSS/E) and Generic model (PSSE) shall be provided by OEMs to CEA/CTU/GRID-INDIA without any NDA (Non-Disclosure Agreement). …. Both UDM (PSCAD and PSS/E) and Generic model (PSCAD and PSSE) shall be provided by OEMs to CEA/CTU/GRID-INDIA without any NDA (Non-Disclosure Agreement). 8. RFP & TSA–SPECIFIC TECHNICAL REQUIREMENTS FOR STATCOM B.5.0 EXTENSION OF EXISTING SUBSTATION Sl. No. Drawing Title Drawing No./Details Rev. No. a) Aligarh (PG) GIS S/s i. Single Line Diagram C/ENGG- SS/NR/ALIGARH/EXTN./ SLD/1 00 Sl. No. Drawing Title Drawing No./Details Rev. No. a) Aligarh (PG) GIS S/s i. Single Line Diagram C/ENGG- SS/NR/ALIGARH/EXTN./SL D/1 01 ",
   "https://www.pfcclindia.com/download/annexure-d_qualification-status_karur-23-12-2026.pdf": "PFC Consulting Limited (A wholly owned subsidiary of PFC Ltd.) December 18, 2026 Sub: Qualification Status of RFP (Technical) Bids and Opening of Initial Offer for establishment of Inter-State Transmission Scheme “Transmission System Strengthening at Karur PS for Integration of RE Generation Capacity\". With reference to issuance of RFP documents by PFC Consulting Limited (the Bid Process Coordinator), on September 22, 2026 for selection of Bidder as Transmission Service Provider (TSP) to establish “Transmission System Strengthening at Karur PS for Integration of RE Generation Capacity\" and opening of RFP Bids on December 08, 2026, the following Bidders have been declared as Qualified Bidders for opening of Initial Offer: i) Adani Energy Solutions Limited ii) Power Grid Corporation of India Limited PFC Consulting Limited ",
   "https://www.recpdcl.in/assets/data/pdf/Amendment-I_Ramgarh_PS_and_Bhadla-III_PS_23122026.pdf": "Amendment-I dated 23.12.2026 to the RFP Documents for selection of Bidder as Transmission Service Provider to establish Inter-State Transmission project namely “Dynamic compensation requirement in the Northern Region Grid - Implementation of Synchronous condensers at Ramgarh and Bhadla-III S/s” to be implemented through tariff based competitive bidding process. Page 1 of 2 Sl. No. Clause No. Existing Clause New/Revised Clause 1 General Scope of work, Clause 1.2 of the RFP and Schedule: 1 of the TSA Sl. No. Scope of the Transmission Scheme Scheduled COD in Months from Effective Date 1. 2 Nos. of Synchronous Condenser units* at 400 kV level of 765/400/220 kV Bhadla-III PS along with 2 nos. of 400 kV Syncon bays *1 no. of SynCon unit comprises dynamic support of +300MVAr/- 200MVAr (Minimum) & Short circuit contribution at PCC of 1200 MVA (Minimum)  Synchronous Condenser units- 2 nos.  400 kV Syncon Bay- 2 nos. 30 months 2. 2 Nos. of Synchronous Condenser units* at 400 kV level of 765/400/220 kV Ramgarh PS along with 2 nos. of 400 kV Syncon bays *1 no. of SynCon unit comprises dynamic support of +300MVAr/-200MVAr (Minimum) & Short circuit contribution at PCC of 1200 MVA (Minimum)  Synchronous Condenser units- 2 nos.  400 kV Syncon Bay- 2 nos. Sl. No. Scope of the Transmission Scheme Scheduled COD in Months from Effective Date 1. 2 Nos. of Synchronous Condenser units* at 400 kV level of 765/400/220 kV Bhadla-III PS along with 2 nos. of 400 kV Syncon bays *1 no. of SynCon unit comprises dynamic support of +300MVAr/- 200MVAr (Minimum) & Short circuit contribution at PCC of 1200 MVA (Minimum)  Synchronous Condenser units- 2 nos.  400 kV Syncon Bay- 2 nos. 30 months 2. 2 Nos. of Synchronous Condenser units* at 400 kV level of 765/400/220 kV Ramgarh PS along with 2 nos. of 400 kV Syncon bays *1 no. of SynCon unit comprises dynamic support of +300MVAr/-200MVAr (Minimum) & Short circuit contribution at PCC of 1200 MVA (Minimum)  Synchronous Condenser units- 2 nos.  400 kV Syncon Bay- 2 nos. Amendment-I dated 23.12.2026 to the RFP Documents for selection of Bidder as Transmission Service Provider to establish Inter-State Transmission project namely “Dynamic compensation requirement in the Northern Region Grid - Implementation of Synchronous condensers at Ramgarh and Bhadla-III S/s” to be implemented through tariff based competitive bidding process. Page 2 of 2 Sl. No. Clause No. Existing Clause New/Revised Clause Note: 1. POWERGRID shall provide space (free of cost) for 2 Nos. (SynCon) units along with 2 Nos. of 400 kV bays at Bhadla-III PS. 2. POWERGRID shall provide space (free of cost) for 2 Nos. (SynCon) units along with 2 Nos. of 400 kV bays at Ramgarh PS. Note: 1. Land required for installation of Synchronous Condenser shall be with in the scope of the successful bidder. Further, POWERGRID shall provide space (free of cost) for 2 Nos. bays (considered as part of future scope) each at Bhadla III and Ramgarh PS for installation of the above elements. ",
-  "https://www.recpdcl.in/assets/data/pdf/Amendment-II_Nabinagar_23122026.pdf": "Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 1 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause 1. Preamble and Recitals of the TSA ………………… J) Bihar State Power Transmission Company Limited (BSPTCL), in its statutory capacity as the State Transmission Utility (STU), joins as a Party to this Agreement for the purpose of oversight, grid coordination, ensure adherence to technical standards, quality assurance, and monitoring the Project's development, timely execution, commissioning, and operational compliance of the Project. ………………… ………………… J) Bihar State Power Transmission Company Limited (BSPTCL), in its statutory capacity as the State Transmission Utility (STU), joins as a Party to this Agreement for the purpose of oversight, grid coordination, ensure adherence to technical standards, quality assurance, and monitoring the Project's development, timely execution, commissioning, and operational compliance of the Project. Subject to the terms and conditions of this Agreement, the BSPTCL shall inter alia: a. appoint an Independent Engineer within 90 days of the Effective Date b. provide letters of recommendation to the concerned Indian Governmental Instrumentality, as may be requested by the TSP from time to time, for obtaining the Consents, Clearances and Permits required for the Project; c. coordinate among TSP and upstream/downstream entities in respect of Interconnection Facilities; and d. monitor the implementation of the Agreement and take appropriate action for breach thereof including revocation of guarantees, cancellation of Agreement, blacklisting etc e. provide all assistance to the Arbitrators as required for the performance of their duties and responsibilities; and Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 2 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause f. perform any other responsibility (ies) as specified in this Agreement. ………………… 2. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Affiliate” ………………… “Affiliate” shall mean a company that either directly or indirectly i. controls or ii. is controlled by or iii. is under common control with a Bidding Company (in the case of a single company) or a Member (in the case of a Consortium) and “control” means ownership by one entity of at least twenty six percent (26%) of the voting rights of the other entity; ………………… ………………… “Affiliate” shall mean a company/AIF that either directly or indirectly i. controls or ii. is controlled by or iii. is under common control with a Bidding Company (in the case of a single company) or a Member (in the case of a Consortium) and for the purposes of this RFP “control” means ownership by one entity of at least twenty six percent (26%) of the voting rights of the other entity; or in case of an AlF the power directly or indirectly to direct the management and policies of such AIF. ………………… 3. ARTICLE: 1 of TSA document 1 Definitions and Interpretations New definitions added - ………………… \"Alternative Investment Fund\" or \"AIF\" shall have the meaning as ascribed to the term 'alternative investment fund' under Regulation 2(1)(b) of the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (as may be amended from time to time), which is registered as a Category I AIF or Category II AIF and is allowed to invest in infrastructure sector. The AIF whose credentials are relied upon by the Bidder for demonstrating its Financial and/or Technical credentials shall, as on the date of submission of the Bid, have a residual tenure of at least one (1) year beyond the Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 3 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause Scheduled Commercial Operation Date (\"SCOD\") of the Project, as specified in the Bidding Documents. Further, if the Scheduled COD of the Project is extended for any reason, the AIF whose credentials are relied upon by the Bidder shall have sufficient extendable residual tenure, in accordance with the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (as may be amended from time to time), to remain valid until the actual Commercial Operation Date (COD) of the Project. \"Available Capital for Investment\" or \"ACI\" shall be equal to Aggregate legally binding investor commitments Subtract: capital already utilised to fund existing investments and expenses, Subtract: capital committed for existing investments (excluding capital committed for this project), Subtract: The Fund Liabilities (contingent and outstanding liabilities, expenditure towards administration and management of the fund estimated for the tenure of the fund); subject to the limits of investment in a single investee entity (the maximum permissible investment limit for an AIF) (as per the SEBI (AIF) Regulations, 2012, as may be amended from time to time); ………………… Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 4 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause 4. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Financially Evaluated Entity” ………………… “Financially Evaluated Entity” shall mean the company which has been evaluated for the satisfaction of the financial requirement set forth in the RFP; ………………… ………………… “Financially Evaluated Entity” shall mean the company/ AIF which has been evaluated for the satisfaction of the financial requirement set forth in the RFP; ………………… 5. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Technically Evaluated Entity” ………………… “Technically Evaluated Entity” shall mean the company which has been evaluated for the satisfaction of the technical requirement set forth in RFP; ………………… ………………… “Technically Evaluated Entity” shall mean the company/ AIF which has been evaluated for the satisfaction of the technical requirement set forth in RFP; ………………… 6. ARTICLE: 4 of TSA document 4.1 TSP's obligations in development of the Project: …………………  Central Electricity Authority (Technical Standards for construction of Electrical Plants and Electric Lines) Regulation, 2022;  Central Electricity Authority (Grid Standard) Regulations, 2010; ………………… …………………  Central Electricity Authority (Technical Standards for construction of Electrical Plants and Electric Lines) Regulation, 2022;  Central Electricity Authority Manual on Transmission Planning Criteria, 2026;  Central Electricity Authority (Grid Standard) Regulations, 2010; ……….. "
+  "https://www.recpdcl.in/assets/data/pdf/Amendment-II_Nabinagar_23122026.pdf": "Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 1 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause 1. Preamble and Recitals of the TSA ………………… J) Bihar State Power Transmission Company Limited (BSPTCL), in its statutory capacity as the State Transmission Utility (STU), joins as a Party to this Agreement for the purpose of oversight, grid coordination, ensure adherence to technical standards, quality assurance, and monitoring the Project's development, timely execution, commissioning, and operational compliance of the Project. ………………… ………………… J) Bihar State Power Transmission Company Limited (BSPTCL), in its statutory capacity as the State Transmission Utility (STU), joins as a Party to this Agreement for the purpose of oversight, grid coordination, ensure adherence to technical standards, quality assurance, and monitoring the Project's development, timely execution, commissioning, and operational compliance of the Project. Subject to the terms and conditions of this Agreement, the BSPTCL shall inter alia: a. appoint an Independent Engineer within 90 days of the Effective Date b. provide letters of recommendation to the concerned Indian Governmental Instrumentality, as may be requested by the TSP from time to time, for obtaining the Consents, Clearances and Permits required for the Project; c. coordinate among TSP and upstream/downstream entities in respect of Interconnection Facilities; and d. monitor the implementation of the Agreement and take appropriate action for breach thereof including revocation of guarantees, cancellation of Agreement, blacklisting etc e. provide all assistance to the Arbitrators as required for the performance of their duties and responsibilities; and Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 2 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause f. perform any other responsibility (ies) as specified in this Agreement. ………………… 2. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Affiliate” ………………… “Affiliate” shall mean a company that either directly or indirectly i. controls or ii. is controlled by or iii. is under common control with a Bidding Company (in the case of a single company) or a Member (in the case of a Consortium) and “control” means ownership by one entity of at least twenty six percent (26%) of the voting rights of the other entity; ………………… ………………… “Affiliate” shall mean a company/AIF that either directly or indirectly i. controls or ii. is controlled by or iii. is under common control with a Bidding Company (in the case of a single company) or a Member (in the case of a Consortium) and for the purposes of this RFP “control” means ownership by one entity of at least twenty six percent (26%) of the voting rights of the other entity; or in case of an AlF the power directly or indirectly to direct the management and policies of such AIF. ………………… 3. ARTICLE: 1 of TSA document 1 Definitions and Interpretations New definitions added - ………………… \"Alternative Investment Fund\" or \"AIF\" shall have the meaning as ascribed to the term 'alternative investment fund' under Regulation 2(1)(b) of the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (as may be amended from time to time), which is registered as a Category I AIF or Category II AIF and is allowed to invest in infrastructure sector. The AIF whose credentials are relied upon by the Bidder for demonstrating its Financial and/or Technical credentials shall, as on the date of submission of the Bid, have a residual tenure of at least one (1) year beyond the Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 3 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause Scheduled Commercial Operation Date (\"SCOD\") of the Project, as specified in the Bidding Documents. Further, if the Scheduled COD of the Project is extended for any reason, the AIF whose credentials are relied upon by the Bidder shall have sufficient extendable residual tenure, in accordance with the Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 (as may be amended from time to time), to remain valid until the actual Commercial Operation Date (COD) of the Project. \"Available Capital for Investment\" or \"ACI\" shall be equal to Aggregate legally binding investor commitments Subtract: capital already utilised to fund existing investments and expenses, Subtract: capital committed for existing investments (excluding capital committed for this project), Subtract: The Fund Liabilities (contingent and outstanding liabilities, expenditure towards administration and management of the fund estimated for the tenure of the fund); subject to the limits of investment in a single investee entity (the maximum permissible investment limit for an AIF) (as per the SEBI (AIF) Regulations, 2012, as may be amended from time to time); ………………… Amendment-II dated 23.12.2026 to the RFP Documents for selection of bidder as Transmission Service Provider for “Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad” through tariff based competitive bidding process. Page 4 of 34 Sl. No. Clause No. Existing Clause New/Revised Clause 4. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Financially Evaluated Entity” ………………… “Financially Evaluated Entity” shall mean the company which has been evaluated for the satisfaction of the financial requirement set forth in the RFP; ………………… ………………… “Financially Evaluated Entity” shall mean the company/ AIF which has been evaluated for the satisfaction of the financial requirement set forth in the RFP; ………………… 5. ARTICLE: 1 of TSA document 1 Definitions and Interpretations Definition of “Technically Evaluated Entity” ………………… “Technically Evaluated Entity” shall mean the company which has been evaluated for the satisfaction of the technical requirement set forth in RFP; ………………… ………………… “Technically Evaluated Entity” shall mean the company/ AIF which has been evaluated for the satisfaction of the technical requirement set forth in RFP; ………………… 6. ARTICLE: 4 of TSA document 4.1 TSP's obligations in development of the Project: …………………  Central Electricity Authority (Technical Standards for construction of Electrical Plants and Electric Lines) Regulation, 2022;  Central Electricity Authority (Grid Standard) Regulations, 2010; ………………… …………………  Central Electricity Authority (Technical Standards for construction of Electrical Plants and Electric Lines) Regulation, 2022;  Central Electricity Authority Manual on Transmission Planning Criteria, 2026;  Central Electricity Authority (Grid Standard) Regulations, 2010; ……….. ",
+  "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission_statcom-24-12-2026.pdf": "PFC Consulting Limited (A wholly owned subsidiary of PFC Ltd.) Sub: Notice for extension of RFP bid submission for transmission scheme “Static/Dynamic compensation requirement in the Northern Region Grid”. The due date for submission of online RFP bids (Technical & Financial) through the electronic bidding platform for the subject transmission scheme has been extended from December 28, 2026 till 15:00 hrs (IST) to January 06, 2027 till 15:00 hrs (IST). The RFP (Technical) Bids will be opened on same day i.e., January 06, 2027 at 15:30 hrs (IST). PFC Consulting Limited "
  },
  "pages": {
   "https://www.pfcclindia.com/newsDetails.php?ID=2425": {
@@ -4246,6 +4247,48 @@
     {
      "label": "SLD & Layout",
      "url": "https://www.pfcclindia.com/download/sld-layout-22-9-2026.pdf",
+     "date": null
+    }
+   ],
+   "final": false
+  },
+  "https://www.pfcclindia.com/newsDetails.php?ID=2438": {
+   "fetched": "2026-12-24T07:25:23Z",
+   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Static/Dynamic compensation requirement in the Northern Region Grid\"",
+   "docs": [
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission_statcom-24-12-2026.pdf",
+     "date": "2026-12-24T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 1",
+     "url": "https://www.pfcclindia.com/download/amendment-no-1-22-12-2026.pdf",
+     "date": "2026-12-22T06:30:00Z"
+    },
+    {
+     "label": "RFP STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-rfp-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "TSA STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-tsa-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "SPA STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-spa-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "NIT English",
+     "url": "https://www.pfcclindia.com/download/261-nit-english.pdf",
+     "date": null
+    },
+    {
+     "label": "NIT Hindi",
+     "url": "https://www.pfcclindia.com/download/261-nit-hindi.pdf",
      "date": null
     }
    ],
@@ -11223,6 +11266,48 @@
   },
   {
    "agency": "PFCCL",
+   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Static/Dynamic compensation requirement in the Northern Region Grid\"",
+   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2438",
+   "docs": [
+    {
+     "label": "Notice for extension of RFP bid submission",
+     "url": "https://www.pfcclindia.com/download/notice-for-extension-of-rfp-bid-submission_statcom-24-12-2026.pdf",
+     "date": "2026-12-24T06:30:00Z"
+    },
+    {
+     "label": "Amendment No. 1",
+     "url": "https://www.pfcclindia.com/download/amendment-no-1-22-12-2026.pdf",
+     "date": "2026-12-22T06:30:00Z"
+    },
+    {
+     "label": "RFP STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-rfp-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "TSA STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-tsa-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "SPA STATCOM",
+     "url": "https://www.pfcclindia.com/download/261-spa-statcom.pdf",
+     "date": null
+    },
+    {
+     "label": "NIT English",
+     "url": "https://www.pfcclindia.com/download/261-nit-english.pdf",
+     "date": null
+    },
+    {
+     "label": "NIT Hindi",
+     "url": "https://www.pfcclindia.com/download/261-nit-hindi.pdf",
+     "date": null
+    }
+   ]
+  },
+  {
+   "agency": "PFCCL",
    "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission System Strengthening at Karur PS for Integration of RE Generation Capacity\" Qualification Status of",
    "page": "https://www.pfcclindia.com/newsDetails.php?ID=2436",
    "docs": [
@@ -11622,43 +11707,6 @@
      "label": "TSA ITP 52",
      "url": "https://www.pfcclindia.com/download/tsa-itp-52-01-03-2022.pdf",
      "date": "2022-03-01T06:30:00Z"
-    }
-   ]
-  },
-  {
-   "agency": "PFCCL",
-   "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Static/Dynamic compensation requirement in the Northern Region Grid\"",
-   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2434",
-   "docs": [
-    {
-     "label": "Amendment No. 1",
-     "url": "https://www.pfcclindia.com/download/amendment-no-1-22-12-2026.pdf",
-     "date": "2026-12-22T06:30:00Z"
-    },
-    {
-     "label": "RFP STATCOM",
-     "url": "https://www.pfcclindia.com/download/261-rfp-statcom.pdf",
-     "date": null
-    },
-    {
-     "label": "TSA STATCOM",
-     "url": "https://www.pfcclindia.com/download/261-tsa-statcom.pdf",
-     "date": null
-    },
-    {
-     "label": "SPA STATCOM",
-     "url": "https://www.pfcclindia.com/download/261-spa-statcom.pdf",
-     "date": null
-    },
-    {
-     "label": "NIT English",
-     "url": "https://www.pfcclindia.com/download/261-nit-english.pdf",
-     "date": null
-    },
-    {
-     "label": "NIT Hindi",
-     "url": "https://www.pfcclindia.com/download/261-nit-hindi.pdf",
-     "date": null
     }
    ]
   },
