@@ -496,6 +496,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEZxenVJblpEUlExN0xnMDJKNFVfX1Nic2FGZkNOSGw4ek5vY0F0NnlwdHdEc01nLTBtTlQwV0F6SkRob25VUTdFbWVJMHVHN2d6VGM5RC1HZW1TV2ZacFFQUklyZU5nZTY4WjVxM3pzcERiTnRFamZlRnRkYU9KQ2hR?oc=5"
+   },
+   {
+    "publisher": "SolarQuarter",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVUd2RTgyZUphclliUE8zS2d5RnU3Nk1Wb1RTcTQyaUNMQWZydDEwM0FrQmN6NmJhWDJkSzh0TGJyRS15dVA2VFFaejEyU2oyVnMtVFk5UzBrblMxY2hwZDgtMWVvZlRZOFlqem84TUJEWFNzWTBSV040V3ZPS0F3UUpYMV9UZ21Yem9KSTF3ZW5UczE1ZzVmTExlbHhRVWhScm94akN4WnlPRGdhYmlXR0pBMzJaQXR3ZjNB?oc=5"
    }
   ]
  },
@@ -692,6 +696,33 @@
   ],
   "scope": [
    "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "107f50f5f8a9fa",
+  "title": "Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad (Intra-state TBCB) · Amendment-II",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-II_Nabinagar_23122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-23T06:30:00Z",
+  "first_seen": "2026-12-24T05:03:11Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "State"
   ],
   "states": [],
   "kv": [],
