@@ -23,6 +23,89 @@
   "category": ""
  },
  {
+  "id": "5bd534968865ff",
+  "title": "POWERGRID tender: Transmission Line Package TL02",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=7072c131-b6e0-4318-b575-ca07b213971d",
+  "summary": "POWERGRID tender CC/T/W-TW/DOM/A01/26/17065. Location: Madhya Pradesh. Bids due 02 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T16:43:00Z",
+  "first_seen": "2026-12-24T16:57:51Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Madhya Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
+  "id": "58354d60016751",
+  "title": "Siemens Limited – 'Intimation pursuant to Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - NOC from Stock Exchan",
+  "url": "https://nsearchives.nseindia.in/corporate/SiemensRaj_24122026220833_Disclosure_-_Approval.pdf",
+  "summary": "'Intimation pursuant to Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ) - NOC from Stock Exchanges'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-24T16:39:00Z",
+  "first_seen": "2026-12-24T16:57:51Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "siemens"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c99b5a299ef0aa",
+  "title": "POWERGRID tender: Transmission Line Package TL03",
+  "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=495bddf8-dd4f-465f-b298-421ee44ec077",
+  "summary": "POWERGRID tender CC/T/W-TW/DOM/A01/26/17171. Location: Madhya Pradesh. Bids due 02 Jan 2027.",
+  "source": "pg-tenders",
+  "publisher": "POWERGRID",
+  "published": "2026-12-24T16:32:00Z",
+  "first_seen": "2026-12-24T16:57:51Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Madhya Pradesh"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "Tender"
+ },
+ {
   "id": "97649a2d57a02a",
   "title": "Common Transmission System Augmentation for Evacuation of Power from 2x800 MW Gadarwara TPS-II (NTPC) and an Additional 1500 MW RE power at Mandsaur PS - Part A",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2439",
