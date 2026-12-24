@@ -946,7 +946,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Equitymaster",
+    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPRGw2SmZ1dTljLUI1UkdyUG96SHJhQXh5WHpwNGJ1Wm9BVlBSQndZa0tJRVJXV3NYNTFDRUJpLVhyakE3TUp1MUx3TGt3bG4ybk1hcDlJZmZJTlJhQmdYRXE3Z3pnMlY1WkN6Q2JmRnJMM2VRMzRwTHRHclVuUkVfcUJTekh6YXBiVVUwcFBTQ01VUkxSR0NjdFBkMTdOQjRkT1RwNnRhal92ZTM4YlVXWmktcnd1UWVYWmg5dFpqcXZjWm92NC1VeGF4dTl5d2xwUVFEU0VyRHJGZGhhN3RGdlRZaUg0WFNDTDA3bHhqS0NFLW1pQnAxMUJJVnliU2c2UlJNNjFqdy1VM0lTMDZUTTR2dDlKQ2Zkcm1jbUo1LThhYnpUZmtReV9NYzljaTdhb1E?oc=5"
+   }
+  ]
  },
  {
   "id": "96b0ecf5c2459b",
@@ -2730,6 +2736,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b40bcc323f8be7",
+  "title": "GE Vernova T&D Q2FY27 results: Net profit up 44% YoY to ₹431 crore",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYl9FNUpMY0tpNDFvZ2RzeVJMWW8tVUhxTU9fV0VUcExCYnVPVFpGQmVMR3p6MUdqQ2hfTG14SGpnVXJuaFF3U1k1NUp2OVVQX3VpNS00UXFvZ2JNaTNHYmk1YWRnQmFkQU1ncUJxUUx1VVF0N2k0UWhlaEp0TGRRNzVqNGhBQkZxb1hCek1EcWtyQzNzNXUzM1BPTlZKX1o3ZUZXSjNRUDhuenltaDlMSw?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "scanx.trade",
+  "published": "2026-12-22T09:52:16Z",
+  "first_seen": "2026-12-24T20:52:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 431.0,
   "category": ""
  },
  {
