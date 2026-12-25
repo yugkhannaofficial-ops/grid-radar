@@ -1,5 +1,74 @@
 [
  {
+  "id": "9c7e9fcc74ecef",
+  "title": "Online Submission of Force Majeure & Change in Law Claims through PMU Portal",
+  "url": "https://ctuil.in/uploads/assets/179818411240Submission_FM & CIL.pdf",
+  "summary": "",
+  "source": "ctuil-home",
+  "publisher": "CTUIL (bidding calendar & notices)",
+  "published": null,
+  "first_seen": "2026-12-25T07:21:21Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f438786f0aeda8",
+  "title": "Tata Power Company Limited – General Updates",
+  "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_25122026121439_Reg_30_-_Update.pdf",
+  "summary": "General Updates",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-25T06:45:14Z",
+  "first_seen": "2026-12-25T07:21:21Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f523aef19e30b6",
+  "title": "SSEN awards $512 M Netherton substation contract",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQzFrTkJYRWRYWmtucXBod1pxSzNDa21IM3hmWlRTRHpGUS1OMzJGS1A4bFFBRkgweWYxT2NxM3pORnhyODZKNG1uM0xacE9GSk9tN0M4OWp4bzBxVVRMUEFRbHhVZVJCbXhhMWdtRkNEamVCNjdDUDQ1VVY2bGxkRTBybkluNVJLcHMyTWdTMA?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Transformer Magazine",
+  "published": "2026-12-25T06:00:13Z",
+  "first_seen": "2026-12-25T07:21:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4506,
+  "category": ""
+ },
+ {
   "id": "98364ccf09b937",
   "title": "Hyosung stock: subsidiary wins 255.3 billion won Seoul contract",
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd1lLcGQyYkhPQ3V2NGEtSWl6VUJzQ1dVWHZJV1FhSncweElNSG5hRmlpY0wyaVdEdC15aXZaall6MFc2SjY3Tk5MbmtjOTBYbVZ6S2pHOHRlaW11ajVCcS1PZnV2dlJpZTRxUHZRWDAwMHFadnVvV19QVzByaTZqX2dWR3RXTUR1eHdFVVEzUUwtdWlzZjdnWjZNRUFPeVJqX2RrU2drbi1ZanVzZjNQWWtIMzBzTUo1ZEcyTnhR?oc=5",
@@ -11883,6 +11952,33 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGRrMFJNbzlJVUp3c3gyQzF5amItaEVQZHBBbElzNEpuZE04VDBOZ3NwTnNfbl84U1Nrbi1ZQTJfUHRzWG50WE44WHJGRHBYQTlDWEhPdXA3UG1qb2c3N0I5OGxDV3BTRFJtRkpHc0FjMy14Sm9pTVlVaUoydzhqckJoeUYyZjdVOEFOeS1hYmZQTjJCVnZjR2tFSVZSLWRVNmhzQWVGd9IBrAFBVV95cUxOMlk0MzhGd3YwT3FlRndlYXRrSzVOZDFUTzlUTDhtb01KZWt6TmtUckd4Y2xRbHZteHJzbE5yaTBZeUZmOTg3NGl5U1RVRkM0OU5YcDQ4NHBBci1sVTNscG9hM3NjOXNMbFhFWnB6dEVmLXJRZE41MkhPMVBPUklBVnZ6ejRzblJydGVsaHVXZkdhNHFKaFlvaWJtOHRZaTlLcy1PbkdYelJoQXlk?oc=5"
    }
   ]
+ },
+ {
+  "id": "b5cd3e99fb983d",
+  "title": "Universal Cables Share Price Target 2030: Rs 1,790 Base Case",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1ZGSnFJdDVKcnBFcFZpUEoycm5Vb01mZTZwZ0hZaUppUlVWY1pmSC1kMXdyUm5Pa21vOUxuTWo4U1pqcl9RWEx4a0xBSkttdkZGZWJselR4SGZIY2NCaVN6QUl3Nlk4aV9fdDNTSk9FbmtoVno3TTJuMmdyLTdkbw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-15T08:00:00Z",
+  "first_seen": "2026-12-25T07:21:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "universal-cables"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "b25303cec29bf7",
