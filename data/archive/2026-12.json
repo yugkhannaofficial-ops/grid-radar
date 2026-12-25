@@ -2056,7 +2056,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkV5ZWJUdHJ4bUE1QXp5d21nOTdqdkducEZJbXNqdGZzQndjSWp1UllpNWZIMTRzUU51UTczTnhseENfU1NBRTNhZ080b3pMeUZKN3F1VGhuUjBQWUJDd3FtSnIySEdueUpmLWJ3b3hEOS01RHkxWG1ldzNwR05scjhzX0FCTFlCRHltX3NBNERsQnc2X2Zuekl4QnpaSVNGZGZGZWpTUHJ0LVJYaVExZ1A0LVF3YzJtRWlMU0pTSzdWelFHTG9VTHQ4Z3BxbXpXcGlQUWFDY2hydlgzWFV6VnJ2R05jQzdz0gHuAUFVX3lxTE9XT3lBdDNuQmVzb3kzSzV4R0N1N19wakZRRFFQVjNrVlh1NVB6Mlhtd1BpcnRkV2FqQ2JpUkxkZWhQdnB0cGllWnZSLWFKV2JPMTc3QmQ1OWNhd3FHXzcybXdPMURrdHhJaGI4VFozWGVsMVEwdmtaR3ZUS29weWp2ME9mN3psM1VLMlYwS2xDTEFldkhEOWwzeHJzbjlNOF9meEwtN2tqWGFtWXlibVhnLXBqUnNsRkw4SG5MY2lNSTViWUgtdXlUeXBBbGZqbXpLc3g4dURtcmNZTHBXNl9DN0tHNkZvUktGQnlmZ2c?oc=5"
+   }
+  ]
  },
  {
   "id": "6fabf04f7ab042",
@@ -5397,6 +5403,31 @@
   "states": [],
   "kv": [],
   "value_cr": 1500.0,
+  "category": ""
+ },
+ {
+  "id": "e1573f6cfe7f5f",
+  "title": "Power Grid Corporation of India Ltd is Rated Sell",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTF1RzdIektNNTh6NzZHRnhhZ1p5c2NUV3IxN0ZiUVNyX245WlFNazcyWGN3WGdDSkdKUUF1ZlRYMzl5ZDJ3QmttYnZaRG10amxEX09fdWN2RENxVUNEMmVRcE12RXNXaHNndjJRa0ZQZEUxMUVHWExDcTgtamVUSDVfV3VvNUJKSU5wTUVITnFjeEFPanA0ZlltUzQ0cXBRZjZCVTRjT09tVzZSSXdORA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "MarketsMojo",
+  "published": "2026-12-19T04:40:32Z",
+  "first_seen": "2026-12-25T09:56:44Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
