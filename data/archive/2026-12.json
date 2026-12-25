@@ -1,5 +1,30 @@
 [
  {
+  "id": "0f64365b364117",
+  "title": "Tata Power's Mundra plant to run at full capacity till may 2027",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkxPcjBtUXVqS2VkOXV4ZmVSR0puQ29SMTVTeEdTSFBFLUJ2MDdtcTBEbWNvMEc2Q2lTYjM3SlBHV1Z2THJwRTJMTDhoSm5CNmNJU0ctUnczeTdJcXpfZWlpZGlPN1pJM1M3Y0EzM2NZZ0ItV0RBQmt3REJyeEQwQmI3TkQ4V19URld0ZHBrMkxJeE9hcnYwV2xOalBUYnRzZnBMTTV4M2ZFTFVoQUdpdGdYLWotOTBwSS1aNkkzSGtqWlJl0gHKAUFVX3lxTFA5WF9RY1c1cW1qWGJyOTk3RG5qTUhpLWJaR0pIRlVBUlEzNzBTQ1l5X1lvQUxyTUUzbURYbGRFSU55dWhFQU84bjBrSWVGazZnMGJrRXNOVGNuYklvam1SRkdmRjB3aTl1X0JKcF81U2UycUNhSXVaMTI1WFFjbEtORTJEZFFPdURpN2J2UFdYdE9TdXVidDVYUkJ5dnpPcFhMWnVyNkUtVkxoOTZFczNBVFZSTVBzZ0luT1d2aVVLS2s2cGNSeERKelE?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-25T08:47:23Z",
+  "first_seen": "2026-12-25T08:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "9c7e9fcc74ecef",
   "title": "Online Submission of Force Majeure & Change in Law Claims through PMU Portal",
   "url": "https://ctuil.in/uploads/assets/179818411240Submission_FM & CIL.pdf",
@@ -686,7 +711,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeEVVYnd4cWtwSkpRYUFNSGFKNDFGbVVoS1FDVkNtZ1pLTVk0WEdwckhFLWI5NkQxeXNnVllKOWduU0hzcE5lTFNtOW5lUG9DeEpLc0x2clNjbjBqbTd4QzFUdjZ6VElma2NPdFJobTN5Q2cwTTgtLUo3bVF1QU9SUzVicXlSbmJXbEpPYy1uU3h2cEY0Y3ZyR0FQTGEtQTBSN25xWFA0eV92SUhEOEJMWkZIZExPZVFUVTFjbjhDX1NobG5uTXFFUjY3T1prb3BVbWdRYWhMSUhPaFJETGRj?oc=5"
+   }
+  ]
  },
  {
   "id": "23b3afc82c7113",
@@ -987,6 +1018,31 @@
   ],
   "value_cr": null,
   "category": "Tender"
+ },
+ {
+  "id": "c1a2212591b307",
+  "title": "BHEL Completes Vande Bharat Sleeper Propulsion System Testing",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWw4dUZ2QTBGOVU0dzhEUG9wbHBWa2pNeGhnY0E5ZDZMYzg5U2c1ME4wZVFMUnRCTTFtTS1DWkpULVVIYkU0YW1KTXJFMXdsdjJ0bFFEdzl6MXhVOVI1TVJwU3JrakREbFRrdVhubzliWnEtZHlxTTdiR094eWl4U3o4MVd6dw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Sarkaritel.com",
+  "published": "2026-12-24T06:13:02Z",
+  "first_seen": "2026-12-25T08:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "0a9b112934e684",
@@ -1511,6 +1567,27 @@
   ]
  },
  {
+  "id": "5f080afe80f86b",
+  "title": "India’s Clean Power Boom Is Ready for a Stronger Grid",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1E4dF9qWERYVWtuUm1nUFhnWUNMUmZaX2dzblg5M3NGeGVCYzJmeHFoRmdEeTZkemhNSmh6V3YxM1N3OUV3WW5SYWJFMU9XWDhOSFlRdXh0Uk1jX2tUR2VBTGxNNVp1S0V1RVRMdlhBMURuY0JQTnVhdkRzRVBPaTB4dkowRnhFQkFicg?oc=5",
+  "summary": "",
+  "source": "gn-policy",
+  "publisher": "The Pamphlet",
+  "published": "2026-12-23T09:54:48Z",
+  "first_seen": "2026-12-25T08:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f32b094e8f77ab",
   "title": "India+power+sector+transmission+investment | Tag | energy",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZkw1am9FNXdMdF9QVzZJSG9VY1lGNHpoaTAta2lud1l6cGFXa25fU2ZMU0dmYW5JOE9xbU45dzNjSk40SUtFQ0tUOUplRUxGWk1FN05FZ0k0eUtQb0dfS1o2aTI3OFVSQkNwX2VYblJSeVJGaDZ4WHdXekpZZG5mTmZ3S1FzR0NCekdpWVktZi16Q2Ix?oc=5",
@@ -1955,6 +2032,52 @@
     "Cash"
    ]
   ]
+ },
+ {
+  "id": "e99318e1a9939f",
+  "title": "India's power grid expansion to create growth for Hitachi Energy: MD N Venu",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1FYZ1Z6M3p5NE5RQkoxTUNXdTQ3MTRwX2FOXzRSZzVMdnk1ei01M1BzVnlTUHdYTEJ4UjZIQjNUYVhtZ2xtZ3NUYUxtdWRIXzd5cUpRY3NEXzhSY2tyM3pxOEtNSTJBdlpBMC01MlgwaEplTS1KWm4xXzlPUEp2TkRENHFuNmpVdnJvLTQ2YjJBRHpOMktZMGs5Rng2WkFkeUl4NC0tdlNrN0g4SlHSAbMBQVVfeXFMTTUtWXNna0tXYUd5enpXZzByWEhnOXNwRUI2MFJSQktyampLQ0VPRndXcWkyMHp6TU5vN1RmQU93MDVKZ05BaU5pUjdBODhlR256bmhldExITTFoQXRIWTJPNkZWVnVDajRjNmM4cnRtYzY1dmY2dzB0RFFHUEtzcVV4emtBMDZKRGRHNngxWmdsQmVncjJReW53eWVOR1YyZkNJR05FN2c2SE9XWUdlWFBCRDQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-23T05:04:17Z",
+  "first_seen": "2026-12-25T08:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6fabf04f7ab042",
+  "title": "India's Solar Curtailment Jumps to 463 Million Units as Grid Integration Challenges Grow",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRkVDZVdjajYxN01ZNEl1ZGZoMnh3OW5lc2ZnbndOY0o1QXdpWEVtejVpaC1EUldEZnpveEpZaTN4ei01cXZqMDNIYUJSU1BQaDJpOGY3eGxnMnZMQXJJWjl6am1KQzZkTWItbmxLX3JQQ2JhR3ZMekhaTUhJT2o2UTN6d3RydEFJRU5Cc3JQMWJoZEVocVZOUDZENzdXMGd0VzU2elJrdUVHbDdwdDJvaTlpZE5xeEhDS0ZtREg0WDZod1VNRjM3N3RWY3BSNWVXQ1U2cTBTUTA?oc=5",
+  "summary": "",
+  "source": "gn-policy",
+  "publisher": "Saur Energy",
+  "published": "2026-12-23T04:56:25Z",
+  "first_seen": "2026-12-25T08:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "537b10a5c641ae",
@@ -3349,6 +3472,14 @@
    {
     "publisher": "Machine Maker",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTTl1cWlpOWk4SmpWa0ZDMjc1VlR4SWxWR3NXLVBWMTFNVzN3UmdqaldiZEoxVHFYbFhvaGN5QjZjcjVvQ2FpM2lwbHg4RnBfZVVlVDhFMEZzWVNESUxKVkdLS3JUSVRpZmFzRWo4VlItaVk3ZTdSNG55STZlVWhYZDYya183SnFXV1pZSXVSOW5rSllBWlpaaExhZXktd3NFZjNEaEFCajRhcjJ0ZEF5ZDViVnVpc1lJT2c0SW1Cdw?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUZrVm8xaG9NVjI4Z3U4bnNKTlBVY2liM2Z5NVhrR1ptNXBoR3NoQXlCZDNQeEhlalhNSVVQNHUtemRKRFVUUEppRWV6eU8tZTNwYnItNVBmUWRYbHFNZU50TlRMeXpNS043aE5zMVVWVGdPWmNFYTNScXoyLS1wbHhSYXNkS3pZeFV1Y0V4RmwxQWdtS0RnWjU5Ni1zZHFuMy1NYmg3bTVTVjV0S1l1SS1XaXhpUF91bEE?oc=5"
+   },
+   {
+    "publisher": "Howl.link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XWlBpd2xEZWF3akNIUV91OWlYZEtXdTJ2NUxTdHp6bE9kdjVaY0xvWmpkdFFIWkZKNnlJ?oc=5"
    }
   ]
  },
@@ -7318,7 +7449,13 @@
   "states": [],
   "kv": [],
   "value_cr": 1125.94,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "https://megaproject.com/",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWNOOFNCRDFOZ0diX3VoQXZFcEdHbTQzQUU2YnhjN0JaV2ZpV2dQQVBQYzJVWjAySlpkd1RtVjdoWF91aDQ1LXdaODVib25KTHFTSkNKWm5oVkdqLXEyYnhpdklBcDdyOWduc0tmblJxZVdGS0ZmN0MxQWUyal82Zl95UV9xTjFhN1ZzZUFieGEzTHlFUGI1S25idmtuSUxab3ZzMlB3?oc=5"
+   }
+  ]
  },
  {
   "id": "03bc1c5b61c6a0",
