@@ -1042,7 +1042,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGdSVG96OFVVZFVnZi1VWlp1ektOOEZlWkdqS1htN3Vwam9sX1RacmNvckpwT3BuU19VYXNpeE16RUJDWWhDZF93T052Wjg4cUwwZDBMZ3NHTGhGeWVyZjh4YVV6TEs2eWVUNl9UOTByck4ycUF6UjRzZU42ZmxLSHhtb2xJSVNGcWRaUXVDRDFjSjdVdXMtNlVqZ2tIV3J0MTY5V2lfQUxkZnNR0gG6AUFVX3lxTE9iVS1fS2VuQWJ5dWhwWjQxNGtiUy1OWHJrVXc3VEFud1VFeXgycVRnQVdmVWt2dWNzYkpFQ0VmcVNlb1U5ZlI4eGQxWVVHRG5hbUlSdElJV0ktMzF1TTc5T3I5bklWaEgwdzhNNzIxWjFMcXFBRFVDdXNWTWs4TTM2MGFHOTBvOG5wak9vVldUY0VNSjFsM1lGTER5UjBxZXNpWkdUa1lYTy1HelNRSFlFZkhYQ09IMmRGUQ?oc=5"
+   }
+  ]
  },
  {
   "id": "0a9b112934e684",
@@ -1070,6 +1076,31 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNzRVd3E0MzVkbnpQbm5RX2NNcVNSSldXVTFFdTdIaU5tTVRXX0xSZlB3WW1HdWJxNWoyZ25KU2puQUxFNXR2dDFMZVNyLWVqY0dUTFNLdjktS0lyZndpSXNHV2U2b3FzTWpkSFVzN0xWVDhCOEtlc0FwYkhCNXVxWWVFV0J5bkYzdEZqV2ZYeEhUWFFNVlQxdzJSN25DX09yUkw5dmFFTW9vc18xTlVoenFhUkw0cmJVTy0ybV9pSV9BZGZqQ0FyMlFuUGN4ZWFkRnhkVUFhS3FCOHlTOUhR0gHkAUFVX3lxTFBnRkZVOFNnRnlGM05YWnpOR3ZUa1VQakdCVXJSY0hxMXJWN3VybWUxZmhrb3NrWkhOdlFPaUJ4blVyMFptUGVhS0o5cE1hRjBEbV9zQU1yOVY5WGF6RmMtc295cEVXSXZjNVpEclVEeFZvM3BlNlFlUDYxY3Zvd3VzNVprT3pPWHA5ck1pMmxJbzZaREYtNG12UG9WcEpBLUctdDNNa0VBV1ZsSmwteFlhWEczU1NTTHY0MUtFVGU2QVMxYnRUaDdCTEphdUZTa1l1eWphbWppeXNBSy1aaEw1bUMwUA?oc=5"
    }
   ]
+ },
+ {
+  "id": "20c93863beb048",
+  "title": "Cranex bags Rs 7-cr orders from Eastern Railway and BHEL",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUzBDNnpPR1kxTUI4Y0N5QjhEc2MxTTUySXczanJtVG1NSVJlaEZESUZpMVRGb3BaeHVBY1lMLV9XQUlmXy1ES2oxckU2WXlrbndpODAzeElBQXUtbUtXYzU5VUpIWnN2QmpNQkp5WkxEaFFjQVdhLWNNejlWNkVpSk1fUXVBcmxaSDA5NGlkem0weVdrSjNtVUJsNFZkR3lqTVN6Nm5kbFRQVEYxQ3lBQWM3NzFoT2RHZ083NDg0VFhlVDZYbTJUbFJ1Y0QwcjQ3Sm9ad25sZU1LRUJt?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Dailyhunt",
+  "published": "2026-12-24T02:08:48Z",
+  "first_seen": "2026-12-25T10:55:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 7.0,
+  "category": ""
  },
  {
   "id": "b273f5ff534fbf",
@@ -1754,6 +1785,37 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "6e38f85541c5bc",
+  "title": "APAR Industries vs Crompton Share: Q2 FY27 Compared",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW1WLVlSSnZ3VVZEQnBjTkk0aEhwOTVWb1MwTnVqejhPNWlWTm9BdlhoMWtxRlJuX2l2VnluR2lXbHF5c1Bxak15MWlWR0JiemN0bkczMExrMFJzamRHQlBTSGkwYnpvZHYxN3hOckR3cU1pZjEwS1hJRHVsbXc2S3NnZ3BKR2laRjU4RGtZWE9wY1ctcDF2b3luUDBzOXJyejFrTnln?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-23T06:52:00Z",
+  "first_seen": "2026-12-25T10:55:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeW5rZWJFd2VYc21SQ0NhZlQ5Zjd1ODZLRzlkTC1KUXB1VlItN2ctalFJVEM4ZGM3Vkd4ejVyQ3RiMVRBOGVlS1lWU2pFUkZjSUFnWERlaUxWTmVhUjNvNXBOdm5PV181RXJlWldKeXE2TElEbmZhVEdreXZHUHZHeHZ1MlQ?oc=5"
+   }
+  ]
  },
  {
   "id": "b36975a4426e0f",
@@ -3323,6 +3385,10 @@
    {
     "publisher": "Mercomindia.com",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPempWLXo3UFZNMDM1YlRWTTVWZnNXZHR0T1RIbGhfWC1yTWhXRkpUQWNFS2VtTkdtSFMxenZ6Q2xLV2dQcGNrU3RsdEZfYWZsaDgxUEFuOFc5ZUI1QkZsWG5yLWY5UGpXTDhjMDNteTZnQldCV1BlYkhCS2xpMWcteEdlNC1tUDJkRlM4TUZrSzExdjMzTjFQU1M5UkZ6NDVHWWRXc29wN3N3NEND?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPampURElIbjNqVzBQWFAtZE5NMTVYZzJ5cjVlQi1iYTFfWDVnWFFTOVlKZnR3RlViUjVTa1VGckdIUzlIS1FGV0JYWkZpZU9EaG9VWW5GY3NJdU9Nd1p6a0k2VFVkeU1NNllSV3ZXUWl5NTNmUlVJZVJYM0lFNDVPOENXdE51bExuakEtalN1Ulk1djhCRWl3cFBpa3ZTbXpJQnpWbXEtYUFPUGxhVWwteDZUWENYV2NTZlJWQWlUcWE1SXN2cnc5RnRnZGswdW9n0gHWAUFVX3lxTFBUcUVqR2NSc29vcENZWWUyYzNqbzZ3cDloMG9ydVFZZlVVaWhIRFBORHlyUmF0RUJQdzI0M3N5S2dmbjV0bUNhOGNsckVnOGlqMlFueF83MVFIRDdTalJLM1dtOENPVUwwX0RQZ2g1ck5iMGRaS2plSkt6dFBQNDJiV2RCMVN3NHUzcW5VODAxd3gwbVh2TEtUZHNwZlRFZUl0WElheTBHeVhud2h4NFR2OC02NldzT0MxRXF1a3JmTzZSWHdaNTBaa2pJc0VpSHZGOXhzX2c?oc=5"
    }
   ]
  },
