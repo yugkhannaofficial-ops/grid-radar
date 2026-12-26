@@ -1266,6 +1266,10 @@
    {
     "publisher": "The Financial Express",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmlPclRkaHV2SDRYRWxNWGdBVUpHMjJoOGg2Nmt0UGlSRmhTRVEwNEZQSUZYb3BQcmZjNFFaLWlrb2wtYndvR2pOOHFJbFhRd2dVTXRWSUF2Y1hYSHhmVHAwUnZaVWZBdnVGLXBEZnJYT19rYk5qdVRHeEFtcnN5cl9Qc0RjS0xhT19jdFRuNnl4VHZMYnBHc2RNbEtsRW8wTjdWLUp1S2dPSlQ2eFBSbDZxR0s3MWtnZlBOQzJjOXJpRmRMLTN3NUJWV3Q5Z25HaUx1bG0wbWFMQdIB4AFBVV95cUxNQzYtQ2d4TUZ4M1QyZUJFREtrU280RFh2bmdWUmJTOUVqV3dad2VVeS05dXplVVlQcUNmR0Fzak1HRGpQNjljblBCbEJEX0RZRWlIai1kS1FUVHBTRzlSWndRRzJzcm5zR1FmeXJSeDdiSkRXaUR3aUtuSlFNSkpsMGQtVkhmNDJKa1lvQl9IeVd4TjFDUHlSS25MU3QxUkN3Q3RnMFJqcUFxdkw2OWZrUTN6VVFpWkFVUVZ3UDA2ajVaV2dibVBBZWZ2V2IwbzRKWGlRZzV5U3dTVkxqRW8zMA?oc=5"
+   },
+   {
+    "publisher": "Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZS1BUkExV1A1eU5rbkpQaGZvcGJzUWZvQW1uTERXVzhPV3cyMy13cklid0lnSGdkZlZmVms5ak12bGhlTkxpc3pvTWJseDVqdFoxQWVmYVBuTXhkUm5LMnFhRTdjVUJVSDhjZ2pTM2NOWnpVV1hWVGpGTWhSbmFqWEY5ZmRJU1ozQl85NDBTWF9HOTNsOF9ESG9kTGVuZHlXbjZrTWJyWEI5aHFTeUNqd1lucWxMREZWLVZxZ2JsbnY?oc=5"
    }
   ]
  },
@@ -1499,6 +1503,31 @@
   "topics": [
    "Substation"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0e710f32fd3152",
+  "title": "Siemens Energy AG (ENR.DE) stock price, news, quote and history",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwZFlrTTJhYmlfNFNEckhpanJZbGc5RUVXdWl2Q01Ld3I4eFZIOGIxTHlHN3hTOEZkZGIxakE2cFpJMHF5WmdRZElYMmVJcVprbksxeg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo Finance UK",
+  "published": "2026-12-23T16:36:11Z",
+  "first_seen": "2026-12-26T12:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
@@ -13238,6 +13267,31 @@
   "category": ""
  },
  {
+  "id": "8082b6aaaf8c8e",
+  "title": "POWERGRID Forms India-Nepal JV to Develop Two Cross-Border Transmission Links",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10MFlfTGY4STRSdGVlUkJSYUhQRTlXNzNVMkV6bDk4Z1hLTWxfdFFXNHZGNWJvWlV6ZmlBRlBDSHVQQVdKSWRYdTUxcngydW1DZGVveS1YRnFkcU5WS2FqOUN0dFlkV1k?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-15T05:41:03Z",
+  "first_seen": "2026-12-26T12:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "8e6d003021091c",
   "title": "MAHATRANSCO AE Recruitment 2027 Short Notice Out, 355 Vacancies for Assistant & Executive Engineer",
   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVl9Jai12WGJWUURVcDlHUVNXbHd0aEpOckc2Q0pMcF9XenMtT0xfYXU1ZE93dmVCWlpwS3JiU3JMRDRwZU5YUU11ZzJ5b3ZnOUQ0QjFmQ1RyLXQ3dFAzSjRKQ0tWOWxsNWtSam4tSGJYd3U4UUNOdjFtVGdVdEpvRmx0ZlRpdDlrdmc?oc=5",
@@ -14507,6 +14561,37 @@
   "category": ""
  },
  {
+  "id": "eb57b4baad17b8",
+  "title": "Jindal India Power files petition challenging arbitral award in favour of BHEL",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOTJlQk0ybUFGdVdIbGNIRlV2RUpSN2ozRUxuOUVhR1NBNkl4MWpNN1BVZTZ3RWREQnlld3lOalozVmpZV3FRbm0tX09hM2pLN1ZxU1ItREJISzdHWWRmaHBvVWJqU09NTkJVZFZ4RTFxRlFiRzhzWWdpWS12N2RfN1NKbVpfOFNEdlhKVHZvbmhhVkVGUFhHRTJYQXhQRDR6QUQ4SUtnbE9XREJaTDV1Nml3aXYwWFJ5RkNHek5SWTNwbFV5aW1INXhCd2liZ1pMNnhmONIB2wFBVV95cUxOMEJRVVZSMzNlZ3JfWFdXQXJ6Y0l6S2Z2T0Y0UmN1a21rbmZVUEplSHRZNjUza3FfUTZkNTZOUDBEZlhFb0RfWjN5Q0pOajhsT0JqODQza0cwOEJUWFpTQ1lnY1lvc0N2TmFzSF9EYmtRcGx0bEM1MnBQUFNVenZFNUNYdThnWk5YYWo4WnBqUVN6enh3ZjR3SUp1TzA3VVNWczF6R01hRzh1OXN4Z01iTnN6RUEwTVRzR3dQMXFaWExTb1EzaHJjclVncHItemZrdksyVFNjZTlZeUU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Financial Express",
+  "published": "2026-12-14T08:00:00Z",
+  "first_seen": "2026-12-26T12:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUDZiN294OEpuT2ZnbThwSlJhZUU4a1pZQXN5aFFQYnh6U2Jlb2hmM1A5SDRJRHl2dndJeE16UWdLR0NRTm1YYzVZNHhLMC04M0E0YzRjbDA1RWhvUmRwWDQzajdQOWZvMU50TVFUMWRPTkFmOEs0ek9lSjE5czZLWGRlTjE4RFAzanZsMWVsejVFck5fdlFtb1A4X0dwSGdVZXRWWUVpTjVmSVctSndnc2I0VmVIaUhNN1BzeUhfZ0tZYUtIcDRwOHNDaFBQeThhX0Z0aDM0SlA4ZHpsVnRkWFlFd09VdDA?oc=5"
+   }
+  ]
+ },
+ {
   "id": "0d7ffd254f4966",
   "title": "Larsen & Toubro Limited – Credit Rating- New",
   "url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
@@ -14532,6 +14617,37 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "497944f2ce49b1",
+  "title": "BHEL Bags Overseas Order for Nine Gas Turbine Generators",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeU9JcFlQRllsUTFSZEFOTXM2RHA0TmE4WDFDcmJRTEtKSGJFZ2piYW0tb0gxajZaWk95UlVoamZIemNRSWFxenpsaE1OOVlfUjZyc2N3Q0w0amNIZjRMd08yYk5aNlhWRjZkZGVCRmRWekx3b0pLZEw5NVRfandkYkpKeXdTakprQXc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Chemical Industry Digest",
+  "published": "2026-12-14T06:55:06Z",
+  "first_seen": "2026-12-26T12:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "theopenpress.in",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3U5UmNDUU1sZHktV0M1YzY2QkR4R05zcTVhMXQzTnRaSF9JNS12SEZsM2NfSEcxdzBNVUoxcnFheC1XaXh1Y1R6Q2FQeWtkTnF5S3pGVmE1YWVzS0tqU203c2pfVmozZkNaVmJTR1B6clJtUUF3Y25HZmdRbUt2alQwWTFpU21jdlBwQ184d1BYS1BPMlAya1ZRRmdnazdWQWdSeXBtOHdFSm8?oc=5"
+   }
+  ]
  },
  {
   "id": "0203e34bfa9544",
@@ -15326,6 +15442,41 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "033c9983a9af92",
+  "title": "BHEL Secures Its Largest-Ever Gas Turbine Generator Order Worth Up To Rs 2,500 Crore From Nigeria's Dangote Group",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWWQtQkhXelJBMjZtNTI5LW5wSC1ISEdIQmpUZWsyQWdVU2lyNm5TM1NCcWx1SDA3YzIzYjFMbXZ3dTNuMmY3ZEwwRUg1U01Od01JTXByZzZvM3J1Q2hDbE5jWW5TNDNLY1c3QU5lbWkzUU9zb0R1dU13RXQwZWtrcUlyUDJYanBCZFhCM05QZUxvbmFlVmJwY0Z1OUt4WnFYTm1lRmtoYUpiOTFkcmE3MFBtNFdVRVphRFNTa2NaRk1fTjI3eVctU2QzVERqQURnYVJGOVMzSlJJbHRj0gHsAUFVX3lxTFBWZlFfSlNhMUN5ZUltVEFTbGxOY1BMMktfNGxNR0pWeVBCYXd1UkxCQlJlSVJ6RDNYd3FrZ19yT185RVc4NU5wcUNBUW9QRlJERTFNdllPNWpjQWhHWENZaTRDTkNfRTVsNDdlTmxCSTFMbnlydFp1RHNXMVFnOWRfdnRnNWFxQkJRWU5lYzhfV2lfLTVUXzZmb0JPVENjVUVJSE9tUDFTdUhDdGNTT01fa1JKZUxUUEktcEtybTM0QUFDYjNJRmRmczF5dDRPVTFiUHU4WGFMdG15Skg5VEpqRGZUTkI0Tk9ZaG9q?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Swarajya",
+  "published": "2026-12-13T08:00:00Z",
+  "first_seen": "2026-12-26T12:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2VMNGNtSW1FUzg0NXphTTRhd0JMVmh1YWU2TTFURWhqVUx6ODFPSGNkNHJhTmthQ0hGVEx0TFEyN1JEZ2dGYTBvNnhQSkNiN3prOGUybHdEek9BSFJJMWdjZnF4QVpYcHdxOTJTNG5fOE41UnE5ek85X0ZtbFVSSnI0S2tzM2JwM1g5Q1JtRDJKVFd4azZWUHlqemJTYmFpT1BZWmw4ekVvVnRGcC1NNWZvazNnZEw0MDV4ekE4T3VVVTZNY0JHaGYxRVBMdl82ZFR3elFsaW1SSDlSN2pOT3lZc9IB6AFBVV95cUxQdTJBaVphWlVydjQ3QWEtazV2RzVXMzZYUWJmdlJYNE9IakNfZ1hvRl9JdEQ3MVpKTkRMNWxVdXMwZExsNHNyem53WXdGLXVPbmF6bDYtYzBQUUJBSkNkTEFWYVllU0RkbGY1ZVF1VjYxanY5SnFqcUVfU2lEWmRxcVo3SVMtNXZ2Vi1NaVhaTDdIOUliWXZwYWd1VnVrdS1sbnZ6SlpZYWc3c2dXa1Q2aFQxSEZCM3JfNnBCMEhuVGFPVUxrM0VraUJPNWt2YXVweUI0RFpmb0NORTh1RFE4d01MNXRtNGpG?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRm9OTXBpbGFZZTcyT1dMRnowbEtkYmxRMXlhZVFjU1pkb2RjWmVBRm9nenhYUVZFeG13NnMxUU1URl83Tm94OHhrdHlPYXZtX2JGaXpJcmNTdzJlNWVEVmRGQ2VKbHJOWFk4XzUxUjdKMXpPRnJHRE1FdHRGczlVLVV4clF3SWFFQzItaG5HZ1ZqYXh0QklNYkUyNkU3dW1rVm9uakItWkV3REQ3U1BUV01kdHVLTGdsYjhfdy1zWHJQM2JVX2xKdW9B?oc=5"
+   }
+  ]
  },
  {
   "id": "34f8f8ea0c1a64",
