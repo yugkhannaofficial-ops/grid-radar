@@ -1,5 +1,32 @@
 [
  {
+  "id": "a7303cc6bd18c6",
+  "title": "ITI Limited Bags ₹285 Crore KPTCL Order for OT Security",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEgycGlPelRZU0V2LUo2NThpVU4wbmtjd2Y2bktlWHp6S0RsWWhXOWU3YUVGZ2ZUOURyRDgxS1Q5WWJyVzYwQ0hLWkZJdndBazFEalpjS1RaOVUxOVRGVlJPZjRlRnZubHB1eTFoeWFHcXdpcVQ5dnNNbDFWaklBS0RMVTI2dmF2ay1JWTgzZ05WdENVUjhydDIwdFk2UQ?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Machine Maker",
+  "published": "2026-12-26T05:34:52Z",
+  "first_seen": "2026-12-26T11:43:18Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 285.0,
+  "category": ""
+ },
+ {
   "id": "cc14339270d83d",
   "title": "Torrent Power Limited – Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
   "url": "https://nsearchives.nseindia.in/corporate/TORNTPOWER_25122026181438_PIL_DIsclosure.pdf",
@@ -3920,6 +3947,10 @@
    {
     "publisher": "Howl.link",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XWlBpd2xEZWF3akNIUV91OWlYZEtXdTJ2NUxTdHp6bE9kdjVaY0xvWmpkdFFIWkZKNnlJ?oc=5"
+   },
+   {
+    "publisher": "PropNewsTime",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZk5wOUhKandhUTBKdE9ZQjdqTXdwemd6M2NvS1I3SHBYVkJoOUJxX0ZucHhwVXFOb0lGRGZvOTlyTHFUTHBqR2xUMnhpOWk3ejFUMmFkNTMzUW92b2pxYlNXVTlRbjZCN1ItWXM1LVZOQXY3a0lCdnotaEc3YzBESEZpbmliTmdZVVF4V1l0UG5ldDRaM3pCMGhTM3BzRmlxTExqVEdRY3hWN2JLZ2ZGTl9xbjZ0MERRWFBwLUIxeGJQQkU?oc=5"
    }
   ]
  },
@@ -4133,6 +4164,27 @@
   "states": [],
   "kv": [],
   "value_cr": 1445.0,
+  "category": ""
+ },
+ {
+  "id": "b0268379c018af",
+  "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZElZMjlpbV9reFRxa2VjeWR6Q3cxWHltbjlNYzYzbTFVNUhXYXV2RlRRN2pUMFA3QXhvX1VuUXhUT0ZrRHozZksya042RG1rZTc2Qkh5YWZBX0ZDUVp1SkxWNmkwa1Z3aV85M1JjWFpYT3c0WExqMHRfM0NyTEtRS3FkUDJRTXdiakZiaEpZUjJPY3F1UmdZNGMwMWRkalRVRF9scVpPdXNIemRsNW9PWk9uSzJReF8xaERSQm5USmUxa2JmcmtaOVBEaEF0ZWJP0gHWAUFVX3lxTE85MWRzOWhZcm1pLTdqWkE1RV9JcGt1TGtFelYyRkFFNnNIdGJDaFF3WEUxQnlHbDVBb1JSNEphMjR3ZjFuYnRRZUZxNndJMVVPWG9sRDFZNk1fR2t4ZWExcGlveE5nZFdrcWxGenJZUlV3N1p0NzdiZGFFZjBTNk9ZNk9KZE4tX3B5ZDJweU54bk9rSlNuNzZ1VU42X0hKRFI2bDVNRGpTVDJBTDdja1JrTnZ3ZjRWM3NHeXVOSldWRThGeWd1WU5GWnd4NFc5RWNqUlQ3Zmc?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-21T23:58:00Z",
+  "first_seen": "2026-12-26T11:43:18Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -13886,6 +13938,37 @@
    {
     "publisher": "Kalkine Media",
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWEZvOGdhVVVRZUI2NlpJbHJlbVlLRlktQ0l4U3VZcXljb2w4M1JsUXpCY0tscEM0c2NjaWZOUnFZY0VIMUlYQnpHRGVhZC1Bdkd0SEI3TFpGZ1lDb0Rsb0k1VlBZRUpBRWkwUFV4V0RYM3pKVFI5QVZqdlVxQjJ4QUh6WWxvT3FDc2xzZVltQ3FpLVdjaHNwNXpuYk5vejl1ejdBY3BOTGdCVFN2MzZCMUQyRmU0MmhnZl9GNC1KMl83RWRES0RtdlJhWE9MMHhIclRrUlZKQXA3QlB3Nzc4cg?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "7c8da8aa224554",
+  "title": "CERC orders restoration of 150 MW Saimaa Solar connectivity",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLWZ0LVNhbUEwTUJJT0tjNkVIMEs5S2xNZ3BtaGxYZURoYXJ1TWQ4VnZFaHJYZDNhYjFoWXdMdEs4ZGNHVDlMRFEtVEsxOWphNFFuUVA5ZmkxOWg5Y1pMVTN5c1JnY0JnTVk2U1B5OEpwa2JqWDFzVEJYMkdNMHFOaWFHV1BJWkN1ZHBJWTVrRGlCNzdwZHFrX0Z1RTJNbFBER0dwVjhzMnZiSFpjVURTYXNTZmFVVG9DTVQyVzlidXNWWGNGYVlJ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Solarbytes",
+  "published": "2026-12-14T14:13:26Z",
+  "first_seen": "2026-12-26T11:43:18Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ21meFZKTzhmWGE4bGdkYjRjcWgwSG5SM3BSQms3aVVrWlFnLWsyZ1NjbXZ4LTlXb1BsM19rZWtadUl4VEUxcHVjMU1wT0N2ZVFfRV9SdlFTSU1KM3Y0Smx2Nnk4QW5ZNHpSOVlnR3puSXlqNmx2N2NRNjM3b040Wkt5RUlGSzdoQzFCcTg0akgzNHpsV21LS2FWN05LOFVnMEF3aFQzODE?oc=5"
    }
   ]
  },
