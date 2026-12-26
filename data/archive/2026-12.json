@@ -1270,6 +1270,31 @@
   ]
  },
  {
+  "id": "473c75dc2b84d0",
+  "title": "Hyosung Moves to Sell Chin Hung After 18 Years as Cho Hyun-joon Goes All In on Power Equipment",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jR1BReG55YkFHcEhBQnFxS0dhTlNscndFb1ZXT0dUMXk0ZWVJYy1OaFpFXzdWUnhkN2szUjExMTJoRXVZTVd3eDVyajd2Rmd5S1JQZ0ItLVVrbXRib2c?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "뉴스톱",
+  "published": "2026-12-24T03:57:48Z",
+  "first_seen": "2026-12-26T05:51:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "20c93863beb048",
   "title": "Cranex bags Rs 7-cr orders from Eastern Railway and BHEL",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUzBDNnpPR1kxTUI4Y0N5QjhEc2MxTTUySXczanJtVG1NSVJlaEZESUZpMVRGb3BaeHVBY1lMLV9XQUlmXy1ES2oxckU2WXlrbndpODAzeElBQXUtbUtXYzU5VUpIWnN2QmpNQkp5WkxEaFFjQVdhLWNNejlWNkVpSk1fUXVBcmxaSDA5NGlkem0weVdrSjNtVUJsNFZkR3lqTVN6Nm5kbFRQVEYxQ3lBQWM3NzFoT2RHZ083NDg0VFhlVDZYbTJUbFJ1Y0QwcjQ3Sm9ad25sZU1LRUJt?oc=5",
@@ -3947,7 +3972,21 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Businesskorea",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BWTBjcGJJME9YNzFwUGVhNjc1ejdfdXJZLUM2OENrX0laX2ZPUjQyNHdKMjJwQ1MtWk05eUVaanNGcHdVTktBZ25mMHFRQkkxdHpYSzJuZHFyc0ljUnk3MGlIXzNfd0RLdm5nU2l4Zll5UnBG?oc=5"
+   },
+   {
+    "publisher": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HZ01weHZScnFtUHhkejRKWGtQZGc2Zzhqa09XbS1qUkVTTTJiRGFac29JVTBRZHpkVllEY2VCQkdHVU5QZ0E5WmI5X08zUmc?oc=5"
+   },
+   {
+    "publisher": "파이낸셜뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubDdaOTZHU05wYnZ3eU1Tdjl1Q2VOSl8yRDlDc0ItdVZISXQyTHB4R2RqQVFhN3R1REtMdUhVdGFVNGVJS2FONGx5NC1ld2tWV3YxS2RrOG4?oc=5"
+   }
+  ]
  },
  {
   "id": "a953e81ed8c1f3",
