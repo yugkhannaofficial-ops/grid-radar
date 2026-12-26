@@ -6,19 +6,19 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 1.2
+   "seconds": 1.4
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
-   "status": "error",
+   "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-26T19:45:02Z",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pfcclindia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pfcclindia.com', port=443) at 0x7f55a84e45f0>, 'Connection to www.pfcclindia.com timed out. (connect timeout=40)'))",
-   "seconds": 42.5,
+   "last_ok": "2026-12-26T21:44:28Z",
+   "error": null,
+   "seconds": 5.0,
    "last_error": "2026-12-26T20:46:20Z"
   },
   "ctuil-home": {
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 2.3
+   "seconds": 2.6
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -48,7 +48,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 0.6,
    "last_error": "2026-12-25T14:54:56Z"
@@ -59,9 +59,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 0.4,
+   "seconds": 0.5,
    "last_error": "2026-12-24T14:59:34Z"
   },
   "gn-tbcb": {
@@ -70,7 +70,7 @@
    "status": "ok",
    "fetched": 19,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-25T14:54:56Z"
@@ -81,7 +81,7 @@
    "status": "ok",
    "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-25T14:54:56Z"
@@ -90,20 +90,20 @@
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 68,
+   "fetched": 67,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.7,
    "last_error": "2026-12-25T14:54:56Z"
   },
   "gn-hvdc": {
    "name": "Google News: HVDC & 765 kV",
    "tab": "news",
    "status": "ok",
-   "fetched": 18,
+   "fetched": 19,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.3,
    "last_error": "2026-12-25T14:54:56Z"
@@ -112,9 +112,9 @@
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 11,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-25T14:54:56Z"
@@ -125,7 +125,7 @@
    "status": "ok",
    "fetched": 31,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-25T14:54:56Z"
@@ -136,9 +136,9 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.7,
    "last_error": "2026-12-25T14:54:56Z"
   },
   "gn-companies": {
@@ -146,10 +146,10 @@
    "tab": "news",
    "status": "ok",
    "fetched": 486,
-   "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "new": 1,
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 35.5
+   "seconds": 65.9
   },
   "mercom": {
    "name": "Mercom India",
@@ -157,9 +157,9 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "et-energy": {
    "name": "ET EnergyWorld",
@@ -167,9 +167,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
@@ -177,7 +177,7 @@
    "status": "ok",
    "fetched": 1,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-25T14:54:56Z"
@@ -191,7 +191,7 @@
    "seconds": 3.3,
    "fetched": 33,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z"
+   "last_ok": "2026-12-26T21:44:28Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -199,7 +199,7 @@
    "status": "ok",
    "fetched": 4,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 3.3,
    "last_error": "2026-12-25T14:54:56Z"
@@ -210,9 +210,9 @@
    "status": "ok",
    "fetched": 35,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 48.1,
+   "seconds": 49.1,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -223,8 +223,8 @@
    "new": 0,
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.7,
-   "last_error": "2026-12-26T20:46:20Z"
+   "seconds": 0.8,
+   "last_error": "2026-12-26T21:44:28Z"
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -234,8 +234,8 @@
    "new": 0,
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.7,
-   "last_error": "2026-12-26T20:46:20Z"
+   "seconds": 0.8,
+   "last_error": "2026-12-26T21:44:28Z"
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -243,9 +243,9 @@
    "status": "ok",
    "fetched": 78,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 2.9
+   "seconds": 2.5
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -253,9 +253,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
-   "seconds": 1.8
+   "seconds": 2.0
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
@@ -263,7 +263,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-26T20:46:20Z",
+   "last_ok": "2026-12-26T21:44:28Z",
    "error": null,
    "seconds": 0.1
   }
@@ -1878,7 +1878,7 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=2439": "2026-12-24T14:10:18Z"
   }
  },
- "last_run": "2026-12-26T20:46:20Z",
+ "last_run": "2026-12-26T21:44:28Z",
  "rules_version": 3,
  "pg_aoc_seen": [
   "22301",
