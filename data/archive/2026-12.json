@@ -5325,7 +5325,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Hitachi Energy",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcV9lamUzU3ZGVjRIdlVkemtTeldWRkVGdTVEdEZpVXV0RUl4ZUIwR211WkoyTmxGWFcyazZhR1hFeXF1MHhIejFsV1VpbDNob2NQZkoybHpNTlJmdllEczYzNVB2by1QZGJFbVhKMUt0emlYd0NjekJoUjdxTmQ3YnM3MHRTeFV6UW16ai1DWERneEVHU2NYa3Q3ejAzUDVYcV9Rd1RWZ3FRakhNaFlWdy1GakMzVTVpbGJCUF9kd0ZzSEpiV0xkc3EwOUZqZHc?oc=5"
+   }
+  ]
  },
  {
   "id": "558709c233adbe",
@@ -9191,6 +9197,31 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0pFc1ViY0hjLUZQeXZzZnoxd19XZ0pEMEtuQVFpMDBCS1pjOWN2U1hiNHgyT05XS0dXN3hRdWh3YnNrdHhOam5rUzZJRGZHRkdrZlBDM3ZBN3dpYXNtOXVJUUFkUmIzcUFiLXBTYVZCUnpuQi1zeDg0M3BDN292WUM2WUI5ems1RVQ1M25aMmdQRF9VaUoxZ0RMdXQ3Z0NzeTU2cGNwSTNCb0lOVEFlSGdiOUhNSTFXWVE5cENuZjRabmVhRWpyMg?oc=5"
    }
   ]
+ },
+ {
+  "id": "250e813db95d2e",
+  "title": "POWERGRID acquires Pune West SPV for about Rs. 4.18 Crore",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3VG1fQlRQLXBrNENuS3BtMjdEUzNXRWtpdU5Wbl9yR0tBemxCSm45QTZhTG5IMFVZUHJDczRHTmdzM1p2a09IYjVqZnIxQkREM1p1UlN6ZTNINEk?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "NewsIP",
+  "published": "2026-12-17T06:50:17Z",
+  "first_seen": "2026-12-26T01:14:16Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4.18,
+  "category": ""
  },
  {
   "id": "ab184bdfc452ba",
