@@ -1235,6 +1235,10 @@
    {
     "publisher": "Railway Supply",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObF83YURWUmJHem56enk1U1JpTkR1QU9ZcERjQ3FVUS1nN0xlN0g1Sk55MW5VcUhNNnQwenctdHpTUkZCOFZVbWpPUnNWUk15VTB1V1U0M1hZNWVZOTJOZ3JKekNjS1I3dHlzQUhvWEZlY3V6RFUzbGNVVHRfcTl2M25GcG9MMWpiVDJV?oc=5"
+   },
+   {
+    "publisher": "The Financial Express",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmlPclRkaHV2SDRYRWxNWGdBVUpHMjJoOGg2Nmt0UGlSRmhTRVEwNEZQSUZYb3BQcmZjNFFaLWlrb2wtYndvR2pOOHFJbFhRd2dVTXRWSUF2Y1hYSHhmVHAwUnZaVWZBdnVGLXBEZnJYT19rYk5qdVRHeEFtcnN5cl9Qc0RjS0xhT19jdFRuNnl4VHZMYnBHc2RNbEtsRW8wTjdWLUp1S2dPSlQ2eFBSbDZxR0s3MWtnZlBOQzJjOXJpRmRMLTN3NUJWV3Q5Z25HaUx1bG0wbWFMQdIB4AFBVV95cUxNQzYtQ2d4TUZ4M1QyZUJFREtrU280RFh2bmdWUmJTOUVqV3dad2VVeS05dXplVVlQcUNmR0Fzak1HRGpQNjljblBCbEJEX0RZRWlIai1kS1FUVHBTRzlSWndRRzJzcm5zR1FmeXJSeDdiSkRXaUR3aUtuSlFNSkpsMGQtVkhmNDJKa1lvQl9IeVd4TjFDUHlSS25MU3QxUkN3Q3RnMFJqcUFxdkw2OWZrUTN6VVFpWkFVUVZ3UDA2ajVaV2dibVBBZWZ2V2IwbzRKWGlRZzV5U3dTVkxqRW8zMA?oc=5"
    }
   ]
  },
@@ -1386,6 +1390,33 @@
   "tab": "policy",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "27589dc3c00e12",
+  "title": "Areva in talks with BHEL, L&T",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIbDVxREtGdFRHWV9ZcXF0VmQ1dkFXYW1PNXI3eVZpVGFYY3hqZGlxVFphc3VpZExNcFMxLXpqZWljU3RLZnBrWS1iLXl2TUhlU1paY0NQLXJYM0dZNzZnXzBGTE1lOGsxZU93aVR5SWttdU0?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Projects Today",
+  "published": "2026-12-23T23:21:53Z",
+  "first_seen": "2026-12-26T08:01:57Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "lt",
+   "bhel"
+  ],
+  "segments": [
+   "epc",
+   "transformer"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
@@ -1911,6 +1942,31 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX21FeDI0UDFFQUp6czlPYTRFOVRSejFITTd2bXJaZjZMbHdYR0RxVmRycExJSlRJaTh0b3FEeWRabE1ONkc3ckFvTW1heVJBWEhWMHFncmZ5amxJbjdETHlZOHFJSGdrSlktVUhwYkNpTUZicmdVWUFzM3dQNFVyejR4ZTNwZS16S1lPR3hfaXlQcG45MTY4bHFKSF8?oc=5"
    }
   ]
+ },
+ {
+  "id": "16ef89ad90a96b",
+  "title": "CG Power and Industrial Solutions (NSEI:CGPOWER) Stock Forecast & Analyst Predictions",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT19maDVMdm5TWDBuei1PYllpaTlpdHctRERhVGd4QzBZTHhYSmswU1Z0U05QTmpqVl9UcWtwV2IyQ3VOR3E3WmpNWE83RkxIeDdOTlUwOHFUMUc0OWIxeDJMeEo3QjRwcEg2VG02dm94Qy12QnBQS1A4bDNwOHNCTWlVN2F0NXlPdnZrcV9jQmIyalA4bTcwd3FwdFBSbVBnX29EWXJqMmk?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-23T08:00:00Z",
+  "first_seen": "2026-12-26T08:01:57Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "b39f5144fea5ae",
@@ -14263,6 +14319,31 @@
   "states": [],
   "kv": [],
   "value_cr": 114,
+  "category": ""
+ },
+ {
+  "id": "bdeb1f1206ae94",
+  "title": "CG Power appoints Balasubramaniam Aiyaswamy as Group CHRO",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjFidXB6YkZnZ0RYeFJVeWwtT29vWFdJRHhpU2Z6R0k1aWZLV0sycHJIVVNYd01abS1XZkRrbkZuRVlaU241YTNIck1Nb2IydkdsVkVKUUFVWkJ4dGwzbGgtUm9hWkJhWGhSaWtZYzNvRE1fdUJobF9MVkY3eHBnZHlZajVIUjRicTdZUEpkS1ZGQTBPdkNVQkJtOFRlZ3d0bHBta0xnbF9xc3JiZnBBNQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-14T08:00:00Z",
+  "first_seen": "2026-12-26T08:01:57Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
