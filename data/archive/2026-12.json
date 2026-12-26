@@ -3569,6 +3569,31 @@
   ]
  },
  {
+  "id": "e73c927cfc902a",
+  "title": "CG Power seeks shareholder approval to appoint PwC as statutory auditors",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdzZ1OXlEVmFLWlYwbnF0bVRRTFVmcGI4NWdPWjdFbTNrZTlESndpcDlBSHdxa00yWnFTUjFiN0ZNNUJGQ0pOVkRkSThFVWNtUElfM0ZrSDdMZzJRbl85NHJMRWtSVW56Y29oaHlkY3RWRk5Fck9hZ1pyTGFNTXd4dl9uUXJPbHpOSW8wM3ZHelFfZFNFc2NpZ2FUcjMyaFphY0ZBRGRsSklteGkyWlpNSTNVR1lub2dnQ01GZ3FPRmg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-22T08:11:27Z",
+  "first_seen": "2026-12-26T09:48:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "dfbc6a62c08c47",
   "title": "Atlanta Electricals Limited – Bagging/Receiving of orders/contracts",
   "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_22122026133232_Intimation_Order_win_22122026.pdf",
@@ -5641,6 +5666,33 @@
   "topics": [],
   "route": [],
   "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "17f5fd81856cc3",
+  "title": "KPTCL Recruitment 2027 Out for 1375 Vacancies, Apply from 1 January",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NVEp3ZEN4Y0pyZlN5dEJKM2ExVEZ3SWdGdnVmUG9LRk00OUljWEVTOWhXQUU2aktLTUFCMFY2UVROWk1qU1VZbTl5VHV2Z3N4X2hrVm9Icjg4MDAwZklsZTZtWTA?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Career Power",
+  "published": "2026-12-19T12:25:02Z",
+  "first_seen": "2026-12-26T09:48:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
   "states": [],
   "kv": [],
   "value_cr": null,
@@ -14334,6 +14386,31 @@
   "tab": "news",
   "companies": [
    "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "afc3748a1a4d43",
+  "title": "What Hitachi Energy India Doubters Got Wrong",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOODBQVnZlMi1IcGRnZy1TZDFLNjJ6Yno0a3ZsOVVLZjN3NERSZHhLU2hLZFJwS29TNlZtc016RGJ3RFhKblppbjhBSTE4TzVlbUNhejJScWwxZDBGelIzSTgwbWpSbWtlV3VNOG9XUTJ2ZXNGTDBpbEdFRFBDY2F4LV9FeU5fa0RUN0NKX2RsRHZJeVFxRDY4OXQzSF92Wmc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo Finance",
+  "published": "2026-12-14T08:00:00Z",
+  "first_seen": "2026-12-26T09:48:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
   ],
   "segments": [
    "transformer"
