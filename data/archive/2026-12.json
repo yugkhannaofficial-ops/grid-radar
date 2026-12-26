@@ -1320,6 +1320,10 @@
    {
     "publisher": "Indian Masterminds",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZS1BUkExV1A1eU5rbkpQaGZvcGJzUWZvQW1uTERXVzhPV3cyMy13cklid0lnSGdkZlZmVms5ak12bGhlTkxpc3pvTWJseDVqdFoxQWVmYVBuTXhkUm5LMnFhRTdjVUJVSDhjZ2pTM2NOWnpVV1hWVGpGTWhSbmFqWEY5ZmRJU1ozQl85NDBTWF9HOTNsOF9ESG9kTGVuZHlXbjZrTWJyWEI5aHFTeUNqd1lucWxMREZWLVZxZ2JsbnY?oc=5"
+   },
+   {
+    "publisher": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMjd1ODRYODJXdTB3QWxheENyWFhPby1fMldPZHdjUDktUWV4QU9jRmRiaHJ1RHYwdmo3OHlqdHNGUUJqTTlnQ2Nyb2JLZ0w1TnM1V1VzdnBVaTh2NkxIcmRWcEx1VFNxYW41VmlKQTcwZ251bWQwTURPa3dZekJSWkhOOE1PZFNDMEN6MXVLLVBCNndFQTM0RmxBd1hKaHVuX25vWW5SWXB0U1dUbzNXVDBqRmlEVm5Eb0IteEt0LXNWekVRYXRUSnVVcDQxQmJPWUpNdGF4N1R1YlV0NWZHTlZEM0lUb1AwcEE?oc=5"
    }
   ]
  },
@@ -2707,6 +2711,31 @@
   "states": [],
   "kv": [],
   "value_cr": 661.5,
+  "category": ""
+ },
+ {
+  "id": "d64b559364c81c",
+  "title": "APAR USA Chooses Spartanburg County for First U.S. Manufacturing Operation",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZl9WQTI3WXRpNDdubVdrZ05ZRl9sdzU3eG4xczRLUXJMVW9hejc1cmJLMGo4cHY3Wm9NMno0NWpTNFhxRHhqYjVKcnh3QVplSnVjcFdCVDdxaFgtQmV1NEJOMjVWNjlHeXd5MTBXemVvTXF0aklIcGozVnBtOEc1Ri05ZVFSai10TkM1Y2JRLTBCcGdwekpfV1FaZXlnTU5XbHl1UTlleTlpV1lSOTRqSERLSTQwVG96LTNISWNMODc1QQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Greenville Business Magazine",
+  "published": "2026-12-22T21:19:13Z",
+  "first_seen": "2026-12-26T17:42:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -9273,6 +9302,71 @@
   ]
  },
  {
+  "id": "0134deaa5fe43a",
+  "title": "Atlanta Electricals Secures INR 305 Crore GETCO Transformer Order",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVFo4SWlxOFZHNnloRC1VQk9ydUhrR013RmRJTTVBTnlvZUxmaGkzMlVDV2NZaEVpLTFLSUZmMjRVdERlS1N3a01XRFg3ZFhRNThFZTNoVFRlNE9JSHhsTjd4NTg1Y0h4Y3U2WDcyWFFiV2ZIUHp2X1RUYU5vOTZLcnRGZUxFRzFVdVltcTY5ZE5tTEpSaGZWTEloY0hISk5fdWd5dHpR?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Energetica India Magazine",
+  "published": "2026-12-17T11:33:52Z",
+  "first_seen": "2026-12-26T17:42:35Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "getco",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 305.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWg4TWt6N2w0bEh6T1dUYVdNQWs2V0pTaHBLRVM3VkV4RUw3M24xeHJyb0JiREtIeVdRMkxSTTR0cDBESXg0bUNzRDh2ejJONGNYaG9Jd0ktOWV6TjlGQXBkNmcxOHhMVGNzcXFkNTh3SVBkbk9nb2ZzMzB6eUlDdHFROGktTEhabmhrdmNheS1lOFI1UC02RUFabUU4dw?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORjRjTHFWT1JrdENhQ0xmclQwUHAySVVGcWhhVzVmcVVRS1lWVDBNR2dNT2dBck9yQ01YRGZwNUdwNW5fVElTNEd1eWphNDhzWEFlSTUtMHVTaWtPWlpGVk1Cb2JlQ0o0dWgwTlNsZDh3ZzA5M25qakRhRDRVcXFmekpudHZieU5aX054VGE1TWwwaUdhQXFBV2o0a3gwdDlRZTZQT2pZcFlCeVVTdXV0VmV6bDhlc1VMcVVUVFduYWpfUWdzRUZHaEhVUnkway1wN2l3dmMzNVRsZ0pxN1pZ0gHkAUFVX3lxTE96cm41Y21ZMWV5WmNvaWRsMTlBSHVxbkF5N3Q3ZDNmR3JQUXRtWXRsdjJtbF8weHZiUlpSTW0zTW9OSXNGSVd2Y1ZBSXBuQkFZVXBldV9aby1mVkVOZTFjYThQT29vUVdTcVpLcnAtdEhyelZvU2o2ZUU1azY5UVhBYmFjWnR6WFAzeEZqMGtDeUx5Mms3TlA1b2Y4SW55aDBsUjloX3VfbXVGRml1YzlmVEZ6V2xpQWhzYWUyc1pUN3daczZqUGxjd0JXek9QZlBIT1J4N2xKUW56UlpEQlc0WkZXbw?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjQ5TnBhUXZqdVJCUWVuMFN1WDZkREZlNm9ZX3ZjeDNweURMZWxZQ1IyNnRxTFQzWWw3MGtVWUlRakl5cHh2d0lVelRFVTNqandMWkczVVdpUm5YMU9IbDUwajNvYUhvUzBPaE1MSzhwRllCRXA2V1hFWUhXM19xT0d2UWsyejVYYlRQWC1yUVM1ZTdNdWdxZTZHakQ2UWU5aGFnX3FHVmxZcllqZEl5TE9XdDdUUQ?oc=5"
+   },
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGJZX3dXalRSNGdPRzQzLTNzVVJPR2lqOWc5cUs0UVYyenV5S1BneGZuQzJ4NWJOTjBlSHNqVWhSZWMtUmE0ZzNyVC1TaGFvcG1qcVNXd2hGcWdselhMcEZyTDA2V0RLZTBFcTRlNGs5S2pBOHdmWmpwNm9Kcmx3bGlZaHc2NTlVVzRLZzctZzVrRVBMdU4zMlNxXzg?oc=5"
+   },
+   {
+    "publisher": "India Business Trade",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1d0a08tbGhGQnZFaVNZMGZNSy1hVDhOTmUzSTA2aXVGNi00TFBBdy0yVUQzUEY2bExrS3F2dy1IYmttQ1VvaWZ5N1FRVm9yQi1iUmlmQ1FMY2FPMmVSd0wwVVIwX3d6bnVKQzZvSUVjWFBReWhfbWlQRGw2SS1OaWtoQVBSNVVXNTFjdmxiVXlqeVY1bDl6N2xPRlBsb2MwLURJd2hVWQ?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOczY2dXhYYVhEaVA0eUpsbmF5cHBNeEpVdl9ZODVlLWQzRGcwMGsxY2ZPbW9MakdZTXprSDFRaE1nb0tqTXVMeGx4OXFOZTNiZkxuOUVoWGhXdWVGNU1MWVBhYmpSclBlMFFOOVNUb1FxclhMMkR2Qnh1TWlPbnpKU1lEWm5ZZHhyVmFlelRoWTEyVWNRTDlXU0lhT0I0TDF0ZDZOREN6eFlQcm40Y0FKR3NqVEROcEoyTmFuTXVLU1ZjQ2JpbVJJSlFSbEduY0o0U2N6aUFvWGxXMWRCTmNB0gHkAUFVX3lxTFBCN2tfVHNQaE9Bd0swNHRUZmc2SmtxRnIwUXhvb0taMTVlM0FaZ2Q2eGIxTDAwMzlFR3d4eFJ4NmJKY3FWNzlpeXRGN3FBS0hKUmcyQTBnLUkteTN5WklBbzRadzVrZ2pHSHY0dDFDdEFzd3dXRDgzMFZhUUxTcmRYR2pVR0lwMW0zQ0hzU3Q4MlNaTTZIaVRfVElnRk5OVmNIREtQdmtmMm5GQ1p2UjJIZlVLTVRLSFhsOFRpUEdrbl9aa0ppcHYxVE44T0xBdDczV2VwZzBiU0ZNa0pZNGdyS21Lbg?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVHJsbDEyYVFlUW1wNzFpcTYzSklxZExvU0VMM2ZlbkhkejgxYU45ZlEzYVg2RV9jbnRPeHFOWjlDQ01Cc0Q3QWRGYl82ZDdQT1FGTU5jRU1pTUs1M2dOcEpjeEw2bGlMMjdxcDMwSVUxUjlQVWZNUVUzbXFST002TjlfWmVJZUZoeDBJMDhwVk5TTDBrNWg1SFBfb1NSUER3cWFkSUhBZGNrQ0NYQmlJb3JjZ09NWkEyaVk3WFQtUWczdlI2M3M5b01KVzJQMTBIYmQySkdseXpFTjRKZnhma0JTVUNqWDhXNU9abER1NmhIUEVk0gH6AUFVX3lxTE1tUU5rX1JjTmhST2NkeWxFd3BNQUg5WVlsT3VXNnFtcl85blY1NThJa1lVWDd4b3dkZHZrcGVmUjlYVDg1VVRYdXlSVHdXaXY5a1VaSldUVmd5RWQtOEM3MXlLb0M0R2l1V1FReTVuUlJDbnF1U0gzS2trYkRuX0VoUGZ6R0x0Z01fbjZMVnRkRF9YdHVST1dJdDRxeHRiX2oxc25IelZYa1F4LUhwUUNGM2k2UlM5TThhaXQyd0RFS3VfVzR5enV3QXBXa25SYTJLUjg2dkRvZnZGWXQ4MUo3TTlGTGNjdzA5ai1sMmZYMVhqWFRGTjNSdWc?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1F2NVJZX2NTWVg4WEVwYkRBQU92WTR2OWtpWVlUcWRGdm5RZE1sQy1QaWs1bWdXblVtdnhkWmc1b2lrY01JMmw0TlJ2Q0VCa1R4YThxZmJSWkxEN0dpdjRJMC1MVzFZZllOMkpfaUtqTHZxVmhicXprZVNmM0VzTnNYSk44WTd4Qm1UeVNVZkhTX0twS2RnNk13?oc=5"
+   }
+  ]
+ },
+ {
   "id": "d998042defc344",
   "title": "Voltamp Transformers Limited receives ₹341.46 crore LOI",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmFqTTJTRTBsdmhIYzlSTzQxWTFfU2s4QjVsdmRpSldBdDV5Ul81cVExTHdESGJsckI1VFNQcndmbHYzS3Z6Y18zdE1uTDduVUprcHpYMFRSMGkzZVRMcnhJMENsY29zMVpwcUdhV0RPNW5zYzAtYWM5RVk0SUlXZ3lFcng5a21oTElkbGstM1dyWEdhR3lFVkdXTEJHUmM?oc=5",
@@ -13119,6 +13213,10 @@
    {
     "publisher": "Rediff Money",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMGRrMFJNbzlJVUp3c3gyQzF5amItaEVQZHBBbElzNEpuZE04VDBOZ3NwTnNfbl84U1Nrbi1ZQTJfUHRzWG50WE44WHJGRHBYQTlDWEhPdXA3UG1qb2c3N0I5OGxDV3BTRFJtRkpHc0FjMy14Sm9pTVlVaUoydzhqckJoeUYyZjdVOEFOeS1hYmZQTjJCVnZjR2tFSVZSLWRVNmhzQWVGd9IBrAFBVV95cUxOMlk0MzhGd3YwT3FlRndlYXRrSzVOZDFUTzlUTDhtb01KZWt6TmtUckd4Y2xRbHZteHJzbE5yaTBZeUZmOTg3NGl5U1RVRkM0OU5YcDQ4NHBBci1sVTNscG9hM3NjOXNMbFhFWnB6dEVmLXJRZE41MkhPMVBPUklBVnZ6ejRzblJydGVsaHVXZkdhNHFKaFlvaWJtOHRZaTlLcy1PbkdYelJoQXlk?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR09JYzkyQnpGOFVIcU1ZVmZWZXpXbTFfeVVZR1QtZDdCX04tZGtsbktJOFk2Y0hZTmZRdU9POTNVc3NrR1pWUFNvTGFGaGNaLTJwZGNKRVhuWEtQSDloQ3BWb0cxeGFmM1N4Ml9vbGZ1ZTFfazkzZjRnTDZ3eU9jZEdlLVpOZlg3YTk1dFp1LVhKalhMZWVVMFAwRnFxekdSRndVN0dfcndrcU1NQlROYTNHWmVWbDluY0E?oc=5"
    }
   ]
  },
