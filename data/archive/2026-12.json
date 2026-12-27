@@ -1,5 +1,30 @@
 [
  {
+  "id": "26476025d3767c",
+  "title": "₹3,196 Crore Order Book, 765 kV Transformers and US Market Entry: An Electrical Stock to Keep on Your Radar",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT00tVFJYRDkyWE1ZQ2Z3WE10cUpGU3hqYW8zNEE4c3JJUmtodnczb1BTeFFOMU14UnF5aWY0UkVFNHZ5bUY1Wm50ZWtkdTRLeF9jZnMzVmtqWnc4bE55ZFliVFAzSjJTTzdwSW4zMkdHVVZNalMxSUhYeVJETktzeFJad1dOT1FfenZrMnNvaHF3RFByekJkRV9zNk1qM2FWTTB2RW10UFpIU0Nsc0VPTGs0Vl9pZW4zOGRHRW91NE1yTHRrdG1DaFhzMEx5aU9xM1ZMRHBoMHc0TVU?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Trade Brains",
+  "published": "2026-12-27T11:30:37Z",
+  "first_seen": "2026-12-27T11:48:31Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "765 kV+"
+  ],
+  "value_cr": 3196.0,
+  "category": ""
+ },
+ {
   "id": "fb6d16253b748d",
   "title": "What Hitachi Energy India Holders Bought Into",
   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN3BhNW1qUjZVYlBmTGlCS2NTNE03VUVuVWZ1MjRZQTRnQjVLOGFTbGpNOGlaeGY3bXJKT0FiX3hSVXppWkk2Wk1yVC1NUW9zOUV4dy1KOVhaQ1ljN0xMbEMxOVowekdDYmhDRE5BckNDeVh4NjlXdHJybnNjaExvWlo1NFpRcklnWTNtR3VPejhMX3lSY19OcXVoRXhZeGZJVG9VY0g3QkRMY1lwNk1qdk9uNWw5c2trSksyWHBRbVpPcEU5ZERxQmVvR0ljajFnaUJ4Q0RuUFPSAd4BQVVfeXFMT0Y1SC16UDRHOWxmVDdTNVk5Z0NpcHk2NDctT09WdVgzaVZMOVMtdUs1d0hoUzU5bnZBWmxnV3ZfdjRNc0RMLV9nT2NEcnZ2VnVHVnRrRDdCY2ZMXzJCLXYzYmFnM2I1c2tESDJPNjJLa3p6VmlzdVF0alFNbnlzUkNkY2hiR0VBZEdjX2ZKT3dFT2JWUjJmMGh3cnZWc3gzbkRwUXpjT0JzZUk0dnp0YzlkWXhkUnJMZVk5TzE1VWxGb2lsZDNUT1FsQ3c1ZzgwV1pWNEhHcXBRLUtaMHdn?oc=5",
@@ -72,7 +97,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Yonhap News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wdEM5Z2tNRXRibFQtRzZEZHZERl9hT0ZrOFQ1a3IyQXpEUjJGNGFQX1NicmhVeWFzMURqTVdBMkZRa2Q2dzVLQXRVdVJPWFBlLWZnN2lJdFQwQQ?oc=5"
+   }
+  ]
  },
  {
   "id": "f7f1bde0cb4aef",
@@ -1777,6 +1808,10 @@
    {
     "publisher": "Yahoo Finance UK",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kbHRhSmxiMmNOMzhnaFFSQlZEUFB1d1R2dUx3RTRyM25aaTJPSkpOZm8yVEU1blBwczZBYXhsOGkyZk43eDhWUFdjMDNIeVBFZlRV?oc=5"
+   },
+   {
+    "publisher": "Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lZG1FWEdydFRSR2s5V1lGcmxxa2ZMNmJnanpCaFdIcjhxUDE5Vm9BQ2VyN0RGSE5ablJVa1MwSUdycXZvbml2QWROak95MnZHX0pz?oc=5"
    }
   ]
  },
