@@ -1,5 +1,30 @@
 [
  {
+  "id": "f7f1bde0cb4aef",
+  "title": "Hitachi Energy invests PLN 168 million in new plant in Ciechanow",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjFzQktsM0RvMEhvSUhiVGxZeUZJNDcyRV9TVE5uWF9mNTF0Q2VReHZCTUhzcXNKNEh6b2RvdDNxLWYxY1M5UktjZVl2d2tMWlkwLVRoN2FtS3VDVm9HelpaRjhIRWpmUkpQblJwZDVKeTRiSHZIVVpCZUF2S2tRZ2VDUE9SdHA0ODNsS01PZzhFelB4MjdyR1h6Yk1FZUdFc19yZ2d3TzFRcEpRang1TGhHUlZRbW5tMjBQTFNoQ095Nzd4N0hpS2YtZ3ZXWXM?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Hitachi Energy",
+  "published": "2026-12-26T19:29:34Z",
+  "first_seen": "2026-12-27T05:52:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "a7303cc6bd18c6",
   "title": "ITI Limited Bags ₹285 Crore KPTCL Order for OT Security",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEgycGlPelRZU0V2LUo2NThpVU4wbmtjd2Y2bktlWHp6S0RsWWhXOWU3YUVGZ2ZUOURyRDgxS1Q5WWJyVzYwQ0hLWkZJdndBazFEalpjS1RaOVUxOVRGVlJPZjRlRnZubHB1eTFoeWFHcXdpcVQ5dnNNbDFWaklBS0RMVTI2dmF2ay1JWTgzZ05WdENVUjhydDIwdFk2UQ?oc=5",
@@ -2168,6 +2193,33 @@
   "category": ""
  },
  {
+  "id": "8c8d58c69bcbe5",
+  "title": "Voltamp Transformers Ltd. Key Financial Ratios – Valuation, Profitability & More",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbERhbE9LTHVkaFVKdmV6ekNRZ3FJcjhNazFkOHM4TFhmVUozYzlzVGJqQVlXSnRUclU2VnEwaTQxdnMwZXdBWmtHdXVtTFdsR0xXcFBRZ0JFZ184N0NqTGlKcWlrSVZyUVpUb0trYXZ5cEFZOXd0Y3JkMG9fNi1uTXZOUy02NUFTREI1eVZR?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Value Research",
+  "published": "2026-12-23T08:00:00Z",
+  "first_seen": "2026-12-27T05:52:56Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "b39f5144fea5ae",
   "title": "Hyosung Moves to Sell Builder Unit Chinhung International",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVhBU1hrY1MzMVdITkpnclRieVVoSXlmeV9ib0c1RDNfOWI4MUxwYjZwV25TNVNTaGJZR3RDQ0F6N2dUS0Nib0NVWXBSVGxvWGJoZEZzbjJKeXAxRG84ZTBYOVE1a0lEc29GUmsxVkFTQ0tDUkZWNzJkRm54ZXR6Yk94R2d5VlkwRlNYXzVLb1lQUVNTcHpmY2xDbw?oc=5",
@@ -2644,7 +2696,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1dMWW1pbzZQTnpzWXBseWRqYnNBSjFUSEJPaE1OU25TUWFJM0VGTklCS2ttX05IRGIwT0NXcDF2Y0NuRVhJUlJZY3YxSnRERklDQjR3OE55a0lTeWRDUE5vSU5JeW1tWDMteVZuMS1Jdzh4QjYxTnln?oc=5"
+   }
+  ]
  },
  {
   "id": "537b10a5c641ae",
