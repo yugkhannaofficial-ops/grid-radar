@@ -292,6 +292,31 @@
   "category": ""
  },
  {
+  "id": "0d8370a429e435",
+  "title": "Quality Power Electrical Equipments (NSEI:QPOWER) - Stock Analysis",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEJRMWtVTHRuS3NIT3RZbVg0NldiaHRzalYzalp2NVNldGVpeGxhazZRRU4yOUZuNmpaSVExaUh2cWVadWxuSVA5Q0JYSDBoblFqQlJnV0w1TXVGaElRaTFfSnJCYVlLT0NNWk1xTVE3aUMzUUl3Mlh1aXFpS1lWdk9UdVRiNjVpWVYxX1lkcTEtM3NhQk8zX0QzUFh3em91?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-25T08:00:00Z",
+  "first_seen": "2026-12-27T17:42:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "9c7e9fcc74ecef",
   "title": "Online Submission of Force Majeure & Change in Law Claims through PMU Portal",
   "url": "https://ctuil.in/uploads/assets/179818411240Submission_FM & CIL.pdf",
@@ -1727,6 +1752,31 @@
   "category": ""
  },
  {
+  "id": "4099cc82164f74",
+  "title": "KEC International wins orders worth ₹1,754 crore in Americas",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXdKSm51MVBiMTdfY2lFWlF3cEw5TlhrOURPOXljWG44YjhDOWRhMDMzLURTZDIxaWdsc3RhRWdsWGpFajhFQW1IckxsY2FiQ3ZfZGdEMFlOTzFpRGxFeGJOYXp4X1FlQmFSVnVBazRhanVjUHA2N0g1TC1DZWRmUjZ0czVlNmM1SHVCY2llc3cwNktJWk05TnpOaUJKTzhuNTVaYmhzMEV5MXNkODBF?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-23T21:43:52Z",
+  "first_seen": "2026-12-27T17:42:43Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kec"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 1754.0,
+  "category": ""
+ },
+ {
   "id": "bc0fdb57a17ffa",
   "title": "Diamond Power Infrastructure wins ₹16.61 lakh order from Echo Del Tech",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDJmMUswYktZbDlmSmg0SW83aHQ1d3FwSHhQRGNHQlV5OGNCY1lCcVhfUEQyb0RlQ1N2Z0VsbFgzeEZJR3ZQbjJWRkc5RmItc0w0c1dNWE5DZ2Z2bS1sODJLZXN5VUxyOUs2enVpeU1Xa2wwVzRuSF9OT3Jqd0puNFJCTmw3WnkyMnJnRFRLQjVHOTQ3ZnlLSDZvZHRnVWpkeGdoZ3c2YjlkN2w5T2MxbnVESnJqVDQtaGtRSk0tZ19kZw?oc=5",
@@ -3086,6 +3136,27 @@
   "segments": [
    "conductor"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "945cb7a4bb7bfe",
+  "title": "Government undertakes measures to facilitate grid integration of renewable energy",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNckNGQVBUV2dKaUNZbzJ0M0VmQ3dVb2sxSHNOTXJUM3N2VzdUVEhtRkNkcG9tTDVqYTd3R0tmVEkwZGpSQWhlUHMzYlgtVGIyeU9CTkVhSUlySnVRNkZjTTA4ZTFYS2dZZTM2V2UtOHM5NUR2MnNsalY3RmFDN2cyS0EtelBJVlVvVlQ5TlBvOG9mRTcydGVWUk9XWWx0VEJzeUdUWmhEYkc1dkxkNnBfdENmUExMOGZ3WHVHOG1EZGZnX3duM1d2WENuUQ?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "pv magazine India",
+  "published": "2026-12-22T19:56:35Z",
+  "first_seen": "2026-12-27T17:42:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],
@@ -13260,6 +13331,10 @@
    {
     "publisher": "South Asian Herald",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOellONTZvQVJDekJlZWtIY3piYVo5bmhTb3c0UUdtMTgzOG9NdTZZYWVNblducUMtNWdjLTEtdldmMVdBTVJ6a2t1ZHNXSXhLLVRBRG1ucUkxS0haVWZVZUxmS0lkeUdWdWxkTldJNHNCSzE1Z0trQ2tPLW1Lc3h3aFlpTUtyaXhqanVhRnJnMVFiMGhlczY5cC1iTDYteFM2NHBMemVVWEx4b3c?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmxNVmR1TGdTZjBqb2lsMXJIbmRDYU9qU2tMSXV1T0VBLUhPOG1FMDNJTnp5NkljNUpkYV9aa1JGd2lNTG01VXJMQlpIQ1VXY2FfQ1BJNG9TTDBlZzhaendLRzFKaVBua01vTlNSaktPUW1MS3ZIQk1IYmRPSi1LZ1lPN19hSjJaOVBNRS01dTVOMW1iTjM3QUQyMVZPRTlKejZubTN2VDJudFdYSFVEU24tbTJrTDg?oc=5"
    }
   ]
  },
