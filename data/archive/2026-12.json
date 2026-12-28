@@ -48,6 +48,33 @@
   "category": ""
  },
  {
+  "id": "16b522805088a1",
+  "title": "CERC Approves Transmission Charges for 3 GW Renewable Energy Zone",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdsQVdiRXg4TkVLX0JBVUk4UEJCN1ZaM2RKNVJ5Nmh2anByeTJIbnV1TTJablgwRHBzd25MVlFpUUUwaVBJX0R0Zk5zTjZuVE1YZlA4VUlkanFMTlQxNG5fUGU2LTF6c1hnT2x3VHZBUlBOdlhZdUtjZmFVblAxdTJTOWZXdVExYlY4Z09RYUdxb3JtOTl5TQ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-28T09:55:05Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "100ff7b643bf00",
   "title": "Transmission Scheme for Network Expansion scheme in Maharashtra for providing supply to Data Centre Loads in Navi Mumbai\"",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2441",
@@ -70,7 +97,8 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "9debaf597b8245",
@@ -95,6 +123,61 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": "",
+  "detail_checked": true
+ },
+ {
+  "id": "c8524e7d580cdf",
+  "title": "IndiGrid Infrastructure Trust – IndiGrid Infrastructure Trust has informed regarding Credit rating obtained on December 24, 2026",
+  "url": "https://nsearchives.nseindia.in/corporate/INDIGRID_28122026142022_ratingvf.pdf",
+  "summary": "IndiGrid Infrastructure Trust has informed regarding Credit rating obtained on December 24, 2026",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-28T08:50:30Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "indigrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e6790f5cdf2507",
+  "title": "Atlanta Electricals Limited – Outcome of Board Meeting held on December 28, 2026.",
+  "url": "https://nsearchives.nseindia.in/corporate/ATLANTAIPO123_28122026134137_Outcome_of_BM.pdf",
+  "summary": "Outcome of Board Meeting held on December 28, 2026.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-28T08:13:03Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -115,6 +198,39 @@
   ],
   "route": [],
   "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVk1INkgwbU4xUlJDZHotSHczTFVmcWV6cTcxRE1MYmgtV0Y1azhFaGk5N0hHaDhOcDEtaVh1WFJ2Q0JEbW40V0xETHVucUYyT3hQbXg0c1dFZjc2S3JkbDYwZEdWT3l5SWljbVhudFNtQTUwWGxMcWppcnl0cm9XZUJ1Mms2clpEU1JfSmV4eHBnR3o0VjI2bG1rRTVQREtISUpkNUVLODBMZzJKdkRPVzV3T2F5MWZ6Unk0UXFJQUZ6Smp0R0lXRV8xcHpZRFVRUXExSktBTTZXd9IB3wFBVV95cUxQdVZNSEllSTk0Q2doRXNyMldHanktX0tlVEhhR0NmVXlYQ1c4aGRIZG1TN2xteVE3UnM5c002RkRIampKSVAyc3hSQ213VW1IbHZWWEZVdjNWeEYzTUlleXA4d2Y2VUEwOHVBNkpuUVBqYlFadEtLSTZod18zVGlnUVpOakZuVkt0Y0o0OFhjLU5rQTdkeG1sckxXV3dCRkRtVDRtUWh5N2ZXRW5qZnJ6eUhkT2ZvbkJpZDhYaUd5NDRQM1RPdld4YXF6QWV5Y0xLYnNDV09kTTVHZklPQ19n?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "7cf4e683eb7fc9",
+  "title": "Transmission Scheme for evacuation of Power from the proposed 1350 MW (9*150MW) Upper Sileru Pumped Storage Project, Alluri Sitaramaraju District (Intra-state TBCB) · Amendment-I",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_UpperSileru_date28.12.2026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-28T06:30:00Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "State"
+  ],
   "states": [],
   "kv": [],
   "value_cr": null,
@@ -1587,6 +1703,31 @@
   "category": ""
  },
  {
+  "id": "6942610f51973c",
+  "title": "Hitachi Energy India (NSEI:POWERINDIA) Stock Forecast & Analyst Predictions",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdFNHWW04N09RbWIzQzZPUUJOMXYtQnhQQ0VrTmRmTVJ2cU4xN1F6SXFLdVE3TTAyQnV6ZFBGTk12V0djS1ZMYXdocW5HeHlCd25lUU9iV0F1U0RIWWFJQzFPc3doZmsyYlRVakJGQ29kSGJlbnhqeUx6WUxCVDVOdXBFOE9PTlJmR1ZveGJCak1RWk12cTh4RkxVdw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Simply Wall St",
+  "published": "2026-12-24T08:00:00Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "25e389b7d2cdc8",
   "title": "Uttar+pradesh+power+transmission+corporation+ltd+(upptcl) | Tag | energy",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRTJRSjVTV3pxN3VVZzR0VDVVNjZYNDJydWc0VzRmdC12S20yVlZYMjNwQWQwdkxZMU43QzBBaGJIN2VGX0U4Q3FnbXNNZW5RNTQwRHFJU3E0OUxaaVV4RkItOGtaT3ZfVlBRZndFc3doUVVXUzlscnpCdTVncWRuNjdQUG5CYklONnVJZ0sxakFKemJwdmNveHU3RGJuY1FGQzVINXZ0a0NZYTVKS1E?oc=5",
@@ -1839,6 +1980,14 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NRXg5Rm9rOWtpek1JQlphTUVPSUdrazN0RUticnhOQ1VyaFlIOG1yQzBaU1VjWUFzNUUxWTdBV205ZEpvY3BiYXdvZlhSbVlqLVNHejFweHBWVGJHdTAzZmwyUGRsWWR5OEoySmU4RzRIU3gxUDdiOTJn?oc=5"
+   },
+   {
+    "publisher": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPUHNsV2E0OVo4RFpFdnZSV3NRczc0S0FNaTdtUHIwWlZ3Z3BOc1VmbFVlX05BQ0JpUkk0eFRhNHdRM3J4dnNaN25CLXIycFlwVk9uMFp6ZDRNTmFTeWI0SVdLbHpJWGlieENBVk9yWFNiRHoxSXhReHdUY2RkbTdCVllzNkVmUHBJS3A0WXRFNkdRNVRwWTRsOVlVaVU4SzM3RjBRTU00c2E1d2o1WmZxcVNoRkpVM1dDcmsxRmgxMGtSZGt4NU1DLWtyRlZJdFotbVRPamxkWmMtbjk1Sk94VlptUzM4QmppdVhsYTFlN1VNTmluOWg2N1Nib1NjaFRXaHNaTGEzWkV1T2tVUW1iS2Y4LUoySUd4TnBTZHh5QUlnelozTWJQRl9IdEJ3NzRoaEk5OHR4d09uTFpkUGtGWl9HWkZsdmY4UXBtV2pMalgtb1dBUk4tbzdBYWNsRVhLel9FeFA5RC1aV0ZJb2FXbjlIMWNCRDlvQmRQeW5DOThHRnJwTFRzUERyVzduOE04aVlKcmJQYm5rY1lvemFfa25lcFRnYnfSAawDQVVfeXFMTjVORlI5VXNSMW5ad2k1Y2FJRjFuV3VKdE1UZEJvWDRUTmxockZYVm8xaEtfUHI5M3JnNzA3WXBWWGhMNE54WlZCRHZoZTJDcndZdklsVDhNbHhNYm9QejdQTTB2TGpCM1doZDlQU1R6RXVwZHlla21ma2V5ZmtEalVxeHUwTnNNMjdQVHBDbHVKR3RlMXRqNzZMTjBrd0N5azAxOERRRjFyZWJHRXpjczFBYkdJY211QURudUJ4a2FtWW5DY0V3TW94b1BQUkJ1c1BkMWhZZVZ3dGdBeURFRFF5UW9pSnF1eWx2bUtQdXAwZ0k4NmNNWmRRRXNiSW5kckgycFAzZ1NHU3h6dW4zckM2cE9CMHcxWE9mTjRkYlluN0tJUHNhRXd6Z2lFZ2RIWERVSHVyRW53WDNkdjFBOWZHOWtZdWZobDBSbXFTSFp3N3BXN3RkVks0aURrWFFkX0NMVDdUUDFCY0ZHbXFOVTdFdVpGSXB1NTRGa1ByQmdzX0xaTHdVOEdUdDNsZWdGUWVFR1lLNGU5cEFsMi12OVgzRkF2ZjJFbVdHeDg?oc=5"
+   },
+   {
+    "publisher": "The Week",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa2ZSNi1KQ0ktNWEzR2ZoVUd1QjBGNGNYc1k2S3AyNWxsRjNwaU1CbVlsbWtWVndtMWFYajl5Vk50cnFnbUh6MnVhV0RSdTM3TGU1YlFlbi1RMG90ZlNhel9ZbkI2cjZVZ21WU3F6eFZhcGRCcXgxZldicWlobzVXLWdjZ1RrV0NKVXpYS01EWGNwRnljTkdfV3BackE5N3Y5SlRFcnJQc1V0NDJKNlg5SXZzWDZNTzYtTFZMdkF3azZkaTDSAcgBQVVfeXFMTlZ0NTRfR0RKSkxZSmlQMkNURU93elZROW5peTZUSWRDX0xXSjRhZ1ZfN1k2NVd5dlpHVElSeG1uYXNHZFZ2SjJiemFzb3hUcU15VG4ySDZtcHpHZURKNjRLa1JJNjVXaE5NNmY0eEFHTy0xZWJvSTFQN1pUTGZPMDFSaG1XMnlHWm1ldUZmcGp6Rl91akY5YkNKXy1PejZoa0UxZUc2SHk1d1RSVmhaUE8zRU9XaUFnaEJYcTZ3ZGZrek43T2E5WnY?oc=5"
    }
   ]
  },
@@ -1890,6 +2039,31 @@
   "tab": "news",
   "companies": [
    "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "716a09ee1049bc",
+  "title": "Hitachi Energy, Sterlite lead ET 500 wealth creators with stellar gains",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWUI4WGxGYlVqY0Z1VnNwRWdvSldlTUkyQ2hRbWZNLS1fbDBhSlA4amtiRHFBNVBaLXVuRm5aTGVWbTREMkxkLXBDNzJ0RUtESktQcVFoMllrdVJyT3V3QWdjWDJUX083dXFjd2lyQXlMaF9MREdVZlBUZHRxU2UwZlo4eEpYR29IdjZBU2o0eEsweFdwbXJSZTROUWhMQdIBowFBVV95cUxNVFBISXVSTWwwM09rRElaSFl3Nm0zaFBsWF9JX3FpRkFsX3gtMldoWkdLTWt2SWhjR1ZELXlGRnRoZDU1Z3VmNGdyR04xTkNfUEtfdFk4X1d6ZjhYSWxLVnFrZTdqOV95UTZmQWZrN0FrTEFONFRKRmdGQVk0V0dQMHJwcGhTOFBqN3BNc3cwNmp0MXBpcEJkOEIxRnNXd251aDZV?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-24T02:24:35Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
   ],
   "segments": [
    "transformer"
@@ -3350,6 +3524,39 @@
   ]
  },
  {
+  "id": "ed740391f1baed",
+  "title": "Rajesh Power Services Bags INR 252.74 Crore GETCO Order",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zbFRJN0NQdXdXc3hkZkxVMVNDQl81R2RQUzJlRjM3UHEzMEtaNVpoVUdVNXBxUUJjTnNhYmJoMmJnSkVEZ1NBclJVOWZXSjhyQkpJRDR4WmV1RXhaVWpUS0Voem0?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-23T03:57:16Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": 252.74,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTkk0YjBlWmpxcElyQUY2VUc2ejU2SFZlQzFWblBsYzV3OTNrcnpPZlVaYVF3TU5NVHl3THdBc0lDNVdYMVhIb1NmNXVlZkZ0aHFjRnZVMHRhakNOSDZ0WURKUUs1Vk1pMll3UVMzQXM4N0lTSGxMRXNzOFhYQjBpTHFiRnU1TzFTLUNMX3k5WTB6a244QnVmVXVEOVphZW8tdC0w?oc=5"
+   }
+  ]
+ },
+ {
   "id": "813110c1ec0dbc",
   "title": "Hitachi Energy Bets Big on India's Power Transmission Boom with Rs 4,000 Crore Investment",
   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV3BZZHNBMlBONC1lZm42bzVOOWU1VTFQZHdjWEVPdm5WSzZNVW90elNBeFIyeVBlcXJMajZ0eUh4dEM3S29YOW12bF9nVXdOT3ktVjRKS0szZXVDaUNLVHZUTWdnbGtYWGZLWGMtcEZtZXdkOFJoeE9ZSThTV2xfUll3bk1ITkUzQmR4ZUcxWDB3bHVMc3NFNTB3eFpBNGVnYVVtbEp3T1pwZHNlcU9NOWJ2VHZ6VENnR0xxR28wVFFxQjFKanM5NV9SWkRPdkV2aGpWMkxUU0RqbS1R?oc=5",
@@ -4733,6 +4940,31 @@
     "url": "https://www.pfcclindia.com/newsDetails.php?ID=2438"
    }
   ]
+ },
+ {
+  "id": "1a408908a46684",
+  "title": "CG Power (NSE:CGPOWER): How Does the December 2026 ESOP 2021 Allotment Affect Share Capital?",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmhoZ0NhQjVYak1jTnRDUmVsYmtmZm5rS2czVnFYbTFDUXRGMW1rd3QzRGVqZk9rNDlxZDVsX0J2THVlbVVDS0NxVTRBY093QTFaOFZNYWQydmhMdTZ4c1JZVDExMjRxd1QzaXZmbzBfV2pIOUxaUHUtUWhtdzNrUXBCdURJWWNkQ2FtMXlXT3djdUN6ZkJ1S3Y5Zi1ETklNeWdFUVJCSkNZNDhibHF0YldjWnRsa29QSjhMdkh2VUhMQWJ4RkhqSnJSdjU5Tlgz?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-22T06:35:00Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "f3ca71b34fbbfd",
@@ -10648,6 +10880,31 @@
   "tab": "news",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "acacf4b1d0e438",
+  "title": "All-India carrom tournament begins at BHEL",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeTZzMU1KSHVNWkNNRlZTQWlEWndhUWtIT0dXelFzWWNWY0gzRHo0VEdsaXppUnZ0bExPbVBzaUpRWkxNUVBoUUV6V1dMVkVOS3JrbG9jVHhva0lNV3JDRi1ESTMtQnlOVUJqVHpqczA3dFdSM2h5b2VvRko0VzN4T1d4ZEY0Q1A1ZzVrX3U5VEt1OGFfWnVMTkVKd3Rzd2V6aHJpSEVFRFA4NVZSS1hUMUdYME5hdzjSAbwBQVVfeXFMT1NJcDRMV0lrQ1RfY1dTai1VZk1nVzRZQ1ZDcDU2TTRHaXlIMy00clgwaHA4dUhjNEZFcURMVHRqZXMyZmIyS3JTX1ZQazYwb2dKYUwzcHQxRjVmQzloUTM3eWVOSlp2QkpGOXNraDBlOFphdlBqcXJSX3E0dzByLXpzUkloSWlBdEFGSFFuNWlZUGhEZ3dGcGE3djJrbGlHWFhGMklrZEVhQ21LWTRvRzBfTEpINmJXWEZnOEo?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Times of India",
+  "published": "2026-12-17T08:00:00Z",
+  "first_seen": "2026-12-28T10:18:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
