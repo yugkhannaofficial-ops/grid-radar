@@ -1716,7 +1716,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KckFUazR2YVFael9LaEp1MzM4MjlKSnBxVVJQdzZQR2NWZElmRGxoY2dYNnkxN3NsaUV2dWNYSGFOUng1WVpXdUNzVlF3eXE1ZFh5SjRtV1ZvMGM?oc=5"
+   }
+  ]
  },
  {
   "id": "4cdb72aa8a6606",
