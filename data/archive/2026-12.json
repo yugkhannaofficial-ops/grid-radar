@@ -1,5 +1,178 @@
 [
  {
+  "id": "0e42d9108f4ac6",
+  "title": "MERC Mandates Energy Storage for New Solar and Wind Grid Connectivity",
+  "url": "https://www.mercomindia.com/merc-mandates-energy-storage-for-new-solar-and-wind-grid-connectivity",
+  "summary": "The Maharashtra Electricity Regulatory Commission (MERC) has notified the Intrastate Transmission Connectivity and General Network Access (GNA) Regulations, 2026, mandating the integration of energy storage systems for renewable energy projects based on variable sources, such as solar and wind.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-28T12:35:59Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "37f03f15478524",
+  "title": "PSPCL Invites Bids to Procure Solar Power in Punjab",
+  "url": "https://www.mercomindia.com/pspcl-invites-bids-to-procure-solar-power-in-punjab",
+  "summary": "The Punjab State Power Corporation (PSPCL) has invited bids under two tenders to procure power from grid-connected solar projects to be developed anywhere in the state.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-28T12:19:23Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Punjab"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d6aff71df8ac7e",
+  "title": "Power transformer brings hope of tap water to tribal hamlet in Thane district",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/power-transformer-brings-hope-of-tap-water-to-tribal-hamlet-in-thane-district/137100813",
+  "summary": "Despite Shahapur taluka housing major dams that supply water to urban areas, residents of Dapurmaal, an all-tribal settlement under the Ajanup gram panchayat, have endured severe shortages, forcing women to wait by wells until midnight in biting cold amid fears of wild animals, snakes and scorpions.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-28T07:10:55Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "db4a85f33cc951",
+  "title": "Sidley Represents The Brink’s Company in Sale of NoteMachine/TestLink UK to Hyosung",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanpveGYxOE0yVWJCZzJZeFlZRElDQ3daM1ZfeWlSdFVtV2Zjb3hadWpqbkh0YjlTeWx6NXgzYm90T0NWdFhPSlZheVNZNWdlaHlKNWotZWVhWGloZ1NWRUN1TlVseDNfY2hubHBiaWVLXzYyQ24zSTJFa3dXN2RlS3kya1I1SXdmcDVXd2wtT3ZBUWswR0tkLUtBRWwzT1l2cEYzRTRpQmxXOFU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Legal Desire",
+  "published": "2026-12-28T06:17:36Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1c6820a99be90a",
+  "title": "SECI announces results of 1.2 GW FDRE auction",
+  "url": "https://powerline.net.in/news/seci-announces-results-of-12-gw-fdre-auction-12955958",
+  "summary": "The Solar Energy Corporation of India (SECI) has announced the results of its (Tranche-X) firm and dispatchable renewable energy (FDRE) auction to procure 1,200 MW of assured peak power, equivalent to 4,800 MWh for four hours daily, from interstate transmission system-connected renewable energy projects. The tender was issued in October 2026. KPI Green Energy won 100 MW at the lowest tariff of Rs ",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-28T06:07:51Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "a12e9ac9b1b7a2",
+  "title": "Uttar Pradesh clears Rs 120 billion proposals for 2,000 MW/8,000 MWh BESS",
+  "url": "https://powerline.net.in/news/uttar-pradesh-clears-rs-120-billion-proposals-for-2000-mw8000-mwh-bess-12955948",
+  "summary": "Uttar Pradesh Power Corporation Limited (UPPCL) has cleared proposals for setting up 2,000 MW/8,000 MWh of battery energy storage systems (BESS), entailing an estimated investment of Rs 120 billion. The proposals were approved by the boards of Uttar Pradesh Power Transmission Corporation Limited and Uttar Pradesh Rajya Vidyut Utpadan Nigam Limited (UPRVUNL). The proposed installations are intended",
+  "source": "powerline",
+  "publisher": "Power Line magazine (powerline.net.in) news",
+  "published": "2026-12-28T06:05:58Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "upptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Uttar Pradesh"
+  ],
+  "kv": [],
+  "value_cr": 12000.0,
+  "category": ""
+ },
+ {
+  "id": "346fcc70028d1e",
+  "title": "Hyosung family's second son, Cho Hyun-moon, says, \"The truth about the circumstances of my father's death must be revealed\"",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xS2lNRTh5UTR6QjFpeFBlX1A0dEg3ekJWVzFUYXhiTGFOUTVWbHZSRmRhRWtWOXBneW9tV00zallQVjRCa0p0cmhaZ0NfWmlmS2k4bWxMeWpneWxDWVlCY3g0czFjOVQxUzVQdQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "뉴스웍스",
+  "published": "2026-12-28T05:31:57Z",
+  "first_seen": "2026-12-28T07:40:43Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "6e299ca4d1e7e5",
   "title": "Larsen & Toubro Limited – a press release dated December 28, 2026, titled \"L&T s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA\".",
   "url": "https://nsearchives.nseindia.in/corporate/PAM_28122026094704_PressRelease28122026.pdf",
@@ -343,7 +516,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/tata-powers-mundra-plant-to-continue-operations-under-section-11-directions-until-may-2027-12955952"
+   }
+  ]
  },
  {
   "id": "0d8370a429e435",
@@ -1156,6 +1335,10 @@
    {
     "publisher": "국민일보",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2M1J5aGl1dkN3aFRnWnBYTWgtZ21YODV1LTJFaUhqVVNEZndhWThTckg0TUQzbTgzUkVOLThKU3ZvLXJVeDd3bm1tNHlpQWNWX3E3dWx0a1pTZV9F?oc=5"
+   },
+   {
+    "publisher": "news.sbs.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DMHhTTWlBVlFmcFRBb3R0YWVhS3lURnNMNlBYNTNhVndxTWhGSkxzU1NtTmxDTDVvZWVtcEFWOExmZ2x4eEhqZUVBTWtLRGprd0s3YUx4UWJYTUM0c0ppNHZYb2JGVmgwMTRwXzV3?oc=5"
    }
   ]
  },
@@ -3138,6 +3321,10 @@
    {
     "publisher": "CNBC TV18",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZkV5ZWJUdHJ4bUE1QXp5d21nOTdqdkducEZJbXNqdGZzQndjSWp1UllpNWZIMTRzUU51UTczTnhseENfU1NBRTNhZ080b3pMeUZKN3F1VGhuUjBQWUJDd3FtSnIySEdueUpmLWJ3b3hEOS01RHkxWG1ldzNwR05scjhzX0FCTFlCRHltX3NBNERsQnc2X2Zuekl4QnpaSVNGZGZGZWpTUHJ0LVJYaVExZ1A0LVF3YzJtRWlMU0pTSzdWelFHTG9VTHQ4Z3BxbXpXcGlQUWFDY2hydlgzWFV6VnJ2R05jQzdz0gHuAUFVX3lxTE9XT3lBdDNuQmVzb3kzSzV4R0N1N19wakZRRFFQVjNrVlh1NVB6Mlhtd1BpcnRkV2FqQ2JpUkxkZWhQdnB0cGllWnZSLWFKV2JPMTc3QmQ1OWNhd3FHXzcybXdPMURrdHhJaGI4VFozWGVsMVEwdmtaR3ZUS29weWp2ME9mN3psM1VLMlYwS2xDTEFldkhEOWwzeHJzbjlNOF9meEwtN2tqWGFtWXlibVhnLXBqUnNsRkw4SG5MY2lNSTViWUgtdXlUeXBBbGZqbXpLc3g4dURtcmNZTHBXNl9DN0tHNkZvUktGQnlmZ2c?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnhPNW5GQ1A1S0J5YmduelMzalZrQVUzSFY2Y2pkM2N5ZU5McURveFI1VkJUMV9fa1lNUlU4YmsyTFF4V3pyUGUtUFZ5OExLSHBLcnd1LXZFRGVnMjRhMGdEc3hNcGwtUFFsWWkzYkJ2SUhfRGhITzZOWVJwdnNQM3hja3ptYl94Nl9Nc0kzemdabzRTX01ZcW83QkhObWpqQVEwSVhHZjZWSWNldmE0eWJ2NTRMV1RseHVCSV9HemdvQnFCTHI4RW9WdU43MGE3VXF2VmNoWTh2SXRf?oc=5"
    }
   ]
  },
