@@ -48,6 +48,56 @@
   "category": ""
  },
  {
+  "id": "100ff7b643bf00",
+  "title": "Transmission Scheme for Network Expansion scheme in Maharashtra for providing supply to Data Centre Loads in Navi Mumbai\"",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2441",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for Transmission Scheme for Network Expansion scheme in Maharashtra for providing supply to Data Centre Loads in Navi Mumbai\" Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Notice for extension of RFP",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-28T09:15:38Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9debaf597b8245",
+  "title": "Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2440",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Transmission system for Evacuation of Power from RE Projects in Solapur SEZ (Phase-II: 2 GW) and Network Expansion Scheme to Enable Drawl of Power from Solapur PS\" Notice for extension of RFP bid submission; Amendment No. 4; Notice for extension of RFP bid submission; Amendment No. 3; Notice for extension of RFP bid submission; Amendment No. 2; Notice for extension of RFP bid submission; Amendment No. 1; ITP 142 RFP Solapur; ITP 142 TSA Solapur; ITP 14",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-28T09:15:38Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d6aff71df8ac7e",
   "title": "Power transformer brings hope of tap water to tribal hamlet in Thane district",
   "url": "https://energy.economictimes.indiatimes.com/news/power/power-transformer-brings-hope-of-tap-water-to-tribal-hamlet-in-thane-district/137100813",
@@ -1097,7 +1147,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/seci-announces-winners-peak-power-supply-auction"
+   }
+  ]
  },
  {
   "id": "9a8933d66f88d4",
