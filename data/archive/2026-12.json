@@ -1,5 +1,57 @@
 [
  {
+  "id": "0823bf600a0f4f",
+  "title": "Maharashtra Notifies Grid Code Rules for Storage, Renewable Integration",
+  "url": "https://www.mercomindia.com/maharashtra-notifies-grid-code-rules-for-storage-renewable-integration",
+  "summary": "The Maharashtra Electricity Regulatory Commission (MERC) has notified the State Grid Code (Second Amendment) Regulations, 2026, establishing a regulatory framework for integrating energy storage systems and renewable energy generating stations into the intra-state transmission system (InSTS).",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-28T18:11:47Z",
+  "first_seen": "2026-12-28T13:15:46Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f1077b90088fef",
+  "title": "OPTCL Recruitment 2026: Short Notice Out for 229 Posts, Check All Details Here",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVZ5R3Bib0QtenV3VUZsbThqS29EY1JtdER5aXFIa3FuM21xejR2d2twWjlHM3lRU2JkWk5Vb3ZDV0t1NUFCMlpEQmEwLVl4RXF2ZFJTNzM0Q09wX2p3d0JlblYwcnk5STVtSEFNYjNqSjQ4Y1ZxM2I1UDBlMk92V280QkloNHMtZ1YyNElIMF9xOEFsXy1PN2dENmpvQlhXSXR5YzlDdjZUSHYwY1Fodms0aXJKV2hqOEI4RjQ1b21GajjSAcoBQVVfeXFMTWVHVTVtVFZVWHR0djZKek1ybnpGTGhJekNfeDRjWHFiWkZ5d25qd0VNQ3dDOEFKZzc3dE01S2QySm5QVjAtQ1ZMZ21lVU5XTEE2b2xHVTRZaHdOanRwelBxV1JsRFBKNGx0OUppOUtobGVYdTNqM1AwTGFfTU1Xd3VJSWFvVUpXQVg2TnBQRDNiWWJ3SEFsMWpEQWtIaE15eWhwcDNYVzhKc0JQenU0NU5tNmR4MDB6WjBlSHBzeTltTFpZZUFXUDhxdw?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Jagran Josh",
+  "published": "2026-12-28T12:39:27Z",
+  "first_seen": "2026-12-28T13:15:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "optcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "0e42d9108f4ac6",
   "title": "MERC Mandates Energy Storage for New Solar and Wind Grid Connectivity",
   "url": "https://www.mercomindia.com/merc-mandates-energy-storage-for-new-solar-and-wind-grid-connectivity",
@@ -522,6 +574,10 @@
    {
     "publisher": "Yonhap News Agency",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wdEM5Z2tNRXRibFQtRzZEZHZERl9hT0ZrOFQ1a3IyQXpEUjJGNGFQX1NicmhVeWFzMURqTVdBMkZRa2Q2dzVLQXRVdVJPWFBlLWZnN2lJdFQwQQ?oc=5"
+   },
+   {
+    "publisher": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjNsTDVPaDJnbDdNMEFhZ1JDMHY5WjUzZHJaeXNwREtHZVdCVUhlTld1N3hSTlZGU0dnUlAwSEZDdGtRTDJkTnBtVmxraVZwRkhlYlYweFlHNHdFVmkzREs3VEdaVDhCZzdVRGdNUHpiV0VvNGY0VkpVVTRJeTAyVnlZLVl0bTZ2UERKZXVta3pRM25TSnZLeA?oc=5"
    }
   ]
  },
@@ -548,7 +604,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Hitachi Energy",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMkxhVHJpd3hfak1Jemt5QWh2eVlOZFJCdG9zS0ZXUnhodDEyZm4yUGc3dFlBVWIwOG9GeGdHYk5CNUxtX1VFNU9LWVI5UGVtS19WaW5jalAzN29BN3M5Mmx3R25ROG9UeU9BREd0b0lCMlJsckJjcUxxX2FzWHNiTlNTcUluQjZhaU5BU21iRDJIc2xLYUpaQ0U3UnlvV243NlBkT0hVclM0NWQ3QWNiRHUxSDRYQXpWSGJfNkw4RFRJQlFFRGR2VjU1NlAyRzQ?oc=5"
+   }
+  ]
  },
  {
   "id": "15114def654ed7",
@@ -2097,6 +2159,14 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/aptransco-awards-transformer-orders-to-atlanta-electricals-and-indo-tech-12943040"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORjRjTHFWT1JrdENhQ0xmclQwUHAySVVGcWhhVzVmcVVRS1lWVDBNR2dNT2dBck9yQ01YRGZwNUdwNW5fVElTNEd1eWphNDhzWEFlSTUtMHVTaWtPWlpGVk1Cb2JlQ0o0dWgwTlNsZDh3ZzA5M25qakRhRDRVcXFmekpudHZieU5aX054VGE1TWwwaUdhQXFBV2o0a3gwdDlRZTZQT2pZcFlCeVVTdXV0VmV6bDhlc1VMcVVUVFduYWpfUWdzRUZHaEhVUnkway1wN2l3dmMzNVRsZ0pxN1pZ0gHkAUFVX3lxTE96cm41Y21ZMWV5WmNvaWRsMTlBSHVxbkF5N3Q3ZDNmR3JQUXRtWXRsdjJtbF8weHZiUlpSTW0zTW9OSXNGSVd2Y1ZBSXBuQkFZVXBldV9aby1mVkVOZTFjYThQT29vUVdTcVpLcnAtdEhyelZvU2o2ZUU1azY5UVhBYmFjWnR6WFAzeEZqMGtDeUx5Mms3TlA1b2Y4SW55aDBsUjloX3VfbXVGRml1YzlmVEZ6V2xpQWhzYWUyc1pUN3daczZqUGxjd0JXek9QZlBIT1J4N2xKUW56UlpEQlc0WkZXbw?oc=5"
+   },
+   {
+    "publisher": "Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGJZX3dXalRSNGdPRzQzLTNzVVJPR2lqOWc5cUs0UVYyenV5S1BneGZuQzJ4NWJOTjBlSHNqVWhSZWMtUmE0ZzNyVC1TaGFvcG1qcVNXd2hGcWdselhMcEZyTDA2V0RLZTBFcTRlNGs5S2pBOHdmWmpwNm9Kcmx3bGlZaHc2NTlVVzRLZzctZzVrRVBMdU4zMlNxXzg?oc=5"
    }
   ]
  },
@@ -2881,6 +2951,14 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/resonia-commissions-udupi-kasargod-transmission-project-12943055"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYWFYN2VTelViUVQ5cmhFbG96T1Z1cWN6RkZBR2dtUW55RWFSbm9CYVRsdlpMeldRQWRaWU5fVS1lZl9CU1AwZElGOFdWMW5GbWxvUVNVVUFYcmEtZ2xyNTV3U1p1ZHMxekV3WG5JeERGeHRfalMtaldRVXpiTV84c2l2Y25od2lPa2lqZlAwNW5MRGpyVmpUV2xxV241T3Y2VERjbjhoOTlEcUZEZDFsekJYaDJ5Vk82U2UxX3FsbXVPaFRjNGtv0gHMAUFVX3lxTE9jUkMwdHNaR3B6X3FGVWxreWZHNXR6VUt3ZG9CcEk0cHU4amFyLXlnMGRZY1lHNl80ZFVDeVpTT2gzN3Jpd0E2S2tHYWxLVS10S0JISzFEWm9RTXAxQ3J6aTBhaWg0WC1YR1YyZzVxaU0tdktVVEEycVBmQzVQSnZoWERyUVBlczAtV1ZEeUVNRkNYZXlud28zTS1IbDZVelFvdjd6aTBqX045cjREbW40RmFmdVkxZ1VjVEd6Z3A0cUpmYXNxUExhU3JnYQ?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWl4TnNTaE56V2F5VlZuWjNYc1Rmcm1hLUxKYjdlcG9GZk5yNnZpdURwX0EyWlJtd1VCQW43eElYX1Boc19CWF9MeG91a0MxT1JZaGhjMmVOU2NmeFp2WHNtLW0xWE5lajd4R3VHYUZ5SEtvUnctdV9MZklkbEcwbzRjSEpETURRUXZlUGJ3T2FvcUZwN1pVaXhR?oc=5"
    }
   ]
  },
