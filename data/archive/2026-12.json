@@ -48,6 +48,56 @@
   "category": ""
  },
  {
+  "id": "41f44a9fe06e5b",
+  "title": "Skipper Limited – 'Outcome of the Meeting of the Board of Directors held on 28th December, 2026'.",
+  "url": "https://nsearchives.nseindia.in/corporate/skipper_28122026165039_Outcome.pdf",
+  "summary": "'Outcome of the Meeting of the Board of Directors held on 28th December, 2026'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-28T11:21:08Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "skipper"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "edfc3993340b6a",
+  "title": "Siemens Energy India ENRIN Trading Window Closure Q1",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRmgzdnVraWJicHFjQlI5dXNsSGhDTTZST2RGU25FZGRSMUdLdF9BZWJHMU1DTEs5QmdzTHBWQnRZQmtHTFpjX29XeTJGQmRHR1BKTEUyMWtEZmlrVzhfd3dEek1RZHo4b3E4ZGdYN2FNd0JRYzhmZXB6M1ZvVk1ZdDlSd1h2RVV3cmgzOFBPY1diMnczLW45cm9aYnpWdjBtV0tOVy1uQkVvVmpfRDVYV1ZHNHNlMjNHOXRLeXgzVzFXVE15cy1yMmpQeGcxUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-28T10:15:00Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "16b522805088a1",
   "title": "CERC Approves Transmission Charges for 3 GW Renewable Energy Zone",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdsQVdiRXg4TkVLX0JBVUk4UEJCN1ZaM2RKNVJ5Nmh2anByeTJIbnV1TTJablgwRHBzd25MVlFpUUUwaVBJX0R0Zk5zTjZuVE1YZlA4VUlkanFMTlQxNG5fUGU2LTF6c1hnT2x3VHZBUlBOdlhZdUtjZmFVblAxdTJTOWZXdVExYlY4Z09RYUdxb3JtOTl5TQ?oc=5",
@@ -72,7 +122,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercom India",
+    "url": "https://www.mercomindia.com/cerc-approves-transmission-charges-for-3-gw-renewable-energy-zone"
+   }
+  ]
  },
  {
   "id": "100ff7b643bf00",
@@ -1992,6 +2048,59 @@
   ]
  },
  {
+  "id": "75c30d3dc59c22",
+  "title": "APTRANSCO awards transformer orders to Atlanta Electricals and Indo Tech",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVhZMUdjV3RtMFJManRjSW9DTVgxSzl1c3lLRzVkYnBVNzBQVml6SElMeWY3dWxGYVJwVFJ0cklNZEtaOGZUUFUyWFZEVmd6aDB4ZGYwTlJTTzhSWmYxUGt1Zko2RXc3YUFDYVBaNjRZc2xkYmFRNWgzcTV0Y25hc011ZVpwNkxpZkFqYW5mOVVMZzNrXy1JRUhQaFRjRG9tTUNOTWpERmpkMkg2TXZxcg?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Powerline Magazine",
+  "published": "2026-12-24T06:07:19Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "aptransco",
+   "atlanta-electricals"
+  ],
+  "segments": [
+   "state",
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOFFScE4xTk9ZYkJ5cVJGSnl3MkNJZHZkaTY2T0QzbXhVMUVTRzV6UFF3VGVzTHRFd3hTSUhGdU1PdEd5bzFhYnFGdEJOZ0M1a0JwblZHQlRCd0duSTg0Nk9XNDI4bmZXNXdtcndmR0lFZHdWQkphbzRqbHdZZGRlZjdYVHVGZ1Q5NzRQa3JqNFIybm5HZGlqZnNwVUJWcDdzUWI4OFRaOWxhdkRDYVRQcjBfcHZwelVPWnVOM1RpNWtoRmozd0RR?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdjQ5TnBhUXZqdVJCUWVuMFN1WDZkREZlNm9ZX3ZjeDNweURMZWxZQ1IyNnRxTFQzWWw3MGtVWUlRakl5cHh2d0lVelRFVTNqandMWkczVVdpUm5YMU9IbDUwajNvYUhvUzBPaE1MSzhwRllCRXA2V1hFWUhXM19xT0d2UWsyejVYYlRQWC1yUVM1ZTdNdWdxZTZHakQ2UWU5aGFnX3FHVmxZcllqZEl5TE9XdDdUUQ?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM1F2NVJZX2NTWVg4WEVwYkRBQU92WTR2OWtpWVlUcWRGdm5RZE1sQy1QaWs1bWdXblVtdnhkWmc1b2lrY01JMmw0TlJ2Q0VCa1R4YThxZmJSWkxEN0dpdjRJMC1MVzFZZllOMkpfaUtqTHZxVmhicXprZVNmM0VzTnNYSk44WTd4Qm1UeVNVZkhTX0twS2RnNk13?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRGdKbmJ3MV9pZHhsR1RIT2hSbEs2a3Uwa3BFdk1udFQ1ZTJ5T3J6YlJxQXR4d25HVjVVX2RRRkhyVTZmTWZONjV3NVZ6VmRCZmxud2RubFFFQTVVbF9WV0pEbGhHNGN1NGU0TFpTNVpSX2paV3FEQ2lyWDRFWXVQamxab3ZGOFZldGM5Z1NFX015bElwc1oyZ242TWNMZ05jYXJRXzN2Mjgta0w3dVI3UElxUWF5WFBsUGJ2bkFWYzFOakJLTmpMT253aS1QbEJScm1QNE1RaklVcGtzZ3VRLXpRSQ?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/aptransco-awards-transformer-orders-to-atlanta-electricals-and-indo-tech-12943040"
+   }
+  ]
+ },
+ {
   "id": "0a9b112934e684",
   "title": "Global power grid investment may double to $600 billion annually by 2030: Bernstein",
   "url": "https://energy.economictimes.indiatimes.com/news/power/global-power-grid-investment-may-double-to-600-billion-annually-by-2030-bernstein/137004383",
@@ -2732,6 +2841,77 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWl4TnNTaE56V2F5VlZuWjNYc1Rmcm1hLUxKYjdlcG9GZk5yNnZpdURwX0EyWlJtd1VCQW43eElYX1Boc19CWF9MeG91a0MxT1JZaGhjMmVOU2NmeFp2WHNtLW0xWE5lajd4R3VHYUZ5SEtvUnctdV9MZklkbEcwbzRjSEpETURRUXZlUGJ3T2FvcUZwN1pVaXhR?oc=5"
    }
   ]
+ },
+ {
+  "id": "dbd17f0f2c4a90",
+  "title": "Resonia Commissions Karnataka-Kerala Power Transmission Project",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeENybmFoWE9JZ1lHSmdUckJvbUN2a212WVJKWFZkUEpkeW11T092eUhFSWo3NkRtR2JQUlB1Q3JiOG5aQXdTR2JnTEJQd2g0LUV1UzZGODF0YVJHTlpRV1czTy1yaEt2VmJjb2dNT2d2dEVCYXRIdEhUS3U3NFZaUmQxVVROdW56aUxDdTZrUERBYVdsTzFwd1BBQWlwbEdESjlMaVlUTE1jRXBWNEdBUXQyU2tOZ9IBuwFBVV95cUxQRjZFUFpKcV8zMkx0QkJmYTBDSzFKNUxTejFSUkRhVGZvWDVfZnhHd3dyV0RJOTVyS21YclNuRWR6MnpkRHpqdEEzS1J6RFFxY25SU1hwNlI4d3BuRXBab1RLS25ITXJ3ejJDdFlvT3kwZ3FxS1VVUXh4MEZXanZLVllER192QXdybHcydnZXaVRYTkVoY0xTT3pTMWFnU2x6SmZ1QUl4YXZHZVNCU1lRdTNjZElYZVBhN3lj?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Rediff MoneyWiz",
+  "published": "2026-12-23T10:38:40Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka",
+   "Kerala"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Convergence Now",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEkxNGZUWUl3MEVSY01TRDRheUk1aDR6Tzd0Uk5TeUZMd1hvdVJwVjMzbU9hZFVLX0l2amFJRjNVQzFabk5JOERqOE5ya3VlZFVBZThTTG9yNXh2akxNMkk5clBMTjR1OVNSWmlGZF95aXRpV0dud1kyY0prcmJEYndCMmU0SldqamRNZTJycnJFdmI1bWdndVJnUVhwVFNsUGdZVVJIUmFVa1BfMnc?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWGs4UW82VGtCOU1QdHhpYnZMdGNhMnEyX0lQYjBCTFA4cTZaWEZPdE1iMGM1NEZDNV9kU28xWTg5Z18wMWJiZ3c1Mjc2QW9BV0owWjZwWmNQMDQ?oc=5"
+   },
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/resonia-commissions-udupi-kasargod-transmission-project-12943055"
+   }
+  ]
+ },
+ {
+  "id": "658787d54df53e",
+  "title": "Gujarat Regulator Directs GETCO to Accept Bank Guarantees for Open Access",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHktejdWcGVNWlRhOThUcVFuLW9QMzNyN2dEem1kNlNFd3FZbVlOVFlvYVVpWWJIZ2ZxQ21fcVRtb29VRk40aHFUc2MtX1ltc1hlR0VXZE1jYnAxUWc4NGJtY29HczNXY3U5NzNCY1dCWWJIeHN4MWs1TmxJVlROWVFFeTZWMmFNMlZjMFBqR18wTERPY01SMkNlbFd2aGM1V0tF?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-23T09:54:53Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "5f080afe80f86b",
@@ -6381,6 +6561,31 @@
   "category": ""
  },
  {
+  "id": "9d57dca47cae07",
+  "title": "BHEL Stock Price and Chart — NSE:BHEL",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oSmhWSjNteUxpekJoVlJQU1Y0VlVCTzItZFpXaEdDUDRsVkNCNG5qSkxyU3Z1VnI1UWdNRFRUMWFFcThCZU5fcVVlcVZFVmdqUUJLUXNWUjc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "TradingView",
+  "published": "2026-12-21T06:21:32Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "1b44e5d68e1f00",
   "title": "AESL subsidiary to supply 2,500 MW RE-RTC power to WBSEDCL",
   "url": "https://powerline.net.in/news/aesl-subsidiary-to-supply-2500-mw-re-rtc-power-to-wbsedcl-12932148",
@@ -8058,6 +8263,47 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "58c4f76266661c",
+  "title": "Diamond Power Infrastructure bags ₹571 crore order to supply cables for data centre projects",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUjhaeW1PQm1sTFMyLUVLUDBxN3Rkei1xZ3FmbTFyNHZXQXVXOTJkVUQ3QTdBb0M2SlF0VE5tdEVBVzg1MTlvNU12NGdfZmNtdy1ZbFpzVUQwZ2VXa2pfRjZKTE9Nb3NVaENxRUZVbWhNemVQSEVTZU9vNVlHWlpramhoZ1lRbGlLa01PdU84NEItNDkzcjM3TmloSzRvZ0ZTbWJraWRpOTN5SFlyZXhwWWp5SWQ5UjM1eUsteXhpVTVYOXA5SmtCYnZHWlNVNUxpNk9DeXE0V3F4V3ZxNzJwWWxrRXI3YnFFczFSaTFtZ9IB9AFBVV95cUxQTjVPVEtRYjc2dFBjanJNQXladGJXdzRhUXFSR0JSeXRKZ3dOY2hBZzg4ZXkteTFTUXFSbVM0VmYwZ2lWam1WQ2FRTEo4dzM2TFlWdGVYYk5yQWduTEFycEVwN2RNMTBJbG9ZT1V1VWwwREZUZWdrX2xfdFF2X09tUEJZOEVscjZWWE9Wdkpud1N4UGVwM2RBdGZTeWszV1NpNEIzei01cWlIZWUxYjdSN243eVEzaHNHcTItOF8yWHQ4UG5WMWN6R3NSR1Q4UllvSFlPdkhIRGttanlmdG9KWXRLa0l4ZVJROERzVUFEQ0JwV29r?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "CNBC TV18",
+  "published": "2026-12-18T11:59:27Z",
+  "first_seen": "2026-12-28T11:56:54Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 571.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Sahi",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlExRDh4WVh5TWlweVFhOXVOTEgtb3NvbmdJWmdFMUpLSDhMWmlkbWxjY3FZR0ZONmNhUmhuWWZCRnI3ZWV4M2ZJaGVMTmpRRE1HWjlhdWpFUzVVdWRlMV9BdFRxckFmX2swZXJRMkFMd0Zub0NjLVdXeU04c3ZRdjJNYVFYRU52NWFPYkEya25FT1dSM0ZLdHJYRlpidFlaR3dhTkFzSWNiRzJQc0ZXNzY3WEpSWjVG?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGo4SGJCNmJyOENYRmc1aVJ5dUtsVGtRU0xDMXZKRW5CeUxoWDNKRHpwUWNQOFkyVWdCRE1BejdCd2NSeTlRa1VGX3RwblBSSTVpN3hnNXJVWmhqOHM1SFkzU3Bsbjc1ZHBmR2NrUEdZS3NJNVV4RlRkcGlaQU1iMXBsa3NxY1B0MS1PbHduN3JaQV9EMVdMNVJJZFZYNDlvXzdxa1VaOGFMY0VjMWJ5cDYwSk5jd0dvN2tSVFktSzFERkFM?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOX0hsVWZuOTB5N1dlUHV0M3R6NHhCVzU3YWNmckE2ODFWcFR2WmZtZFlucWZpenhxTUZNaWNQUmNKam9XUm43em52bkxHOXZZZkhoNzJzbF9hRFFibEFUcFFiUGwyZjRkWk9yUGFSb0I4NjQtLTdud2I4SEp5aElNR0ExSEpHSG5OTVdrdFJ6MTdyaW9ZTmRqY2w5VlVjTzlfeXNMdUxycy1qQ1FMTF9HeEFwdi1jQ3BsQ09FMkV0Q2FmZzNERzk4c2JhdDR5Vzl2cGdhN3BfTWhROGRWSW53aVEybExtVlZBRHhaSNIB8gFBVV95cUxOQkJqWDFaRGhBMW16S1kxREdpdXRYRllURUFseGJndDZhcUtGSGk3UUxhUnlHc2h1UmgzeTJuaTdFcXFzMnMzWE5RZDRQM0RpZ0dKSlNaN0J0OE5WNHM5a0xmNnlJSlVaNmQ0cXl6YmVxTjNfUGtETlZURjRDdDFPdXBwZkNnWWh3TFBjd2pIODRoazFPTS1YSEo3Ty0zUVVBdDR0V3g1d3ZYMGJKcU9tTFJMQ1hqZE5PTXk5eGFMR1MxWWtlMnhwTk13a2lQLWt1TjY4YmZyQXlfYVk2N0VnN0NPQl9PSGg3YWpmTExzOVc0Zw?oc=5"
+   }
+  ]
  },
  {
   "id": "45a8ee288b2d23",
