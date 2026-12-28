@@ -6,7 +6,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 1.2
   },
@@ -16,7 +16,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 2.2,
    "last_error": "2026-12-27T13:00:08Z"
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 2.6
+   "seconds": 2.7
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -48,7 +48,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.5,
    "last_error": "2026-12-27T16:47:53Z"
@@ -59,7 +59,7 @@
    "status": "ok",
    "fetched": 3,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.4,
    "last_error": "2026-12-24T14:59:34Z"
@@ -70,7 +70,7 @@
    "status": "ok",
    "fetched": 18,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.2,
    "last_error": "2026-12-27T16:47:53Z"
@@ -81,7 +81,7 @@
    "status": "ok",
    "fetched": 13,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-27T16:47:53Z"
@@ -91,8 +91,8 @@
    "tab": "news",
    "status": "ok",
    "fetched": 67,
-   "new": 1,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "new": 0,
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-27T16:47:53Z"
@@ -103,9 +103,9 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 3.3,
+   "seconds": 33.6,
    "last_error": "2026-12-27T16:47:53Z"
   },
   "gn-policy": {
@@ -114,7 +114,7 @@
    "status": "ok",
    "fetched": 12,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-27T16:47:53Z"
@@ -125,7 +125,7 @@
    "status": "ok",
    "fetched": 29,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-27T16:47:53Z"
@@ -136,7 +136,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-27T16:47:53Z"
@@ -145,11 +145,11 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 479,
-   "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "fetched": 490,
+   "new": 1,
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 35.4
+   "seconds": 35.5
   },
   "mercom": {
    "name": "Mercom India",
@@ -157,7 +157,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.1
   },
@@ -167,7 +167,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.1
   },
@@ -177,9 +177,9 @@
    "status": "ok",
    "fetched": 1,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.6,
    "last_error": "2026-12-27T16:47:53Z"
   },
   "gn-mop": {
@@ -188,20 +188,20 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-27T16:47:53Z",
-   "seconds": 3.3,
-   "fetched": 29,
+   "seconds": 3.4,
+   "fetched": 28,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z"
+   "last_ok": "2026-12-28T02:59:39Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
    "tab": "policy",
    "status": "ok",
-   "fetched": 4,
+   "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.2,
    "last_error": "2026-12-27T16:47:53Z"
   },
   "nse-api": {
@@ -210,9 +210,9 @@
    "status": "ok",
    "fetched": 35,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 48.3,
+   "seconds": 47.1,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -224,7 +224,7 @@
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "seconds": 0.9,
-   "last_error": "2026-12-28T01:23:40Z"
+   "last_error": "2026-12-28T02:59:39Z"
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -235,7 +235,7 @@
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "seconds": 0.8,
-   "last_error": "2026-12-28T01:23:40Z"
+   "last_error": "2026-12-28T02:59:39Z"
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -243,9 +243,9 @@
    "status": "ok",
    "fetched": 78,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 2.8
+   "seconds": 12.1
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -253,9 +253,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
-   "seconds": 1.9
+   "seconds": 1.8
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
@@ -263,7 +263,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-28T01:23:40Z",
+   "last_ok": "2026-12-28T02:59:39Z",
    "error": null,
    "seconds": 0.1
   }
@@ -1878,7 +1878,7 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=2439": "2026-12-24T14:10:18Z"
   }
  },
- "last_run": "2026-12-28T01:23:40Z",
+ "last_run": "2026-12-28T02:59:39Z",
  "rules_version": 3,
  "pg_aoc_seen": [
   "22301",

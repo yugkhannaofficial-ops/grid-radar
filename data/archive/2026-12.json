@@ -1440,6 +1440,10 @@
    {
     "publisher": "Yonhap News Agency",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wdEM5Z2tNRXRibFQtRzZEZHZERl9hT0ZrOFQ1a3IyQXpEUjJGNGFQX1NicmhVeWFzMURqTVdBMkZRa2Q2dzVLQXRVdVJPWFBlLWZnN2lJdFQwQQ?oc=5"
+   },
+   {
+    "publisher": "SBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWlkxVGl1V3VpdFp3U0tqREVyMS1QZ3RYblNRcnJDcW5NUXRJeDJlQ2VRSEF4QWpKaHhQLXRaanRWSmNWTDZyUGVPOHhoV25hSFVYSFVicUZ2QkY3QVd3SmNWYy1DcUxBajdKdmJB0gFmQVVfeXFMUDNaUHdaVk5mS3JOYVFFNWQxUkhNb3p4Q1dfOERqZnJpTTRhMVZrMmNSRVdyQnJaSGFoMlA4VHlXaDlpV3NmSnZCelY2Y01WbWNZOW10QVhQZkRwQkoxdW5waGpBa2Rn?oc=5"
    }
   ]
  },
@@ -14112,8 +14116,37 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDBQdkVJeW51WW5BdW9TenZfLVF0blNKa2pQLS1ZSmxiOXk5WFVadDdSaTY5cnkyb25yVkVUUFgyRGo1dVFqRGlvTXFERmpjSTNOMmhmMmpJV01IVE5fT2NLWkdoMjVmU3IwNlRhQXNrQk9uZ093OHVJLWtsclRRWkFRNE5GZ0l4RFEyZjZtaw?oc=5"
+   },
+   {
+    "publisher": "Kalkine India",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR09JYzkyQnpGOFVIcU1ZVmZWZXpXbTFfeVVZR1QtZDdCX04tZGtsbktJOFk2Y0hZTmZRdU9POTNVc3NrR1pWUFNvTGFGaGNaLTJwZGNKRVhuWEtQSDloQ3BWb0cxeGFmM1N4Ml9vbGZ1ZTFfazkzZjRnTDZ3eU9jZEdlLVpOZlg3YTk1dFp1LVhKalhMZWVVMFAwRnFxekdSRndVN0dfcndrcU1NQlROYTNHWmVWbDluY0E?oc=5"
    }
   ]
+ },
+ {
+  "id": "3ffe0bcb7c2989",
+  "title": "Dynacons Systems Gets Rs 122 Crore BHEL Letter of Intent",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdWhwNnd4c1dDWUNXMXloc2FpMFk2V1ZRTDhUWi0yWThtUVpTUkJRZFc2cGhnOUtPVm42U3A0VDYwTkxISC01ekI0MktHbWJUR0M0QW8wMlB1LU5yQWpaSTVvbDljX1pXWVJyQmwtQXR3eklKN0JmOVhjRjczR1JoVnpxRTFNYndOS0VVenBCeHdkbVRYcGoxTDZkN2FYc214MEN4bEdlT09fVDZmekxBUG92UFlTcnplMl9kQ2FDa0JEdkhsRXI4YUh1OUk4S2RvUHVxVWhwYnI5eExacFRBaFpHMzdfSUllRzFKSXVJb00?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-15T08:00:00Z",
+  "first_seen": "2026-12-28T02:59:39Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 122.0,
+  "category": ""
  },
  {
   "id": "b25303cec29bf7",
