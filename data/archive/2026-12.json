@@ -2256,7 +2256,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHQwRVhka3A5UTBZTXMtS1VNeUV1Z2tTVWpscF9lYkozNFBPUzBaekY5Y184MWxpbFFleUI4eVhVSnRzRUFPbGxDajlnbjJ5cXVZZUxfQ0U1RkZKeFJUMGFNbEJMb3N3dnREWkZiaFZyQ3VUTjlYTVZsZ3RlalRDV0wtOWxOVnZPVlZOdXhzdi1OS09aZjM5WE8zUHRzeHF4Wl9HbjNVQnlIZ3pocTBhcnUxejVzWnA2a1hvdHJ3UmRXZw?oc=5"
+   }
+  ]
  },
  {
   "id": "9cda988782f55a",
