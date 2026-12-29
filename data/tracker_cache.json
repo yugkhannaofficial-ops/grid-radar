@@ -4602,6 +4602,23 @@
     }
    ],
    "final": false
+  },
+  "https://www.pfcclindia.com/newsDetails.php?ID=2442": {
+   "fetched": "2026-12-29T11:03:46Z",
+   "heading": "Appointment of Consultant for Preparation of DPR for providing irrigation facilities by lift irrigations systems to 22 villages and 5000 CCA in P.S. Khairabad, Dist. Kota. GeM Bid Document - (pdf file) Bid Document (pdf file)",
+   "docs": [
+    {
+     "label": "GeM Bid Document -",
+     "url": "https://www.pfcclindia.com/download/dpr-irrigation-khairabad-gem-bidding.pdf",
+     "date": null
+    },
+    {
+     "label": "Bid Document",
+     "url": "https://www.pfcclindia.com/download/bid-document-29-12-2026.pdf",
+     "date": "2026-12-29T06:30:00Z"
+    }
+   ],
+   "final": false
   }
  },
  "schemes": {},
@@ -11580,6 +11597,23 @@
   },
   {
    "agency": "PFCCL",
+   "heading": "Appointment of Consultant for Preparation of DPR for providing irrigation facilities by lift irrigations systems to 22 villages and 5000 CCA in P.S. Khairabad, Dist. Kota. GeM Bid Document - (pdf file) Bid Document (pdf file)",
+   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2442",
+   "docs": [
+    {
+     "label": "GeM Bid Document -",
+     "url": "https://www.pfcclindia.com/download/dpr-irrigation-khairabad-gem-bidding.pdf",
+     "date": null
+    },
+    {
+     "label": "Bid Document",
+     "url": "https://www.pfcclindia.com/download/bid-document-29-12-2026.pdf",
+     "date": "2026-12-29T06:30:00Z"
+    }
+   ]
+  },
+  {
+   "agency": "PFCCL",
    "heading": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for Transmission Scheme for Network Expansion scheme in Maharashtra for providing supply to Data Centre Loads in Navi Mumbai\"",
    "page": "https://www.pfcclindia.com/newsDetails.php?ID=2441",
    "docs": [
@@ -14108,28 +14142,6 @@
      "label": "Final Bid Document",
      "url": "https://www.pfcclindia.com/download/final-bid-document-23-07-2026.pdf",
      "date": "2026-07-23T06:30:00Z"
-    }
-   ]
-  },
-  {
-   "agency": "PFCCL",
-   "heading": "Appointment of Technical Consultant for Survey & Preparation of Report for “765 kV GSS Rundh Gidawara (Alwar) along with assosciated transmission system” using Modern Survey Techniques. Successful Bidder Gidawara Alwar (pdf file) Technically Qualified Bidders (pdf file) Final Bid Document Rundh (pdf file) Final Bid Document Rundh (word file)",
-   "page": "https://www.pfcclindia.com/newsDetails.php?ID=2294",
-   "docs": [
-    {
-     "label": "Successful Bidder Gidawara Alwar",
-     "url": "https://www.pfcclindia.com/download/successful-bidder-gidawara-alwar-10-08-2026.pdf",
-     "date": "2026-08-10T06:30:00Z"
-    },
-    {
-     "label": "Technically Qualified Bidders",
-     "url": "https://www.pfcclindia.com/download/technically_qualified-bidders-10-7-2026.pdf",
-     "date": null
-    },
-    {
-     "label": "Final Bid Document Rundh",
-     "url": "https://www.pfcclindia.com/download/binal-bid-document_rundh-11-6-2026.pdf",
-     "date": null
     }
    ]
   }

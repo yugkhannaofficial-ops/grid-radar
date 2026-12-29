@@ -1,5 +1,55 @@
 [
  {
+  "id": "e7268f2110bf10",
+  "title": "CTUIL Mandates Online Filing of Force Majeure, Change in Law Claims",
+  "url": "https://www.mercomindia.com/ctuil-mandates-online-filing-of-force-majeure-change-in-law-claims",
+  "summary": "The Central Transmission Utility of India (CTUIL) has mandated the online submission of all new force majeure and change-in-law notices, claims, and supporting documents through its Project Monitoring Unit (PMU) portal from January 1, 2027.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-29T15:25:28Z",
+  "first_seen": "2026-12-29T10:59:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ctuil"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4b9747b367701d",
+  "title": "GERMI Invites Bids for Solar Projects in Gujarat",
+  "url": "https://www.mercomindia.com/germi-invites-bids-for-solar-projects-in-gujarat",
+  "summary": "The Gujarat Energy Research and Management Institute (GERMI), on behalf of the Gujarat Water Supply and Sewerage Board (GWSSB), has invited bids for the engineering, procurement, and construction (EPC) of grid-connected rooftop solar projects across 121 sites in the state.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-29T15:12:48Z",
+  "first_seen": "2026-12-29T10:59:46Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f7bbfaaba6c3a2",
   "title": "MERC Introduces Battery Energy Storage Rental Model, Eases Connectivity Norms",
   "url": "https://www.mercomindia.com/merc-introduces-battery-energy-storage-rental-model-eases-connectivity-norms",
@@ -18,6 +68,29 @@
   "states": [
    "Maharashtra"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "87ae42bf0ffbbd",
+  "title": "Appointment of Consultant for Preparation of DPR for providing irrigation facilities by lift irrigations systems to 22 villages and 5000 CCA in P.S. Khairabad, Dist. Kota.",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2442",
+  "summary": "Appointment of Consultant for Preparation of DPR for providing irrigation facilities by lift irrigations systems to 22 villages and 5000 CCA in P.S. Khairabad, Dist. Kota. GeM Bid Document -; Bid Document",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-29T10:59:46Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -90,6 +163,30 @@
   "category": ""
  },
  {
+  "id": "68e065bdcb147a",
+  "title": "Jaipur power supply set to improve as Kukas substation capacity rises 50% to 300 MVA",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/jaipur-power-supply-set-to-improve-as-kukas-substation-capacity-rises-50-to-300-mva/137136415",
+  "summary": "The upgrade will benefit residential, commercial and industrial consumers in Jaipur, Amer, Kukas, Jamwaramgarh, Aandhi and Rajgarh, besides surrounding villages.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-29T10:22:46Z",
+  "first_seen": "2026-12-29T10:59:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Transformer",
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "47f6918a24d229",
   "title": "Voltamp takes Oman’s electrical manufacturing global",
   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1laUhJaXR1aFo0OG5jVHJsR1lkUGZBR1hGR2l3Z0o4NkkwWTIwZXR4NWNrbjRqRHJ4STRCdmpJNFJzVkc5WG1CQUxFRUVzNkdzaFB1WTU0b29nVTdRT3dWSzh5eWlyenFNYThRYUtFTkZWNDJkaU1obWRqeFlHc2RqXzl5WEd0UlN3dVFEbi0?oc=5",
@@ -140,6 +237,18 @@
    {
     "publisher": "Power Line magazine (powerline.net.in) news",
     "url": "https://powerline.net.in/news/spml-secures-rs-532-billion-order-from-powergrid-for-gis-substation-in-gujarat-12959337"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWFkMTdrdExTRGxURG1vekdJTzJmOFh5VlFYb1hqUVV4RGRoRjBGbGhuTVJQR1RyQjhpUDFZZEc4S1ZXUy16aE1SdE9NUjJkdmxqTUFVR1kxc054Nkp5NnRDcjAyM3Z0MVdiQWpHX0Rnb2FrYmh6SFlBemNvWV9haVhmU0N6aUxqblBsQklUc0tFQU5hYVJ3UDE3bzhnSmYwMGJrRFRNZFVRV3BDTmc?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFRsd3RBcnZqMzNVSENKOGp1aXdGM052eFhvQzF6dGlvRmZPN0o3ZnM3a3IwU1NZSUpSc3JlRFZrajU3OU5EZ2pvZ2FLQ1pfdHhZclRod0FWenFvMklaNGhaVjVqS3ZVQWM1OWVpR204aXNoOFkxQU12bWZpVEhvOWhSN2Z6STNiMEVXdlpPUEYzb2RM?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXVjUGJzNEVZUndsRHoxSVhCVEM3WnR3M1NTOHBCTmtWU2dRR0szQXAzZklVQnNOcnZrNFlDVDZaVUVScm1OWV9nWDZBb0F6SF9HY3BEempWV0V5SHp1WXRNVDRKdGpublZzZ3hwTElwd3loUUF0VE43UF9sYUtTdFU1Yw?oc=5"
    }
   ]
  },
@@ -186,6 +295,27 @@
   "topics": [
    "Transformer"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9fba92700c4456",
+  "title": "India+renewable+energy+transmission+infrastructure | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQllJbVl3c2lnZDF3WUE1RlhSaG5zdnpHNnBjR2gwRGxWa2tERDJCdmNERXhjYzVmVGdYVlBhdmJyTTNIVFc2cU9pcHdYekZhVXpnblEwbG43NlZLM2NQM1JsZVFfZWZ3WnBvdW8wY2xONFpwT2ZMSGVudzBtb1RpN1AtbnlfTF84YUdXczZBZlBXVkpJUUNkaGF0RHN2OGM?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-29T08:40:31Z",
+  "first_seen": "2026-12-29T10:59:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
@@ -4615,6 +4745,10 @@
    {
     "publisher": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSb1dMWW1pbzZQTnpzWXBseWRqYnNBSjFUSEJPaE1OU25TUWFJM0VGTklCS2ttX05IRGIwT0NXcDF2Y0NuRVhJUlJZY3YxSnRERklDQjR3OE55a0lTeWRDUE5vSU5JeW1tWDMteVZuMS1Jdzh4QjYxTnln?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15NHR6c2xTQXpiTlhxNEZyWk11TEhOdURYTGl0U2FRaWpjaGtiU3h3d2JsTVplTExqY3RYeFM5M05VNEpUU2F2TmZGdzlGLWNBQzhoYk1PUkVyaUlwR3drUW1zVHZfRkptRGMzLUk1aHBWandqTmNjbUhR?oc=5"
    }
   ]
  },
