@@ -1,5 +1,116 @@
 [
  {
+  "id": "46f7e2ec8027bf",
+  "title": "CG Power and Industrial Solutions Limited – Action(s) taken or orders passed (sub-para 20)",
+  "url": "https://nsearchives.nseindia.in/corporate/CGPOWER_29122026100151_CG_SEDisclosure_on_order_passed_by_GST_AuthorityRajasthan.pdf",
+  "summary": "Actions taken or orders passed domain: ActionsTakenOrOrdersPassedDomain1; Persons against whom actions taken or orders passed domain: PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1; Type of actions taken or orders passed: Imposition of fine or penalty; Actions taken or orders passed by: Statutory Authority; Name of authority from whom actions taken or orders passed: Assistant Commissioner, CG",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-29T05:13:12Z",
+  "first_seen": "2026-12-29T05:58:24Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_1241_WebXMLFile_20261229_104310289.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Actions taken or orders passed domain",
+    "ActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Persons against whom actions taken or orders passed domain",
+    "PersonsAgainstWhomActionsTakenOrOrdersPassedDomain1"
+   ],
+   [
+    "Type of actions taken or orders passed",
+    "Imposition of fine or penalty"
+   ],
+   [
+    "Actions taken or orders passed by",
+    "Statutory Authority"
+   ],
+   [
+    "Name of authority from whom actions taken or orders passed",
+    "Assistant Commissioner, CGST Division"
+   ],
+   [
+    "Number of persons against whom actions taken or orders passed",
+    "1"
+   ],
+   [
+    "Actions taken or orders passed against",
+    "Listed Entity (Self)"
+   ],
+   [
+    "Name of person against whom actions taken or orders passed",
+    "CG Power and Industrial Solutions Limited"
+   ]
+  ]
+ },
+ {
+  "id": "a8c12e51d49326",
+  "title": "CG Power and Industrial Solutions receives demand order of INR 36,57,208",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXhxaDA3b3FOUVpYeTlheU00cUpOWDlIWXpaSGI0eC1LcEZhQkg5aTlja29uNVk3SUNqQTU5WFY2ZFdEOUZtYjdGSHJBYWtwS1RybV9zb2JuOVdkNHRiLV9HMDJ5YVhlVUlGcnkwYXVYdEdKMVRDdncyZGNBZ051bDFMTmR6Uy10aFh4RTQ3NDFuMkJscXAxU3hUdlpUSmUwMWVQSVdHYmpWOXJVakE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Business Upturn",
+  "published": "2026-12-29T04:37:43Z",
+  "first_seen": "2026-12-29T05:58:24Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "18b0cfce4ac982",
+  "title": "CG Power and Industrial Solutions Limited – Action(s) taken or orders passed",
+  "url": "https://nsearchives.nseindia.in/corporate/CGPOWER_29122026100151_CG_SEDisclosure_on_order_passed_by_GST_AuthorityRajasthan.pdf",
+  "summary": "Action(s) taken or orders passed",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-29T04:32:33Z",
+  "first_seen": "2026-12-29T05:58:24Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "dd9a2c5189c0a9",
   "title": "SPML Infra shares rally 8% after securing Rs 532 crore power transmission order from Power Grid",
   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjVFZ2hwMkc3MTBibFJaamJ5aDc5WV9wbG9VRmhObTZidXg4aGU4VkJPbzUxaUJ2YmlnUkxuZXVYVENyMkRvX0tzcDZ3VUV4SWd4Z0U4T2F4a3g4TEYydjZISVQ2R3hZeTRYQzNidExEUXJTS2dMMlZHS0V3WVhBbFEzYWhiS0JUd3BBUEhnNlJWX3dVS29tek5KZHduMzlpR2lPTmY3QWdnM2p0dmVsSzVGWXJ0S2tBakNIWlNnenRvTzg0bVJmeHVXUkxGU25sS25sdXZLNjEtOVk?oc=5",
@@ -23,6 +134,34 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEdyM1BtMklJQXc2UzVzdDV1Z3JtdURHMUEtYjNDRkhYekJNNnMzVklJZ24xUUY2bW50bU9MOE9Ub1lDeWVubVBfSlpXb2Jzb0tYc0steHl6Skh5U1JIT21mSGFodlhRUHF0Wk1PXzRXZFNlM2FsZ0xmVUg3S2Q3MnFMMzYzTW5EM2VPU3ZJY05rVzM3Rl9YX3dPaGF6WDFUWUUxOA?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWFkMTdrdExTRGxURG1vekdJTzJmOFh5VlFYb1hqUVV4RGRoRjBGbGhuTVJQR1RyQjhpUDFZZEc4S1ZXUy16aE1SdE9NUjJkdmxqTUFVR1kxc054Nkp5NnRDcjAyM3Z0MVdiQWpHX0Rnb2FrYmh6SFlBemNvWV9haVhmU0N6aUxqblBsQklUc0tFQU5hYVJ3UDE3bzhnSmYwMGJrRFRNZFVRV3BDTmc?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFRsd3RBcnZqMzNVSENKOGp1aXdGM052eFhvQzF6dGlvRmZPN0o3ZnM3a3IwU1NZSUpSc3JlRFZrajU3OU5EZ2pvZ2FLQ1pfdHhZclRod0FWenFvMklaNGhaVjVqS3ZVQWM1OWVpR204aXNoOFkxQU12bWZpVEhvOWhSN2Z6STNiMEVXdlpPUEYzb2RM?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1ZQS3RTNHdaUnRXSU5NZ0R0b0JQNjE2MjUxd1NOS0JkSGRoVzFQMEtVeWFoMlJXTmhQWDFTckJIQUQzQlJhb25XallSZ3BTUHBiV2t0bzA0ZHBCNzM3Y0pIVGE4bnBoVkRVUW5LUDJmdTFzeUdlc0JWek1LbUdxb01HbWtvYm9XZVlnN3Y4SGJYZXVWeDllcC05SC1Mdw?oc=5"
+   },
+   {
+    "publisher": "Dalal Street Investment Journal",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeFFYbGpzdS1EaFhVOUthRUNEMWpmZzhOMmlpcWtzRXFPcHNOeUp2Z3NpVmdZT0ZHMm4yU2c4dVVHV2daaWs1d051Ujc1WWNxRGd0eUZuaDZBYUR2dGxyYmtEYzVRdzNYUGltYjhiY3Mxa0pmbGFUdnR6MTlfalJVSHlYWFhmVFR2V3RyT3ZQaGhRZWtja3c1UmhDMUxaVkhMck16Y2FPclpGdm9rb3FIV3JERTdSZFVoajhmSi1WS0RjdlNVa2VYR3h0a21KSVR1?oc=5"
+   },
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUXVjUGJzNEVZUndsRHoxSVhCVEM3WnR3M1NTOHBCTmtWU2dRR0szQXAzZklVQnNOcnZrNFlDVDZaVUVScm1OWV9nWDZBb0F6SF9HY3BEempWV0V5SHp1WXRNVDRKdGpublZzZ3hwTElwd3loUUF0VE43UF9sYUtTdFU1Yw?oc=5"
+   },
+   {
+    "publisher": "TipRanks",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSVUyUXVPNmNWanZ5QWp0dzVLNDlKUWZCUG5HaXd4eGJkYmc4UktGUW9iaGhRckJTWVF1MHpPODhZbWFDR3VnR0tEVzMwUi1jOFllVnRDYUkwR252dXVrVGhqMGw5YlNSMC1aN1U5dW9YVjRiSU85NkVXMTRGSzZ2OG9PMDVMZXZGbEpGZGpGMU9DNHROanVPRDZ2Si1FVkp5N3lqZjNxYUZCYk01bk5fbXZCdW9NT3BJMUxzQ2Q5VDRCRGdB?oc=5"
+   },
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON1YxU1lSMEd4N2l4dzkzVW52M0ZXYWJCa3VmcDFOR0JEN0tGcU4zWmZwRFVtWUtVLTV3eEF5eDl0TTQtXzlKZF9abVZNUm1MaUtXeC1hYUhOQVRvYUR3akZKMHkzYVVRTS1lTHdoTjJ6QVBiTkF4dURSaU5RUVByQ2hiWVVmWmJvVDE4cU1VYURRZW9XMU9xdjhiT2IzTXZGclh4eEdrc2hxQlMta0hhSHF2cE43NTNxZUFrUUhZTXo4amZWazEtU1pDUDJXbk9o0gHWAUFVX3lxTFAyMnFWVHR3UmpoUUt2S3hSOTlhNk1fTGlLM1hTcXRzNVlBcjdqTUNsUnlXSWdwWElsSTdkR3BHVFE1WUNFaXAwQVJPRTVsdlBJd0ptUHJEaTAyNnpZMTdJall6SVRNOXNqSTlZbTZGMkdUY1gtM1RzLVBKM1B1cUhFMUlLXzVTVlFXdWVCX2RaOF9mb3I0REJYeUFOc1FVNEtidXJMdTVCY2RHTE5vTHNPSmFwTGhCTWtSaTdFdS11WG13NGlyMG9VQzRMNDVjX0UtTWRiWXc?oc=5"
    }
   ]
  },
@@ -600,6 +739,31 @@
   "tab": "news",
   "companies": [
    "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "7f44b492b1ab2d",
+  "title": "Hitachi Energy Bets on India's Power Transmission Growth",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZnhPNW5GQ1A1S0J5YmduelMzalZrQVUzSFY2Y2pkM2N5ZU5McURveFI1VkJUMV9fa1lNUlU4YmsyTFF4V3pyUGUtUFZ5OExLSHBLcnd1LXZFRGVnMjRhMGdEc3hNcGwtUFFsWWkzYkJ2SUhfRGhITzZOWVJwdnNQM3hja3ptYl94Nl9Nc0kzemdabzRTX01ZcW83QkhObWpqQVEwSVhHZjZWSWNldmE0eWJ2NTRMV1RseHVCSV9HemdvQnFCTHI4RW9WdU43MGE3VXF2VmNoWTh2SXRf?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Construction World",
+  "published": "2026-12-28T06:10:15Z",
+  "first_seen": "2026-12-29T05:58:24Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "hitachi-energy"
   ],
   "segments": [
    "transformer"
