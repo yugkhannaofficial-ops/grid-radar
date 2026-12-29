@@ -366,6 +366,33 @@
   "category": ""
  },
  {
+  "id": "1234ad9077dad9",
+  "title": "CTUIL Mandates Online Filing of Force Majeure, Change in Law Claims",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzEyc0gwZlh4RlE5R29rZUxUV1lPcXlJQTdSZUp2SnBIUGlnVDVZMUxPbHE2cFIwQXFxNWpycUZnS250OVZWbUZaVkNrTXJmeWtUZmVfWUxmd2k0bkwwLWVTd0lOLXU3NDhtNW5Hb2F3bkFmdjRsaWJaV01hR0pwVlR0YWVxbFV4dUY1ejJZV1pFbjJPVmtFYjNB?oc=5",
+  "summary": "",
+  "source": "gn-ctuil",
+  "publisher": "Mercomindia.com",
+  "published": "2026-12-29T09:55:28Z",
+  "first_seen": "2026-12-29T15:58:27Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "ctuil"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "e0d412df00bd63",
   "title": "GE Vernova T&D India Trading Window Closure Jan 2027",
   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTluSG1JWUMxMWpXNHR3QjNvc0hrTklZMUp2QW9RR2Zna3dyNnF3d284dHpUb1RMR0tMdW9SdGJsNzgxNmxTR0xqVkJwb3VUZnAzREZNZUlQbVVHXzZUZVloUmg4eHNRc2dNS2xpdW9nX251bHRLUk5lZWFMZHZzRnVNaDNZWGs0RHJZMmpKQVNvbUhwSUttRGpkR1U4T3N4cWJpN1o1LXFnWXdhdXJhTUVB?oc=5",
@@ -800,6 +827,33 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "be899e7bddeba0",
+  "title": "Diamond Power Commissions 7th MV/EHV CCV Cable Line, Expands Vadodara Capacity",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLW1YcGwteWZ4Z05VZWZEblRCMXhWUlVVUE9TQWtTc3MyYzVXa3NoV3laUzJWN3dTbGdsd0xMSDloaVl0VlN2aTBKQWVlb2ZJR2hoU3p0dWR5aVRUNFBnSE5yTVFWRjlTaTgtOTUzMk1wZ0FsT2kxa3ZuU3VHWjEyeHUwcUY5c1pzbE0tNGdwZFpZbkRjWGkteGZYQ1JFTnFId3ZxZ0xSR3c4YWdaeWlIY2EtX2VIQ3FMMTVnM2xwVnNQMXRNUHNMbl9UTVZsekpla29jX2FHRW5Xa3BhLVV5VXRVLWZGSWtpVDVlcktYWFJXZnFrN1RpamlVNWlucjY5OFpVQw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-29T01:03:29Z",
+  "first_seen": "2026-12-29T15:58:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "diamond-power"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
   "route": [],
   "scope": [],
   "states": [],
