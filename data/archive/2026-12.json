@@ -1,5 +1,80 @@
 [
  {
+  "id": "dd9a2c5189c0a9",
+  "title": "SPML Infra shares rally 8% after securing Rs 532 crore power transmission order from Power Grid",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRjVFZ2hwMkc3MTBibFJaamJ5aDc5WV9wbG9VRmhObTZidXg4aGU4VkJPbzUxaUJ2YmlnUkxuZXVYVENyMkRvX0tzcDZ3VUV4SWd4Z0U4T2F4a3g4TEYydjZISVQ2R3hZeTRYQzNidExEUXJTS2dMMlZHS0V3WVhBbFEzYWhiS0JUd3BBUEhnNlJWX3dVS29tek5KZHduMzlpR2lPTmY3QWdnM2p0dmVsSzVGWXJ0S2tBakNIWlNnenRvTzg0bVJmeHVXUkxGU25sS25sdXZLNjEtOVk?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Business Upturn",
+  "published": "2026-12-29T03:52:39Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 532.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEdyM1BtMklJQXc2UzVzdDV1Z3JtdURHMUEtYjNDRkhYekJNNnMzVklJZ24xUUY2bW50bU9MOE9Ub1lDeWVubVBfSlpXb2Jzb0tYc0steHl6Skh5U1JIT21mSGFodlhRUHF0Wk1PXzRXZFNlM2FsZ0xmVUg3S2Q3MnFMMzYzTW5EM2VPU3ZJY05rVzM3Rl9YX3dPaGF6WDFUWUUxOA?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "1b3c3444409e35",
+  "title": "SPML Infra Secures ₹186.41 Crore Power Grid Substation Project",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLVN2MlZadlI3MW4weVFiLXFLUGliNlZQeV9reW5VZC1pcXJWalRsQWduR3QyMTlkU3ZZenJzSGM1OFgtS2dDajllQWlucnY4YUxVZlVsQlZGaXFvcDNQR2p4SGRxenE2UHFwWDFzcnZyYy1XYS1yeWdwOVRza1hZUDJIRFp2TEdzN3FnQlRiZmY?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Sahi",
+  "published": "2026-12-29T03:05:50Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 186.41,
+  "category": ""
+ },
+ {
+  "id": "030d99057f72c8",
+  "title": "Doctor in Late Hyosung Chairman's Death Now Faces Murder Charge",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlV0VUItOTdtNUNrNHVFQ3dMT1VBWUJVaG0wdTNNWHN6S0RPUXZrU3UwWFIybU41bW43Q3dpdldoZ2RIazloSGFDV2MwWVJham1OV1Fqd0VFVm1RQWdVT212R3J2VS1ETVpOb0VJSjJZbVF0NlZyTU03WV8zU0RBNm44eGNyYjZEbkZQUVVLYlpXQVJWTmE2UnVRVG5KQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Seoul Economic Daily",
+  "published": "2026-12-29T01:30:37Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "ee819855bcda6c",
   "title": "Maharashtra Revises Rooftop Solar Banking and Surplus Power Settlement Rules",
   "url": "https://www.mercomindia.com/maharashtra-revises-rooftop-solar-banking-and-surplus-power-settlement-rules",
@@ -45,7 +120,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "BikeWale",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORER1c3VQUVg1V2wxQUZtWEdRVjB2YkRwMkVxVHdIQ0VjakZ4NU9vZERxVjd2VWR1MUFZdG1TZWtFTUpVSXc3YW9IUUdEU0tyUGZUZVU5N1AxZ0s4OHhTMjY4c01HbmdNZ1QzeVBOQXZ2NUJQMmdicm5xNDNpbGlLU3JUX1dKYXRRVmNybQ?oc=5"
+   }
+  ]
  },
  {
   "id": "0823bf600a0f4f",
@@ -1552,6 +1633,33 @@
   "category": "Tender"
  },
  {
+  "id": "133680ba109a4d",
+  "title": "Amreli News: Rajula Farmers Seek Halt to GETCO Line Work Pending Compensation",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0kzVl80T0s3VXg0emNuRFVQdlFrWlNmYUlBci03YmNtYndGeHdLMk5rUFdwRXhPWG5mSzJWODIzX0pkNkNQZ0ViQmhGQThFcEJ6UmFOTFV1NW1DNHkzVGpRSWxYSk1MNnlxdHppUmh4NzRqVy1ySU94SmVqZ1hwNk5xdy1sbWR5VmVwbDExdVByWXEzMHpxVnppZEpyUEtMclhKZV9HY2YyM3Q0dGVIYzZXbkNjNklQWGo4?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Sandesh",
+  "published": "2026-12-24T11:31:15Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "getco"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "0d5e0e430ebc25",
   "title": "US-India Trade Deal Offers Clean Energy Export Hopes Beyond Solar Modules",
   "url": "https://www.mercomindia.com/us-india-trade-deal-offers-clean-energy-export-hopes-beyond-solar-modules",
@@ -2584,6 +2692,33 @@
     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPRGw2SmZ1dTljLUI1UkdyUG96SHJhQXh5WHpwNGJ1Wm9BVlBSQndZa0tJRVJXV3NYNTFDRUJpLVhyakE3TUp1MUx3TGt3bG4ybk1hcDlJZmZJTlJhQmdYRXE3Z3pnMlY1WkN6Q2JmRnJMM2VRMzRwTHRHclVuUkVfcUJTekh6YXBiVVUwcFBTQ01VUkxSR0NjdFBkMTdOQjRkT1RwNnRhal92ZTM4YlVXWmktcnd1UWVYWmg5dFpqcXZjWm92NC1VeGF4dTl5d2xwUVFEU0VyRHJGZGhhN3RGdlRZaUg0WFNDTDA3bHhqS0NFLW1pQnAxMUJJVnliU2c2UlJNNjFqdy1VM0lTMDZUTTR2dDlKQ2Zkcm1jbUo1LThhYnpUZmtReV9NYzljaTdhb1E?oc=5"
    }
   ]
+ },
+ {
+  "id": "b3c3ef97fd0185",
+  "title": "Lloyds Metals Expands Global Mining Through Panguna Project | Indo Tech Transformers Secures Major Transformer Supply Deal | Top Buzzing Stocks Today",
+  "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPRGw2SmZ1dTljLUI1UkdyUG96SHJhQXh5WHpwNGJ1Wm9BVlBSQndZa0tJRVJXV3NYNTFDRUJpLVhyakE3TUp1MUx3TGt3bG4ybk1hcDlJZmZJTlJhQmdYRXE3Z3pnMlY1WkN6Q2JmRnJMM2VRMzRwTHRHclVuUkVfcUJTekh6YXBiVVUwcFBTQ01VUkxSR0NjdFBkMTdOQjRkT1RwNnRhal92ZTM4YlVXWmktcnd1UWVYWmg5dFpqcXZjWm92NC1VeGF4dTl5d2xwUVFEU0VyRHJGZGhhN3RGdlRZaUg0WFNDTDA3bHhqS0NFLW1pQnAxMUJJVnliU2c2UlJNNjFqdy1VM0lTMDZUTTR2dDlKQ2Zkcm1jbUo1LThhYnpUZmtReV9NYzljaTdhb1E?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Equitymaster",
+  "published": "2026-12-24T00:30:00Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "96b0ecf5c2459b",
@@ -5097,7 +5232,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VUTZ0NV9xWHBmT01kR0M1cUZudnBxN00zSUlWTzlzRF84TC1GZC1NTTdMRjhUbmJEeFZRVGVZRnkzQnZVclpzQ1UwM2NobjE5QTFjcW9CNmRPbUtpdnprU1JpMFdoZlZ6Zm9ldmYzcTdSck1INnRvY3VpMA?oc=5"
+   }
+  ]
  },
  {
   "id": "3ff17ece8ca4ed",
@@ -5648,6 +5789,31 @@
   "topics": [
    "Transformer"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f4069f8e0eab55",
+  "title": "Global Brand, Hyosung to develop ATM services",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XVXRYTmx3dGpncWwtekpCQjZEWVhLVUR5cmk0RENDS1cxUDFwbEN6VExHREh4S1YtclNGZWhyc1NQaEttMTEwemtJdEozekFjM2hwN1JVOTh1RHhfdk1GR3NNNTFtcVE0QlhJ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "New Age BD",
+  "published": "2026-12-22T05:08:22Z",
+  "first_seen": "2026-12-29T04:09:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
