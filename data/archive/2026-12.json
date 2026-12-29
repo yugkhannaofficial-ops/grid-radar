@@ -90,6 +90,83 @@
   "category": ""
  },
  {
+  "id": "47f6918a24d229",
+  "title": "Voltamp takes Oman’s electrical manufacturing global",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNW1laUhJaXR1aFo0OG5jVHJsR1lkUGZBR1hGR2l3Z0o4NkkwWTIwZXR4NWNrbjRqRHJ4STRCdmpJNFJzVkc5WG1CQUxFRUVzNkdzaFB1WTU0b29nVTdRT3dWSzh5eWlyenFNYThRYUtFTkZWNDJkaU1obWRqeFlHc2RqXzl5WEd0UlN3dVFEbi0?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Energy Year",
+  "published": "2026-12-29T09:59:17Z",
+  "first_seen": "2026-12-29T10:00:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ac50707d2338bc",
+  "title": "Kalyanpur GIS Substation Gets Rs 532 Crore Order",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10UlBmVmtOSFpaRk01aC1oZm9rQXlIa184Rk9EaEFrd2RaLTJ6UUxzM1Vydy1COUJ6eVJFUkhXWVViQzAtTnB0dnJvRjMwY3IyaElHUUp5Ym90akRoN1UyeEotNHNXemJ1WGU4N2pUNEVMdUk3V0NlSmd3?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "urbanacres.in",
+  "published": "2026-12-29T09:24:26Z",
+  "first_seen": "2026-12-29T10:00:35Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 532.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Line magazine (powerline.net.in) news",
+    "url": "https://powerline.net.in/news/spml-secures-rs-532-billion-order-from-powergrid-for-gis-substation-in-gujarat-12959337"
+   }
+  ]
+ },
+ {
+  "id": "e1785e1eeb92a5",
+  "title": "Godrej’s Energy Solutions business wins ~₹3,000 crore orders across substations and renewable energy infrastructure",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSXE4VUFPaEZVWHZzWWxSM1pkUWZ2R0Y3dmNVYllIdlJMSVQ5TW9acGJZWjh1NUJMV3hUczZXZjlKYjhtbE9XZExwU0RzQkREbnd0cElBZXhwdUV4bFdNR0tLbVA1NVIyUWpyQklFMTJweVBZTXcwcGY4akhlVXN4MHk2TlZRd01sbW5ZOEVCd3d2djZHMGVrT2JPdEgyZXFOZlE5V3hZUjhqZzhRbkVXcWdLaTh1c3R2dktGdlJHdzhpV2hsM1BuU01wV2ZSSkp2WUM1LTlxQ05rWjNkX3pVakJER19BczhZM0hrU1A2VEc?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Passionate In Marketing",
+  "published": "2026-12-29T09:22:17Z",
+  "first_seen": "2026-12-29T10:00:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 3000.0,
+  "category": ""
+ },
+ {
   "id": "2d8c80a4c6fd1e",
   "title": "Danish Power Limited – a press release dated December 29, 2026, titled \"Commencement of Commercial Production at its Wholly Owned Subsidiary, Danish Transformer India Private Limited \".",
   "url": "https://nsearchives.nseindia.in/corporate/DANISH_29122026141607_Press_Release_DANISH.pdf",
@@ -2371,6 +2448,10 @@
    {
     "publisher": "SBS 뉴스",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWlkxVGl1V3VpdFp3U0tqREVyMS1QZ3RYblNRcnJDcW5NUXRJeDJlQ2VRSEF4QWpKaHhQLXRaanRWSmNWTDZyUGVPOHhoV25hSFVYSFVicUZ2QkY3QVd3SmNWYy1DcUxBajdKdmJB0gFmQVVfeXFMUDNaUHdaVk5mS3JOYVFFNWQxUkhNb3p4Q1dfOERqZnJpTTRhMVZrMmNSRVdyQnJaSGFoMlA4VHlXaDlpV3NmSnZCelY2Y01WbWNZOW10QVhQZkRwQkoxdW5waGpBa2Rn?oc=5"
+   },
+   {
+    "publisher": "Yonhap News Agency",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wM2JlZDlrektoS2EtbGJmd3BtYWFYRmFwMkhqYnN2RXlpWUdpN1Fpb0VFVGZQbzVRdDdFYzlMVnIwNmxNYVBHQm5LNnRkSWFCVWFJb0lILXNVUQ?oc=5"
    }
   ]
  },
@@ -10174,6 +10255,31 @@
   "kv": [
    "HVDC"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9a27fde795e59c",
+  "title": "Siemens Energy India Share Price Target 2027 to 2030",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX2RJcEM2bS14YnJEMnZQLVBUa18zblFlb0Nhak9WVkpyWWVrNDA3bnUyTHMwSDY3YkVTZFlyLUp6dVpnR3VHTlAzdkQta0tWZ2JkbDQ4Q0VIRzlSSm5USG1YTnpsR1VpU3N3WFRmcVBkcmozTGJRTA?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-18T08:00:00Z",
+  "first_seen": "2026-12-29T10:00:35Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
