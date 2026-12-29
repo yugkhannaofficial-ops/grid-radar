@@ -1,5 +1,30 @@
 [
  {
+  "id": "532161d039412a",
+  "title": "BHEL Sets All-Time Annual Record In Upgraded SRGM Deliveries Ahead of Schedule",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVpjd1BmaUtWbGFoUXJrU0JwUmNHYmo4MHpSVWdBZkpPNzZ3ZE52dzVtZEV0dEtObXNZWWpQRnFMUXA0ZGtJSFZxLUpMeTJTbGJkeDdlNDZlaXZaSU1WTEJhOHp5WGZFT19SaWtrUFBoTmFBaFkwYWhzWmM1Ukl3ZXkzZDhBa3JBMi1zSGo5NE1kMEd1RTNXSldfemFmU09DMGc5Nw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Khabar India",
+  "published": "2026-12-29T16:25:11Z",
+  "first_seen": "2026-12-29T16:59:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "e7268f2110bf10",
   "title": "CTUIL Mandates Online Filing of Force Majeure, Change in Law Claims",
   "url": "https://www.mercomindia.com/ctuil-mandates-online-filing-of-force-majeure-change-in-law-claims",
@@ -810,6 +835,31 @@
   "category": ""
  },
  {
+  "id": "883335b12e6dc2",
+  "title": "TARIL Q1FY27 revenue rises 8.1%; order book surges 26% to ₹6,630 crore",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZDRYUFZhZEtJWkcxTk1lS21KRGdrSTZTUElLS3RMYk9GV015SnhibEdxVWRsV2tDRXpSR3FUdEdkNjBPNU5McnpzNjY4UzJxR1dUbHdPaHJ0bmx2ZmZheWhJYl83SVlIN0poaE02TGthaFdXOEZRbDJlS3dOZWpQTU9zLTdUUFl4TzZHdW1sdkJBQkw3eVpzWVVtXzJ6bGhGal9PMU5CeUVlWVFyMUl4OGs2dFB0a3Z5d1daeUN6NVJWei1ZRjlxXzVXZUNselJyZVE?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "scanx.trade",
+  "published": "2026-12-29T02:12:37Z",
+  "first_seen": "2026-12-29T16:59:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "taril"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 6630.0,
+  "category": ""
+ },
+ {
   "id": "030d99057f72c8",
   "title": "Doctor in Late Hyosung Chairman's Death Now Faces Murder Charge",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlV0VUItOTdtNUNrNHVFQ3dMT1VBWUJVaG0wdTNNWHN6S0RPUXZrU3UwWFIybU41bW43Q3dpdldoZ2RIazloSGFDV2MwWVJham1OV1Fqd0VFVm1RQWdVT212R3J2VS1ETVpOb0VJSjJZbVF0NlZyTU03WV8zU0RBNm44eGNyYjZEbkZQUVVLYlpXQVJWTmE2UnVRVG5KQQ?oc=5",
@@ -822,6 +872,31 @@
   "tab": "news",
   "companies": [
    "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "38b779b67bd9c4",
+  "title": "Shilchar Technologies shareholders approve FY26 financials, dividend with 99.99% support",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWThGWkF5cWY1Ukh4b1lnamlOMUc5T1IyVkUyRU41VVdyUVU2d0dGNGtSamlOTzF0dWxpWlhST0ptRlVidGRiT2VsYVZIWTBhN3hYemNCVTMwMWNGZDR4SjlVYTZpeHpPUk5BTi1ZMmhTMHNJXzBTS1pwOUIxVXRBMjhaRF90d2xOTy1SOHV0bVFRUjI4MmV4YlprXzZ3LVViQWh3U05TNzNlODdrd2JkanNiRXk0NmpRM1VtRVA4cVMwZEdzbGxJ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-29T01:30:08Z",
+  "first_seen": "2026-12-29T16:59:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "shilchar"
   ],
   "segments": [
    "transformer"
@@ -6643,7 +6718,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nWDFOc1VCR2xKcEFhbjZOYW9kYWtQMFN2YWxoZkYtcWZycHpTT3VyQnVJZllhMW1xMjdrT3hScExSTGpVQll0d3QxanZoN2FwODMzejUwRDYwWENDam5hTkQ4bWhXS1JadnhVQUZnbW5qLWhXcWR3dUZ3?oc=5"
+   }
+  ]
  },
  {
   "id": "f3ca71b34fbbfd",
@@ -13370,6 +13451,33 @@
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTFTMUFSVUVFTU5zRUtVV182dlNGTkx2MTE4ckVNM3pvajJLdTVibFpvZmJZang4V1FyRVlmZEpGVE11cFFMaEVsUm5IY2F4RWF3eDVIaWJGTG43UDQ5VVV4Z3kwd1BvN1l4aTJmNE1JUnBkUzNjVkFNUWc4XzJjRDlR?oc=5"
    }
   ]
+ },
+ {
+  "id": "2c465feec20d1a",
+  "title": "Hitachi Energy delivers Macao’s ester transformers",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnhiRDZLZTJBdHZkRG52UGVGU2ZyMXZscFBCOTNLUzJ5dWQwMjMxUXpZbEY2TEZneDhMbmh3eHdVSFAtbkxJbDBCRW9LQkQ5aGZJRXR2UXloVzJoalBGVVZxNmx4a3p5UHhUXy1VN3MxTXVnWVVSbWNsY1dPUDBWQUJUUFU0U3JmTmtaN3c5N29haEU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "https://megaproject.com/",
+  "published": "2026-12-16T22:34:52Z",
+  "first_seen": "2026-12-29T16:59:04Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "44d49fde717fc4",
