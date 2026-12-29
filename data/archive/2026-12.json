@@ -90,6 +90,66 @@
   "category": ""
  },
  {
+  "id": "2d8c80a4c6fd1e",
+  "title": "Danish Power Limited – a press release dated December 29, 2026, titled \"Commencement of Commercial Production at its Wholly Owned Subsidiary, Danish Transformer India Private Limited \".",
+  "url": "https://nsearchives.nseindia.in/corporate/DANISH_29122026141607_Press_Release_DANISH.pdf",
+  "summary": "a press release dated December 29, 2026, titled \"Commencement of Commercial Production at its Wholly Owned Subsidiary, Danish Transformer India Private Limited \".",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-29T08:48:24Z",
+  "first_seen": "2026-12-29T09:06:37Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "danish-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "1205a52d6c9a91",
+  "title": "CG Power Receives Nearly INR4 Million GST Penalty Order From Rajasthan Tax Authority",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTM2MjliaVIxdE9jblpvZVRHX1NGNkFaREtIUUNxdG9mTHRoVmh3anBQY1c4M2pWWXBmWVdyWlpjSDVzUThQS3Q5ZVJhdTBPUDh4bDdZWW1MaExSQldZLTJ0LXhDMFF3OEYtaFFIdWRrM2Nnbk9TU2xyd29QQkdFaDdkVE5GSDUxOW9kMjJ0dmxoQUNvUF9tSzRSY2NVZk4xc242clQ5bjgtZWJQWFpoM0x3MldOa0tIWUhWbmZaQ2tIcjJpNjV5Ynp0ellhTzY2di1B?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "www.marketscreener.com",
+  "published": "2026-12-29T07:21:09Z",
+  "first_seen": "2026-12-29T09:06:37Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "cg-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": 0.4,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Connect",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9kZUNHS2JTSFBobERodjcwbGYtdm1abWZvVGZnRjJTaFpJV2hwU3BpUTlZT1FBckRKUFNCRnpsV3BrX0lvNEI3YzctM3B4Vk9xVU82OGFZdlhDU1h5VWRjYVV0ODcta0RCOGw1SzNlZno1QXMzSV9ZeDlyLTNjV3lCazJjdFZ0UTVGbHhib3BTaE1HQ1VjaEVUeU1uS2pZT1ZJQng1NDh2dFE?oc=5"
+   }
+  ]
+ },
+ {
   "id": "41985dfa86993d",
   "title": "REC avails $300 million ECB loan from NDB",
   "url": "https://powerline.net.in/news/rec-avails-300-million-ecb-loan-from-ndb-12959346",
@@ -2280,6 +2340,41 @@
   "category": ""
  },
  {
+  "id": "85568e00176540",
+  "title": "Suspicion Surrounds Late Hyosung Honorary Chairman Cho Seok-rae's Death… Seoul National University Hospital Medical Staff Booked on Murder Charges",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DMHhTTWlBVlFmcFRBb3R0YWVhS3lURnNMNlBYNTNhVndxTWhGSkxzU1NtTmxDTDVvZWVtcEFWOExmZ2x4eEhqZUVBTWtLRGprd0s3YUx4UWJYTUM0c0ppNHZYb2JGVmgwMTRwXzV3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "news.sbs.co.kr",
+  "published": "2026-12-24T09:56:00Z",
+  "first_seen": "2026-12-29T09:06:37Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "뉴스웍스",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UXAyTUczdG0tLUpjb0FMRWUtM0xGV0NUbHc4Ym56OXN4NHhBUGc2Q3k4b3Ftc2syeThIWnRqYlk1SVhGTXZKdG9xUU90SDFvYjB6N3BScWRoTTluaUl3MEkwanhjUDZCbHpvTA?oc=5"
+   },
+   {
+    "publisher": "SBS 뉴스",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWlkxVGl1V3VpdFp3U0tqREVyMS1QZ3RYblNRcnJDcW5NUXRJeDJlQ2VRSEF4QWpKaHhQLXRaanRWSmNWTDZyUGVPOHhoV25hSFVYSFVicUZ2QkY3QVd3SmNWYy1DcUxBajdKdmJB0gFmQVVfeXFMUDNaUHdaVk5mS3JOYVFFNWQxUkhNb3p4Q1dfOERqZnJpTTRhMVZrMmNSRVdyQnJaSGFoMlA4VHlXaDlpV3NmSnZCelY2Y01WbWNZOW10QVhQZkRwQkoxdW5waGpBa2Rn?oc=5"
+   }
+  ]
+ },
+ {
   "id": "f98551ab5ce413",
   "title": "Seoul National University Hospital staff booked on suspicion of murder in Hyosung honorary chairman’s death",
   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU242ejRSdXRXUy1VX3pOOG9wUWlhaUk5UTgyckxRSlZsVzFCWV9HUmhpSGFuTDlHSThtYmQ3NzBsR0p0Y081Q290am1wc052NjNuV3E0dEpUZ1JWZDFINEpWRTFTeUMzRm1zaHlJWDR6bGg4RWRlMm1UeExlc3BWTWhMajV0c1prbURTWW1OdnVVZXNjWW5YWFE4ZjcxcDUwbkI1U1MzMDFMUkxyRTJOdWZEeVQtNmJpV2ZNbHRDWE9MV3JxaGJ0VE1CNFotTWlkbnZNNmJ4T2luM2NndDFncEpVMFd0QUJEczduQg?oc=5",
@@ -2526,6 +2621,31 @@
   ],
   "segments": [
    "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "bcb2cf36e6f284",
+  "title": "KEI INDUSTRIES LTD. Option Chain - Live KEI INDUSTRIES LTD. Option Chain Data, OI & Price",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zLTVaeVBGUWViOE1yaVd6X0Z6dzd3Y3VRUUZRVkRBUDJNaWVqNnBqTkdEakYxTnMwRjVSV2ZmUXppYUVKaDBxMEI4S0ZIV3Q5c2JONGkyRzJyS2RfN0ZBZQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Upstox",
+  "published": "2026-12-24T08:00:00Z",
+  "first_seen": "2026-12-29T09:06:37Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
   ],
   "topics": [],
   "route": [],
@@ -2857,6 +2977,10 @@
    {
     "publisher": "Machine Maker",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSGJZX3dXalRSNGdPRzQzLTNzVVJPR2lqOWc5cUs0UVYyenV5S1BneGZuQzJ4NWJOTjBlSHNqVWhSZWMtUmE0ZzNyVC1TaGFvcG1qcVNXd2hGcWdselhMcEZyTDA2V0RLZTBFcTRlNGs5S2pBOHdmWmpwNm9Kcmx3bGlZaHc2NTlVVzRLZzctZzVrRVBMdU4zMlNxXzg?oc=5"
+   },
+   {
+    "publisher": "Transformer Magazine",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjlTSWI5RWFkQUg2cXQyRy0tbk8wUGpBTVBnOTdhTWNvZEd5N0szMUFtZHhZZ0trMEFLclNTS3BZTXZhWm5FcDlXSmVsM1VsSHA4WFRRX3JGcU9VcHdrcG9PV3NHTmU5RTl1WmEwT3Y0bl81VndnRGlZdDAwNWpHeUVLamNVQkxzZFVmWg?oc=5"
    }
   ]
  },
