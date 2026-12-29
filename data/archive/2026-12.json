@@ -338,7 +338,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMENROEN6UzZRTC1TWFpDcWZUX196emVYWm5ZNUVnZEpfMzFuN2NOZXB2UkhFOVVDZmZvUklkZkloeDNGQUljVlNUSjBWY1dTVUtzckNKV3BXT1JUbDhRbTVCVjFUN0J6NXZUMUtiWWJ3cnExcFV6aGZPXzFadFM1YzJ0QTdsd3VVaU9rRGdtRkNBVE5DSENSd0RCdnlhMHI4OUJKNFZFZVYwX3FraEFudEJMdnVIMVFpeDBvdEFwQXhlMVZfMGVSOXhlcjB4cDdaUDF2ZDM4QjhfZUxlUnpuQ1Vn0gHnAUFVX3lxTE1iNDV2cHpOaG9wYzc4Y283WVFWV3JaNGo5WFlVNThVWDEwYjdBVElGc3YxLVRKakVRM0Z5b2c1ZFFFbEZIUEpJRjd0NHdDdTFSWDBuZXQydXZsTE1tZi1MLTJ4Vm95WXZNMDRYWnZwUGpPWWEtMFp3NmR4eGUyMG5WZlBmV0N0TzBvamhDU1llcEF5aG1ic0JTeGthTG1KUmlrTEhjd2xzNXJSaUM5TFFMeWZnaXQ3ZGdQWGdYamF1SW1fSjJRR0luclNzaFN6ZmF6Z0E3RmJMemFrRUJsbVpBOG9XOGlLYw?oc=5"
+   }
+  ]
  },
  {
   "id": "47f6918a24d229",
@@ -512,7 +518,13 @@
   "states": [],
   "kv": [],
   "value_cr": 3000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdXcyR0w3cTFBUnRZRDVza09GNjRMTnJBSnpja29sNXpSdVNCcS1uQzZTc2ltRFlfcWdTVG9JZkpaQnF0X3dad1djUkFLLU9OUWZ0Mnk3Nl92Z2tsMU9HSWNkbmJuLXJjTTR2dXEzanVIcmhscG9QclpRZFdQOFJFM2RyYkV3UWdqRmROSzdZLVlheUU0TUFaTmJ5QVllRWpMbXF2cHhuX2cybUV4X1N4V3FTUGVLUmFmTlE2MTZBaExmT2stOTladmZBczFweWdpeWFRb1hkN1daSTTSAeABQVVfeXFMUEdvY3pwRFhZX0pMR1ZlaC1uNEFQY3JvTmNMOEt6eldHaUN3SENsMlFqTnotbkFSWWRpYkJvUUJlcUNFUG1IcmticWM4VUFYYWxoekZsNmx6d3NXMWZ2UzhudHZIZzIxVUI0X28tSmVUR1dKeE41Rkdhd2l3V2EyRndPMTEwaDB4aHlyWUZBUGRpSnY1Um9fSWw4RmQ4QmtkV1dPOEI4SWVMbVRoU2dLLVFBTmRwZ2pieTlpdERvNHh5c0s2c2d2OXpURF9rcjN2TXVCR3Ztc0JWcEFzTGJVcTI?oc=5"
+   }
+  ]
  },
  {
   "id": "2d8c80a4c6fd1e",
