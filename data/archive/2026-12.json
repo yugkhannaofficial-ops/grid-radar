@@ -93,7 +93,8 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "389402c9cbd5bb",
@@ -199,6 +200,31 @@
   "tab": "news",
   "companies": [
    "voltamp"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "e0d412df00bd63",
+  "title": "GE Vernova T&D India Trading Window Closure Jan 2027",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQTluSG1JWUMxMWpXNHR3QjNvc0hrTklZMUp2QW9RR2Zna3dyNnF3d284dHpUb1RMR0tMdW9SdGJsNzgxNmxTR0xqVkJwb3VUZnAzREZNZUlQbVVHXzZUZVloUmg4eHNRc2dNS2xpdW9nX251bHRLUk5lZWFMZHZzRnVNaDNZWGs0RHJZMmpKQVNvbUhwSUttRGpkR1U4T3N4cWJpN1o1LXFnWXdhdXJhTUVB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-29T09:35:00Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "ge-vernova-td"
   ],
   "segments": [
    "transformer"
@@ -355,6 +381,35 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9kZUNHS2JTSFBobERodjcwbGYtdm1abWZvVGZnRjJTaFpJV2hwU3BpUTlZT1FBckRKUFNCRnpsV3BrX0lvNEI3YzctM3B4Vk9xVU82OGFZdlhDU1h5VWRjYVV0ODcta0RCOGw1SzNlZno1QXMzSV9ZeDlyLTNjV3lCazJjdFZ0UTVGbHhib3BTaE1HQ1VjaEVUeU1uS2pZT1ZJQng1NDh2dFE?oc=5"
    }
   ]
+ },
+ {
+  "id": "1c367daeb09571",
+  "title": "400/220 kV Grid Sub-station at Dholpur along with associated transmission system (Intra-state TBCB) · Amendment VII",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-VII_dated_29122026_Dholpur.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-29T06:30:00Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "41985dfa86993d",
@@ -1742,6 +1797,33 @@
    "owner"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "901b9d6a9bc9e7",
+  "title": "Universal Cables UNIVCABLES Trading Window Closure Dec 2026",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTdFd25jcFg0THBZSmtHRW4zUDJMM2NEc0pKWGt6MkdoRk5NYWZPUXlERnA2SHpZTnFMODFkR1ZFc09Sdy16ZDZMRXRMV1dGeF82VS1Zbk5SOWRrQWFDRjZFQUhHLWhXMjMyWk1nQTlIVkpBdE1rT2hWREJVQ2JUOWtaeHliNW4tWkZCUy1lY3pYN01nT1JwOEZuQlFJN0dJSWNMN0c4c2pHcmV4blJnc3gtQnNMQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-25T06:08:00Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "universal-cables"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
   "route": [],
   "scope": [],
   "states": [],
@@ -27733,6 +27815,33 @@
   ]
  },
  {
+  "id": "04c113039137aa",
+  "title": "Sterlite Electric wins Rs 109.92 crore transmission order in Maharashtra",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVFlGTk1HdzJVN0NXSGRvbndyQlBWOVoyTjZOS1p0NkFsOXYyQmotU3FUMU9CRXFNcm9OUHl1ZGRmZXE2ZjV5d2hVWjN6bjMwUW9kVVJqM2tZQ2NfNkY5Q215MG1WdmhjeVhka1hrWU9vSHg0dkJlV0N6SEI?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Power Peak Digest",
+  "published": "2026-12-07T05:35:36Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "gpt-ie"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Maharashtra"
+  ],
+  "kv": [],
+  "value_cr": 109.92,
+  "category": ""
+ },
+ {
   "id": "aa7112b980186a",
   "title": "L&T, CG Power to BEL: Macquarie sees up to 33% upside in select power, defence stocks",
   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTY2V3BrQlRlV0lacnlqMUtDeUtncTRDaWhJUzZZbUdRdnZJUFpGZk53eGpYSW13WVFNRjNaYUQzZko5TnM2ODhPeU5kc00xZThTb0sxRDFLNUprSndFMElXbTFOeVJOQTBldXNRUDh2TUQxUUxCQTZFT05KZkhUeXNpbHRQcjE3UUN0WUcxZzc1VUhtTzBWbVI3Z0dUZnAwSFp1cTY4SUtKLTNmNm1ZY1VaYkpVOUdJOVpEazFuWlAyZEY2VVAyWDlyQnLSAdMBQVVfeXFMTzR0dXZ5bXlaYjRBeGlPeW1rRXc5ZFUzX2gtdmdWZml1T296NlQxS3ppRmhjS3d4V0c3ZktPMXRxTkhNWFVVb3FkNGVzWWlqbF9BWDRnY2JyN0hScExkZEFpVC1fald6ZlVkMDBENkF3SzBxeHE4Z3JvOU56amVnUC1ieFBSNnVCUEJ0VkNITU5KTEhOY2JySEhxNjlUSXlHZTdkeVlLMXQxMVdVTkxyYTQ2cFZ6VHM1Zk1zSHYyUzFTY1BDSTgwdXFyVVAwYTYySnAxOA?oc=5",
@@ -34617,6 +34726,59 @@
   ]
  },
  {
+  "id": "835ebce897f8fd",
+  "title": "Bajel Projects Bags Rs 1,500 Cr Gujarat Transmission Order",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGkxeEMtcjhxYUE4ZHh2dEhtVzY1YjJycHNtdm9QVElyYWVxVmxsN01hTzRqR1V3dUFMRFp3ZU8tR2lodDNxdHFfOTlEZXNyWkNaX0NhX01NLWdaYXp1WUVyeWFXeXF3T3N1Xy1IY19KT29ZUDJaOEhuMVY2Yl8zRGFxbE9DZHFUWEQ5dGoya3E?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Equitypandit",
+  "published": "2026-10-27T07:00:00Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": 1500.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "T&D India",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnlqMEFsaVpvSTNtQjJXQThXNTZDeXZVb0dpd005dnZiTHQ3UlVYX0E3OTU0WmdnY0JwUXpPT1V2R1VvTGZJT0RKbkJIbUZGaF8yT25PLXh2Z3Bib2s4WlZwc2QwVUpvQmVoaEVEWE5CbjZhcUxXV3c5Y0RKcnRpT1huZkwyMzJWQk1HN1FQeXJHd1REUnk2cjd5SW5wV2hDdkhtemI0YXFReDBJ0gGyAUFVX3lxTFB4RG1WR2Q4ZXNyNmN6VXFBTm9aUjJPelh5NEpzdS1PRmlXYkg0aWFCclJqTkg0VllrVk95TXZrNDhrdjc4NW0tNmRDNDhEYmg5UGllRklqNThLNS1VbTVUVDBhVU5fSC0tYXExMGhmQkd2SEVkLUNSNHU4djVKUFRZNUNjcWxRWWs3LVFBZmdWOHZEMzkzaTRhbUt0OGtDTVRTMDhLbkh6TWxWLUJuU0RoLUE?oc=5"
+   },
+   {
+    "publisher": "Manufacturing Today India",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5KZWZvY29uY1NFcFFOLVU5SEpjYTRrVWFkalNDbHI0aU1yMzFUR3NnZkQxM0NBcHBpRUlkZXFwZ2xmOUNWemdBcmZfU1M5bmFKNEhGUEhRR1FEOFZ3Y2Y4Y2Q4VnBja2k3NENha05TVlBSM0ZLNnFrTnJnV1ItZw?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUTlwXzZQTjlBcEd0bEJVenh1bzhtMkI0aVNudjhfaE43SWdNLWx4elJEUVlFdkplTHdPLUlhMlRwSTVRdW5IZDFEV25qN1F6UDVYSGItbzlIWFphVUdxM002SmgtLTYwcWgyc1EzQ2JfeHRUQmhRYjZKUTZjT05uS0gta2tGYUNPclFHWFhoZjJCeHJRLTkwanBDNjdsSGs4VDdmMEtkc01PUUdMMWQwZ1I0cXFtUGp0dnVpRkhJTkhreVBwMjIw0gHMAUFVX3lxTE1pekVXVHluWDdyZi1LYWJHRnZVSmpuZHRlamFmZjZEempmNW96RER2X2lQZVV5V0otdndEeGhqSWFtRFNTQkdSQzRZSDRlcTU2SDMyZGNvYXFqY3JsQ0N5Y2tDbkFkbi1YVWotZXp0UGxRM1ExbURldTVlbDBVVnUwYVp6Qy16eENPbncxX29UZDFhSG9fbjhiQTRCSzhBX01SdjF5czdFUnhxQUItNVVzMmNJZXpDQ2ZEMTlDenBaZVpBRkJjaU42X2NTag?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVS1Ud3NrWnB2MHdzTF9YLVZ0cVlqMFdZbHEzblZDaVFaQ0VJN1NaMlZ1RTNhaGRWdEZoNWd0RmdzanBjcUh4TklOVmxzREVuR3pQMEJTeS02V0Jucm53bFdORDhOcnIxZG1LUXFvelBOd2tBZXUxS3o4T0JuSnpwY3FBUF9LSnd0X3E3ZFg3aklGaXVZcUVQeHVKdmoyU1ZSZm9kMWVRMVFjVFNSalpTczQ4c1FvTjM2djlxbGxaR3FKQWU5Z2FBLThkSmYxYTQ1ZmVwOFlpYS1yS1BVUGZULQ?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcFhrRkJmUk93bExaRV85SXJDeFpCWFhJeWMyMkZsZ3lCZE9TNFFKdFZ0QlNEcnBrdnNCeU1wVDhTLUU5SlExYW1PQ2NDcS1Oa2pLbXVDVmU0RjVQemxGZWNkRTJkWjdYNzZKVmVZVkZlVjRpU1RLTzlBN1RSY2ZmVDdQN0FOcUwxdWNIOTZUVjRacTlzN0U4UFY2cDBSNWR2bHVFN3pXTnJITTBXSVhyYg?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYllWNVFMNm5uYzNfa04yMXhSWEVUcVF2U056RVREc0NCc3AzVzBURGZ5ck1sNTc0NmF0VkgzbjhIam1KbG1YbkI1T1I5RlFnSTZJNVRfQzFlUXVCQk9xQlBsRDFkYnRaVW1BUmlDaDhudlplSXZLdVhEQndVU0JYbQ?oc=5"
+   }
+  ]
+ },
+ {
   "id": "6921dc4710f66b",
   "title": "Construction of 765 kV & 400 kV lines associated with 765/400 kV Mirzapur Pooling (AIS) Substation (Intra-state TBCB) · Amendment-IV",
   "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-IV_dated_27102026_Mirzapur.pdf",
@@ -35523,6 +35685,41 @@
   "kv": [],
   "value_cr": 3283.0,
   "category": ""
+ },
+ {
+  "id": "ebcfcf45b172a7",
+  "title": "Bajel Projects bags order for 220 kV GIS substations in Mumbai",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQVdwUGhicThsMDhrTHlFTE0xbE5NT2JRTXk5Mlh1VVBsTnhCT0J0U1k2WTBuYkhsRXJSZUdxM0wwdFNBV0FTV0ZadDJzcVBBME03QmVIQ1lBZ2hsNloxZVZndmJJbVg5SzNnakFCUnNpQ2xWRXE3RXpLdDVpdjFMUTV0bGRBdEtnYXlPR1NBMDgzMUlocEx2dlNEU1R1dkJkd3gw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Powerline Magazine",
+  "published": "2026-10-12T07:00:00Z",
+  "first_seen": "2026-12-29T11:55:27Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "bajel"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "220 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeGNqc2l3LVd6bXJoY2F3YjBrTmZBNHBBZ25QUkxjQkptNGVrZTZOMjhDZkYwUm4zZzBndVBRMTdsVjVPZVp2aG1ZdFNMd2xtZGJQRFkyNmRxWXlRUzZ0NFhtMGdHZ3NTUEwtc01wS2RRMFN1azVOZEVOTk1FaVROMA?oc=5"
+   }
+  ]
  },
  {
   "id": "dc6657e1e87df9",
