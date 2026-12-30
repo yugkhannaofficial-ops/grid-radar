@@ -106,6 +106,31 @@
   "category": ""
  },
  {
+  "id": "71d5a17a5954c6",
+  "title": "Power Grid Corporation acquires Humnabad Transmission for ₹6.26 crore",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkRXWkkyUnQwUEsxem5xQjRZN0dCM2VmUU9YMXZwUzhDcUpfUnhZUVFrWE9WaU9aRzB3SlJ5TTlrUFpnT09iNGxiTjZmRm9RQmxBSEFJcUJEa3ZUZERHaHZKa1BmSWRBYThwTFA3TG1kc0ZYRTdDeXdwOGhoYzl5bkM3X09jX2VLOXZuRjhGS2hSVWNwRmc?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-30T13:25:56Z",
+  "first_seen": "2026-12-30T16:57:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 6.26,
+  "category": ""
+ },
+ {
   "id": "65e0627ae4b665",
   "title": "JSW Energy Limited – execution of Joint Venture Agreement cum Shareholders Agreement by the Company with Karnataka Power Corporation Limited.",
   "url": "https://nsearchives.nseindia.in/corporate/AJAYJSWEL_30122026185513_Lettertobsense_JSWEL_KCPL_JV_Signingsd.pdf",
@@ -2836,6 +2861,46 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "960a83a2216202",
+  "title": "Resonia commissions 232 ckm Udupi-Kasargod transmission line linking Karnataka and Keralam, adds 1,000 MW evacuation capacity",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcjlMcmt6THQwQnhmVWtnMW1HWDliUDRrei1vRGFscDZyRUFjUGZzbnM1V0FXQVBSdDA2czlZMG9ab09sYnpYd3hIaS03dl8yYk1sT0JNU0xXaWVuTm82b0xvWFdrcDlEaGRULURWcndBTGhJSXpucURSeDFfamNPZWExM1h4Yk5Oa1hXZEk4MlRybERNRzhWSXJ4X0Fmd2pZLUJYMHhjZmlKMWdrYkdDMlpTNGlQRVlWV0ZFemRNSFFfTmxHc24teTNoeXpVckU5TmJUWHN0SUNwSU1NMTNvTl9ibXRpNGdPZkJsUmsxeVNrYzhaTHlKVy1Ydzhrd3RiYnctT2xDWQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "PropNewsTime",
+  "published": "2026-12-27T18:30:00Z",
+  "first_seen": "2026-12-30T16:57:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Line",
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Convergence Now",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSEkxNGZUWUl3MEVSY01TRDRheUk1aDR6Tzd0Uk5TeUZMd1hvdVJwVjMzbU9hZFVLX0l2amFJRjNVQzFabk5JOERqOE5ya3VlZFVBZThTTG9yNXh2akxNMkk5clBMTjR1OVNSWmlGZF95aXRpV0dud1kyY0prcmJEYndCMmU0SldqamRNZTJycnJFdmI1bWdndVJnUVhwVFNsUGdZVVJIUmFVa1BfMnc?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWGs4UW82VGtCOU1QdHhpYnZMdGNhMnEyX0lQYjBCTFA4cTZaWEZPdE1iMGM1NEZDNV9kU28xWTg5Z18wMWJiZ3c1Mjc2QW9BV0owWjZwWmNQMDQ?oc=5"
+   }
+  ]
  },
  {
   "id": "26476025d3767c",
@@ -6424,6 +6489,33 @@
   ]
  },
  {
+  "id": "27a91f57697ef5",
+  "title": "Price Action: Brainbees Solutions gains 3% as Kotak retains 'Buy' rating; Indo Tech Transformers...",
+  "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRGJtdVo0aUlxRnR4UXd5SXZYUG9lVmdfU045QnZWbE50WXdqdk1oVnh5cjk0X2Y5akZUOUktSVlCaGpteUdZei1xeV9sV3pNVmdUNnc2aHhxUXFlTVcxYWZnRTVJYmtQQ1JPbnhsaXpWTENEbll3RHpNUmwyemdMNlp5WFA5bXdnckdLVjVXQ0ktQ1NkemFXV2RWbTNVMHV1ZThMYms2MUtVRmNya2tBYnZKRU5JN3FkVTVfNk9ITU91d21hUjEwMDJZbEQzOFRKZEUyLXpaa2dFelVkZ0hOc3NQd1VkWGU0Rmg5ZFZCRHVEQ1lQQTNzbzEwTU9fY2xIeDZmMzBrWnNjTEgxM1VtQWZjUdIBmAJBVV95cUxPa2o2X0RVNHMzeWpNWGhWQU9oZGN0S00zNHNXYkkxWVBQbGcwekZwci0tVUREMWNCSHdiSTN2TmQwVm1ZWTZoWm1sRXhYX19nYjBoZWxRV1pIWldWRGJvMzIzTk13b2o0YlMtVHNLbGdxTGJlYWk1Y0FtOXh1dWV3RWNRUWxqZVVFdEVERVJiUU1aR0RaOE1OZElBdlRJSERQb21tdVpCNmk1UHVPQzNEVDJPSHZ2VlhyOW5JSmRnUEI2ZmpXMjVIT2RubDZWbE1OaDFhel90Yi1oNUlUSWJoaURmaXNoV2tYMkUzdFAtVGQ5cHlwWEtrUHNJYkxuaFlTZEFzcHN1NmxxZW1EbjJ2dzM5VW5ZdnpS?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Moneycontrol.com",
+  "published": "2026-12-23T04:37:50Z",
+  "first_seen": "2026-12-30T16:57:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "indo-tech"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [
+   "Transformer"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "537b10a5c641ae",
   "title": "POWERGRID tender: 220 kV Transformer Package TR54T",
   "url": "https://apps.powergrid.in/pgciltenders/u/view-published-tender-details.aspx?tid=0e7da979-f91d-45f9-98aa-54b2b71738a0",
@@ -6550,6 +6642,10 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaVZIczYyZ3pZV0ppZzM5NXk3OUxyM3FXaEhKVlFrVmQwMlV5NTItZHJMY21iUTg0SFpGX0htcmExb2FYVlZYQkFrLS1FZURCSHZFd05UOEdyLTQ2dHlza0VFSl9WTnZ1TEhOZnE2cE84MG1pdHB4NkNURjktbE1IdkVtQXRDSkcyM1RQQ0psOEZrVU1yX3ZwQg?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0Y5bFdQWjZuM2RsZDhMSVlBeW92dDRMTWRBaGdTRGQ5SUJaWjAyWXk0cmxKQktyODVVT3pRaHlxMzhUSnNZTnB0akhyWWczUWFHRXhqVGJacU9DUWVnVkZqX1pqdGFRSUoxVkg3Wm44ZmpaeDFBNkl6amJMZWJSMmVjR3BlUHhHRHhaUlFHajY2VmdBVkRsTkY1c3R2ekpwQ1hWSU03b0RNenJCUEo5ZHlWX0EtMUk?oc=5"
    }
   ]
  },
@@ -37874,6 +37970,31 @@
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVldjNnEyQmhvSm4xUEZCMmlTaVdWUk1TMmM4bVY5VWlhdUpQUlFqNmdXRUd3THRfWDl2d2JvQWt4MFdrT1U1VmVtWVo2YUVGZW5nY1dicjdGWVd2czBfQmJ6X3ZFckxPOHkwR3hvbWhTSWNQMHRhQUJORFZaM042V3RKWjZuYWU3bHhnSGVlV1VrM0pFWmYzdUFseGk5Q3lVRHlSSkRINGdHem5mcU9fZU5JVlJzdDk4cHBEa0VobEFtRFE1ZkRrRUtpONIB0AFBVV95cUxNSnVaTEVTMHNOVlBjdXk5NTBOQ0lKNzF6LTFjalJuRFFIRmFYWGswdks0LWVaaFBwa2xsYVNSejFsTW1Nb1M5bm55c2JqblJBUHRwVW1DS21zdnhyM0w5Qkx5bmlNbGFTWFRuRUNObjFjUFN4cUZsSXZGdW5abS1qM1ZqZWw2N1FOVE9kSGs2WTdFdmZVcG1xUWhVdGpNbHZMMjF0b28wUzNxUmQ3LWdyS2hUSl8yaFNBemFQYl8zVDdDYkxWWVp0eFZBNGF4elV0?oc=5"
    }
   ]
+ },
+ {
+  "id": "56b63e53c45049",
+  "title": "Transrail Lighting lands new orders valued at Rs.412 crore in power T&D segment",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQW5XNEl0UDE2Z3ctVHYxSzVBZl96MWlUMEhUQzk0elo4LW5PbFEwOHF1anhQN2ZGNDJLcFJ4eFR1N09tYmJBTkdVMlRwSnQ0WkJwTHVjV1IwLVh1Q0pZcUxMYy03cFZycGZzcTBhUDBBRE9aOGxNSnlKT3ppUDg1WWR5UmQtMnJtd04wcGtidHNJY3BnTk56WU9sQzRjWGNheGJQRDhRa9IBrAFBVV95cUxPQjlBV1QwcmM4TnE5a05uM2tjRmxXWjhWQmpxX0JoNlllSHgtNXlzVGo4RmNRcXdvMTdpc0s2TzJuV0haQjBRTnhCeFVkeHNaaUVmQllyRnJCQkc4UWpJZG5LSG55NlpKZURlSS04a3kyZjBJU1lDTWhrdUxSUTRGV0dJRnQyTEZmSlVJeFhBYVVBRGQ3dFoxNXY1OFo0Q3MtbnFoU2x5YXRvWHFQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "T&D India",
+  "published": "2026-10-06T07:00:00Z",
+  "first_seen": "2026-12-30T16:57:09Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 412.0,
+  "category": ""
  },
  {
   "id": "0778171022b163",
