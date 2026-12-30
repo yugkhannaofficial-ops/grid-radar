@@ -1,5 +1,63 @@
 [
  {
+  "id": "1d4037918b51ae",
+  "title": "JSW Energy Limited – voting results.",
+  "url": "https://nsearchives.nseindia.in/corporate/AJAYJSWEL_30122026212403_JSWELVotingresultfinalSd.pdf",
+  "summary": "voting results.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-30T15:54:43Z",
+  "first_seen": "2026-12-30T15:58:21Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "c0ff780df3b0ca",
+  "title": "BHEL bags Odisha power order; ₹10,000 crore project award to follow after initial phase completion",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMFloNjhkM1Iwb2lZWTlVS0FPOXphaEFwb1BfYUFaUThDVTMyUVpraGFLNFNSRGt3Yk5uNFluUm1yM3Z0R1lJbFhMUExzYVJHYnh3N0N5YjQzal8zLXBid0J5Z0tJMFJLRlB0aDVVdmVlZk1XTUxtN2ZZSFkyTHZzSHJBRGFub1ZrUjg0NzNIVzRVeGhhTWdRdnI4TlFXYng3emwtdVJYSTMwb3NTYXpNRm10WFhVay1oWi15TVdzVjBWQ1V3b0Zhd29DaXh5c1RSZXlfTXRaNnJHVnRyWjdNOVNFRmJZYWZ5T0tlcFR2ZnZ4UdIB9wFBVV95cUxNZ3pMR09pUVp1T3NuOXUtMU9EU0FyYXQ0LUVrZTZEajRRTDN3NU1xcXJ3U29lZEZOSjdrYUxkbVJUX1hIX2lGRTYycVNaUFEwTHp2YVZOMXpRcXhDY1UyOXpoc2w4WXZnV0d6bmFxVUFjSEhWMWY4MHRIYTdGMnhnejVJZnNXZTU1eDZFeEZWM0I5Rk1RRlJWendKUUlKX043Z2ZtYTBybDhuVFNqNlNIOGp4VjB2ZEZiMUw4NHZDWWxxc1lUOERlaXBfd0k5U2tTM252cjZJbGQ3QTFuVkxjMW5iWnZveXFIZWlLRnN5U29JWHZLeHBZ?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-30T15:28:33Z",
+  "first_seen": "2026-12-30T15:58:21Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
+  ],
+  "kv": [],
+  "value_cr": 10000.0,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5"
+   }
+  ]
+ },
+ {
   "id": "8c7a432efb8bf5",
   "title": "NLC India Floats BoS Tender for Solar Project in Gujarat",
   "url": "https://www.mercomindia.com/nlc-india-floats-bos-tender-for-solar-project-in-gujarat",
@@ -497,6 +555,10 @@
    {
     "publisher": "Kotak Neo",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmJJNkNCTHBIcFR3bU5sbm9lQ2d1Vk83VXZCTjhGcVR3WXdGT0NQLXd6M2x3eVJWVW9UMFRYeXplbGctMjZVUHV2RzdicUtOMFQ4TGtlTFdHc3dzN0p4WWxOd0tMZnVxMUdmalVTYjJTYmRrZXFMMS1FY1k2MWJSZE53dkljOTBMRWNna21zTkp2T1R2ZWU3VG9BTThJNEVoTDJfOUN0ZmlCUDhIOHZacmV3b3NjSGRGa0RZdGR5QUtmSTlLemtVeVk1enZTNHAxODNvS1R3?oc=5"
+   },
+   {
+    "publisher": "Urban Acres",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mcGpxVzdqVVp1ajUtZG1RWlN4ZVFRN0FtSzlpNmZNbVVkQXNOTlJFNlNHamljeklPMC1QTm5rVzFYVV9UYl8wSHMyM0VHWEwxRG9rQkpSdDJEbVlocklzSGN0YXRQcHBqY2hIMU1SS3Y3eGFHdUw0eWNR?oc=5"
    }
   ]
  },
