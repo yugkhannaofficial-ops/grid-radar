@@ -1,5 +1,53 @@
 [
  {
+  "id": "8c7a432efb8bf5",
+  "title": "NLC India Floats BoS Tender for Solar Project in Gujarat",
+  "url": "https://www.mercomindia.com/nlc-india-floats-bos-tender-for-solar-project-in-gujarat",
+  "summary": "NLC India, on behalf of its subsidiary NLC India Renewables (NIRL), has invited bids for balance of system (BoS) works to develop a state transmission utility (STU) connected solar power project in Gujarat, excluding the supply of solar modules.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-30T14:42:10Z",
+  "first_seen": "2026-12-30T09:57:32Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "fcaa2cc55c12f3",
+  "title": "ITI Invites EoI for Distributed Solar Power Projects in Karnataka",
+  "url": "https://www.mercomindia.com/iti-invites-eoi-for-distributed-solar-power-projects-in-karnataka",
+  "summary": "The Indian Telephone Industries (ITI) has invited expressions of interest (EOI) from solar power generators to develop grid-connected distributed solar power projects for the solarization of agricultural feeders in areas under the Gulbarga Electricity Supply Company’s jurisdiction in Karnataka.",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-30T14:15:04Z",
+  "first_seen": "2026-12-30T09:57:32Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "be4bb87ae2b59c",
   "title": "ITI Invites Bids for Rooftop Solar Projects in Delhi under PM Surya Ghar",
   "url": "https://www.mercomindia.com/iti-invites-bids-for-rooftop-solar-projects-in-delhi-under-pm-surya-ghar",
@@ -159,6 +207,10 @@
    {
     "publisher": "Rediff.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdE9OQVd2dU1yc3lEUndIbjAzSDEyRE5vLVF3LWNDb2lQRWw3Qnc4T0VxMUVxQ2ctTHh5YU54RHBJWi1DVDhibzJqT0RrUnlnenpXc2w5bnMtMkhRaXNDdEtabUVnSWtKZ1NSbmNQYl95X1h3X3dqSEpQQWtJSDNibWxxTTFyUnlPTEFoNkVHYVNyOXA2cDhiV0dIVHJHZWfSAaIBQVVfeXFMTjNMX2c0ZkM3UGI2bXduY1RHZVhzbjdLV3VVQ05iTUFhcGV4WUxhTV9rdnVCcmNSeU0wTVdmbFFaM0RfaERqUkZMV1Q1NmJWYzgxNUxaTGVuejVtMnNFUlJ5MVlhY0xYRHJQeTNRM3hCeFE1Sy1OT1RBZGdhQlNBWFhsWW5zdEFENzNFS2RTQlpOaVQxT1l1YURCVVNRbERrSGx3?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcjJvcDFMam85Y1QtclN3eFE3eU9NWTF6ZmtDbjJaZ3B4SGRDRW9oRTJxNVdzQmxJUGVseUN5Xy1tQU01QmxMbjR1TnpYVXBEQUJCRkVjMjJKX3o3VzhnTDdMU2xvbG1ReERnbExQS1lfMF9WSDJPTnlzR09sWTJJcThGRHQ4bXlyWlo4X2pPa1lBcG8xUWFtbS03SElWLTJHTy1fbm9hLVo4S3RyYnZMaWdrV0t0YWlQZVVZd0tEX0llM3ZLTXJNX9IBzgFBVV95cUxPaVBDS2lISGFtcDJvWm45aGdSeVpodGliXzNZTFhJNHZfbGlCVURsNFNNNkZuMGpfeDJOOHVXclNDNm5SMnNyZ19HSzJHSUttVnNTMVlPYXFXajFYTkpQYThweHVoX1o2U0VXLS1yRHpjekxmU01SaUFVRHVZeXhJOXJDYVlfbUItYlF5OWpRaXRtbHJQMEhnM1E1RlpvaXY4SmZ3QXNYS0dJX3pLUW93eXhZOG9ZMVB3SC1SVTYwXzYzaHY5bkE4SFRMbW1KUQ?oc=5"
    }
   ]
  },
@@ -261,6 +313,29 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "94abd4a7ea60ac",
+  "title": "Kukas+substation+capacity | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84bmVjTXIyMXUtV241dS1vNnpJVlRlWjNEMnR4eUwwaFZhTUUwZjBPU0JtaE5hNlVzUnF3aEhmLWpuQnJHNmhFZlQ5aUJyYU9fdDlRZ3pDcF96OUdibFhQY0tWSk15dVFzTHdQdmtSMHdJTW5oRmNoZmdWdW1XUQ?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-29T18:34:26Z",
+  "first_seen": "2026-12-30T09:57:32Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
   "route": [],
   "scope": [],
   "states": [],
