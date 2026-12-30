@@ -106,6 +106,31 @@
   "category": ""
  },
  {
+  "id": "e4073b2b267585",
+  "title": "POWERGRID takes 100% control of Humnabad transmission company",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMklzYlhLM3YzOGFoeFNGcG9hUDQ5YTBWRFVNZ18yYXJIaFRSMDFJQndZeWVkLVdNUjFpc1pEYzVmNHRKQ0NGWVlkVjF4QWlwZ05HWk1PREJfZzF4dEFRSGplWW56VV9YUGJmMF9iVDFVQlduR2hNaHM3TThlRmlQMS1SQmktTDZBYnpIMlh6a18xdHcxbFdtWUFZWGlNZUwycGxUNUlLVzlMOUpEYXhMaA?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "Multibagg AI",
+  "published": "2026-12-30T13:26:38Z",
+  "first_seen": "2026-12-30T17:53:11Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "71d5a17a5954c6",
   "title": "Power Grid Corporation acquires Humnabad Transmission for ₹6.26 crore",
   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkRXWkkyUnQwUEsxem5xQjRZN0dCM2VmUU9YMXZwUzhDcUpfUnhZUVFrWE9WaU9aRzB3SlJ5TTlrUFpnT09iNGxiTjZmRm9RQmxBSEFJcUJEa3ZUZERHaHZKa1BmSWRBYThwTFA3TG1kc0ZYRTdDeXdwOGhoYzl5bkM3X09jX2VLOXZuRjhGS2hSVWNwRmc?oc=5",
@@ -128,7 +153,13 @@
   "states": [],
   "kv": [],
   "value_cr": 6.26,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREpNbXB2Nzd0ZkFSc1hQTEVwVG52ZzQza1VUTVl4VnRBeTdWMnMzb0cycFFFRE9RUExmdjVscVJ4THFjdGhsN3ZIcUw5SzBGSVh4akxxYnRrV0YxMWtfNF9FZklrdE1uYXFYZWtEZU0tLWg2SExoNjVVV1UwSlpwUkdiQW9Cdmp4WFpwZFBWbTZHbWFuc2EyV3FxSmRNN1dXYWdwSnZTOXpKcTAySktj0gG8AUFVX3lxTFBQSm1MZUIyaEJYdlpOX2R0blBaNXQyXzRLWEF2T1ZDOFRvLVdzVkVBdlczRjUtUFRyOWtJUEs2Y0lWY3NTU0tMeDlIcGNxV3JZUEFkSEl2S2pjWkNXLW5wRnlWeVBIQ1gtZUFFUV9wYkJQYURkQWZqdmIxTWg0QlBGSkJ2VlB3NEdCRUNZSmF2a1NoS2V5b25sVks5WUg3SWp6YzJMVU5vQXcxdWY4VDhqUXdzRWFUalZsRmp0?oc=5"
+   }
+  ]
  },
  {
   "id": "65e0627ae4b665",
@@ -455,6 +486,10 @@
    {
     "publisher": "Free Press Journal",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5"
+   },
+   {
+    "publisher": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GSDRMblNUTjcwdDRDMkU5VG5MVkMxOXF1Tm5yOHJPNFFrTERrNU9xVUd2NGlma2o4THJj?oc=5"
    }
   ]
  },
@@ -584,6 +619,10 @@
    {
     "publisher": "Urban Acres",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mcGpxVzdqVVp1ajUtZG1RWlN4ZVFRN0FtSzlpNmZNbVVkQXNOTlJFNlNHamljeklPMC1QTm5rVzFYVV9UYl8wSHMyM0VHWEwxRG9rQkpSdDJEbVlocklzSGN0YXRQcHBqY2hIMU1SS3Y3eGFHdUw0eWNR?oc=5"
+   },
+   {
+    "publisher": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMlEwTzhaTEdzQ1JLYVhrZE1TWkpXVlZFcFBzOUkxdlU4VFBKYzAzZEpYYl93VDd1cFVGTDBkNnduMkFkOUJjYjZhaWhRaFFnRnAwVXk0UE53enh2RzRWSzViaWNZcF9uclE0NkJjZ2c0UDUwcDBxNjc0VVk1c3BTTTVtNkc4UG1ieDJJVTVjUTdiUmdMSG5wVE5feDVTZ2MwNHBXUENfcVV3NVU1WFd6TGtJQ1NnbkN1cENhMmpDYXhBMXZGZG5OVV9aNFJ5dFBNckpJZVk0RQ?oc=5"
    }
   ]
  },
@@ -615,6 +654,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa29CT0RpNUJtYkVMZnRvNjVTZHd3ZHJaX0Nkai1EZUF6UzBScWlTOThhcHQ1c2RrRkNvMTNoV1MzU19Kd20tVFFJQXNpeVF5c2djVzNleXlTUWFwaTFSTXR5OUtWM296UGk3YmZlbTVrTEcwWm1TaHN0Wk56d2ttbzdnMUdGeGo0TDJqVFYxNzRuc0lVNTBOQzctLXV5VDA5LTNvZUgwZnVTWHRRQnNLVElRb1JpQ2ZLdl9EYXhB?oc=5"
+   },
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN052anFEWVJSVy1RaEdYUVpTX1dqbTI5LS1IalhLSDMyTTVQeWlyQVhDdzF0VDdEcjZMelgxTlh1a0hkY3Zzb1RHQ01iYUxPV3dNZkNoMHROd2ZRcXVTY1pVOGN6cFVrNjJ5MFM5Y3R1eV90cllkQ1ZoTTdjSmJsY2ltdHNYQ1BVbVUyRFAzM1NKMFRKcURqWVU3V0tCeWvSAawBQVVfeXFMUFBReFBIbXdQcTN5V3JEa0pwWGM3bGFpTy1fNkpBVVRTZEZybkg1QkxZSFBaZWFNSnhQaW84SU5aWG43c1dPNHp2T2dOOXRrcmdzeVY1YWJ3VVVmUlQ3TnhWVWduVTZNa29DNlJLZnE2dXV5UkE4TE1VQmo3b0lGeS0yX2t3azZWTUZVR1M2UmYzb2Nyem8wY3RxYWVPSGxDbTFVYTIwVlNpNjEtOA?oc=5"
    }
   ]
  },
@@ -2899,6 +2942,14 @@
    {
     "publisher": "Wire & Cable India",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWGs4UW82VGtCOU1QdHhpYnZMdGNhMnEyX0lQYjBCTFA4cTZaWEZPdE1iMGM1NEZDNV9kU28xWTg5Z18wMWJiZ3c1Mjc2QW9BV0owWjZwWmNQMDQ?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYWFYN2VTelViUVQ5cmhFbG96T1Z1cWN6RkZBR2dtUW55RWFSbm9CYVRsdlpMeldRQWRaWU5fVS1lZl9CU1AwZElGOFdWMW5GbWxvUVNVVUFYcmEtZ2xyNTV3U1p1ZHMxekV3WG5JeERGeHRfalMtaldRVXpiTV84c2l2Y25od2lPa2lqZlAwNW5MRGpyVmpUV2xxV241T3Y2VERjbjhoOTlEcUZEZDFsekJYaDJ5Vk82U2UxX3FsbXVPaFRjNGtv0gHMAUFVX3lxTE9jUkMwdHNaR3B6X3FGVWxreWZHNXR6VUt3ZG9CcEk0cHU4amFyLXlnMGRZY1lHNl80ZFVDeVpTT2gzN3Jpd0E2S2tHYWxLVS10S0JISzFEWm9RTXAxQ3J6aTBhaWg0WC1YR1YyZzVxaU0tdktVVEEycVBmQzVQSnZoWERyUVBlczAtV1ZEeUVNRkNYZXlud28zTS1IbDZVelFvdjd6aTBqX045cjREbW40RmFmdVkxZ1VjVEd6Z3A0cUpmYXNxUExhU3JnYQ?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeWl4TnNTaE56V2F5VlZuWjNYc1Rmcm1hLUxKYjdlcG9GZk5yNnZpdURwX0EyWlJtd1VCQW43eElYX1Boc19CWF9MeG91a0MxT1JZaGhjMmVOU2NmeFp2WHNtLW0xWE5lajd4R3VHYUZ5SEtvUnctdV9MZklkbEcwbzRjSEpETURRUXZlUGJ3T2FvcUZwN1pVaXhR?oc=5"
    }
   ]
  },
@@ -14355,6 +14406,37 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "43767c9748f90b",
+  "title": "US Ambassador Sergio Gor lauds APAR Industries' USD 31 million investment in US, set to create 280 jobs",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNlpPREZ3dVZ5cWFpejBQQTkxdV9nU0FoaV9DVVYwTVdGdnRXMW5iVlY1YWVtZ3FWLWxqT2ZieU5mczA2ZGJtY2dCWXIwdXNwN2ZfTWY3ZTI3cGpUeC0tTWNwcEhOSzljM1hBOFJFWEtkaWN4bmkzLXJXbTh1VndSVXhiaGlidkxmVG9rOG5UbXZvUXUwbDJVMnZyZUVUUEZIMU51UldoYm9JaGdxS2UxeFBydDQ0RXJGcnVTMjVOR0U0cnFKZlFVSFNIMkl2TkI1b1RVZ2NvY0lQYXlfaHQ1cGN5NU96dmhQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "ANI News",
+  "published": "2026-12-17T08:00:00Z",
+  "first_seen": "2026-12-30T17:53:11Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 273,
+  "category": "",
+  "also": [
+   {
+    "publisher": "India Weekly",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFU5QWE3TzNRZXB0WlVZZjllZG9iUHhlNFFmYWJVQmxySFJEX1JSZVMyM0h2cWgxSjBDVjlkWTR4V2hTTGdRWkREYU5KNzNMTFVfZWZXZ3NVNmVNdUpWemgta3FYa2Z6b21NRHpHSC1oYXBucXJ3QlNIYzRDSnlZOHo1dWI?oc=5"
+   }
+  ]
  },
  {
   "id": "2b1eac2cb0399a",
