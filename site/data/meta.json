@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T11:51:39Z",
- "last_run": "2026-12-30T11:51:39Z",
+ "generated": "2026-12-30T13:08:04Z",
+ "last_run": "2026-12-30T13:08:04Z",
  "segments": [
   {
    "id": "owner",
@@ -62,7 +62,7 @@
    "segment": "owner",
    "nse": null,
    "listed": false,
-   "count": 6
+   "count": 7
   },
   {
    "id": "indigrid",
@@ -342,7 +342,7 @@
    "segment": "transformer",
    "nse": "BHEL",
    "listed": true,
-   "count": 76
+   "count": 82
   },
   {
    "id": "hitachi-energy",
@@ -494,7 +494,7 @@
    "segment": "tower",
    "nse": "SKIPPER",
    "listed": true,
-   "count": 22
+   "count": 25
   },
   {
    "id": "salasar",
@@ -502,7 +502,7 @@
    "segment": "tower",
    "nse": "SALASAR",
    "listed": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "utkarsh",
@@ -518,7 +518,7 @@
    "segment": "agency",
    "nse": null,
    "listed": null,
-   "count": 0
+   "count": 1
   },
   {
    "id": "recpdcl",
@@ -560,19 +560,19 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 1.2
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
-   "status": "error",
+   "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-30T10:55:56Z",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pfcclindia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pfcclindia.com', port=443) at 0x7f97b1cfb920>, 'Connection to www.pfcclindia.com timed out. (connect timeout=40)'))",
-   "seconds": 42.7,
+   "last_ok": "2026-12-30T13:08:04Z",
+   "error": null,
+   "seconds": 4.3,
    "last_error": "2026-12-30T11:51:39Z"
   },
   "ctuil-home": {
@@ -581,9 +581,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 2.8
+   "seconds": 2.7
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -602,29 +602,29 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.5,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "nse": {
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 1201,
-   "new": 2,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "fetched": 1444,
+   "new": 5,
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 1.5,
+   "seconds": 3.3,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-tbcb": {
    "name": "Google News: TBCB / ISTS",
    "tab": "news",
    "status": "ok",
-   "fetched": 21,
-   "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "fetched": 22,
+   "new": 1,
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-28T09:15:38Z"
@@ -633,9 +633,9 @@
    "name": "Google News: transmission tenders",
    "tab": "news",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 15,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -646,7 +646,7 @@
    "status": "ok",
    "fetched": 65,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-28T09:15:38Z"
@@ -657,7 +657,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-28T09:15:38Z"
@@ -668,7 +668,7 @@
    "status": "ok",
    "fetched": 14,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -677,11 +677,11 @@
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 33,
+   "fetched": 34,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-trade": {
@@ -690,7 +690,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.7,
    "last_error": "2026-12-28T09:15:38Z"
@@ -699,9 +699,9 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 471,
-   "new": 1,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "fetched": 465,
+   "new": 6,
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 35.4
   },
@@ -711,7 +711,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 0.1
   },
@@ -721,9 +721,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
@@ -731,7 +731,7 @@
    "status": "ok",
    "fetched": 4,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -742,10 +742,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-28T09:15:38Z",
-   "seconds": 3.2,
-   "fetched": 29,
+   "seconds": 3.4,
+   "fetched": 30,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z"
+   "last_ok": "2026-12-30T13:08:04Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -753,20 +753,20 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.3,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "nse-api": {
    "name": "NSE announcements per tracked company",
    "tab": "filings",
    "status": "ok",
-   "fetched": 39,
+   "fetched": 42,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 44.8,
+   "seconds": 47.8,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -778,7 +778,7 @@
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "seconds": 0.8,
-   "last_error": "2026-12-30T11:51:39Z"
+   "last_error": "2026-12-30T13:08:04Z"
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -788,8 +788,8 @@
    "new": 0,
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.7,
-   "last_error": "2026-12-30T11:51:39Z"
+   "seconds": 0.8,
+   "last_error": "2026-12-30T13:08:04Z"
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -799,8 +799,8 @@
    "new": 0,
    "last_ok": "2026-12-29T10:59:46Z",
    "error": "SSLError: HTTPSConnectionPool(host='www.wbsetcl.in', port=443): Max retries exceeded with url: /tender.php (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
-   "seconds": 0.5,
-   "last_error": "2026-12-30T11:51:39Z"
+   "seconds": 0.4,
+   "last_error": "2026-12-30T13:08:04Z"
   },
   "ctuil-nct": {
    "name": "CTUIL: new ISTS schemes approved by NCT / MoP (route, agency, est. cost)",
@@ -808,9 +808,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 2.1
+   "seconds": 2.0
   },
   "powerline": {
    "name": "Power Line magazine (powerline.net.in) news",
@@ -818,10 +818,10 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2026-12-30T11:51:39Z",
+   "last_ok": "2026-12-30T13:08:04Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.4
   }
  },
- "total_archive": 1369
+ "total_archive": 1381
 }
