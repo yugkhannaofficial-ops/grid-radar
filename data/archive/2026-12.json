@@ -48,6 +48,60 @@
   "category": ""
  },
  {
+  "id": "65e0627ae4b665",
+  "title": "JSW Energy Limited – execution of Joint Venture Agreement cum Shareholders Agreement by the Company with Karnataka Power Corporation Limited.",
+  "url": "https://nsearchives.nseindia.in/corporate/AJAYJSWEL_30122026185513_Lettertobsense_JSWEL_KCPL_JV_Signingsd.pdf",
+  "summary": "execution of Joint Venture Agreement cum Shareholders Agreement by the Company with Karnataka Power Corporation Limited.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-30T13:25:26Z",
+  "first_seen": "2026-12-30T14:09:29Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "f81cd5ee2f412d",
+  "title": "Power Grid Corporation of India Limited – Acquisition of Humnabad Power Transmission Limited by POWERGRID under TBCB route.",
+  "url": "https://nsearchives.nseindia.in/corporate/POWERGRID1_30122026185204_BSENSEReg30Acq30122026_F.pdf",
+  "summary": "Acquisition of Humnabad Power Transmission Limited by POWERGRID under TBCB route.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-30T13:23:06Z",
+  "first_seen": "2026-12-30T14:09:29Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "4629a88c3034a8",
   "title": "OPGC authorises BHEL to start work on stage-III expansion of Ib Thermal Power Station",
   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaXNtQ1c5RjdfV19WM1FVZzYwOFJxZEtvYzVVeHNWa0VFU1YyaVF5aFJCX25yREZCbldwZTU5cFY3andnNHBtdWZ1dl9jVnhxZ28wN0hNX0JNdG1ROG0tbWhOdFhvaGl2QjczNW9CRGZacVowazQ1Q0V5NU5KM0o4NXZSdlJYZXpwWXlLSFFxcE9xcE55Q1VVS0hmVm5PSDRlRnVTeW53S09KNmlGTDVzOTJhcUc0WWpQbmc1NktqM21jUlAxakxPOU54cFJNaXBOWV9ORnBxNkJuRG5id2dzbHNvWlFQc2o0TEdjZ3E5eHl1SDF3WlBSZElCeVpzdWx2bXc?oc=5",
@@ -313,7 +367,13 @@
   ],
   "kv": [],
   "value_cr": 150.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Free Press Journal",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5"
+   }
+  ]
  },
  {
   "id": "7a52d4a56ea2b5",
@@ -678,6 +738,33 @@
   "states": [],
   "kv": [],
   "value_cr": 96.95,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeDZaaGpQNVBNM3R4aXh5OWcwaDVsdlFSY2JyeU1qNW9HVGhlNEh3ZlR2b1ZISVh4QjRoZmNkbjgyNTJRY1gxdEREbmEzbjJGMmEzbk5XNjlhMVJsT0VIbFhLQjhuRU14RXRYNHl4Y1FaQjJYM3Azb3JkRzU5QUR3V1RzSm1ZQ0dtaEZ0NXpEWGVHOGZSVVhJbThsSFRoSEtZeGl2QkVLVzFiRTYtOWlpc1hrOEszX241SFNlREhsb1JncDdheFh0VE5udEE3a1hOaFd6NExxRHpmLS1ZZ1E?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "0027a72613a150",
+  "title": "Ceigall India 's subsidiary CIPPL secures BOOT contract with annual transmission charges of Rs. 969.51 million",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeDZaaGpQNVBNM3R4aXh5OWcwaDVsdlFSY2JyeU1qNW9HVGhlNEh3ZlR2b1ZISVh4QjRoZmNkbjgyNTJRY1gxdEREbmEzbjJGMmEzbk5XNjlhMVJsT0VIbFhLQjhuRU14RXRYNHl4Y1FaQjJYM3Azb3JkRzU5QUR3V1RzSm1ZQ0dtaEZ0NXpEWGVHOGZSVVhJbThsSFRoSEtZeGl2QkVLVzFiRTYtOWlpc1hrOEszX241SFNlREhsb1JncDdheFh0VE5udEE3a1hOaFd6NExxRHpmLS1ZZ1E?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Business Upturn",
+  "published": "2026-12-30T07:50:56Z",
+  "first_seen": "2026-12-30T14:09:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 96.95,
   "category": ""
  },
  {
@@ -770,6 +857,10 @@
    {
     "publisher": "Rediff.com",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdE9OQVd2dU1yc3lEUndIbjAzSDEyRE5vLVF3LWNDb2lQRWw3Qnc4T0VxMUVxQ2ctTHh5YU54RHBJWi1DVDhibzJqT0RrUnlnenpXc2w5bnMtMkhRaXNDdEtabUVnSWtKZ1NSbmNQYl95X1h3X3dqSEpQQWtJSDNibWxxTTFyUnlPTEFoNkVHYVNyOXA2cDhiV0dIVHJHZWfSAaIBQVVfeXFMTjNMX2c0ZkM3UGI2bXduY1RHZVhzbjdLV3VVQ05iTUFhcGV4WUxhTV9rdnVCcmNSeU0wTVdmbFFaM0RfaERqUkZMV1Q1NmJWYzgxNUxaTGVuejVtMnNFUlJ5MVlhY0xYRHJQeTNRM3hCeFE1Sy1OT1RBZGdhQlNBWFhsWW5zdEFENzNFS2RTQlpOaVQxT1l1YURCVVNRbERrSGx3?oc=5"
+   },
+   {
+    "publisher": "ET Datacenters",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQREQ5UGpFT181bGN6RDVNejZBcUN6a1ZRM1k3c2tMOXR2ektjTlBIczllcEZDQU1GQUxiTVp0TC1HSXQ2Z1V3N09PZXozQWFweExOREhuSVUtTGJ3ZEpYQWhWNHNmUm5rcjNfTVhkekg4V1NoOTJWYzlfald3TVEzYXlONUtoN2l5dXc4OUozVU1YWGg5VGw5ZnpKeGhjTW5pMXNVWVBLb3NYd1YyLWxuT0pRUFdfNURTUzIzaDIzdWoyQ3ZIUlhmcXN5N3JXVHRuQTZuYzhwTXlEbFdxY1BjMWJEONIB6AFBVV95cUxQUDljMDRmaFNvbWx0MzVCTktoejJ0SUkycDZoSWFVdFFJSWFQNkFHYTZtQnpqM0RTbmtQeTlKZVN5QmZObG1wVWM3bnozdW9DMVNLWk9BdWZEZ29lazM1TzhySEVSZmZJZlZoWFhUbDYxVzNGcGR6ZnE1aEtiVGpMaEVlSUE4ektzMDhYRjBtWG9QbFdWM29sQUQ4Qy16SlJybi1IbkZMdjZYNzFyV1VVcllTVTlTYTdrc1ZtRUg2THVxU0plekRub2JpRVo0OUZSaDhtQU1XVnlmTXZfcDRudG5TeHJULUpM?oc=5"
    }
   ]
  },
@@ -1540,6 +1631,31 @@
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVF9kZUNHS2JTSFBobERodjcwbGYtdm1abWZvVGZnRjJTaFpJV2hwU3BpUTlZT1FBckRKUFNCRnpsV3BrX0lvNEI3YzctM3B4Vk9xVU82OGFZdlhDU1h5VWRjYVV0ODcta0RCOGw1SzNlZno1QXMzSV9ZeDlyLTNjV3lCazJjdFZ0UTVGbHhib3BTaE1HQ1VjaEVUeU1uS2pZT1ZJQng1NDh2dFE?oc=5"
    }
   ]
+ },
+ {
+  "id": "bd0065b633cef0",
+  "title": "KEI Industries Share Price Analysis 2027: Q2, Levels, Risks",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWlZBdWhFWE44NlFyMmM2QlR3YVJraVEtZ3VIY0NMVE43VW0zVnZkMUk4U2J2ZkJYVUEwUFlVTEJVbkJkdkpFOFRyQnQtMF90d2p5QTJRcGJsT0p4U0pUcmZwek1iYnVwX0VYTnFYckhWUkxHblFZcXJJS0s?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-29T06:53:00Z",
+  "first_seen": "2026-12-30T14:09:29Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "1c367daeb09571",
