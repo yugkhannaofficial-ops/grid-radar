@@ -1,5 +1,55 @@
 [
  {
+  "id": "573086ec43bbca",
+  "title": "Tata Power Company Limited – a press release dated December 30, 2026, titled \"Tata Power Poised to Enter 2027 with 3.8 GW+ Data Centre Opportunity Pipeline, Supporting India s AI and Digital Growth\".",
+  "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_30122026095900_PR30122026.pdf",
+  "summary": "a press release dated December 30, 2026, titled \"Tata Power Poised to Enter 2027 with 3.8 GW+ Data Centre Opportunity Pipeline, Supporting India s AI and Digital Growth\".",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-30T04:30:51Z",
+  "first_seen": "2026-12-30T05:07:07Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "tata-power"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "76919bc6fb6637",
+  "title": "HS Hyosung Donates 200 Million Won for Year-End Neighbor Support",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3lLdkFwc2tzTko2MXVUcEI1U3VUUFBpc19uQXlxakhoS1o0dFFCajlNcDRiM1lwYWhLYUdKQTlPVGhQZFJtWmlqc3ZTZ0ZJS0tpQ295N3lRdXJNVHFnZFJyejRYSkNEMzBlb2NjdUloQUtOYndBUnBFMHVsQlhIcXoxaG9ib3RTZVZQVFF2ZUFTeVJJZkFSSkJhMGU5cjRo?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Seoul Economic Daily",
+  "published": "2026-12-30T02:14:27Z",
+  "first_seen": "2026-12-30T05:07:07Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d78f1a5da32b81",
   "title": "Hyosung Heavy Industries stock wins Seoul contract on December 17",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHQwRVhka3A5UTBZTXMtS1VNeUV1Z2tTVWpscF9lYkozNFBPUzBaekY5Y184MWxpbFFleUI4eVhVSnRzRUFPbGxDajlnbjJ5cXVZZUxfQ0U1RkZKeFJUMGFNbEJMb3N3dnREWkZiaFZyQ3VUTjlYTVZsZ3RlalRDV0wtOWxOVnZPVlZOdXhzdi1OS09aZjM5WE8zUHRzeHF4Wl9HbjNVQnlIZ3pocTBhcnUxejVzWnA2a1hvdHJ3UmRXZw?oc=5",
@@ -546,6 +596,10 @@
    {
     "publisher": "Microgrid Media",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOS2o0ejN6WFRZS2ZnZGliZXpWeUFhd1Qxc1dOX3phcVNCRC1TUkpFTjhfcWRUVWhuTndUbW0zQWFPRHZzeWNpMHFudFAxMkxzdld2LXVuM28tdUlfTXc4aVp3bkZTbEtVZ1FkN1hxa1dBdDhGeU9XQw?oc=5"
+   },
+   {
+    "publisher": "Energetica India Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcExVa01XZGhfaDhGSFhmd2RuNDZjZk4tcXNLS3RKZFdWcVFDN3dkSkMtTXRjRlZpV1VHVFlqejRpSENxZ29qX2h4d2tadVpuT0M4clJKZUlna04xVXBXM3paelljSF9nVUJZdFZnRzdIN0plazlpTGZuZHFRVU5RUnhKeWxWMVdFdHNFRk9ZV0FFRDc3WXNaOThmRzdRTjkzb3ZFcGlFUlh2VW0tVkNaS2dCYw?oc=5"
    }
   ]
  },
@@ -1020,6 +1074,27 @@
   "topics": [
    "Conductor/Cable"
   ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "42ae6c8f30034c",
+  "title": "Power Grid Taps Drones to Build Power Lines in Tough Terrain",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1pWTTFlYkxRdmdqLUJMM1k5V1RpQkZkOUZxMTRJQ1NuSHQwTzY1OUV5Q1VIYnM1akxWRm9oYlUwd1oxYVJWTWtmdHBWaUNTTUppWmIzT3hUMDJXLWNjZ0Z5eEd3UkNGNWVTeHV2cjFXZmVUR0lzbl9zLXZjMnNBRThUWUU0ZFZJamdIQWRhS19uemlWLU9XMTU1c2Vhdw?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Industry Odisha",
+  "published": "2026-12-29T00:00:05Z",
+  "first_seen": "2026-12-30T05:07:07Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
   "route": [],
   "scope": [],
   "states": [],
