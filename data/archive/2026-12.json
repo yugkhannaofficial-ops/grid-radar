@@ -542,6 +542,10 @@
    {
     "publisher": "Kalkine India",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUVoxSmZ2cTExd00tX2dSXy1xdzA1aU9kbzYyeHBFT2dNaG43MzlScTZDcFZNa04zbF85S2h3ajJUNVlHMmNzVC1TNTJHblZKWGFJNTkxTDlHV05yY3RBMGhXcUJJYzZsTy0wcjIyQnd1U3l5cVJIa2pDYXM5VThGVmRjbEFlMnFfdUhzLUppN3liZjZzVlZkYmg0VVlJTFlDWllMcmJ1WmVLbTNKbjNBNWZDZFBIcGlVNmpHTEJnUFVfdw?oc=5"
+   },
+   {
+    "publisher": "Microgrid Media",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOS2o0ejN6WFRZS2ZnZGliZXpWeUFhd1Qxc1dOX3phcVNCRC1TUkpFTjhfcWRUVWhuTndUbW0zQWFPRHZzeWNpMHFudFAxMkxzdld2LXVuM28tdUlfTXc4aVp3bkZTbEtVZ1FkN1hxa1dBdDhGeU9XQw?oc=5"
    }
   ]
  },
@@ -681,6 +685,33 @@
   "kv": [
    "400 kV"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "150e1781d39118",
+  "title": "Evacuation of Power from 3X800 MW Thermal Power Plant, Nabinagar (Stage – II), Aurangabad (Intra-state TBCB) · Amendment-III",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-III_Nabinagar_29122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-29T06:30:00Z",
+  "first_seen": "2026-12-30T04:03:48Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
@@ -1709,7 +1740,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Webull",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1aDhJd1lmS0NVeVFPYW1wSUhTNmp2bE9NYWZGNHlqeWpld0k2V1NON3pjQjE1ZmhYMkdfNVFqOUpLM1BELU9WRnQ3aTZyOFh3UXpQcTJwTEw?oc=5"
+   }
+  ]
  },
  {
   "id": "cc680ecac20320",
