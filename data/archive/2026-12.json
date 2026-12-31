@@ -197,6 +197,10 @@
    {
     "publisher": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN3kzQmlXUXNOTFRYRTdvTkJ6ZlZhQk1FXzZla2JxMGR6UFEwY0Q1YVJZSWVxNkdDNmJhVElKX21mZ1pybXpaQXNaOVRRSnpsNVNWRUh5T04xeEZ2azJhOVdiNTFPVnlIbWJQazdHZWhPa3YwZ25HSjZnU3JUVHBQeDc3RkwyUlhnSnp6WkxycVRBcEtoRm5WWVhoc2lPSDlzb0FNME50R2N3blh4?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON2I1dUlIMjZTdnRnNUVQenJZZ2pMVlVfSnZQZ1JVbVNVLUNaSHZsYmJBeHU3WDBKRlpyWnRMeXFuSDJMUUlaWjA4eS1DcHVWWW0xOXZyNGQya18zQXk4YTdFNzd1RU9qWm9JdWZmaTVKTHVHYkZqY09iMVJJRkxXQnZTMkhSVnA3bENjRTlBRTc0QmF5Wjc4Z1RaMVExeXhVVlg0c1JtY2dyLTBNNzdVU19ONmk4UmtxbnoxTmpUbV_SAcYBQVVfeXFMTXBQdFQyclRHUDU5Uk5HVDB6MG9wZ18xRm1vNmEtNWVIQzhpWWcxMTZRSV94N2NkTzRDaFBoSDRxaG1abUlmZ09PY0N6dFJ0dU1UdkU1RGtudHRVd0Y2NTIzekFXQzRyRzJnMmNXY09sYUI4NklvQkx0WFpwN1lVTHdKSkNWYmFWblZYVlB4X0lEZ25wTzJPRGNlVTgzSkNvOW1WSGJ5dFhOZlB6VmtmRmZOdXJBTV96ZXlnejg2eXd1QVBsTFhB?oc=5"
    }
   ]
  },
@@ -402,7 +406,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3RMNnJBVllVVEVMeV9ZRmdETlJ1Q0l0djZ3dDZvb3RmTmRPbk1ySG9MQzdkaEprcVJFbnBDcGNzWE5yNkd4OUtxMWF4RVptUzVscnZrUXI0Q3B0TXNxdzhwZkZPZlJPZnNQbVBlUGZ3VUZtbUtuU21rOUF1T2diRnFQQXZZVzAtM1ZoNF9jSG90NWhTUGF3X3VaaUVoOW9sNTAxSlp6eGVpRHU5?oc=5"
+   }
+  ]
  },
  {
   "id": "155c2b6c500fc7",
@@ -4093,7 +4103,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Adda247",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NNWJkd1hpM1NoV0ZEMTRMdi0xUmVGdmZuckVXY1ZaT05qRXU3TE1uaWFhTFVPbDhGM1lEZkRCZHBVV0NjcEJ5YjhfNm83bngwd0QzUndyOW5Rb2lENmJVbWd5QnYxMDBISmI2clo3aGU5VU1iUEE?oc=5"
+   }
+  ]
  },
  {
   "id": "edfc3993340b6a",
@@ -5090,7 +5106,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Trade Brains Portal",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tNVJCV0d0akpxS0huLVY3cmFJU3ZiLUF1TGFCYnFjZGVaaUM2YXdqT3dLWkNBZkhkb0s5Ym50RzFSNk15WFhza1dGU2s1UFV6QVlrWXVB?oc=5"
+   }
+  ]
  },
  {
   "id": "9c7e9fcc74ecef",
@@ -7502,7 +7524,13 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Mercomindia.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWEpEenBrQzhfMzUzM2F3Z2RUU3VZdEdSXzA1eXdrTm5zUjNrT1c1UGZuNWhVUGdoTkU0akc1Ni1IRDNHalZ1N2NMbmNLTzEweDJOYzg3YVY5REY5OGFsbTNQODE1bFFkQ1ZVSC0xbGZycTNyaXBEZ004alVXM2F6MDBlclBBUFVtcEtnc0dFR29qb2xVTmdZQllTZ1dsQQ?oc=5"
+   }
+  ]
  },
  {
   "id": "5f080afe80f86b",
@@ -14371,6 +14399,10 @@
    {
     "publisher": "India Weekly",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFU5QWE3TzNRZXB0WlVZZjllZG9iUHhlNFFmYWJVQmxySFJEX1JSZVMyM0h2cWgxSjBDVjlkWTR4V2hTTGdRWkREYU5KNzNMTFVfZWZXZ3NVNmVNdUpWemgta3FYa2Z6b21NRHpHSC1oYXBucXJ3QlNIYzRDSnlZOHo1dWI?oc=5"
+   },
+   {
+    "publisher": "Construction World",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmxNVmR1TGdTZjBqb2lsMXJIbmRDYU9qU2tMSXV1T0VBLUhPOG1FMDNJTnp5NkljNUpkYV9aa1JGd2lNTG01VXJMQlpIQ1VXY2FfQ1BJNG9TTDBlZzhaendLRzFKaVBua01vTlNSaktPUW1MS3ZIQk1IYmRPSi1LZ1lPN19hSjJaOVBNRS01dTVOMW1iTjM3QUQyMVZPRTlKejZubTN2VDJudFdYSFVEU24tbTJrTDg?oc=5"
    }
   ]
  },
