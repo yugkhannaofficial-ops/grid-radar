@@ -292,6 +292,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNXQwSFlYeTlfeEk1V0NyeW40VUp5TjJMZk9PbzlTX1NuaU5mSi1hYU5nVUVwY1oyRFNhYmUyMDVzejloRm9tRUZzc3dNOWtjNDVjSmlyNGgxSkF4RFFLaVBacnRIZmU0WlE1R1l3enpyN0w0TkNhMWJXcTBaV0RYNE01bVRKeXl3TWtUZ0sxcC1Ha1QyeHBNRElsd2R6dlB6QmNVMkZMTERLa2t6eDVLd251ekc?oc=5"
+   },
+   {
+    "publisher": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWEFNZ29US1BQNmNkNzhuRWZiM3hKc3RKa0NscDJ0NEVjUHB2aFFQaDNsVHFEYnZybWZDUVFqSG95LUYwZ1ZUVFg3bGlzUDBMa3BZQjAwOVZrNkFHZGlRY3p2eWJUWWxiOUF3bC1ITUhDS2NjRFhweG1rUWpLUWtQQzFtV2g2czVGbEp3OFYyN3dyRzRYOFhoemZZemVfMXpROXNnMVZWb3dfZEpzS3hLcmhjRzRpc0N5NUI1NnVCbFFGWFpTZDc2T3prcGhmN002TUVvX2VKU3JKRmZmY2VJd2FKUHVMZ1k3R2thWDVNbWhEOEY3RnNyZw?oc=5"
    }
   ]
  },
@@ -359,6 +363,31 @@
   ],
   "segments": [
    "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4ea5238f6f5613",
+  "title": "Hitachi Energy India stock performance: Returns and 2027 Outlook",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkFsRHFfZzRlOHluMjJOc0pSZWlDa0VRWUtjb29LLXVvdjRaNEVMYkUwQ2pVUHdCUkttM08wdXZmbjFGeUVBZTZmSlpsZnc3U3pMN25RM0FRZ3pROHhmZVhsUFdhTTlMRkhKNXVDNDB1M2ZxX0phQ2c5ZEtyNTBnZWFXMXNpWkFSMnc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-31T12:07:00Z",
+  "first_seen": "2026-12-31T20:51:13Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -14403,7 +14432,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3BadGloSGdVdEJ1d0VKb2k3bWNWR0tOMDk2cUhZYk9Qbm9qdC1fX3ZUMEp3TF9WemdvZnpUMHNmT1djczBHU3hhMEhXbXZEa1FXNDVSTTZWNUotMzFlZXhJVVBMM1JZeV9JX1ZSSXpQOGhqaXB6QlJVaGhXcTZnMUowQQ?oc=5"
+   }
+  ]
  },
  {
   "id": "a7e82bd927b464",
