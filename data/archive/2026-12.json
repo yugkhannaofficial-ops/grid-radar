@@ -1,5 +1,32 @@
 [
  {
+  "id": "033c2ab989051f",
+  "title": "IndiGrid Infrastructure Trust – 'Updates on Rajasthan BESS Private Limited and Ishanagar Power Transmission Limited'.",
+  "url": "https://nsearchives.nseindia.in/corporate/INDIGRID_31122026215605_intimation.pdf",
+  "summary": "'Updates on Rajasthan BESS Private Limited and Ishanagar Power Transmission Limited'.",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T16:26:17Z",
+  "first_seen": "2026-12-31T16:58:46Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "indigrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "8a08600f17348b",
   "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
   "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=POWERGRID",
@@ -4417,6 +4444,31 @@
   ]
  },
  {
+  "id": "41be074d559611",
+  "title": "Schneider Electric Infrastructure Share Price Target 2027 to 2030",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX0owOUJDUWpPcnZDUFNjcEdRVWVhNHBzSkMwMVlISnVJMzE4LU0yakdrZ0wzdVMwT0NmZW1UTjdvenQxNHFzNk9aLXUyNXBTelp5NTB6V2xPOGg0Tk5Mck1QUHduLUszRzN1WHMzaTJ0aHRyUHhhS2puZU5PMzRORXZrM1pXUzVGVUE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Univest",
+  "published": "2026-12-28T06:33:00Z",
+  "first_seen": "2026-12-31T16:58:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "schneider-infra"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "7cf4e683eb7fc9",
   "title": "Transmission Scheme for evacuation of Power from the proposed 1350 MW (9*150MW) Upper Sileru Pumped Storage Project, Alluri Sitaramaraju District (Intra-state TBCB) · Amendment-I",
   "url": "https://www.recpdcl.in/assets/data/pdf/Amendment-I_UpperSileru_date28.12.2026.pdf",
@@ -4613,6 +4665,29 @@
    "epc"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "df78ff368356cd",
+  "title": "Waaree Renewable Subsidiary Associated Power Structures Receives Transmission Line Package TL-01 NOA",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzc2N3E2U2tZU3NNRXk2RVlGMnRvTVBXa0JZc2xLRmt0U3I1b1FaRGRxbE5mY0hNcG4yZHVIVG9WYjFKT2Y0VXo4V0ZzOHV0THk5c19VZnFXMnJ5eEJyYWc3d2hkRUlnb3N3TXpTTkNjamlkd1NyeXZLcnYyYjVjWG5VYzA5RUdyN1BoV0xGMnd4VUUwZi1WdE1rcFdZZXlDQ2J3SElUQ2R5SkxuZ0F4QkhZbGRlS1J4eTlhODZIdENfNDJD?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Sahi",
+  "published": "2026-12-28T01:25:46Z",
+  "first_seen": "2026-12-31T16:58:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
   "route": [],
   "scope": [],
   "states": [],
