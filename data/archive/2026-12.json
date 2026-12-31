@@ -1,5 +1,32 @@
 [
  {
+  "id": "7662f1a81baee2",
+  "title": "Stocks in news: BHEL, IRFC, Yes Bank, Divi’s Labs, ICICI Bank, RBL Bank, JSW Energy and Asian Paints",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR1IxNVNkcEpCSmx1TzBOS25iUXR6UWlPVU1jcFpqcldKb24tMDdXQXRadng4aC1nd1ZjSzlDYmFvTTNEYjlORzB4a2FCMzRYWWNPdmdCR2RVQnl1MjViVG5fZlVJT2ZUUFpUMGxueHBXVVhITldmSHEtTi1vQl9GNWNLTDNKNmo0OUF6MEY3c2tPLXI2Mk91WURWeEdmQkhJdEt6UDFJUDRJSXFaT0hoQWRXdF9qaUNxU09kcndyeTl2NUhtR3B6TjBiZkxQSUpEa19jbjctVmxTZGIxMlJrT0lCajFhNFNDS09CcHVkUFFEeUFsOERzMWhR0gH_AUFVX3lxTE1qVlZKZG90R0w5VTJjUE16QmpxSzluQWdpbHp2dXotVmdycHZ3cEtpc3NYQ0s0V2VpVzBoUnVlQTl1MVUwekwxZTYtM1h5blJLaTlVanEzbDRJV29tQmszQnozSk11dmhNTGVVOEx2NGNhcVNYTlJYT0xabDZqLVFPTWl0YVluVG10aGp3SWtnZG9kdVUydG9aWXptcEdJQlQxT3BGdjBYVE1aWGRLcVRVS2l5ZjV6U2UwdFBuTG5RRDFOSGdPYUctT21mRjhLTEtZYXFUSUk4Umw3MmZSMG01am9Fcllfd1piZkJYZWt4OHhsSWhPc1pwV1dSTVNkZw?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2026-12-31T00:30:00Z",
+  "first_seen": "2026-12-31T01:11:09Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "jsw-energy",
+   "bhel"
+  ],
+  "segments": [
+   "owner",
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "8b44999354d4a2",
   "title": "REC completes transfer of four Bikaner transmission SPVs to successful bidders",
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUDhPUS0tdUE3VGx1ZktuQm9JS1FBYW44bjZjb3NsREI0NjRPQjJEM0RSQ0RwcU5JLTBMMXRqMTdEMU9mRkxOdldwdy1rRnN4dVNZUUNFdnQ0eVEzNkRMRjNJMm04UUkwWWhmXzZSZEpQVWRfRW9vUktqXzNDc1NmUmNIY1VFUXJiQzhSR0JzWEJwc2hxal9PbWNheVpMZ1Z6U1dYeDNyaEFoRUZqSTFRMNIBvgFBVV95cUxQS3ZuX0dSbkFaRG9pTkFSaDJZd0hfNXFEOVJ6Z0VGWGpyd3ZCdDJvejR3NEVqbENlOFNyTUdDVHdaWF9vVk9TVWQzUVkxSHJ2TkUwSTZldG83TnptaHFQMmtzYWN5V0VkX3RXMmFjekthWU5pSWE1ZHpOR1ZNS0RweVlHSzVyZFEzTktkamxNOS02QnhmTDBTYkRXYUQ4bGgtVkttVG9fd2tYVkQ4QmtZcjZyV0tyV2pVT0RZTTFn?oc=5",
@@ -586,6 +613,10 @@
    {
     "publisher": "Howl.Link",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GSDRMblNUTjcwdDRDMkU5VG5MVkMxOXF1Tm5yOHJPNFFrTERrNU9xVUd2NGlma2o4THJj?oc=5"
+   },
+   {
+    "publisher": "LinkedIn",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3NSLTN1anFNSmxGd2hoLVJEczlqUW1CVVphdUR4OFZENHBXbUpISDNwRldQcE5QU0RZOU5MVTc3VG5zUDFTYUsweWkyeEZwUFpTcFZlcm9CbTcwd1NVa2lXN2tZdFBzdWdoRGhtZzBWRzRzeFdXZHUtQThyNnZmSlFuTi14OW5oV25pQ2RTUmdhUnpVeENzbkxBZ3BsWGRXNXJ3Q3RURDJhRU8zOTNadWtyenpoeTdsRFNv?oc=5"
    }
   ]
  },
