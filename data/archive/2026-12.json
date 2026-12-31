@@ -1,5 +1,65 @@
 [
  {
+  "id": "8a08600f17348b",
+  "title": "Power Grid Corporation of India Limited – Acquisition (including agreement to acquire)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=POWERGRID",
+  "summary": "Relationship of acquirer with the listed entity: Listed Entity (self); Name of the target entity: Humnabad Power Transmission Limited; Turnover of target entity: 0; Profit after tax of target entity: 0; Net worth of target entity: 100000; Industry to which the entity being acquired belongs: Power Transmission; Objects and impact of acquisition including but not limited to disclosure of reasons for",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T15:55:11Z",
+  "first_seen": "2026-12-31T15:57:22Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2660_WebXMLFile_20261231_212510338.xml",
+  "details": [
+   [
+    "Relationship of acquirer with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the target entity",
+    "Humnabad Power Transmission Limited"
+   ],
+   [
+    "Turnover of target entity",
+    "0"
+   ],
+   [
+    "Profit after tax of target entity",
+    "0"
+   ],
+   [
+    "Net worth of target entity",
+    "100000"
+   ],
+   [
+    "Industry to which the entity being acquired belongs",
+    "Power Transmission"
+   ],
+   [
+    "Objects and impact of acquisition including but not limited to disclosure of reasons for acquisition of target entity if its business is outside the main line of business of the listed entity",
+    "Humnabad Power Transmission Limited has been acquired by POWERGRID pursuant to POWERGRID emerging as the successful bidder under Tariff Based Competitive Bidding. Pune West Power Transmission Limited is engaged in the business as that of POWERGRID i.e. transmission of power."
+   ],
+   [
+    "Nature of consideration for acquisition event",
+    "Cash"
+   ]
+  ]
+ },
+ {
   "id": "29a4aa50a397f1",
   "title": "Bharat Coking Coal Awards Contract for 25 MW Solar Power Project in Jharkhand",
   "url": "https://www.mercomindia.com/bharat-coking-coal-awards-contract-for-25-mw-solar-power-project-in-jharkhand",
