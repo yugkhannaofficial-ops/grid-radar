@@ -46,6 +46,35 @@
   "category": ""
  },
  {
+  "id": "9a83e4a08815c0",
+  "title": "RECPDCL Hands Over Four Special Purpose Vehicles of Inter-State Transmission Projects to Successful Bidders",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjR0MnFoSlNXUHZEZjE4Vzhwa1otNGM4VU1pQUdGdEQ2TEtMaXJJMV95dmVTTzQ5MEp1THk4NVFVNjFMUGpaWHhzVjZINnVZcUl0WlZJVGxLb3Z1cGVOeGpUeDFKU0VIaFZ5UDFiZVZIckhtNmppbEV0d1B1N3ZwZC0wcHRTT19IM3N4b2habVpiZkx4VGZpdUVHeC03OXRrWldmTEFDMFY5UTN3X3M2cERUamFVbDU1aHRqaGVPbGR2MGZPRk51djJFcUppSWZQYzNGZw?oc=5",
+  "summary": "",
+  "source": "gn-ctuil",
+  "publisher": "thenewsmanofindia.com",
+  "published": "2026-12-31T10:36:21Z",
+  "first_seen": "2026-12-31T10:56:55Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "recpdcl"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d7d07b3f9bdfe7",
   "title": "Establishment of 3X500MVA 400/220kV sub-station at Humnabad in Bidar District and associated transmission lines",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2444",
@@ -77,7 +106,8 @@
     "publisher": "PFCCL (TBCB bids)",
     "url": "https://www.pfcclindia.com/newsDetails.php?ID=2443"
    }
-  ]
+  ],
+  "detail_checked": true
  },
  {
   "id": "f7676969819e6b",
@@ -323,6 +353,27 @@
   "category": ""
  },
  {
+  "id": "5c5cd1fd1561cc",
+  "title": "Smart+grid+modernisation | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1JZE5ad05GUGxRTGgwTEc2R2l3eklReXdQSFEyRjczczh5NzlMR0prVklHVjlxYXJyMnZjWnN4Um9vTUdTU2pSbkpSdmVVd3F1WUJ6NDFCWkN6amc4ZmdLVGNnc0VxbWYxOU51ZG9HOVZQUGlCckFiemU5LVo?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-31T07:47:34Z",
+  "first_seen": "2026-12-31T10:56:55Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "11a70ebf993547",
   "title": "H.G. Infra buys full control of Rajasthan power transmission SPV",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUXRRVG1VYnZFejM1dGhxWlBUYmh0NHFQS1ItZ2FDRWIydHdsbWdGaExNWFVXTmJPYkxqbjc2RXlrU2JFRjJyYXM4ZlA3c0RpejRaUTRJUkQ3QXhGLUdFTXU0SjN4dkVYcEJzTDIzV3lQQjUyZjVhanFBS2tZUTkyVzM4Z2kyVGdHdjlqWkFZYjM1OE1WN2djYmN2Z2x4dU8xR1ZqNldNVy1PZWx0R2lqc2Q4LW5ET09odmhwZHc4cktjemNDelhJcW5oSXFPcjQzSWdlbTBkV1Vwd9IB3wFBVV95cUxONmZBbDFSdVcyRXdhX1dyWjRMazJuWjN2WHdHcVlSdVVBSW9rb2QxWjR5TmxSd3dfaGhvLUFKWEZ2ZVRUNjhRQkJTNXhIaFhCNlJERVhBVGZDOXJCV0lpU1FseU9tamRlUFBRcmFLMzBCMF83WHpnaDAtVUh5U0dNOUVydlBlTVI1LXdoMjRHOGliY3pDaGY5cnZNSTlMRjI3ZXpPWGg2amdXcnBpS1Q0VFB3SjBEOXk3TS1CMHhsQmRXR1RKZ2tiSXNRMHU0RFZ5UEN2NF9zS1oxTXp4dzNR?oc=5",
@@ -519,6 +570,10 @@
    {
     "publisher": "Business Today",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOHd4czBYVzBqYU9XWDJJcUR4cXpDRWhWQTJJcnFBTVhsN09BanFPaXM2VVA1dnFtLTBaM296ZnhwZWRXTGdDckZ3U1lJNWVLWVN3ZWZwZ1E1VkhhTmVYUWZxTjlrdWF4Z2Yzd29MZ0FTWVhmNGF1elJBSG9VcC1FNlFOS0VtbnBPYUJUUHBHYkFmdzN3MXdTOHRPc1UyY1FDSEU3bWRlNTh6aU5Ed1dNV1JsWktHWjRtVkJYTUliaVQ2NEVVajFyMmNTc1VsbldoWEhBZnVGaXo2ZDM4bi1LNWhqT0ZKNkhV0gHuAUFVX3lxTE5DMVhzdnNxTE1oR2JhNTBOQ2ZTV3BsdkZEV3ZwQmNOeTd3VVlSYWZFVk5Vd2hhd05zQWU0M0E2ZWtsRkRsVk4wa2NMNmlUNDg0OVJaaVJUXzFRMGFZbENZRE03R1g4Y0NZLUdUT1dmY3JhZTJaaWJZVXgxX0tWWVdmODZoZTdjTGM2LXQ4MmtOMFlvUVFGYUJrWmROOE9zZU8zekJydDdwSEUwSTJTR0VRR1g5NUtZZkh6bTZraXhDcDRoajNnZldkQ05rVGxZMEs4S29Sem9PZDI4QTJnTmxIdVFLYVd1NEJOcWpnZ3c?oc=5"
+   },
+   {
+    "publisher": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVVOV2ZtdERJWll2WjBWOV9MZ0RkcjRmSzRXRi1GMmZmcEFGLUhfQm04WnV6NjRvZFhJR0pyVFdTUk9rMVZGZDFvM0l5VmZSYWJfeEViWHRPY05QYU1JcHo0ZHRSVFgwQ1lXNmdubVlNNzROU2NxZW9udEJVM2I5TmphMzNQV1l6?oc=5"
    }
   ]
  },
@@ -571,6 +626,10 @@
    {
     "publisher": "Trade Brains",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGgzVTc3SGwxUV94N21wOWloTzZsaGVsdklMZWdvb3VfM1VNYkZ1QjRCQmdIMWM2SGNJTExqeDFKbE9GTnhtVVJUY2U0SjJKZW5xb0dEMDRmRW85U1diUXdmajB0N0s3RThzbExyYkxBa015OWFhYUdpRmZvMWlpaVlRUnUtLVJvMXV1MHhtR3ZtV3M2THNNZkNRMHdFVXZPdzJfNVdCdXdkMXZpM09jcm0yek9Sd3B5Sjc4OGNUcnlaNjIzNTVyMHlTaldhWEtVeGlIbWtB?oc=5"
+   },
+   {
+    "publisher": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNTBJN3p6ZzlUZE8yMUgwMFBmSFF5N3BweE1hX0RKZm9rNjhFZGZZSjhnYzJJcm1TdHVpZWFaLTkwR2l0bHJlRG5aVE5sRGVwLXlXZENoRFVDaUt1cl9mNWsyM01PcmFCbGNqeV9yZ3JYU1VBTnl1STNSRWpsQUd6S3BiMVVXQmNaN0hJU0Y5UjVJbzlTNnhFUXpoSnRwWk9BYWZJUTQ1aUVWQ0dacjNNMm51enZfMXhVYVRkcHNrblAwWmFSdkh4NlFWb2dyeHd1NnBTMDlKNjlCOUJLMzhKV1EycTM3MVh2NC0zdQ?oc=5"
    }
   ]
  },
