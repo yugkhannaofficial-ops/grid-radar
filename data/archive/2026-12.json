@@ -27,6 +27,10 @@
    {
     "publisher": "매일경제",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXQmJGa1EyV0tJalVCTEFGVEZwQVJJT3VmWWJXSlJXTmFRTkFRVnp6bFh4ZDRIN0QtZ0FRaU95UDJ0eXlFTjdNeFJOaXJ4REU1SlBR?oc=5"
+   },
+   {
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9udy1DZGtlS3pRMlBseERxYnFjUVFsSUZEZjZyVXg4QkNjU0VoNFp4UE1HZFQwNldaQlBXZmtVR0toQzFaYkduYl9xMURnT2dSaWtFYTd4cVhqbWppYWdTcUNQRWF5WllnbkZsWXZqNDQ?oc=5"
    }
   ]
  },
@@ -78,7 +82,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMU10NS16MVRQNy13NzVkTVJlNTNYZzhUMDR5T3RMdUwzN3JOc18zNkdmb2hnS2NuVGVKRG5fZS15RXQxazJ5SzIxb2o2TmhHdWwyb3lLWUhxQk5QZnRoQWhYcWUtOXh2S2l3NFd0T0J0TkduWHk0ZDdaWVRHRG40TUNR0gGWAUFVX3lxTFBMVHY0UUR3LWJCZTNXSERtNDZIQXRmU1pfQ195ZHpPUURiTlZMMFA1QmY2SXFfaHdUZWgzZGRSUVB3NjJsY3FCT0g1Q01rT2F1M3ZNdDlJVEJPT2VDOUJ4Qk9Ea0FZb3dYbWxOT2ZsNjRPck5EQXZDeC1Xa2NLNGNlUnlzYUgtR0stSEZaN0F1UTh2cGtuZw?oc=5"
+   }
+  ]
  },
  {
   "id": "7662f1a81baee2",
@@ -841,6 +851,10 @@
    {
     "publisher": "Kotak Neo",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMlEwTzhaTEdzQ1JLYVhrZE1TWkpXVlZFcFBzOUkxdlU4VFBKYzAzZEpYYl93VDd1cFVGTDBkNnduMkFkOUJjYjZhaWhRaFFnRnAwVXk0UE53enh2RzRWSzViaWNZcF9uclE0NkJjZ2c0UDUwcDBxNjc0VVk1c3BTTTVtNkc4UG1ieDJJVTVjUTdiUmdMSG5wVE5feDVTZ2MwNHBXUENfcVV3NVU1WFd6TGtJQ1NnbkN1cENhMmpDYXhBMXZGZG5OVV9aNFJ5dFBNckpJZVk0RQ?oc=5"
+   },
+   {
+    "publisher": "BW Businessworld",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcG1CREhISXpuWXFlSXRYb2xXRFZ5ZmFqN3VTaE9qRGFpcXhjTjZCbUc3RmN0a21TdFM4Ulg3Q2dJYldScE9sbHl3YWJmR0NhUnh0bUR5bzZJVU5mYWFpd3F1M0FtazB4VlU3aE50YlE4R2NkVnE3eTVDanM1V0NDNFNEU3h5SEtUNGdSLTc4RnBUX0l6NEpfR084aFFlcERtTnVFVVh5MXljT1E?oc=5"
    }
   ]
  },
