@@ -46,6 +46,108 @@
   "category": ""
  },
  {
+  "id": "2e9fceda2381bd",
+  "title": "Adani Energy Solutions Limited – Credit Rating",
+  "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_31122026172122_AESL_-_Credit_Rating_Intimation__002_.pdf",
+  "summary": "Credit Rating",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T11:51:52Z",
+  "first_seen": "2026-12-31T11:52:50Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [
+   "Results"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "fd5a828429ccb3",
+  "title": "Larsen & Toubro Limited – Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services P",
+  "url": "https://nsearchives.nseindia.in/corporate/PAM_31122026170608_Intimation311226.pdf",
+  "summary": "Completion of Business Transfer Agreement with Vyoma.AI Limited (Vyoma), Wholly owned Subsidiary of the Company and Share Purchase Agreement towards sale of entire stake held in L&T Network Services Private Limited (LTNSPL) to Vyoma",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T11:36:59Z",
+  "first_seen": "2026-12-31T11:52:50Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "0537901cd708d6",
+  "title": "Meenu Sacheti exits Modern Insulators board after second term",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa2pVd3p4TjU2eHFyU09PLV9mY19NcWs0Q2N0RzRpc1hUZnprNXh2eU5BNi1vdGloX0Z0eEVGb3JSQnVLUnVMMXo5amtMck50aGpOU3A0X1cwNjZCVG9WdWROWGhhR2xKbzRYczZ2YUpncjJwc1FSLUpuN21RSEZfY05Rb0tMM3lSVFQ0R05SWlpQU0ZteVFKV05jNUFleEZEQXBScWtCOE5fc1lKNW5qekVn?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-31T11:10:09Z",
+  "first_seen": "2026-12-31T11:52:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "modern-insulators"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "9c3077fea63c62",
+  "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090",
+  "summary": "With these orders, Transrail's cumulative order intake for the year has reached ₹4,030 crore. The company has also been declared the lowest bidder (L1) for additional orders worth ₹232 crore.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2026-12-31T10:48:42Z",
+  "first_seen": "2026-12-31T11:52:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 4030.0,
+  "category": ""
+ },
+ {
   "id": "9a83e4a08815c0",
   "title": "RECPDCL Hands Over Four Special Purpose Vehicles of Inter-State Transmission Projects to Successful Bidders",
   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjR0MnFoSlNXUHZEZjE4Vzhwa1otNGM4VU1pQUdGdEQ2TEtMaXJJMV95dmVTTzQ5MEp1THk4NVFVNjFMUGpaWHhzVjZINnVZcUl0WlZJVGxLb3Z1cGVOeGpUeDFKU0VIaFZ5UDFiZVZIckhtNmppbEV0d1B1N3ZwZC0wcHRTT19IM3N4b2habVpiZkx4VGZpdUVHeC03OXRrWldmTEFDMFY5UTN3X3M2cERUamFVbDU1aHRqaGVPbGR2MGZPRk51djJFcUppSWZQYzNGZw?oc=5",
@@ -422,7 +524,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Sarkaritel.com",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUx0SkFFUElZeG96eHdJX0c3cmZudlNjcC0wNEhtUUE3cFdMYVVZVFRveGZ2MFFGcGYteWZGM282d29GTWNwXzFlWDlycThIbTZodGFwaG12cnU5UHIzdU04MEQwVUU1bVJoRV9aTWFRb2xBcFJzbDlkRHBIZWhqUGtCQ0Q?oc=5"
+   }
+  ]
  },
  {
   "id": "05c2ce29dfcbcf",
