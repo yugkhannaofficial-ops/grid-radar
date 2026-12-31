@@ -46,6 +46,258 @@
   "category": ""
  },
  {
+  "id": "d7d07b3f9bdfe7",
+  "title": "Establishment of 3X500MVA 400/220kV sub-station at Humnabad in Bidar District and associated transmission lines",
+  "url": "https://www.pfcclindia.com/newsDetails.php?ID=2444",
+  "summary": "Request for Proposal Document for selection of Bidder as Transmission of Service Provider on Build, Own, Operate and Transfer (BOOT) Basis for “Establishment of 3X500MVA 400/220kV sub-station at Humnabad in Bidar District and associated transmission lines”. Final Result; Humnabad Qualification Status; Notice for extension of RFP bid submission; Notice for extension of RFP bid submission; Amendment No.3; Notice for extension of RFP bid submission; Amendment No.2; Amendment No.1; Humnabad Grid Map; Notice for extension of RFP bid submission; Notice Pre bid Meeting; Notice for postponement of Pre",
+  "source": "pfccl-tenders",
+  "publisher": "PFCCL (TBCB bids)",
+  "published": null,
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "first-seen",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation",
+   "Line"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "400 kV"
+  ],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "PFCCL (TBCB bids)",
+    "url": "https://www.pfcclindia.com/newsDetails.php?ID=2443"
+   }
+  ]
+ },
+ {
+  "id": "f7676969819e6b",
+  "title": "Transrail Lighting wins Rs 674 crore order from Power T&D and Solar clients",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmJ5VE5OWVBvYlBlQnhSRWo0QWdkdTB5ZWhsR21nMnAyRjVWc0JGTXZJQTI5cjluN0hkMnR4V2ZZVVZxUWl0MTctYllCYmxvanlEOHZKX2U4eHJRX1h2VzZEdnVTTnlwcy1ZNFhiSnZiNm96ZmpKZFA5VGNHSUk0WkNOOGlkejI3RDQzTmVzdERveGRTWGVwMG9CazFCa0NYS29ZT0swbjlpSUw3eThLZ2hwcHhKeHJWV1VNUjh4eDc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-31T09:55:52Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 674.0,
+  "category": ""
+ },
+ {
+  "id": "f494c66e48ab07",
+  "title": "Transrail Lighting Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=TRANSRAILL",
+  "summary": "Name of the entity awarding the orders or contracts: Multiple; Name of the country in which counterparty is exists: Mainly India; Amount of the orders or contracts: 674; Significant terms and conditions of orders or contracts is awarded: Includes T&D, Solar,Railways, Poles, Conductor(Including HTLS); Nature of orders or contracts: Please refer above; Broad consideration for the orders or contracts",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T09:53:43Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_23448_WebXMLFile_20261231_152342588.xml",
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Multiple"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "Mainly India"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "674"
+   ],
+   [
+    "Significant terms and conditions of orders or contracts is awarded",
+    "Includes T&D, Solar,Railways, Poles, Conductor(Including HTLS)"
+   ],
+   [
+    "Nature of orders or contracts",
+    "Please refer above"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Multiple orders worth Rs.674 Crs"
+   ],
+   [
+    "Remarks for website dissemination for awarding or bagging or receiving or amendment or termination of orders or contracts as per sub para4of para b",
+    "We disclose the information on new order wins received in the normal course of business, through Press release and intimate the stock exchanges as per point 18 of para A of part A of the SEBI LODR, on achieving certain internal thresholds. Multiple orders were secured from time to time from Domestic and International markets and few of them may / may not be secured from listed companies"
+   ]
+  ]
+ },
+ {
+  "id": "01f0b194c90c9c",
+  "title": "JSW Energy Limited – Acquisition of to be incorporated companies",
+  "url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements?symbol=JSWENERGY",
+  "summary": "Relationship of holding company with the listed entity: Listed Entity (self); Name of the incorporated entity: Not applicable as the special purpose joint venture company (‘JV’) is yet to be incorporated.; Industry to which the entity being incorporated belongs: Thermal Power Generation; Brief background about the entity incorporated in terms of products or line of business: JV to develop and oper",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T09:43:52Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "jsw-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.74,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3013_WebXMLFile_20261231_151351643.xml",
+  "details": [
+   [
+    "Relationship of holding company with the listed entity",
+    "Listed Entity (self)"
+   ],
+   [
+    "Name of the incorporated entity",
+    "Not applicable as the special purpose joint venture company (‘JV’) is yet to be incorporated."
+   ],
+   [
+    "Industry to which the entity being incorporated belongs",
+    "Thermal Power Generation"
+   ],
+   [
+    "Brief background about the entity incorporated in terms of products or line of business",
+    "JV to develop and operate the 1,600 MW (2 × 800 MW) Godhna Thermal Power Plant to be situated in Janjgir District, Chhattisgarh."
+   ],
+   [
+    "Nature of consideration for incorporation",
+    "Cash"
+   ],
+   [
+    "Amount of cash consideration for incorporation",
+    "7400000"
+   ],
+   [
+    "Details of consideration for incorporation",
+    "Initial contribution of the Company is Rs. 7.4 million. Any further infusion shall be based on further development of the project."
+   ],
+   [
+    "Country in which the entity is incorporated",
+    "India"
+   ]
+  ]
+ },
+ {
+  "id": "547ab7a736a781",
+  "title": "Transrail Lighting Limited – a press release dated December 31, 2026, titled \"Submission of Press Release for Order Wins\".",
+  "url": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_31122026151003_TLLPressrelease31122026.pdf",
+  "summary": "a press release dated December 31, 2026, titled \"Submission of Press Release for Order Wins\".",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T09:40:43Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "transrail"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "60ab4ec0bf9481",
+  "title": "Salasar Techno Engineering wins Rs 6.72 crore work order from Prasar Bharti",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY1ZoWnFaYlFEVDdaSERzWk1wSGlWc1dQX1BrdEE0UGwzaGRzZ2JRUTdtMjBoNlNyZ1lvSE5wRVY1SGZ6R0FxV2JGN0djdi1YWkJEbVp4bTZURmRBeFdjU3pSSDIyM1gwdUVHWWtKWmxyYnJhUHhZYkZPbzZ1WVoyWlNQWEZ4UUtvd25adHNveFBxbzBvR1h4ZV85R0lheVBvNjZOTkhST1ZlQnZSSGdKZERHZUVmX3V5clBLd1BlRWZiZURBdEE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-31T09:31:36Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "salasar"
+  ],
+  "segments": [
+   "tower"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 6.72,
+  "category": ""
+ },
+ {
+  "id": "08f5a4820c2639",
+  "title": "POWERGRID Acquires Humnabad Power Transmission SPV for Rs 6.26 Crore to Develop Karnataka Transmission Project",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFYzdDUwX3RBNERMaVU2bFFSRzFVc0stRk43Smt3TU5iLXZ6aHpCQTVTWTNTWVBBRFVzMU5RMmRCWThuaTZ6YU14NGRVZzEzdlAtM1BnWGdIMkUwTENhbXJURVh4SmJPSUdXQk1lX2F2TFJSR3h6b1FhWWVOWG9sVXZsdDROMVp5cmNRV201ajNaVlVjRGdNWFFLaWx0R3lCQzFrOVBENVJoUWo5RFBNVA?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Indian Masterminds",
+  "published": "2026-12-31T09:12:23Z",
+  "first_seen": "2026-12-31T09:58:18Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "powergrid"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Karnataka"
+  ],
+  "kv": [],
+  "value_cr": 6.26,
+  "category": ""
+ },
+ {
   "id": "81ca297493ab91",
   "title": "PFC Completes Sale of Two Transmission Subsidiaries to Power Grid and Resonia for Rs 9.94 Crore",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZW82OXhPbUZ6THVackNqeFhfVTM5WjUydEdVNDczbnhRWTd3T1BWNGR5MXI2Ynd6WE5FQXNsQWMwRWpwUkl3UjNpdlJHRVU5WUFkempZRFJYSUNiTVVxNnFjNlJSN1ZxWjRhSExoQmg3TWc4b0JrOVAwVVF1Mk5aaFpBOExYdkdTSDdscmhEQ09fYjNYYlV5OG5IZ1k1WjdGWXh2M2hFMFFIOV9QNFQw?oc=5",
@@ -571,6 +823,10 @@
    {
     "publisher": "매일경제",
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PdDQxSVNBZkdHc1lrRVI5ZlNEcW1LV05vajY3S25zVVBpT0h2UXhFc3FjeGRZekJkWmt4TUY0LTJ5WE1QYWhldGRlZ0Y2eFFwTHJN?oc=5"
+   },
+   {
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9udy1DZGtlS3pRMlBseERxYnFjUVFsSUZEZjZyVXg4QkNjU0VoNFp4UE1HZFQwNldaQlBXZmtVR0toQzFaYkduYl9xMURnT2dSaWtFYTd4cVhqbWppYWdTcUNQRWF5WllnbkZsWXZqNDQ?oc=5"
    }
   ]
  },
@@ -870,6 +1126,10 @@
    {
     "publisher": "PSU Watch",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREpNbXB2Nzd0ZkFSc1hQTEVwVG52ZzQza1VUTVl4VnRBeTdWMnMzb0cycFFFRE9RUExmdjVscVJ4THFjdGhsN3ZIcUw5SzBGSVh4akxxYnRrV0YxMWtfNF9FZklrdE1uYXFYZWtEZU0tLWg2SExoNjVVV1UwSlpwUkdiQW9Cdmp4WFpwZFBWbTZHbWFuc2EyV3FxSmRNN1dXYWdwSnZTOXpKcTAySktj0gG8AUFVX3lxTFBQSm1MZUIyaEJYdlpOX2R0blBaNXQyXzRLWEF2T1ZDOFRvLVdzVkVBdlczRjUtUFRyOWtJUEs2Y0lWY3NTU0tMeDlIcGNxV3JZUEFkSEl2S2pjWkNXLW5wRnlWeVBIQ1gtZUFFUV9wYkJQYURkQWZqdmIxTWg0QlBGSkJ2VlB3NEdCRUNZSmF2a1NoS2V5b25sVks5WUg3SWp6YzJMVU5vQXcxdWY4VDhqUXdzRWFUalZsRmp0?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSHBkdG1DWXN3S3JfSG5DX3FTNmJycFV4Ry1LVUdXU292VHoyS24xRFdFQmVJc1NkMWFkSjVtblZldlQ1c3FoTGFrUzNZWUVaYVptbXdVYWE2a3dfTGJkQWt4bzk0MUl0TzZKV1hGb2RoR1JUdFRNU3BoUVU1RWVKckNoN21wNlAzVHQzaEk1ZEVyRzlXN2Q4azNzVVlhOUFnXzREdEkwYXpFN04tdWJfWDlqRDFPbnpoSFJJdGl4TDRkeEpLRVRSN3llcVhBWGkxNGpfajVLSGg3emoxamRjcHUyY0NtNkZiUEtidmstcHI0bmh4Z3c?oc=5"
    }
   ]
  },
@@ -1212,6 +1472,10 @@
    {
     "publisher": "LinkedIn",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV3NSLTN1anFNSmxGd2hoLVJEczlqUW1CVVphdUR4OFZENHBXbUpISDNwRldQcE5QU0RZOU5MVTc3VG5zUDFTYUsweWkyeEZwUFpTcFZlcm9CbTcwd1NVa2lXN2tZdFBzdWdoRGhtZzBWRzRzeFdXZHUtQThyNnZmSlFuTi14OW5oV25pQ2RTUmdhUnpVeENzbkxBZ3BsWGRXNXJ3Q3RURDJhRU8zOTNadWtyenpoeTdsRFNv?oc=5"
+   },
+   {
+    "publisher": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQkZBbnJ6TUJyUTJPVTJNSW8zd3JrbWNJVW5ZN0poTGtFSDRvNzVfNmdvNWJXS29VbGVoa2ZmWUd0UVJCYjlSVmU2RVNWeWd6UHRLU3BqVmo0OU1VRXhCNUFFSktuZXpqbUFTNjNUS1g2WmZEdW91aWNmVkdrYWxvN2RRTWFEUlo4d3BfY2trSWxZNkNJUnBod09ud28yRGNaSW55VGI2YUluLVpvalZZaTc4TWpmNkF2YTVnMEpJaUdfakQyYXZSaG85V3A3VDc3aGxB0gHYAUFVX3lxTE1oS3hFemxHZXBYLXVIRzVHQWtjcmdQS0EwbUpUdE1ZdldZRzY5bzhRSzh1Zl91cTQ3bE9OREFXVDh5blRzc1BlYmVrUk5DYWxiSVlRN19XakhHVFJ0RVVfa2xPbHFhMnZYVUhvWVZ6V1pia2dab3hDSzRPLWRkbFJwckZ1dE5BTEplOTlxNVBXanJUQUlSbl92aGtwVkpfdVVDZVo1Skxra250ZS1IVjdlVmUtVjdRLVQ2RGVnMUtYMGNxSzlpLW12Ym5rR21wb2JMNFU1NzRRVw?oc=5"
    }
   ]
  },
@@ -1253,6 +1517,10 @@
    {
     "publisher": "Power Peak Digest",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yNWVGU2swaFV2aTFCcFJUeklTWWlfbF9CRFFwYUlpeG5IZ0Y5TU9DMFVfLWU0bTF3MUsyMWtwN0tMa3EtMTdmZFZvT2w3UUN5X2F3d3ZmbU1SLXo0NHR5b09WdFlFcE5TWHc1OE83YS1MaHM0LVhEWUNDUXFzdw?oc=5"
+   },
+   {
+    "publisher": "Wire & Cable India",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81bjNUS3BfeUF6ODV5WDdEUzhhY0lfTnU0OTUyekxDUTlsSjIxZWJuekE5U1g3bFYwUDVFTUxJQzc5SFRCY3phSm9hR1RZYkpDZXRFUk9mZk5jRm00TVJoN3ZRNA?oc=5"
    }
   ]
  },
@@ -2598,6 +2866,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHVqWHlvaFVQNk5WUU90d2tOOFV4OEs1a0V3VEdrc0JmSExna09kbTE0SGJpNm5ZM1hIcUp4RGYwOUtxbDVLbHpMdHhsS1BuYnVDaFFIXzV2NGhwRlA1TVZlaG5hMmw3MmZyazhycVZnYnBVdXZpYXhKQ1plaXBCbG1mN3Q5X3RIRzR0SUw2VW95RWIxNWszQ19RaDZXa3Y0SHpjaC0xcE11Wk1hdER2TFBXVjhyUm9uRlNYMXdTUTlPYWp1MEU5ckgwREZENnhwTTRTTEpSN0xrZHpaOXc?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOXpCSlhFUlpfaHlHcU5yZFJKY1dMOWlkLUw4bHdaMmUwcWFRcFFCNWl4VEFGNWVOZEU2akZCa1RUNFlKQ1BMR2Mta2M0cnl3SXB6WUVpMkN2YTBidjZUcVJtMkdxZDc2V2FIanVoUGlVclNHTHRUbEZ1bWt3Z0k2S2xvSHRGLXY2Q3ExV1E4MkFENlQtbEJvX01RN18tWnpZQkVSU1RxSEhVbUV6MGlmd1FsUWJNbW1MUTE5SEtrY3FRVkl5T2NLT1BfeWtoZ1JWNnJPY29qMlQ?oc=5"
    }
   ]
  },
