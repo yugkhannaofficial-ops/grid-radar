@@ -1,5 +1,32 @@
 [
  {
+  "id": "4a41e3644f977e",
+  "title": "Wire and cable stocks rally up to 10%; Polycab leads gains",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWlNUbzByZ1ZIVTNmWlNwcm5WR0VXa0tzUzk0ZmFMalltei1EcWpNelhSeVBjVHY2QUhiN3RtTUVHSG5hZjV2aGRNTWlvQTZsLVAxLWVxR25BZnNyR0VxTWdENFYzTVJSM2lLN3JvNW9SQkNlUmJlTVdmdEtNZWZlejVwSzNmZm4tY3JxS0ZnVGd6Tzgzd01WNGJGSFhPRThvQlJoU2lBaDFuejFyREdQVzV6Tmp5SUtRWmRFNlBDS2dTYWcxX0Vxc3RKN3ctSGl1aWhjRklDQ2ZZMGVwdHc?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Dailyhunt",
+  "published": "2026-12-31T04:19:33Z",
+  "first_seen": "2026-12-31T05:06:38Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "polycab"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "bb0cbf6979cd46",
   "title": "Polycab shares jump 7% to ₹7,247 as copper rallies",
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUxTZUVnVXB4Y2hHZ3kzTmFwU2lWaWJvZjZMbjYzanFnZFpsOTFRWUxwV0JTNGZpdmRVYTNGcF9FbEZWVXNzZUxsMmhNY3dtMkZkNE1SSGxBZUdmNF9pYlZRaUwtUzlJakR2WFNpZ1RFcTk3empMNmExZEdIUHFqWkN0RzgtUDhTMFFFZFpkZ2d0dHE2ZmhDbTJ0WThMZUxfYjZuNllR?oc=5",
@@ -15,6 +42,31 @@
   ],
   "segments": [
    "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "38a913afc98c6f",
+  "title": "HS Hyosung Honors Vietnam Subsidiary Leader",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50eFhhY2pmNzUxRVBPV2JnWFBwT3pDMlV4dDNXMzFzUFdDY1pNdVBnVUl5VkNTei1nN0JvN3BIY3F5QkFaaG9nU3lMSWkxaGM0bGVPWDU2SzVTX3B0WUZETGd4UVhqU2Jjb1EyaUF3Nzl2dVJ5?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Businesskorea",
+  "published": "2026-12-31T02:15:50Z",
+  "first_seen": "2026-12-31T05:06:38Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hyosung"
+  ],
+  "segments": [
+   "transformer"
   ],
   "topics": [],
   "route": [],
@@ -112,6 +164,14 @@
    {
     "publisher": "Chosunbiz",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMU10NS16MVRQNy13NzVkTVJlNTNYZzhUMDR5T3RMdUwzN3JOc18zNkdmb2hnS2NuVGVKRG5fZS15RXQxazJ5SzIxb2o2TmhHdWwyb3lLWUhxQk5QZnRoQWhYcWUtOXh2S2l3NFd0T0J0TkduWHk0ZDdaWVRHRG40TUNR0gGWAUFVX3lxTFBMVHY0UUR3LWJCZTNXSERtNDZIQXRmU1pfQ195ZHpPUURiTlZMMFA1QmY2SXFfaHdUZWgzZGRSUVB3NjJsY3FCT0g1Q01rT2F1M3ZNdDlJVEJPT2VDOUJ4Qk9Ea0FZb3dYbWxOT2ZsNjRPck5EQXZDeC1Xa2NLNGNlUnlzYUgtR0stSEZaN0F1UTh2cGtuZw?oc=5"
+   },
+   {
+    "publisher": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX05UVVplTmhRN1l3eUpYeVlqZ2JtcXluV2d1Ml9HZ0pOS1I5S2RfRUxZSElSaEd2eEwtMDJsbFFsUTJzSmtVLUh3djMwekVyakthWjdJeE5rbWhNc0Vub1Nxb1pNa245alhqMjlSUEZlZVZld1BZMkFlZWhtOEhwMHk2ZDE2N0hl?oc=5"
+   },
+   {
+    "publisher": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRE5ORlQ4UURDeGNWdElzbHVDTGk4YnJMNG56WVYtQnp6QTdvQVJZUjFoazY3cDVjalVfcFZKR1p4RXhNWklVX2ltbjlvOUJROGVPSURYR1ByNmV1S0lpdTUxRjJMTmhQcWF3aXZLemNfWE5IWDlkXzNqQkRKejNNSDlGZGRiQjhrNTN6YnFkTkJJUlJNR003X3l5UQ?oc=5"
    }
   ]
  },
@@ -268,6 +328,10 @@
    {
     "publisher": "Free Press Journal",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORy1GRFBDUzhWeVhHcnV0YmR5V2xVVF83V3VPOUozcFBhb2h4eXc0ZFJXSU5hanRmYW12RFVvUEQ5dHVBX1JmZjRLZjZydVM1WlBnT0lzU1o3OUNYVkctMG9qNmlRanRWWnd3bGJvd2UzaE9KUjBHRy1WSk5oeF81WmpsdlUxT0NEdVQzczVYajAwNWRrOW43cDZqak5nSUdKY2VFTHJ6dTQ4bUI2SmhFWHB0a29La1VtblVYNzc1N3pxN1Bxd1HSAcsBQVVfeXFMTVFxUVlkaUxvX20tam84a2k0R29POVp1UE5GZmFaZnBHTks0RUNNak0yYWZ0bkUzRDBiNlp0QmJFVDlsdWlNcWhEM2VHSS0zY2NGUEFjUG1iV1Z4aldCSmRPemdhQnBtdnEtMjNsYWpZc2hIRXY2MWxaRVVVU0xIVDRwb290NjJYV2EtLXM3cVM1QVIzNWozMy1WWGJ3VmRTVlZLb09adjNkT1RyOUZDUVAwQUdEVEU5SU01SHVoc2RCQjNlT1lTcjc2RFE?oc=5"
+   },
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR01JU3ptN3dIRmJETDdpdmxYd19obEMxTzl0TEtsSUNadHhiME83T0lSbUxwVTBrdDJDSV8wNWtKTlJua2UwQ1BPbmZYM1RFMWZjT0N6TXBKNTRmbk9WdTF2M3dBUzdCcVlTbXhZVEpEVjNVRWZVYTJ6VVZpdnlEcHFhWWU0Rk1XZkRjcTJ2NTdQWmlUNHFheW9iWlN3SVdvc1NmcHZyRHR1bVhEdXBnOFUzUDBLUmdUOEJyNzAxSXlzd3dZTTkyb194emo4NWtTZWVtb0k4V2hDTDB4dXp2cWFn?oc=5"
    }
   ]
  },
@@ -477,7 +541,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "OrissaPOST",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZlAwNm9zd1BPSjJzcTJkWEF4M2FXUU9oUEthbHJsTEhKeTVoWlN6eVU4UW1xMFVzUzlZSk5ER0xzX2lfZjlrcjlVNTNYN2RQMnp1aWs2N3ZkODBUSlFNcTNlaC1FclNaLUYtaHZjbXl2VjZkdG93b2dBaEM3cy1HbGNjbXFUOG1UYS0xRlpET0hkNVJXTU1pbnBSSzdQVm1IOTZjZHBldmZkd0syZ1NkVHl0TdIBswFBVV95cUxNZlAwNm9zd1BPSjJzcTJkWEF4M2FXUU9oUEthbHJsTEhKeTVoWlN6eVU4UW1xMFVzUzlZSk5ER0xzX2lfZjlrcjlVNTNYN2RQMnp1aWs2N3ZkODBUSlFNcTNlaC1FclNaLUYtaHZjbXl2VjZkdG93b2dBaEM3cy1HbGNjbXFUOG1UYS0xRlpET0hkNVJXTU1pbnBSSzdQVm1IOTZjZHBldmZkd0syZ1NkVHl0TQ?oc=5"
+   }
+  ]
  },
  {
   "id": "94f249da65f43d",
@@ -919,6 +989,10 @@
    {
     "publisher": "Sahi",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3JjZjIwWU5CU2lVRXd6eUU4TDBHMkxLTjlKYkduVlhCVEhqVXFsbUZyWmdqNWNCak1KdjhIa2dCakFXMUIybE44MGJFU3lsdEFWUy1oM0hJZXl1ZDlpRG9oNzNMVWdtc3UyZUVlZDY4UTYzSko5ZEVrRTdXSzRNbVJYUHdjSTJUNFpIcjFzcGdUOUpzOTlFN2dJaw?oc=5"
+   },
+   {
+    "publisher": "Power Peak Digest",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxZGxOQlZ0N1dGb2NOLXFVaERPdDJtQVY4UjJYX05vNjMtOHNqbzJGMjBCaVNPeXNGRVBmUEZycWhlNUtpdkFJM243cDBBeVBRRXBZMVNCZXpkaGRPYWtZeVJQZm5PWHBMMXBXQXJJS0c5Y1NnSUxqV00xbw?oc=5"
    }
   ]
  },
