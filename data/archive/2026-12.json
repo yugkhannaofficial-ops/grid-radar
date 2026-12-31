@@ -23,6 +23,31 @@
   "category": ""
  },
  {
+  "id": "59cd2a731ddfbb",
+  "title": "Kalpataru Projects International wins Rs 2534 crore order for Power T&D and Buildings",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT050Y3FBM0h4MlZpVmZES2lhaHMtUzl2dVhQbzhFU1U0UzlMZW1IRUpra013am8tQTgwTlNtTXJTRWM0VmN1LVNoUDlBSEIzNXM0Um5NQjBhWHVMMmJBOS1tRFJGLWVybTZTRDBaU1l5ZWtRc25McUVBWnp3TnE2YXJQWS1iY3RXbDdaRDczaXdTNzZFc3FSZDZkaERjNE9uQTgyUGJOeVFqVG0zZThBRV9lRXVKdllVaS14dEFfZHZhQQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "scanx.trade",
+  "published": "2026-12-31T12:52:38Z",
+  "first_seen": "2026-12-31T13:06:50Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kalpataru"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 2534.0,
+  "category": ""
+ },
+ {
   "id": "8b0dc4f0610019",
   "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar",
   "url": "https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar",
@@ -41,6 +66,31 @@
   "states": [
    "Bihar"
   ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "4ae1036a69d953",
+  "title": "Adani Energy Solutions Limited – Energy Storage Service Agreements",
+  "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_31122026175924_AESL_-_Draft_SE_Intimation_-_ESSA.pdf",
+  "summary": "Energy Storage Service Agreements",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2026-12-31T12:29:49Z",
+  "first_seen": "2026-12-31T13:06:50Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "adani-energy"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
   "kv": [],
   "value_cr": null,
   "category": ""
@@ -177,6 +227,32 @@
   "category": ""
  },
  {
+  "id": "155c2b6c500fc7",
+  "title": "LOYPOS’ Conductor Tapes Sees Growth in India’s EHV, Submarine and HVDC Cables",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwNGhyUFZEd0x3UzRKU0p6WXBIREpzWTJZZzhMUnBxdUQtcS0xNVhQNkdHc2NBRjl6Q1VENlZ1VFhIQ05oZGZxMU1TRVZLUk1hMVRPMVd2dEYxZGZI?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Wire & Cable India",
+  "published": "2026-12-31T10:19:55Z",
+  "first_seen": "2026-12-31T13:06:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "HVDC",
+   "Conductor/Cable"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [
+   "HVDC"
+  ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "d7d07b3f9bdfe7",
   "title": "Establishment of 3X500MVA 400/220kV sub-station at Humnabad in Bidar District and associated transmission lines",
   "url": "https://www.pfcclindia.com/newsDetails.php?ID=2444",
@@ -234,7 +310,13 @@
   "states": [],
   "kv": [],
   "value_cr": 674.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET Infra",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR3JCSG5KUFhUUzRDY2VuUWJGN09DUjExUWhfNmUxUWFrQWZ6RHlQSFYzbndtZHJnZnJGREpkajQtT2lZMWdycGRzeVhPQVhxb2xOT2YtWXliS0NHRlc2MHhOZFczZzUzUGN2UTF0bFNUaHVlSC02Mjc3cUo5LXZ6TlAtcklMWVR6akUwZ3g4MjN2dUxpVnBOb29sd1c5N2E3dG5JcHUya3NLcmc5RG9zUW1vMXB3dnRZZFJpM19kRzU2cTBwNWlURWJJYkNxTDNkWEZBbmFvWXVRMDTSAeABQVVfeXFMTXViUnVwRHJwaUtaeE9JaUJhVGFhb3pmUTVXTFJaRHBnVzAxLWJZbzRLVXpjZjRmOEcxSVZSRWZKUVRsNXVUY09NQ0FmSTVSOTRwcGl5bGt1VVVrQVE2TEdLd01EOVVpS2M3NGFPS1QydDNRamVoOFR0NklWUV9pMHBtRkRvemVPTzFnX09EVHlpR0xlaG00QkVMVG5oTThSQktfM2t3NlZKWTd0Y2VkYWYtRWlmQnBNMGViVTVpRTFwd3BCSWo0c3JTX0owbEowcUMzeWt6RHJlUm4zVEt1UFA?oc=5"
+   }
+  ]
  },
  {
   "id": "f494c66e48ab07",
@@ -529,6 +611,10 @@
    {
     "publisher": "Sarkaritel.com",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUx0SkFFUElZeG96eHdJX0c3cmZudlNjcC0wNEhtUUE3cFdMYVVZVFRveGZ2MFFGcGYteWZGM282d29GTWNwXzFlWDlycThIbTZodGFwaG12cnU5UHIzdU04MEQwVUU1bVJoRV9aTWFRb2xBcFJzbDlkRHBIZWhqUGtCQ0Q?oc=5"
+   },
+   {
+    "publisher": "PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSllvRUc5MzZORjMtX0xkNHJ4SWMybnpDaHFrbVhCVGszek0zcGotQm00eWpXdGxjMTE5bERxbF9mVTlhUTRCYjg5Qmp0YTduTUNmTU81N1NEY2dMMGdqQWw0ekxUV3dVLTBhNWlVLVhZRzNiUVZqOUg5UE5LM0h3a3g0UmU4ODRhQUl6Y3MxcEt3YTVnTXBtejVidUhXejZSSmlwb2FYTFhVZkVGQmJaS3dIb192dEJQRWFxUHJVa0lBcXFmLTg4b2FvbWk1ZzJFcENwSVBKNTlua2vSAegBQVVfeXFMUHdTRHpQdU56dmNsTWl2WFE2MVBZaGFjUUlDa1IzNFl3RVFMeEEzdUtjVVVNeVpUTmJpeUplb3lVNTFRSEdJSHB3eWRFWXRheGJlU2dTd01QSFpjVWdZTmRYTlNzNWVsamE2YnoxdjBPSERzV29KUWV4eVRRalhoZTNEQXluNTBXVXJQOVY4UTlQWTktTFpCUWFhQ1gtMzlpMzN5MHYyc0hDNndwWGsyNnRhNUJ4VHVCVmFyN3g1VWt6X0h0ZFplNGNDSU12OS1fYjU2d01xWG5NZWljUENMel96SldyTjFyYw?oc=5"
    }
   ]
  },
@@ -3851,6 +3937,33 @@
   "category": ""
  },
  {
+  "id": "fb1cd9ef60c2bc",
+  "title": "KPTCL Recruitment 2026: 1,375 Posts, Apply From Jan 1",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ajY3RTdVeVhIQXEyd29kOXBrVlRTTnVaQ3doR0xyQXExbkNVTGV4c3VkNXdoVEpHel9KcG5YU0gyaW10VUpBYkhVQ3czaDdTVXdhd2d2dWF5LVFHYjh0enRzR2N6U3NuakFJ?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "AglaSem News",
+  "published": "2026-12-28T09:57:56Z",
+  "first_seen": "2026-12-31T13:06:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kptcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "16b522805088a1",
   "title": "CERC Approves Transmission Charges for 3 GW Renewable Energy Zone",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLTdsQVdiRXg4TkVLX0JBVUk4UEJCN1ZaM2RKNVJ5Nmh2anByeTJIbnV1TTJablgwRHBzd25MVlFpUUUwaVBJX0R0Zk5zTjZuVE1YZlA4VUlkanFMTlQxNG5fUGU2LTF6c1hnT2x3VHZBUlBOdlhZdUtjZmFVblAxdTJTOWZXdVExYlY4Z09RYUdxb3JtOTl5TQ?oc=5",
@@ -4974,6 +5087,31 @@
   "states": [],
   "kv": [],
   "value_cr": 262.0,
+  "category": ""
+ },
+ {
+  "id": "9b0fec7bc06378",
+  "title": "Siemens Energy AG (SMEGF) stock price, news, quote and history",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lZG1FWEdydFRSR2s5V1lGcmxxa2ZMNmJnanpCaFdIcjhxUDE5Vm9BQ2VyN0RGSE5ablJVa1MwSUdycXZvbml2QWROak95MnZHX0pz?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Yahoo Finance UK",
+  "published": "2026-12-24T21:00:00Z",
+  "first_seen": "2026-12-31T13:06:50Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
