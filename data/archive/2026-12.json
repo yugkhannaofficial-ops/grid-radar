@@ -4240,6 +4240,10 @@
    {
     "publisher": "Adda247",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NNWJkd1hpM1NoV0ZEMTRMdi0xUmVGdmZuckVXY1ZaT05qRXU3TE1uaWFhTFVPbDhGM1lEZkRCZHBVV0NjcEJ5YjhfNm83bngwd0QzUndyOW5Rb2lENmJVbWd5QnYxMDBISmI2clo3aGU5VU1iUEE?oc=5"
+   },
+   {
+    "publisher": "Jagran Josh",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUVZ5R3Bib0QtenV3VUZsbThqS29EY1JtdER5aXFIa3FuM21xejR2d2twWjlHM3lRU2JkWk5Vb3ZDV0t1NUFCMlpEQmEwLVl4RXF2ZFJTNzM0Q09wX2p3d0JlblYwcnk5STVtSEFNYjNqSjQ4Y1ZxM2I1UDBlMk92V280QkloNHMtZ1YyNElIMF9xOEFsXy1PN2dENmpvQlhXSXR5YzlDdjZUSHYwY1Fodms0aXJKV2hqOEI4RjQ1b21Gajg?oc=5"
    }
   ]
  },
@@ -4447,7 +4451,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "informeia.com",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWbWZCOWkyMDF1ZnR1VUhFcHZPVWNyMEQtY0xnM29yUUl0b196Wk5qMHR4d2dsb05WV1lUNVpLYXZzU1ZsQ2NxamVGVHF2dlFKN1RfQ3BMWHc4QjhPYXN5cw?oc=5"
+   }
+  ]
  },
  {
   "id": "16b522805088a1",
