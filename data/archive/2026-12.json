@@ -1,5 +1,28 @@
 [
  {
+  "id": "29a4aa50a397f1",
+  "title": "Bharat Coking Coal Awards Contract for 25 MW Solar Power Project in Jharkhand",
+  "url": "https://www.mercomindia.com/bharat-coking-coal-awards-contract-for-25-mw-solar-power-project-in-jharkhand",
+  "summary": "Bharat Coking Coal (BCCL), a subsidiary of Coal India, has awarded a contract for the engineering, procurement, and construction (EPC) of a 25 MW grid-connected solar power project at the Dugdha Coal Washery in Dhanbad, Jharkhand. KPI Green Energy won the contract for ₹1.3 billion (~$13.86 million), including GST and 10 years of comprehensive operation and maintenance (O&M).",
+  "source": "mercom",
+  "publisher": "Mercom India",
+  "published": "2026-12-31T13:57:43Z",
+  "first_seen": "2026-12-31T08:58:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Jharkhand"
+  ],
+  "kv": [],
+  "value_cr": 130.0,
+  "category": ""
+ },
+ {
   "id": "8b0dc4f0610019",
   "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar",
   "url": "https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar",
@@ -17,6 +40,54 @@
   "scope": [],
   "states": [
    "Bihar"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "81ca297493ab91",
+  "title": "PFC Completes Sale of Two Transmission Subsidiaries to Power Grid and Resonia for Rs 9.94 Crore",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZW82OXhPbUZ6THVackNqeFhfVTM5WjUydEdVNDczbnhRWTd3T1BWNGR5MXI2Ynd6WE5FQXNsQWMwRWpwUkl3UjNpdlJHRVU5WUFkempZRFJYSUNiTVVxNnFjNlJSN1ZxWjRhSExoQmg3TWc4b0JrOVAwVVF1Mk5aaFpBOExYdkdTSDdscmhEQ09fYjNYYlV5OG5IZ1k1WjdGWXh2M2hFMFFIOV9QNFQw?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "Indian Masterminds",
+  "published": "2026-12-31T08:30:02Z",
+  "first_seen": "2026-12-31T08:58:46Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 9.94,
+  "category": ""
+ },
+ {
+  "id": "11a70ebf993547",
+  "title": "H.G. Infra buys full control of Rajasthan power transmission SPV",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUXRRVG1VYnZFejM1dGhxWlBUYmh0NHFQS1ItZ2FDRWIydHdsbWdGaExNWFVXTmJPYkxqbjc2RXlrU2JFRjJyYXM4ZlA3c0RpejRaUTRJUkQ3QXhGLUdFTXU0SjN4dkVYcEJzTDIzV3lQQjUyZjVhanFBS2tZUTkyVzM4Z2kyVGdHdjlqWkFZYjM1OE1WN2djYmN2Z2x4dU8xR1ZqNldNVy1PZWx0R2lqc2Q4LW5ET09odmhwZHc4cktjemNDelhJcW5oSXFPcjQzSWdlbTBkV1Vwd9IB3wFBVV95cUxONmZBbDFSdVcyRXdhX1dyWjRMazJuWjN2WHdHcVlSdVVBSW9rb2QxWjR5TmxSd3dfaGhvLUFKWEZ2ZVRUNjhRQkJTNXhIaFhCNlJERVhBVGZDOXJCV0lpU1FseU9tamRlUFBRcmFLMzBCMF83WHpnaDAtVUh5U0dNOUVydlBlTVI1LXdoMjRHOGliY3pDaGY5cnZNSTlMRjI3ZXpPWGg2amdXcnBpS1Q0VFB3SjBEOXk3TS1CMHhsQmRXR1RKZ2tiSXNRMHU0RFZ5UEN2NF9zS1oxTXp4dzNR?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "rajasthan.economictimes.indiatimes.com",
+  "published": "2026-12-31T07:12:57Z",
+  "first_seen": "2026-12-31T08:58:46Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Rajasthan"
   ],
   "kv": [],
   "value_cr": null,
@@ -192,6 +263,10 @@
    {
     "publisher": "Trade Brains",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWGgzVTc3SGwxUV94N21wOWloTzZsaGVsdklMZWdvb3VfM1VNYkZ1QjRCQmdIMWM2SGNJTExqeDFKbE9GTnhtVVJUY2U0SjJKZW5xb0dEMDRmRW85U1diUXdmajB0N0s3RThzbExyYkxBa015OWFhYUdpRmZvMWlpaVlRUnUtLVJvMXV1MHhtR3ZtV3M2THNNZkNRMHdFVXZPdzJfNVdCdXdkMXZpM09jcm0yek9Sd3B5Sjc4OGNUcnlaNjIzNTVyMHlTaldhWEtVeGlIbWtB?oc=5"
+   },
+   {
+    "publisher": "Business Today",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOHd4czBYVzBqYU9XWDJJcUR4cXpDRWhWQTJJcnFBTVhsN09BanFPaXM2VVA1dnFtLTBaM296ZnhwZWRXTGdDckZ3U1lJNWVLWVN3ZWZwZ1E1VkhhTmVYUWZxTjlrdWF4Z2Yzd29MZ0FTWVhmNGF1elJBSG9VcC1FNlFOS0VtbnBPYUJUUHBHYkFmdzN3MXdTOHRPc1UyY1FDSEU3bWRlNTh6aU5Ed1dNV1JsWktHWjRtVkJYTUliaVQ2NEVVajFyMmNTc1VsbldoWEhBZnVGaXo2ZDM4bi1LNWhqT0ZKNkhV0gHuAUFVX3lxTE5DMVhzdnNxTE1oR2JhNTBOQ2ZTV3BsdkZEV3ZwQmNOeTd3VVlSYWZFVk5Vd2hhd05zQWU0M0E2ZWtsRkRsVk4wa2NMNmlUNDg0OVJaaVJUXzFRMGFZbENZRE03R1g4Y0NZLUdUT1dmY3JhZTJaaWJZVXgxX0tWWVdmODZoZTdjTGM2LXQ4MmtOMFlvUVFGYUJrWmROOE9zZU8zekJydDdwSEUwSTJTR0VRR1g5NUtZZkh6bTZraXhDcDRoajNnZldkQ05rVGxZMEs4S29Sem9PZDI4QTJnTmxIdVFLYVd1NEJOcWpnZ3c?oc=5"
    }
   ]
  },
@@ -364,6 +439,10 @@
    {
     "publisher": "Business Upturn",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHppZFBsVFpIbWlfeXYya1hlSkpDaERwQ2lFemRMNTBZcEdXcDR4MXVCRUJNQ3ktUW9ZTXcteDVidXZTN1p3UUJkaXFkZEh1VEVkbll0VFJRMVJJemZ4U2ZadkQzVDA5WGZvZVUzRVBkMVh4Smt6YTQta2FfQzZMMTYzb0JtNElsbU9iMWZ2VDFIT3Q0N3pLYVh6bnFFb0tY?oc=5"
+   },
+   {
+    "publisher": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ3JBYXduMUZNUXFfN3VSeW8yLV9nUXRNZG9ka1I4SUhJOVV5cEtjemt4dG82RnU4U0toTnd6Rlo3MEhpTjdaTjRlQ1FJR19heGQxZFBOaUlFR1hMOXNLU0tRWjhKN3FrY3U4UndoUklBOUdGcFJrWVNkUVZVYWFSckVIam9Ed3hXc2Q5RTJUcw?oc=5"
    }
   ]
  },
@@ -541,7 +620,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3RMNnJBVllVVEVMeV9ZRmdETlJ1Q0l0djZ3dDZvb3RmTmRPbk1ySG9MQzdkaEprcVJFbnBDcGNzWE5yNkd4OUtxMWF4RVptUzVscnZrUXI0Q3B0TXNxdzhwZkZPZlJPZnNQbVBlUGZ3VUZtbUtuU21rOUF1T2diRnFQQXZZVzAtM1ZoNF9jSG90NWhTUGF3X3VaaUVoOW9sNTAxSlp6eGVpRHU5?oc=5"
+   }
+  ]
  },
  {
   "id": "a56cd0ea560104",
@@ -2258,7 +2343,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcEZ1ME5xel9uYk5ER3JwS0pkTjZCVV8zNEdVRFZTankxeGJYQWJNYlNJd1Z1T19ZdVBaeTBRbU9MaWZVMzZDQms1MHg1cGt3WmJQTTdZVzJNLVIyRElSMENWczJ4VjBRZld0ampqSkpBT21Wcm1PR1plOWRmckJISG1OejZRQ3AxN0dvN1Nzc0p4YTNiaXVBN1VvajItN1ptdUtkQWJpV2RscW1sQnZCcFNySXctQ0MzRFdoRWNkeVlUMWs1aTNJX0JCd1BGS1BIX1BNcGU1cDJtQ1Z1TEhFZjJRMHNhZ1VVcWdr?oc=5"
+   }
+  ]
  },
  {
   "id": "1234ad9077dad9",
@@ -3167,6 +3258,10 @@
    {
     "publisher": "PW",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BX2dxTWlTWUE4VVBRQVBUQ3BLWDJIc21rSTFsVVZINmFJc1F2NEpySk96LURRaHAtOGpscEh6Zk11VENjTnliM0pVSnA0UnplLXZnUG1icEh3Rlp5LWozY1EzZ08?oc=5"
+   },
+   {
+    "publisher": "Adda247",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NNWJkd1hpM1NoV0ZEMTRMdi0xUmVGdmZuckVXY1ZaT05qRXU3TE1uaWFhTFVPbDhGM1lEZkRCZHBVV0NjcEJ5YjhfNm83bngwd0QzUndyOW5Rb2lENmJVbWd5QnYxMDBISmI2clo3aGU5VU1iUEE?oc=5"
    }
   ]
  },
