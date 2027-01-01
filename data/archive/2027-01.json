@@ -460,7 +460,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjJmOVJKVzZtWlh6aDBzY3NFQ25iMUxkZUJLNk8zQ3Q0SkZQSmg1djBPQVpmRFNJUThDNmxYM0tzRXZ0d3BXVnliU0syYVpzc0d6MHVjZlNqZlZuZWl0MW5CeUZwZ0xaRHJGRXN3MGIzZjB3OHkyWDNITEdad3ZsRmRmZ0dBaFlIeEpHd1VnWEY5UEd2dmpsNlhZZlcwOXBhV2Fmc3M1d2M5cHk3QTIyNWQ2LTh0MnBWVUJsZllxZDlJcEFDLUR4N2VxbGkzR2hvRXc4?oc=5"
+   }
+  ]
  },
  {
   "id": "fda617fbe021f0",
@@ -1162,6 +1168,31 @@
   "states": [],
   "kv": [],
   "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "b97cc0ebc352a6",
+  "title": "Resonia bets on drones, mechanisation to cut transmission project costs, targets ₹1 lakh crore AUM by FY32",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZmd0b19kWDQwVU9sODFXeS1oMjRIbzlOTzFjWXFiWHAzWFNkZ3FfaEgxTVdJQUZ3VURIbjFVc0VLRi1oZUxhbE5pMVRpQ3o3QlNFQkpWelhfWkd5RFpvOW91M3ZlZzM3YzZfcVZiZUdWSUJOQWhPZHNiTk5kYnNYeWMzUXJ3MEJ3OWhzemRYdHRxUFYtVUVaal9SR2hxN29YcFFzY1VxNW1oZmhCRDdfZVktNVVIRUdDdTROd0dBNnMyZldtaUdxQ1NtR2JvRVpockdjT21zOGpBNHUzZC1IaWM5ZUNrc194NUVSM1l1V0RaSi1WcHE2UVdPQWFtYnlMaUlzSzdNONIBjAJBVV95cUxOdzl0QmI1NUYyX1U2N042bmswQ0Jyb1dSZU1mSDJ4VnF6d3EyMm56SXBTREl4Q1JPS3UzSWFTMTBFRkR4dldoendVbGw1UWwzcDZiTWl1LXlFa1JENUZscGhSOXdNR19VcTlqMmFXbXJESXp4UHl1RXJJbEctLXJXaDk2aVlpYUtvYVB3ZVhqQXYwS2RQWjVsMW0yWkNHTnJ0UmxmU3BBZjhPZEtqdm5oLVJ2YzVkcXpnUk56Y0c2emZWWnpuQ1VycW03OHpGRThwbWx6NmJDOXJmME5DV29FV01jaEoyTFNRZk1DRWh0V1BOdVhhRUhGa3VwVDhwTVFzbE9uZ1ZFSGYtUm15?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "ET Manufacturing",
+  "published": "2026-12-19T08:00:00Z",
+  "first_seen": "2027-01-01T22:46:53Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "resonia"
+  ],
+  "segments": [
+   "owner"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 0.01,
   "category": ""
  }
 ]
