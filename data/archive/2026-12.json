@@ -151,7 +151,13 @@
   "states": [],
   "kv": [],
   "value_cr": 132.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Business Upturn",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHdTZlpzamVUN2NTX1N4eEt0bWVnRkJIYzhGSHd0Si1uRG1ldWRxUHFJOTZ6Q0tHMlgyRUZ5Y3pKaUJOOFRLMnp5dDBWRzhNTERkc3BrWk4tdnlXVUpjWE5vbFg2bFFCc2JPcm1ack5WRld1OHUyenJURG1Ld0Jzb014MjlTdEZBMmJLXzVxQmFrbVJVXzRkTks2S1VEMVR5dTZ1ZjFfMW96TUdCUy11WmxpT0lpd1BrMUM0OEpNOUdUczNrUHdmMFBDY0hSR0xuZVFQZ0ZVQWFRRFBBcUxF?oc=5"
+   }
+  ]
  },
  {
   "id": "3efad014257e07",
@@ -352,6 +358,10 @@
    {
     "publisher": "Multibagg AI",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmpJR0lQOUY5blV2dDBVZlIxelcwbzdSTUtUWjNHbXliU2tORzlzbWNOdDN4N2RpY2dPZGZ2d3JuLUxYNFNxWnNwQmhYY2U3MzN2Y01nUDJvQWZwampIdFpCOFZCSm9CZkM4UHJLUnpQMlVtS1ctX3JZd0xhWmtoLVFn?oc=5"
+   },
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbnpXaENhVlUtYTI1Z3BvV3gyQkFQakFaUkRKQkdVMGlCUHpmbkVFbjk0am5pZnZUd1NuWnRvbnNEUWdNS2otOS1jTW93WTQyeHNycHJ0UXdoSVI4MlR5cl81Ymp4eDdvUWU4S1h0azZXYTRCVmFnQnY5UE4zNmttc1FOSHFpU1pBSGxCMDNBWGVYdzEyZ3QyQndrclA1WHBoNnBBV0gyYWk5Mkc0LVJmbWp6OE12S3daQXc4Ti0zNUNxbUM5WFgtQUJpVjZUNnV5bHptcFBwMDJhQjJ4a0ZOZl9wTdIB6AFBVV95cUxPLTctNGVjcGhCSkhHUjFyM3h5MWt4Q3ZBY2FxdWV5SENfZzE4clpyRHowaUhfdTZWS0tvc1F3QldtbUxRRC1NVXBnT2E4STZmZ1p4TEdLSWdiV0lyOGxmWE5VRzkwREtpNXpkbjV1VmxFY205SkNxenRLTXBZY3ZIUmwzQldxS3ZoQVNaaFRsd2Z1dHJkUEdqLXNqTDA2ZE96VnRKSl9IbXpWeWktcy1TcENSODZNYjNUQ0FCemZmQUZ0ZjFBWWlnVC1fdnlpT2lUanNQd3FicWhxcFlZY2ZEQ0VDSFZlN1Jj?oc=5"
    }
   ]
  },
