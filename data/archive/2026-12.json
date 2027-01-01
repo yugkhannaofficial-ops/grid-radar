@@ -556,6 +556,10 @@
    {
     "publisher": "Indian Masterminds",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3RMNnJBVllVVEVMeV9ZRmdETlJ1Q0l0djZ3dDZvb3RmTmRPbk1ySG9MQzdkaEprcVJFbnBDcGNzWE5yNkd4OUtxMWF4RVptUzVscnZrUXI0Q3B0TXNxdzhwZkZPZlJPZnNQbVBlUGZ3VUZtbUtuU21rOUF1T2diRnFQQXZZVzAtM1ZoNF9jSG90NWhTUGF3X3VaaUVoOW9sNTAxSlp6eGVpRHU5?oc=5"
+   },
+   {
+    "publisher": "Legend Officers",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6Zjk1TkI0X3J1QzZSWDFzbnNlLVgxYWNPaWp2Q19MN3NvRk04LXNiYnpGLUExZmhPR3RNMVVpZk1vbGFrSVA0TGFPWG1aaDZQT3JUWm1WSUwwSHdITFJ2ckdhQzRwd3NFS0RoZ0QyOW5DYVhD?oc=5"
    }
   ]
  },
@@ -10563,7 +10567,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "FreeJobAlert.Com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNEN5QmRaSHhlLUhodDRya1JJMFN5SXBVYnpzRkJVUUxiNWk3UGJpenExY0NSQWUyWDN1YnRGWmpKbmVob3pJZjl2NnZnZ3ZoMmFWUUhtRWVNaWhwWUIweU1EaDJCM0o0X1QtUzVibVhWWURub1ltVTZqZWswR0FrTnBuOXROUzAtQTFiSUZCN3ZkejVIQnk1SXZLNjYwRnc?oc=5"
+   }
+  ]
  },
  {
   "id": "d0f5813789947d",
