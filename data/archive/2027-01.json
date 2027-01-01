@@ -26,7 +26,8 @@
   ],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "detail_checked": true
  },
  {
   "id": "8fd11938187014",
@@ -101,7 +102,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUU1BVGNQbG5idndJZlpDTWdiRE1EclREclIzcEppX090OUF5czIxV2tCZ3RsNzRQZnlsT2xuVTdkTm9sbFQxbUJZQ05uZGxIUnRTU201YjBSaGRueldSOFUzd3JUODBSVkI0WUZ3ekw5SlpzeFBfQ2Jxc2tlLWdNMzFWc1Y1aHhiRFc1Zi1TTmRFUEJpRHYzSm9MTDJVbEhfUXpXSUVSaWRVUmhfaW9PNXNLZmdpWjNYT1Rtd0ZoWHhVRkVzSzdDMDlrblJ0ZnllS1pKNEthVWdReDVwVlFNZGxCTG9sTF9MNnNxZ2gxZEpSdw?oc=5"
+   }
+  ]
  },
  {
   "id": "ea3b39018e6f9a",
@@ -213,6 +220,33 @@
   "tab": "news",
   "companies": [],
   "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d8f747e0615446",
+  "title": "Bajel+projects+powergrid+transmission+line+project | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa3RTNmJSQ20tQjFNYnBtd0ticHF2RS1zNmVFa2pOc245Wjl6dWdOSlM0S0FhRmlJUmlrUFB3MV91eF9GangtUGUwR2xpSEdzSkJfM2xJN01TcXhRYkcwanBETkVWTktTTUJrMm5iSzc1dVF1Y0hqVTJtbXdyZVVnc0lkUDU3NzV6T0JtSDhVMXRMWm44UUdWWmVpWWZWblE?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2027-01-01T06:04:25Z",
+  "first_seen": "2027-01-01T11:52:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "powergrid",
+   "bajel"
+  ],
+  "segments": [
+   "epc",
+   "owner"
+  ],
   "topics": [],
   "route": [],
   "scope": [],
