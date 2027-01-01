@@ -120,6 +120,10 @@
    {
     "publisher": "Equitypandit",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVVOV2ZtdERJWll2WjBWOV9MZ0RkcjRmSzRXRi1GMmZmcEFGLUhfQm04WnV6NjRvZFhJR0pyVFdTUk9rMVZGZDFvM0l5VmZSYWJfeEViWHRPY05QYU1JcHo0ZHRSVFgwQ1lXNmdubVlNNzROU2NxZW9udEJVM2I5TmphMzNQV1l6?oc=5"
+   },
+   {
+    "publisher": "CNBC TV18",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcDdLQWtRUnI0ZFNTc1pjVWZXMEw3SUxYcW9UUTlYZjJoN2lnVWZhM1F5cm5JMnNZcjdiMHlxN3hxTFJSaXZ3R0F1QVlicXJUNkdTMXBFRktSaEVRZS10bWdlR1h2c3VINUJycW9hTGh5TnpwU1ZHT2UyS0FqYUNLQy1mQ2lkbVI5MkhsWEZ2N2trU0Rrb0sxSXFiVWNHYXhycXRPLXFpYTRMS1ZIUHJOdW0zUF83dzk0UjBIR0VXR1Jvb3VIVVlZb3p4WmhYdw?oc=5"
    }
   ]
  },
@@ -184,6 +188,10 @@
    {
     "publisher": "Kotak Neo",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHNadW0zS3RjUFdYajc4VWdsb1MzZ0NkcUowQWRwdmFIQzFjT2ZlNXUtNXdBOVpkZjVtMTVJczhta2RZdXlMQnR4SlFNLXN6eHNKNmhScjVxakFqSlEzbnA4VlJEMWN2MjNEQzVoc0xzLTgycjdiTUNmdjNtXzk0c3hxRTZKZ19EX0tBMVFXOGxWd3J2Z255eFlQczRxU3h6R2NONEQtR0VBRG1rQWdpUjk3X3QzM005cllXTw?oc=5"
+   },
+   {
+    "publisher": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUZYUHZSMDg3S1ZTUVRJUWY2OVVBdGVQeUhTMzMtZ3BkRGhybm1NakNvR1RYMFlZRjI3ZVNzSW9veEhscjZYWVRZOGp2d1ZGWDZJREhoZWxxMmNJRGllWnBDSzVESnNZOE9ZU2dTZW1GdWtsSlY5RzRuZ3FRUEFrWnRQandQMWpZYUhwV2JjajNEeWgxTEtGZXhGMmsta3Nrdk9GMTJGNFF2ejhrSGFaZ3NGY05DMVVMS2NFRVd3?oc=5"
    }
   ]
  },
@@ -205,6 +213,33 @@
    "conductor"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "ceb0db6cd26fff",
+  "title": "Universal Cables shares jump 11% on volume surge - Smallcap stock delivers 500% return in 5 years - Check details",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXhEemswQ205U0xxNlJ1ek9lMXhscHhQdkpwNmRoNlBQWXcxOWtXX3NvZC1wclY5Z09jaFR3Rm1nWUVMQk9XcUhpWGV1Rjg4TlllLTg4NmU1SG5Uc2lDXzlMMVdhMVU0NXhid0d3SlVGNm9nWlZXTjRLWTRyWGxfN3ptLUl0ckNTLU9PTEFiT2hadDNvN205TXdYZjgxUTAyRV9fUEF6NVYwR2Q2X0FFOWxEeTJNU2hDSkRoRGc2UmlQLXZfOHAwWWltUXRGM2dBMFBGS25oclVqZWhWZWVaTm5fNU9aUnB4aDB6Y3RRUWpBZFp4SnVUM012Z3NQZlFlM09FQVcwbUTSAY4CQVVfeXFMTzZheXBJeWFEX2lIdUhLeklRSXRGMVVLckNqcDRnQ0ppMEdIT2s2NWdhVzAwZEtKUjdLNzd5Z0VZMEQxdnVSanU3M004SF92bW5FanJnaFM0TG5OVTVaOEtoS1NCZGNEVFprMElXczlkbnRZcmtDZUJJVWZvTkxMTDNvN1piN1hiQkFtVTVfUU00N2RyaV92UXYwNHE5bTBaQmZLZ2h0NHo0V3VwbEJmaGVZbXBfeEdjUDg5TDEzVlIteU9PMEp1amRNbWhjc24ta0o4Tmd4VHhvaG5ZSGFneXRuRG5ZWnZrNjB4Zm1qaGdGOElMRDltQkNWVGYwZTR4LS04V3RaQWVSdThSdXp3?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Livemint",
+  "published": "2026-12-31T10:35:38Z",
+  "first_seen": "2027-01-01T08:59:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "universal-cables"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [
+   "Conductor/Cable"
+  ],
   "route": [],
   "scope": [],
   "states": [],
@@ -304,6 +339,52 @@
   "first_seen": "2027-01-01T07:25:49Z",
   "dated_by": "source",
   "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "d174d6d0e2b495",
+  "title": "DEE secures Rs 500 million BHEL pipe supply LoI",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTUZrVm8xaG9NVjI4Z3U4bnNKTlBVY2liM2Z5NVhrR1ptNXBoR3NoQXlCZDNQeEhlalhNSVVQNHUtemRKRFVUUEppRWV6eU8tZTNwYnItNVBmUWRYbHFNZU50TlRMeXpNS043aE5zMVVWVGdPWmNFYTNScXoyLS1wbHhSYXNkS3pZeFV1Y0V4RmwxQWdtS0RnWjU5Ni1zZHFuMy1NYmg3bTVTVjV0S1l1SS1XaXhpUF91bEE?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Construction World",
+  "published": "2026-12-23T04:40:12Z",
+  "first_seen": "2027-01-01T08:59:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 50.0,
+  "category": ""
+ },
+ {
+  "id": "5cb3342ede4bd1",
+  "title": "Update on recent grid disturbance",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YM1EwNjJxRGk0RF9pZmZZUmppS2tDZnM5eUp1d1JrVENWamp6VXloREZsdVQyMWxwWVdjT0hsMDlNNzZnVTRhQjBpbUk0QVZJa2ZRUjJJa3ZPbUR4YTgwaEdhRzFHYXNWSHpueHdOWms?oc=5",
+  "summary": "",
+  "source": "gn-mop",
+  "publisher": "City People Magazine",
+  "published": "2026-12-21T08:00:00Z",
+  "first_seen": "2027-01-01T08:59:08Z",
+  "dated_by": "source",
+  "tab": "policy",
   "companies": [],
   "segments": [],
   "topics": [],
