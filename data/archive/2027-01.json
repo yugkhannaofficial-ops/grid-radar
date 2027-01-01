@@ -883,7 +883,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Hitachi Energy",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDk4SnRtV2NGakJ5RU5iams3QjhVa1JGX1dhMGRIWFJVT3FiWkwtYXc5bEk1NlZhOGN6NVgteWJNaWRPcTlBRmgwY1N3aS16b1ZrTkZTczczLXFwbkI5UUNuaU5EOVlHMmQxbEtwMUNNd3VGWmw2cGl2Nll6NmZjZFBadk53YnNvY2JzYXZhZU8zVW1rSXhlOFN3UW9hOGg5OGdhb0FLeF9saFR4YUxrT0oxWlVhZWRrd0diOGE4UXVCbEE1VEdZ?oc=5"
+   }
+  ]
  },
  {
   "id": "39b846d364032d",
@@ -929,6 +935,29 @@
   "states": [],
   "kv": [],
   "value_cr": 50.0,
+  "category": ""
+ },
+ {
+  "id": "c26288c7625228",
+  "title": "GERC Draws Line on Renewable Project Delays, Says Temporary Evacuation Bays Can Trigger Commissioning Clock",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSXJleW9yT3pOa0ItcWROOFRxVm5mSHM3bXFKb3AzdFgwY0pjWC1PS0IyUTlzTkhvM2Z0V1oydkVhTXRwNXlVSWJNS29scUJYRVVocTk0LUxiamFGVDQzSmF0dkc4d0lyUW9QcmlPdGtoNHNMNUt1VmhnMkRoT1BLbXFCWGRpWUY5QWUyalRHZ0swd1lURmR1c1pLeWR3d2RmLXF5eHFSLTNPbE45RWlZTzQwWUVUNTZyMGF1UmFjaVNSVzlMa3l4VWY1a0NNRHFLMnBldmVQb0FrWWgzMzlKdUgtb1RlNnVmTDJXRmpfZkJfdw?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "Saur Energy",
+  "published": "2026-12-23T04:01:51Z",
+  "first_seen": "2027-01-01T19:53:03Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
