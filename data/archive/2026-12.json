@@ -347,7 +347,13 @@
   "states": [],
   "kv": [],
   "value_cr": 2534.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmpJR0lQOUY5blV2dDBVZlIxelcwbzdSTUtUWjNHbXliU2tORzlzbWNOdDN4N2RpY2dPZGZ2d3JuLUxYNFNxWnNwQmhYY2U3MzN2Y01nUDJvQWZwampIdFpCOFZCSm9CZkM4UHJLUnpQMlVtS1ctX3JZd0xhWmtoLVFn?oc=5"
+   }
+  ]
  },
  {
   "id": "8b0dc4f0610019",
