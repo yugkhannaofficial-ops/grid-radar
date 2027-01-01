@@ -1,5 +1,73 @@
 [
  {
+  "id": "7854793f4be75b",
+  "title": "Humnabad transmission line gets ₹350-crore order",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUFRaFA4d1E4blRhZVN5N3hyelQ1cE85VUkzSktmZWtpcUluMEFIQlFJU0FlTUhFaThwQUJiZ0xTNnVxQlNkSUZpY3JvOGwybVgwTjYxN1YyZk1MTk1JaENGSW45dHlQY2RjbDBjNXpjNVBVOEMzX19UTWh4aWVMXzJTTUw?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "urbanacres.in",
+  "published": "2027-01-01T06:20:47Z",
+  "first_seen": "2027-01-01T07:25:49Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Line"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 350.0,
+  "category": ""
+ },
+ {
+  "id": "e91c77bb6983a5",
+  "title": "Kalpataru Projects International Limited – Bagging/Receiving of orders/contracts (Sub-para 4-Para B)",
+  "url": "https://nsearchives.nseindia.in/corporate/KALPATPOWR_01012027084743_SEIntimationPR01012027.pdf",
+  "summary": "Name of the entity awarding the orders or contracts: Please refer Remarks; Name of the country in which counterparty is exists: Please refer Remarks; Amount of the orders or contracts: 18370000000; Broad consideration for the orders or contracts: Please refer Remarks",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2027-01-01T06:19:25Z",
+  "first_seen": "2027-01-01T07:25:49Z",
+  "dated_by": "source",
+  "tab": "awards",
+  "companies": [
+   "kalpataru"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "xbrl_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_500_WebXMLFile_20270101_114924704.xml",
+  "pdf_found": true,
+  "details": [
+   [
+    "Name of the entity awarding the orders or contracts",
+    "Please refer Remarks"
+   ],
+   [
+    "Name of the country in which counterparty is exists",
+    "Please refer Remarks"
+   ],
+   [
+    "Amount of the orders or contracts",
+    "18370000000"
+   ],
+   [
+    "Broad consideration for the orders or contracts",
+    "Please refer Remarks"
+   ]
+  ]
+ },
+ {
   "id": "ee3bfaa36c0398",
   "title": "Shares of Polycab have corrected 25-30% from recent peak, what lies ahead for investors",
   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWjJmOVJKVzZtWlh6aDBzY3NFQ25iMUxkZUJLNk8zQ3Q0SkZQSmg1djBPQVpmRFNJUThDNmxYM0tzRXZ0d3BXVnliU0syYVpzc0d6MHVjZlNqZlZuZWl0MW5CeUZwZ0xaRHJGRXN3MGIzZjB3OHkyWDNITEdad3ZsRmRmZ0dBaFlIeEpHd1VnWEY5UEd2dmpsNlhZZlcwOXBhV2Fmc3M1d2M5cHk3QTIyNWQ2LTh0MnBWVUJsZllxZDlJcEFDLUR4N2VxbGkzR2hvRXc40gHYAUFVX3lxTFAzdjBUZzVVVUR5eFVqZ2pNaHdSTnJkUVZOQ2J1UFQxaVpla0ZmZTFtaEcyVHl5d0g2Q09RbDEzZkxqN1RYaks4NEFtMVgxcTVJQTFmTDQweXNmcDM2eFpMR1QyMGx5cG8zUUhpU2pGa1NVTFRUTk9iWkc1Y2UySXM1dF9WNS1oWDhncDRUcVRmM3VHTHpzV2JVRUp0UTRqVmt1M2t6ZXYzZFQ3OGxNMUtkQ0owVHZCNFgzRDlOSkh2NHVBN1dhUlk2OWFGZm1SbVNpSXVlMTBKag?oc=5",
@@ -47,7 +115,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Equitypandit",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVVOV2ZtdERJWll2WjBWOV9MZ0RkcjRmSzRXRi1GMmZmcEFGLUhfQm04WnV6NjRvZFhJR0pyVFdTUk9rMVZGZDFvM0l5VmZSYWJfeEViWHRPY05QYU1JcHo0ZHRSVFgwQ1lXNmdubVlNNzROU2NxZW9udEJVM2I5TmphMzNQV1l6?oc=5"
+   }
+  ]
  },
  {
   "id": "c810a569cdfb1b",
@@ -106,6 +180,10 @@
    {
     "publisher": "ET EnergyWorld",
     "url": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216346"
+   },
+   {
+    "publisher": "Kotak Neo",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHNadW0zS3RjUFdYajc4VWdsb1MzZ0NkcUowQWRwdmFIQzFjT2ZlNXUtNXdBOVpkZjVtMTVJczhta2RZdXlMQnR4SlFNLXN6eHNKNmhScjVxakFqSlEzbnA4VlJEMWN2MjNEQzVoc0xzLTgycjdiTUNmdjNtXzk0c3hxRTZKZ19EX0tBMVFXOGxWd3J2Z255eFlQczRxU3h6R2NONEQtR0VBRG1rQWdpUjk3X3QzM005cllXTw?oc=5"
    }
   ]
  },
@@ -207,6 +285,27 @@
   "segments": [
    "transformer"
   ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "39b846d364032d",
+  "title": "Is India building clean power faster than its grid can carry?",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3k0S2RrMVV0UHd0Z0VHaGE0eElMNVI2SVhnc1VlQ19LaXpkNlBzcVNkYVJxaWdGOUphMmVDNEVxT3hBNXgzYzBSMzJBYy1SZ1kybVc2MFozOGl6ekd0MEt4cmZkWXlfTVlxVXBneXNuUDI1em82cE5NNDdpaGJmWkw5WUFOUjNjb1I4NER1OEpMLXIwTHNqUlBFdEJObDhFRE0yLWdUR1pSWUh1OUl3NzlSNXNWd0lMNFlHMtIBwwFBVV95cUxPS2Z5MUcyTVY2ZFdzOGRqLVFMRDdSdEk3M3NXSDNmTWFiVUFLNVFBUi1yblVKaUR2REZKSDNheEZ2NXRZZjhpblNYWDR6UXZBai0zNTVHaU9vTkFaMU1NVjk3bUN6NHVoWlV4S2lpRmhXQ0wwRUE4ZEhDR29fR2R6c1B0bzhWZFJTUk95VTJQQ05ndG5GRldPQjBiMVJ4UUZsUWxZWVQ1LVM1YU02elZHNUNzY2ttZFdsal9DZTZEUEg1aEE?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "The Financial Express",
+  "published": "2026-12-23T07:43:01Z",
+  "first_seen": "2027-01-01T07:25:49Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
   "topics": [],
   "route": [],
   "scope": [],

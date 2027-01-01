@@ -1772,7 +1772,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVC1oY2pnQ3BkRUhiSWJJWUUyZ2FiNTVvaF94M083OGdZVWlVcU9WNnB2TkZ0dEhTaWYtZXJ0UDFTLVA5YWtIUkYwRGdjX0FmN05BSUFudWk1TUpCdTBoazQ0cVYyQVBvZkhxTS1HamRFQjhrZG82cTM3MTZFZTdPNlhNZzZRbXJTWG40WTZ2ZGU?oc=5"
+   }
+  ]
  },
  {
   "id": "71d5a17a5954c6",
