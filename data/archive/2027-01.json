@@ -269,6 +269,31 @@
   "category": ""
  },
  {
+  "id": "30741b0899764b",
+  "title": "APAR Industries APARINDS Trading Window Closed Q3 FY27",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUdiS2d3RlRNVFpWOGE3ekNrRnUzRzBTdGE5Z1g4OTJRUVBNOUJOa3lZNGMwWEVCUUZBSXBTd3I2akFCNHNFTF91RklhOHVsTzY2UndyZllHdDVtYWM5cE8tbkw0ZEUwc3FkY3M1RExQMDZwaWtyS1pyMGFqajhiZFVjUklJR3BHYl9TNmpXVWhwUHVtbWNSclJhdF8tYUx1UTkwTFJFb0Q4OTRwdVlhVnFoWEZ2NktmajZGVHlGZ2VBd2FjeGJSbThB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-30T11:05:00Z",
+  "first_seen": "2027-01-01T09:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "47689cf89f1b11",
   "title": "Transmission scheme for evacuation of power as part of Rajasthan REZ Ph-IV (Part-6: 6 GW) (Bikaner Complex) (Bikaner V: 6 GW)- Part A (Inter-state TBCB) · Result",
   "url": "https://www.recpdcl.in/assets/data/pdf/Result_Bikaner_V_Part_A_30122026.pdf",
@@ -302,6 +327,31 @@
     "url": "https://www.recpdcl.in/assets/data/pdf/Result_Bikaner_V_Part_B_30122026.pdf"
    }
   ]
+ },
+ {
+  "id": "360d4136117820",
+  "title": "What Hitachi Energy India Holders Bought Into",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1aDhJd1lmS0NVeVFPYW1wSUhTNmp2bE9NYWZGNHlqeWpld0k2V1NON3pjQjE1ZmhYMkdfNVFqOUpLM1BELU9WRnQ3aTZyOFh3UXpQcTJwTEw?oc=5",
+  "summary": "",
+  "source": "gn-hvdc",
+  "publisher": "Webull",
+  "published": "2026-12-28T16:00:42Z",
+  "first_seen": "2027-01-01T09:58:08Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "hitachi-energy"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "401a4c321a8960",

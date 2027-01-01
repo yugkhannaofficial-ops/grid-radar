@@ -2317,6 +2317,10 @@
    {
     "publisher": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR21WTmItVkx3bHRZVllxcjVBRVVMR0FjcF9yTmN4Nzcya2Z3RGZxUlNfS2MzYmE1bVB6dGhwYVpDVzY4UWgtWkxjZ2VLWk1BWTNaeW5OTHBGdE9ESXJCNzFXSEZHLTluQi0yb28xXzNHeGwybl93QWoyeGxuODU3VjMwSjZreFVEUmUxb0NxWDhuX0ZCS05KWUxMTk05cUJLN2M5OXhSNmpMR0Y1Z2pHeENZNkdRa21adWJ2NA?oc=5"
+   },
+   {
+    "publisher": "Powerline Magazine",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb3NNWk50dmJnQ2E4YlppeVhSblRvNGk1Z1JsUVB2QnRuRm5Cc2pzdVluVVJoTWliaW13MFVHdF9UTk53eE5taHlmVFNtMzZ5OU9ET0wzQ2owaTUxbzdaNWo0ZVlQOEFMZUZrLWRSdVg2R1FYUkpsOUE2UjZ5Mzhzdm9LbFJhWXhEZ2JZaGFWUERqc3J0MWU0UDVhUXpjejg?oc=5"
    }
   ]
  },
@@ -11533,7 +11537,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXRSaWZUbl9hRU1peGUxMTFpajNEa2paQUxBZTJlRHY1clFDaVVBTmxWbzhTOUdvUU9ZU083SnhobTVvWERfUkVybFJ3eG56ckJQZlRZaHdZYzNhOEdxeWJyTVdXYlYwVGNlYUZjcU5zTl9OQXVpZm1XWGMwTUZCekk5TVc4WGFjeUlTZlJB?oc=5"
+   }
+  ]
  },
  {
   "id": "20acbc9f7cdc2b",
