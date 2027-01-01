@@ -47,7 +47,13 @@
   "states": [],
   "kv": [],
   "value_cr": 31000.0,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Dailyhunt",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdThXTDdxbmlGV2JCRHdEbHpNVWgwYlIzdnRnZURPSG9ESkdZUkVGaEJqSmMwM0phV3F4b2twLUdjM2pra2dlZk9CS2tKWVZ5OU0waGtHQ0VIMGJwV3lIX3pISzl5bzJpSWRvVm1Oc3o5VDVybGlPdjFfUGMwOEFPWGR0bE5vQXQ3UUt4N2Ewdl90bVE5SUNuMFFLUzY0NTJLaTNEUTBkUzFDZUxqOXc2OGNEbzd4N2JUa3hzUU9DdU8zc1NhMFdJdkpObnRUZzB0aFZjci16XzgxUnVMVzlMZUFQWmxHOU1sc2l4U2tiQ0ptOUt2NldIV1BuYmdwZzlKYXc?oc=5"
+   }
+  ]
  },
  {
   "id": "e9a38bd62dd933",
@@ -73,5 +79,40 @@
   "kv": [],
   "value_cr": null,
   "category": ""
+ },
+ {
+  "id": "47689cf89f1b11",
+  "title": "Transmission scheme for evacuation of power as part of Rajasthan REZ Ph-IV (Part-6: 6 GW) (Bikaner Complex) (Bikaner V: 6 GW)- Part A (Inter-state TBCB) · Result",
+  "url": "https://www.recpdcl.in/assets/data/pdf/Result_Bikaner_V_Part_A_30122026.pdf",
+  "summary": "",
+  "source": "recpdcl-tenders",
+  "publisher": "RECPDCL (TBCB bids)",
+  "published": "2026-12-30T06:30:00Z",
+  "first_seen": "2027-01-01T05:10:26Z",
+  "dated_by": "link",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Renewable evacuation"
+  ],
+  "route": [
+   "TBCB"
+  ],
+  "scope": [
+   "ISTS"
+  ],
+  "states": [
+   "Rajasthan"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "RECPDCL (TBCB bids)",
+    "url": "https://www.recpdcl.in/assets/data/pdf/Result_Bikaner_V_Part_B_30122026.pdf"
+   }
+  ]
  }
 ]
