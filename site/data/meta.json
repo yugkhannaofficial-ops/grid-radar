@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T11:43:18Z",
- "last_run": "2027-01-02T11:43:18Z",
+ "generated": "2027-01-02T12:58:21Z",
+ "last_run": "2027-01-02T12:58:21Z",
  "segments": [
   {
    "id": "owner",
@@ -454,7 +454,7 @@
    "segment": "conductor",
    "nse": null,
    "listed": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "kei",
@@ -560,7 +560,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 1.2
   },
@@ -570,9 +570,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 4.2,
+   "seconds": 3.4,
    "last_error": "2027-01-02T08:00:21Z"
   },
   "ctuil-home": {
@@ -581,7 +581,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 2.4
   },
@@ -602,7 +602,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 0.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -611,11 +611,11 @@
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 287,
+   "fetched": 325,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "last_error": "2027-01-01T02:59:12Z"
   },
   "gn-tbcb": {
@@ -624,7 +624,7 @@
    "status": "ok",
    "fetched": 31,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 0.3,
    "last_error": "2026-12-28T09:15:38Z"
@@ -635,7 +635,7 @@
    "status": "ok",
    "fetched": 16,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -644,11 +644,11 @@
    "name": "Google News: grid orders",
    "tab": "news",
    "status": "ok",
-   "fetched": 62,
+   "fetched": 64,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.7,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-hvdc": {
@@ -657,7 +657,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 3.3,
    "last_error": "2026-12-28T09:15:38Z"
@@ -668,7 +668,7 @@
    "status": "ok",
    "fetched": 14,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -679,9 +679,9 @@
    "status": "ok",
    "fetched": 23,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.6,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-trade": {
@@ -690,20 +690,20 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.9,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-companies": {
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 481,
-   "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "fetched": 478,
+   "new": 1,
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 35.5
+   "seconds": 35.2
   },
   "mercom": {
    "name": "Mercom India",
@@ -711,7 +711,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 0.1
   },
@@ -721,7 +721,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 0.1
   },
@@ -731,7 +731,7 @@
    "status": "ok",
    "fetched": 8,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -745,7 +745,7 @@
    "seconds": 3.3,
    "fetched": 33,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z"
+   "last_ok": "2027-01-02T12:58:21Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -753,7 +753,7 @@
    "status": "ok",
    "fetched": 5,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-28T09:15:38Z"
@@ -762,11 +762,11 @@
    "name": "NSE announcements per tracked company",
    "tab": "filings",
    "status": "ok",
-   "fetched": 48,
+   "fetched": 49,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 44.3,
+   "seconds": 45.4,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -778,7 +778,7 @@
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "seconds": 0.8,
-   "last_error": "2027-01-02T11:43:18Z"
+   "last_error": "2027-01-02T12:58:21Z"
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -789,7 +789,7 @@
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
    "seconds": 0.8,
-   "last_error": "2027-01-02T11:43:18Z"
+   "last_error": "2027-01-02T12:58:21Z"
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -797,9 +797,9 @@
    "status": "ok",
    "fetched": 78,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.2,
    "last_error": "2026-12-30T14:09:29Z"
   },
   "ctuil-nct": {
@@ -808,7 +808,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
    "seconds": 1.9
   },
@@ -818,10 +818,10 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2027-01-02T11:43:18Z",
+   "last_ok": "2027-01-02T12:58:21Z",
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.3
   }
  },
- "total_archive": 1525
+ "total_archive": 1526
 }
