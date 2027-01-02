@@ -1,5 +1,26 @@
 [
  {
+  "id": "eec99f4f96ba5d",
+  "title": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
+  "url": "https://energy.economictimes.indiatimes.com/news/power/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs/137243667",
+  "summary": "The report also highlighted the emergence of standalone power generation facilities, known as islanded data centres, which operate independently of the conventional electricity grid.",
+  "source": "et-energy",
+  "publisher": "ET EnergyWorld",
+  "published": "2027-01-02T08:49:02Z",
+  "first_seen": "2027-01-02T09:49:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f008d485b70c03",
   "title": "Gujarat Plans Major Upgrade of Power Transmission Network to Meet Rising Demand, Integrate Renewable Energy",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXB0d1lObkN6bjlYM2cyQmtwaEt6S3NHWV9TQWpteDZpWFpManI5aUs3MWU1T1VaQU9YNmQ0UnNmRlA4VFlKdWR3YS1ldVlaR18xZ0Z2WHp0WXYxLVI3OHlEd1RHWU9RbGM0eWdsSVdkTkVJMmxKY1pTNktHWlpUeEY2RHVVM1NueXFMblJrcXY2MDF0WEhsTDRZTXNWREJmX1pKOG1kTmR5aGNOTnNZWkpLRm1KamY4LUpldlI2OG1FZkZrR1FNRzNRU3lnQ1RmVnZndVNEd2FOZw?oc=5",
@@ -17,6 +38,29 @@
   "scope": [],
   "states": [
    "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "51a0c4574480f7",
+  "title": "Odisha+power+transmission+corporation+limited+(optcl) | Tag | energy",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlZzUFNrblBvd3ZLNnFvY0k3SzBnbHRCcm1JLU9ndklRVGlLV0lUOS01RlI1SU12bXZieE1GR3FkaTVSeFAtNGJzYjFaeC1KX1A0NjNNVTh0WFdnUUIwOE82Y0Z2TjZCeGVobGJ2RGZmcFQwTkdIYzEtcHJIYkloSEhqU2t4Y1hpMGNYN1pSbTlYRkVLcThVeDZvcjlvbFpDTW1V?oc=5",
+  "summary": "",
+  "source": "gn-trade",
+  "publisher": "ET EnergyWorld",
+  "published": "2027-01-02T07:03:34Z",
+  "first_seen": "2027-01-02T09:49:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Odisha"
   ],
   "kv": [],
   "value_cr": null,
@@ -91,6 +135,31 @@
   "kv": [
    "≤132 kV"
   ],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8e1c84a0102ebf",
+  "title": "BHEL wins order from Surat Municipal Corp",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTlpySTgyaFpCbjhhUG5pb28tRXNJZ0VIa2pRMk1xdnZHVXVEVFNZeVo3VnlpcUVEWjJYUUxHYkFGNVhWU1NsWHI0ZVZZQlFCOVhyWFljV18xMm9pUXFfZzBvdjdrZFlCeGpfVTdDODJNcDgyWVdNTDJZb0g2Z3hCRldLTnJCUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Projects Today",
+  "published": "2027-01-02T00:08:07Z",
+  "first_seen": "2027-01-02T09:49:36Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
   "value_cr": null,
   "category": ""
  },
@@ -975,7 +1044,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTmZhU0paalZqQ1g4VVd1NkMwYk1YQlB0ZXBoQmctSGN0U2h6bmE1dU55NWhEOTZNVFR1LWVBTnVraWhUQWJ6dUFHSk5ULTNJYzFMeThoLUk2TmxXZ3REbUtBTzc3bEVBVW85clBkMmVPVHcwVHJDWUk5UTlyM2w1R05FYlRfc1l6MGh4UHpaTGFSWm1COVJiVExBZTYwbjlaOWlLMXE3c1FRQ2U3SUFMTkZIUk9pWUZaSVpUT3d2WGtyUjFjLVVoRm4tUHJyVFE?oc=5"
+   }
+  ]
  },
  {
   "id": "ceb0db6cd26fff",
