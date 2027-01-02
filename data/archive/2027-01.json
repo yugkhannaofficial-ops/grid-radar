@@ -95,6 +95,29 @@
   "category": ""
  },
  {
+  "id": "47be7279aeaf35",
+  "title": "Tender issued to construct substation for Dibang Multipurpose Project",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY0ZGaTVFZlQ1NDZ5QmpldWVoUWwwVlFnUXBwTzl0dzNOWTkwVGoxdXd1M0ZsekZSUGg3Q3hiMDA3VW9OOWpBWG9HV0hOeGVXS1RTT0k4YkV2V1RKVlJJN195aFhycFZMcC1NQkR1dzJQUE9STWh4UVh5OXB2UlNzQTdSUFR2dkgwUnJyeXBRSk5aU2dZM0lWVDlxQWFIQWc4V2F1Rjk1bVpCdVE?oc=5",
+  "summary": "",
+  "source": "gn-tenders",
+  "publisher": "Projects Today",
+  "published": "2027-01-01T22:44:27Z",
+  "first_seen": "2027-01-02T08:53:27Z",
+  "dated_by": "source",
+  "tab": "tenders",
+  "companies": [],
+  "segments": [],
+  "topics": [
+   "Substation"
+  ],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "a836c458fe07a5",
   "title": "Shilchar Transformer’s unit in Gujarat on track for 2027 commissioning as civil work completed",
   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGktenZzbFp1RFRhMGh1RjV6Q2JSRFFBeE5BdlE5bGVsODRfTGpJck9LSFNVVGtRNXBLTG1FRm1fMk9EOXB6RUtvVE1XQUtlcVlMVVMtbU9leTdUdXVwdzdLRkhiS1FzdXptV2VoTjA1TU9aZ2JjeEJqMm95MXRRR01HbGhYWVVhZkpzQng5c2NZa3RTRnllTFg3cmRYUlJEMFpoclJSUVgtcTNJSWw5LXRNdFhFZ3FwNEktd0pXeHQyVTJGV1dDUmVUNA?oc=5",
@@ -213,6 +236,31 @@
   "tab": "news",
   "companies": [
    "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "8daf232d3db571",
+  "title": "Siemens Energy India Ltd Futures: Live Siemens Energy India Ltd Futures Contract Prices",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wRnUwM2VDMWx0OFBfVFFqSnhqYW44RGJZU3RIY1BKVVRZY1BzdXc4X0c0SkMtOXMxWk1aQlZZYm1HbGFxZ2c3dDAyQUtsS3BBRUI0VnBGWmRIV3Nid3lvTHZ0Yk5YNDdu?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "NDTV Profit",
+  "published": "2027-01-01T14:39:28Z",
+  "first_seen": "2027-01-02T08:53:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "siemens-energy"
   ],
   "segments": [
    "transformer"
@@ -1302,6 +1350,31 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDk4SnRtV2NGakJ5RU5iams3QjhVa1JGX1dhMGRIWFJVT3FiWkwtYXc5bEk1NlZhOGN6NVgteWJNaWRPcTlBRmgwY1N3aS16b1ZrTkZTczczLXFwbkI5UUNuaU5EOVlHMmQxbEtwMUNNd3VGWmw2cGl2Nll6NmZjZFBadk53YnNvY2JzYXZhZU8zVW1rSXhlOFN3UW9hOGg5OGdhb0FLeF9saFR4YUxrT0oxWlVhZWRrd0diOGE4UXVCbEE1VEdZ?oc=5"
    }
   ]
+ },
+ {
+  "id": "eb9fd17daf2be7",
+  "title": "KEI Industries Trading Window Closure January 2027",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOblJlenRlRlNmaG1iYkZ0UHJ0aV9mcjdQQ2stMU1uUlJQcFhoZ3AzNlhnY25qaS0xamNqdDRYczRURXUzdElfR2dRSl9hNEM4MzlZNzlldUhpMkRuZzkzRE5LX0I0M1h3WDZwOHlLdUhNYnc3Z29LMm9RSXZFQ2h0UjUtekdSemFzWjUyM3RSVHVlVlV4ZEhGa0JNYjBaekdXSzNLbzRULVpGZlBaNXRVOE5GSndLdFZ4T3lCODhWd3lDUQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Kalkine India",
+  "published": "2026-12-24T08:00:00Z",
+  "first_seen": "2027-01-02T08:53:27Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "kei"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
  },
  {
   "id": "da6493419127c6",

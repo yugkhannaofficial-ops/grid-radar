@@ -6,19 +6,19 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 1.4
+   "seconds": 1.2
   },
   "pfccl-tenders": {
    "name": "PFCCL (TBCB bids)",
    "tab": "tenders",
-   "status": "error",
+   "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T05:52:03Z",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='www.pfcclindia.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pfcclindia.com', port=443) at 0x7f18e9a085f0>, 'Connection to www.pfcclindia.com timed out. (connect timeout=40)'))",
-   "seconds": 41.7,
+   "last_ok": "2027-01-02T08:53:27Z",
+   "error": null,
+   "seconds": 11.4,
    "last_error": "2027-01-02T08:00:21Z"
   },
   "ctuil-home": {
@@ -27,9 +27,9 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 2.7
+   "seconds": 2.8
   },
   "powergrid-tenders": {
    "name": "POWERGRID tenders",
@@ -48,7 +48,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 0.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -57,9 +57,9 @@
    "name": "NSE corporate announcements",
    "tab": "filings",
    "status": "ok",
-   "fetched": 159,
+   "fetched": 186,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 0.4,
    "last_error": "2027-01-01T02:59:12Z"
@@ -70,9 +70,9 @@
    "status": "ok",
    "fetched": 32,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-tenders": {
@@ -81,9 +81,9 @@
    "status": "ok",
    "fetched": 15,
    "new": 1,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 3.5,
+   "seconds": 3.4,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-orders": {
@@ -92,9 +92,9 @@
    "status": "ok",
    "fetched": 61,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.7,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-hvdc": {
@@ -103,7 +103,7 @@
    "status": "ok",
    "fetched": 17,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 3.4,
    "last_error": "2026-12-28T09:15:38Z"
@@ -112,9 +112,9 @@
    "name": "Google News: grid planning & policy",
    "tab": "news",
    "status": "ok",
-   "fetched": 15,
+   "fetched": 14,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -123,11 +123,11 @@
    "name": "Google News: state transmission",
    "tab": "news",
    "status": "ok",
-   "fetched": 23,
+   "fetched": 24,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 3.6,
+   "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "gn-trade": {
@@ -136,7 +136,7 @@
    "status": "ok",
    "fetched": 100,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 3.6,
    "last_error": "2026-12-28T09:15:38Z"
@@ -145,11 +145,11 @@
    "name": "Google News: tracked companies",
    "tab": "news",
    "status": "ok",
-   "fetched": 481,
+   "fetched": 484,
    "new": 2,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 35.4
+   "seconds": 35.6
   },
   "mercom": {
    "name": "Mercom India",
@@ -157,7 +157,7 @@
    "status": "ok",
    "fetched": 10,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 0.1
   },
@@ -167,9 +167,9 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   "gn-ctuil": {
    "name": "Google News: CTUIL / NCT schemes",
@@ -177,7 +177,7 @@
    "status": "ok",
    "fetched": 9,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 3.5,
    "last_error": "2026-12-28T09:15:38Z"
@@ -188,10 +188,10 @@
    "status": "ok",
    "error": null,
    "last_error": "2026-12-28T09:15:38Z",
-   "seconds": 3.3,
+   "seconds": 3.4,
    "fetched": 35,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z"
+   "last_ok": "2027-01-02T08:53:27Z"
   },
   "gn-cerc": {
    "name": "Google News: CERC orders",
@@ -199,20 +199,20 @@
    "status": "ok",
    "fetched": 5,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 3.4,
+   "seconds": 3.3,
    "last_error": "2026-12-28T09:15:38Z"
   },
   "nse-api": {
    "name": "NSE announcements per tracked company",
    "tab": "filings",
    "status": "ok",
-   "fetched": 48,
+   "fetched": 47,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 47.7,
+   "seconds": 44.9,
    "last_error": "2026-12-19T01:09:56Z"
   },
   "pg-tenders": {
@@ -223,8 +223,8 @@
    "new": 0,
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.8,
-   "last_error": "2027-01-02T08:00:21Z"
+   "seconds": 0.7,
+   "last_error": "2027-01-02T08:53:27Z"
   },
   "pg-awards": {
    "name": "POWERGRID tender site: Award of Contract (winner, value, bidders)",
@@ -234,8 +234,8 @@
    "new": 0,
    "last_ok": "2026-12-24T17:51:33Z",
    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-   "seconds": 0.8,
-   "last_error": "2027-01-02T08:00:21Z"
+   "seconds": 0.7,
+   "last_error": "2027-01-02T08:53:27Z"
   },
   "wbsetcl": {
    "name": "WBSETCL (West Bengal) tenders, 132 kV+ lines/substations/transformers",
@@ -243,9 +243,9 @@
    "status": "ok",
    "fetched": 78,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
-   "seconds": 1.6,
+   "seconds": 1.8,
    "last_error": "2026-12-30T14:09:29Z"
   },
   "ctuil-nct": {
@@ -254,7 +254,7 @@
    "status": "ok",
    "fetched": 0,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 2.0
   },
@@ -264,7 +264,7 @@
    "status": "ok",
    "fetched": 20,
    "new": 0,
-   "last_ok": "2027-01-02T08:00:21Z",
+   "last_ok": "2027-01-02T08:53:27Z",
    "error": null,
    "seconds": 0.1
   }
@@ -1891,7 +1891,7 @@
    "https://www.pfcclindia.com/newsDetails.php?ID=2445": "2027-01-01T10:56:20Z"
   }
  },
- "last_run": "2027-01-02T08:00:21Z",
+ "last_run": "2027-01-02T08:53:27Z",
  "rules_version": 3,
  "pg_aoc_seen": [
   "22301",
