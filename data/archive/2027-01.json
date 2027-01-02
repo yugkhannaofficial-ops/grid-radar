@@ -1,5 +1,74 @@
 [
  {
+  "id": "f008d485b70c03",
+  "title": "Gujarat Plans Major Upgrade of Power Transmission Network to Meet Rising Demand, Integrate Renewable Energy",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXB0d1lObkN6bjlYM2cyQmtwaEt6S3NHWV9TQWpteDZpWFpManI5aUs3MWU1T1VaQU9YNmQ0UnNmRlA4VFlKdWR3YS1ldVlaR18xZ0Z2WHp0WXYxLVI3OHlEd1RHWU9RbGM0eWdsSVdkTkVJMmxKY1pTNktHWlpUeEY2RHVVM1NueXFMblJrcXY2MDF0WEhsTDRZTXNWREJmX1pKOG1kTmR5aGNOTnNZWkpLRm1KamY4LUpldlI2OG1FZkZrR1FNRzNRU3lnQ1RmVnZndVNEd2FOZw?oc=5",
+  "summary": "",
+  "source": "gn-tbcb",
+  "publisher": "DeshGujarat",
+  "published": "2027-01-02T07:04:42Z",
+  "first_seen": "2027-01-02T07:08:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [
+   "Gujarat"
+  ],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "6411c99aa5db69",
+  "title": "Larsen & Toubro Limited – change in Management",
+  "url": "https://nsearchives.nseindia.in/corporate/PAM_02012027114257_IntimationCessationSMRGanesan020127.pdf",
+  "summary": "change in Management",
+  "source": "nse",
+  "publisher": "NSE",
+  "published": "2027-01-02T06:13:38Z",
+  "first_seen": "2027-01-02T07:08:06Z",
+  "dated_by": "source",
+  "tab": "filings",
+  "companies": [
+   "lt"
+  ],
+  "segments": [
+   "epc"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "adcdc9eb5e7b22",
+  "title": "Hyderabad water board proposes Rs 23,000 crore treated-water transmission scheme",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeWp5RkgyczBmTDA3TGJ4emJEYzBuNExSSlhET3BYWHAtMnhaLW5XUXRDTFhSVk5US2R0eTNBNVh0RU8tVVBUR2E2QVlJZVFhTi1fVUdqWEJ2TjE0eWNfSFJDVmRwLUpNX0pxQzZBYnhrQkxFeFpqdjFaNHJFZ3FodF9vMUdzWjBYNEM4ck9Sc290NnVLY0hHdnNmREhSVlRJWjB3MEhGMnZnNndWRmZRWFRGSnFmd3Rl?oc=5",
+  "summary": "",
+  "source": "gn-orders",
+  "publisher": "Projects Today",
+  "published": "2027-01-02T02:15:36Z",
+  "first_seen": "2027-01-02T07:08:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [],
+  "segments": [],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": 23000.0,
+  "category": ""
+ },
+ {
   "id": "be89895e97b8fd",
   "title": "PTCUL invites bids for 132 kV line connection to Bhikyasain substation",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXhWNE4zTnlhQnpQNE9rUWZXYURUc3JjMUNoMTQzQUg0cklZWWtJamNwODJyR1g2SzlmeThrdDdXMDI3NVpCS21oX3IwcFRXYnJwTnJZeHcwVEtibVBlcU1qTFotYW4wUThEOGZuU29TNHJ4SUZzSW9ZbnFwYWEzQU15SHhMdVo1eTZHcEI3SzZjelV3c0l0SWVyaFlLYWxITUNpbmVETXJERVpa?oc=5",
@@ -106,6 +175,31 @@
   ],
   "kv": [],
   "value_cr": 96.95,
+  "category": ""
+ },
+ {
+  "id": "0509ca8a08dcb1",
+  "title": "BHEL bags orders for 200 MW solar power plants, surpasses one GW solar",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLU0tLXowUzc1OUZMZHJDYmxEZHhVN1lfSVA3Z0t6X2p3c0dFdDZGblkyYWlldDA2bHA5TFdrWTZJZ1pvYUVsaHVmRktjLWhLQVNXdEpxTUZVOHI0ZDZ4S2tjMHlZLUo5Ym5CdVl1RXlMODE4NzBRWXEtQWVwY2lVcHRYVUhBQmFIMnkyRzl6eG1kTDJNa2ZZWTZfNkwwX0t2bnFEUGFiR29TMFU?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Projects Today",
+  "published": "2027-01-01T17:17:39Z",
+  "first_seen": "2027-01-02T07:08:06Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "bhel"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
   "category": ""
  },
  {
@@ -987,7 +1081,13 @@
   "states": [],
   "kv": [],
   "value_cr": null,
-  "category": ""
+  "category": "",
+  "also": [
+   {
+    "publisher": "Yahoo Finance Australia",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52dWhIc0luNGhTUVNJWVM3eTI3S0dvNXFwNXBmM0hxR3lRV0V1YVRyUFBORmhQYmdHeWZZaDd3VHVUUWRib3EzRGVsVlJnUURka3hYOUJocFY?oc=5"
+   }
+  ]
  },
  {
   "id": "47689cf89f1b11",
