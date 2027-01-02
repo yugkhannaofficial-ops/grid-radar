@@ -1,5 +1,36 @@
 [
  {
+  "id": "8a22c7c294c13a",
+  "title": "Quality Power CEO Resigns, Vivek Moroney Assumes Responsibilities",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVzdJRnlYZUpTdFM3SFFobFNBdEg2bUtNazBIU21oSXlZdWNSOEhoZlJDeHJRNGZqWUJOZUJQLUJvZ1ZmRVQ0akJzZFUyQ0FpQzNKVk1WSjRGSlJLOEdFV0hZcmhlYy1nYVEtWFg1NGRjeDg4ODRDbFdtMmg4OFBRMllB?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "Multibagg AI",
+  "published": "2027-01-02T12:51:55Z",
+  "first_seen": "2027-01-02T13:53:31Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "quality-power"
+  ],
+  "segments": [
+   "transformer"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Multibagg AI",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM2RJMHNTS0JXTTBFa0dQSWo1bWFwb0RnNGE1ODVoZ24wUm1rUXAzZzZPZDE1bDhjcFl1RHlicjRNSjk4UFc2dzBWcGJNZ1VFMWw4QXVYZE85NFlyNnBIU1g1Q3cxNjYtQkUyWmlQcTQ0NDhBcHV4VF9yNm1ybmZ5RGhjcnNGTk9mMXp6N1dldUF5allHVUNDcg?oc=5"
+   }
+  ]
+ },
+ {
   "id": "eec99f4f96ba5d",
   "title": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
   "url": "https://energy.economictimes.indiatimes.com/news/power/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs/137243667",
@@ -1348,6 +1379,43 @@
    {
     "publisher": "RECPDCL (TBCB bids)",
     "url": "https://www.recpdcl.in/assets/data/pdf/Result_Bikaner_V_Part_B_30122026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ae801732233a02",
+  "title": "OPTCL Recruitment 2026 Short Notice Out For 229 Vacancies",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BX2dxTWlTWUE4VVBRQVBUQ3BLWDJIc21rSTFsVVZINmFJc1F2NEpySk96LURRaHAtOGpscEh6Zk11VENjTnliM0pVSnA0UnplLXZnUG1icEh3Rlp5LWozY1EzZ08?oc=5",
+  "summary": "",
+  "source": "gn-state",
+  "publisher": "PW",
+  "published": "2026-12-29T11:54:18Z",
+  "first_seen": "2027-01-02T13:53:31Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "optcl"
+  ],
+  "segments": [
+   "state"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [
+   "State"
+  ],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": "",
+  "also": [
+   {
+    "publisher": "Career Power",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41N2d2WlRWeGhYaHVpcUwzQXZZd0VYdjFoSTRZdlJkZm41REJPaEFZaTJ5VFBLUFFweDZiRGVxazNJV3VpWkF3ZndycEVDUFYwZHYxTFFISHhfbEtoeEJ6bmM3c1F6U0Rt?oc=5"
+   },
+   {
+    "publisher": "Adda247",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NNWJkd1hpM1NoV0ZEMTRMdi0xUmVGdmZuckVXY1ZaT05qRXU3TE1uaWFhTFVPbDhGM1lEZkRCZHBVV0NjcEJ5YjhfNm83bngwd0QzUndyOW5Rb2lENmJVbWd5QnYxMDBISmI2clo3aGU5VU1iUEE?oc=5"
    }
   ]
  },
