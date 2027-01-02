@@ -21,6 +21,31 @@
   "category": ""
  },
  {
+  "id": "0a54340a75a8f3",
+  "title": "Apar Industries - Groww, MCX and Lenskart among 7 midcap stocks to gain over 60% in 2026. Check details",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObG0tUDB4el9qUFBPRno2NE85VFNtNXpqZ1FBMFloUlg4c1NEcFpNWEhYLTk2VXBXQ2d1RlJCd0ZuRW9rTXRuUExiazN4aXhJU3VYbFh6VWFPLVJzbXdXUW4tcWtfUHNZcDU5dWZtTE5WWlZWbVRsclNWQVI0d3l1Z2dDSDMwTUNVbUdyODVDS3U0dzB0Sl9VYlQzbDFRQjFmMjZkQjhweHp0YU9WNDV0VHozeFJ5Y3gxdXlJN0FycW5IMUZXVjAzb1BiYjMwNXQwN2RwMGNkeVA0Vm9TMy1VVGowa0ZUNEY3UVZnTklXcHpiMUpyZEwzVFdMWUdKSTQ?oc=5",
+  "summary": "",
+  "source": "gn-companies",
+  "publisher": "The Economic Times",
+  "published": "2027-01-02T07:18:49Z",
+  "first_seen": "2027-01-02T10:45:47Z",
+  "dated_by": "source",
+  "tab": "news",
+  "companies": [
+   "apar"
+  ],
+  "segments": [
+   "conductor"
+  ],
+  "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
   "id": "f008d485b70c03",
   "title": "Gujarat Plans Major Upgrade of Power Transmission Network to Meet Rising Demand, Integrate Renewable Energy",
   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXB0d1lObkN6bjlYM2cyQmtwaEt6S3NHWV9TQWpteDZpWFpManI5aUs3MWU1T1VaQU9YNmQ0UnNmRlA4VFlKdWR3YS1ldVlaR18xZ0Z2WHp0WXYxLVI3OHlEd1RHWU9RbGM0eWdsSVdkTkVJMmxKY1pTNktHWlpUeEY2RHVVM1NueXFMblJrcXY2MDF0WEhsTDRZTXNWREJmX1pKOG1kTmR5aGNOTnNZWkpLRm1KamY4LUpldlI2OG1FZkZrR1FNRzNRU3lnQ1RmVnZndVNEd2FOZw?oc=5",
@@ -1363,6 +1388,33 @@
    "transformer"
   ],
   "topics": [],
+  "route": [],
+  "scope": [],
+  "states": [],
+  "kv": [],
+  "value_cr": null,
+  "category": ""
+ },
+ {
+  "id": "845fab21a8b6a4",
+  "title": "CERC Approves Transmission Charges for 3 GW REZ in AP",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM3F4RXBvSzNGTFlsMFYzazlPR19tSEpVTmZKcC1GNEZtWTc1WXA0cmsyUGhIRWR0ODBScU5VbkRmV3ROMHdnVThlZmI0TndMb2RKUWpjZW1MYUhRVTg3QjF0TFg5bW1JLVY5bEY2VGJQM0JNVjZhYW9zYXYwMTZuNl9nbmdGUQ?oc=5",
+  "summary": "",
+  "source": "gn-cerc",
+  "publisher": "https://www.mvapulse.com/",
+  "published": "2026-12-28T13:33:57Z",
+  "first_seen": "2027-01-02T10:45:47Z",
+  "dated_by": "source",
+  "tab": "policy",
+  "companies": [
+   "cerc"
+  ],
+  "segments": [
+   "agency"
+  ],
+  "topics": [
+   "Renewable evacuation"
+  ],
   "route": [],
   "scope": [],
   "states": [],
